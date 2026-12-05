@@ -6,7 +6,7 @@ from pathlib import Path
 import yaml
 
 from .plan import PlanError, compile_topology
-from . import remote, probe, validate, benchmark
+from . import remote, probe, validate, benchmark, wireguard, sunbeam
 
 
 def main():
@@ -15,7 +15,7 @@ def main():
     plan = sub.add_parser('plan', help='validate topology and render virtual-only configuration')
     plan.add_argument('topology', type=Path)
     plan.add_argument('--output', type=Path)
-    for operation in ['discover', 'pmtu', 'validate', 'apply', 'status', 'destroy']:
+    for operation in ['discover', 'pmtu', 'validate', 'apply', 'status', 'destroy', 'wireguard-prepare', 'wireguard-apply', 'wireguard-status', 'wireguard-destroy', 'sunbeam-inputs']:
         action = sub.add_parser(operation)
         action.add_argument('topology', type=Path)
         action.add_argument('--output', type=Path)
@@ -39,7 +39,13 @@ def main():
     try:
         topology = yaml.safe_load(args.topology.read_text())
         result = compile_topology(topology)
-        if args.operation == 'benchmark':
+        if args.operation == 'sunbeam-inputs':
+            result = sunbeam.render(topology, result)
+        elif args.operation == 'wireguard-prepare':
+            result = wireguard.prepare(topology, result)
+        elif args.operation.startswith('wireguard-'):
+            result = wireguard.gateway_operation(topology, result, args.operation.split('-')[1])
+        elif args.operation == 'benchmark':
             result = benchmark.run(topology, result, source=args.source, target=args.target,
                 networks=args.networks, duration=args.duration, repeats=args.repeats,
                 protocol=args.protocol, rates=args.rates, sizes=args.sizes, streams=args.streams,
@@ -68,7 +74,7 @@ def main():
                 result[name] = response
     except (ValueError, RuntimeError, OSError, yaml.YAMLError) as error:
         parser.exit(2, f'lab-fabric: {error}\n')
-    content = json.dumps(result, indent=2) + '\n'
+    content = yaml.safe_dump(result, sort_keys=False) if args.operation == 'sunbeam-inputs' else json.dumps(result, indent=2) + '\n'
     if args.output:
         args.output.write_text(content)
     else:

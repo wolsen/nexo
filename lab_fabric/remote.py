@@ -21,8 +21,11 @@ def ssh_args(host):
 
 
 def command(host, args, *, data=None, timeout=60):
-    result = subprocess.run(ssh_args(host) + [shlex.join(args)], input=data,
-                            text=True, capture_output=True, timeout=timeout)
+    try:
+        result = subprocess.run(ssh_args(host) + [shlex.join(args)], input=data,
+                                text=True, capture_output=True, timeout=timeout)
+    except subprocess.TimeoutExpired as error:
+        raise RuntimeError(f'SSH command to {host["underlay_address"]} timed out after {timeout}s') from error
     if result.returncode:
         raise RuntimeError(result.stderr.strip() or result.stdout.strip())
     return result.stdout

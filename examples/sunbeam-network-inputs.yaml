@@ -1,0 +1,33 @@
+core:
+  config:
+    bootstrap:
+      management_cidr: 10.231.100.0/24
+    k8s-addons:
+      loadbalancer: 10.231.100.100-10.231.100.199
+    user:
+      remote_access_location: remote
+      physnet: physnet1
+    external-networks:
+      physnet1:
+        nics:
+          blades.maas: lfv51979a724
+          jasperoid.maas: lfv51979a724
+          rebbi.maas: lfv51979a724
+        cidr: 10.231.106.0/24
+        gateway: 10.231.106.14
+        range: 10.231.106.100-10.231.106.199
+        network_type: flat
+  software:
+    charms:
+      microceph:
+        config:
+          ceph-public-network: 10.241.26.0/24,10.241.4.0/24,10.241.22.0/24
+          ceph-cluster-network: 10.241.26.0/24,10.241.4.0/24,10.241.22.0/24
+      openstack-hypervisor:
+        config:
+          use-data-binding: false
+      neutron-k8s:
+        config:
+          global-physnet-mtu: 1500
+          path-mtu: 1500
+          physical-network-mtus: physnet1:1450

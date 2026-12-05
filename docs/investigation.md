@@ -167,8 +167,7 @@ the native/overlay packet-loss blocker.
 ## Outstanding investigation and acceptance evidence
 
 Live Juju discovery/controller selection; complete k8sd/CNI source paths; MicroOVN
-address selection; live interface acceptance; manifest parsing against installed
-1169; exact per-service source IPs; all fabric lifecycle tests; all OpenStack
+address selection; live interface acceptance; exact per-service source IPs; all fabric lifecycle tests; all OpenStack
 acceptance tests; workstation routing; performance and fault injection remain
 open. Limited independent fabric checks are lab-verified in `lab-results.md`;
 no Sunbeam deployment requirement is yet lab-verified.
@@ -215,3 +214,32 @@ localhost/LXD. This is a separate bootstrap-controller network, not the selected
 overlay management CIDR. Avoid collision with that automatically chosen subnet;
 inspect it after prepare-node. The local deployment later has controller/model
 migration paths, whose runtime advertised endpoints still need checking.
+
+## Kubernetes snap artifact and CNI defaults
+
+The exact pinned amd64 snap 5279 was downloaded without installing it. Its
+build manifest reports Kubernetes v1.32.13 and it ships Cilium chart 1.17.12.
+The shipped chart defaults `MTU` to zero (automatic detection), with VXLAN
+and tunnel routing as documented defaults. Raw manifest, file inventory and
+chart values are in `k8s-5279-*` evidence. These chart defaults alone do not
+prove the final values supplied by k8sd.
+
+Additional release-1.32 source was inspected at the commit in source-lock. It
+is **not proven to match revision 5279**: no VCS revision was recovered from
+the embedded binary metadata. Its `pkg/k8sd/features/cilium/network.go`,
+`ApplyNetwork`, derives the node subnet from k8sd's node address, passes selected
+devices and tunnel port to Helm, and switches to native routing for IPv6-only
+pod CIDRs. `checkAndSanitizeCiliumVXLAN` rejects another VXLAN using Cilium's
+chosen destination port. The fabric's 4789 port must remain distinct from
+Cilium's configured tunnel port. Nested CNI MTU and final Helm overrides still
+require runtime verification; do not assume auto-detection handles this lab.
+
+## Generic charm configuration through the manifest
+
+`core.software.charms.<charm>.config` carries MicroCeph public/cluster CIDRs
+and Neutron MTU options. `core/terraform.py`, `TerraformHelper` configuration
+merging preserves manifest charm values over computed overrides. Native Ceph
+selection therefore has a source-supported generic Sunbeam manifest path; it
+does not require editing a charm or deployed snap. The generated inputs passed
+the stock revision-1169 manifest model. Runtime daemon addresses and durable
+reconciliation behavior remain unverified.

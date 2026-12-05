@@ -1,0 +1,1083 @@
+{
+  "boot_id": "53a779a3-6d90-4a5b-a4f2-6ee02c034504",
+  "status": {
+    "installed": true,
+    "pending": false,
+    "drift": [],
+    "links": {
+      "lo": {
+        "ifindex": 1,
+        "ifname": "lo",
+        "flags": [
+          "LOOPBACK",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 65536,
+        "qdisc": "noqueue",
+        "operstate": "UNKNOWN",
+        "linkmode": "DEFAULT",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "loopback",
+        "address": "00:00:00:00:00:00",
+        "broadcast": "00:00:00:00:00:00",
+        "promiscuity": 0,
+        "allmulti": 0,
+        "min_mtu": 0,
+        "max_mtu": 0,
+        "inet6_addr_gen_mode": "eui64",
+        "num_tx_queues": 1,
+        "num_rx_queues": 1,
+        "gso_max_size": 65536,
+        "gso_max_segs": 65535,
+        "tso_max_size": 524280,
+        "tso_max_segs": 65535,
+        "gro_max_size": 65536
+      },
+      "ens5np0": {
+        "ifindex": 2,
+        "ifname": "ens5np0",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST"
+        ],
+        "mtu": 1500,
+        "qdisc": "noop",
+        "operstate": "DOWN",
+        "linkmode": "DEFAULT",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "6c:92:cf:87:d2:c0",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "promiscuity": 0,
+        "allmulti": 0,
+        "min_mtu": 60,
+        "max_mtu": 9600,
+        "inet6_addr_gen_mode": "eui64",
+        "num_tx_queues": 4096,
+        "num_rx_queues": 512,
+        "gso_max_size": 65536,
+        "gso_max_segs": 65535,
+        "tso_max_size": 524280,
+        "tso_max_segs": 65535,
+        "gro_max_size": 65536,
+        "phys_port_name": "p0",
+        "phys_switch_id": "c0d287feffcf926c",
+        "parentbus": "pci",
+        "parentdev": "0000:49:00.0",
+        "vfinfo_list": [],
+        "altnames": [
+          "enp73s0np0"
+        ]
+      },
+      "ens6np0": {
+        "ifindex": 3,
+        "ifname": "ens6np0",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST"
+        ],
+        "mtu": 1500,
+        "qdisc": "noop",
+        "operstate": "DOWN",
+        "linkmode": "DEFAULT",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "6c:92:cf:87:cd:50",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "promiscuity": 0,
+        "allmulti": 0,
+        "min_mtu": 60,
+        "max_mtu": 9600,
+        "inet6_addr_gen_mode": "eui64",
+        "num_tx_queues": 4096,
+        "num_rx_queues": 512,
+        "gso_max_size": 65536,
+        "gso_max_segs": 65535,
+        "tso_max_size": 524280,
+        "tso_max_segs": 65535,
+        "gro_max_size": 65536,
+        "phys_port_name": "p0",
+        "phys_switch_id": "50cd87feffcf926c",
+        "parentbus": "pci",
+        "parentdev": "0000:52:00.0",
+        "vfinfo_list": [],
+        "altnames": [
+          "enp82s0np0"
+        ]
+      },
+      "ens14f0np0": {
+        "ifindex": 4,
+        "ifname": "ens14f0np0",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 1500,
+        "qdisc": "mq",
+        "operstate": "UP",
+        "linkmode": "DEFAULT",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "00:62:0b:ac:a0:98",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "promiscuity": 0,
+        "allmulti": 0,
+        "min_mtu": 60,
+        "max_mtu": 9600,
+        "inet6_addr_gen_mode": "eui64",
+        "num_tx_queues": 592,
+        "num_rx_queues": 74,
+        "gso_max_size": 65536,
+        "gso_max_segs": 65535,
+        "tso_max_size": 524280,
+        "tso_max_segs": 65535,
+        "gro_max_size": 65536,
+        "phys_port_name": "p0",
+        "phys_switch_id": "98a0acfeff0b6200",
+        "parentbus": "pci",
+        "parentdev": "0000:9b:00.0",
+        "vfinfo_list": [],
+        "altnames": [
+          "enp155s0f0np0"
+        ]
+      },
+      "ens14f1np1": {
+        "ifindex": 5,
+        "ifname": "ens14f1np1",
+        "flags": [
+          "NO-CARRIER",
+          "BROADCAST",
+          "MULTICAST",
+          "UP"
+        ],
+        "mtu": 1500,
+        "qdisc": "mq",
+        "operstate": "DOWN",
+        "linkmode": "DEFAULT",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "00:62:0b:ac:a0:99",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "promiscuity": 0,
+        "allmulti": 0,
+        "min_mtu": 60,
+        "max_mtu": 9600,
+        "inet6_addr_gen_mode": "eui64",
+        "num_tx_queues": 592,
+        "num_rx_queues": 74,
+        "gso_max_size": 65536,
+        "gso_max_segs": 65535,
+        "tso_max_size": 524280,
+        "tso_max_segs": 65535,
+        "gro_max_size": 65536,
+        "phys_port_name": "p1",
+        "phys_switch_id": "98a0acfeff0b6200",
+        "parentbus": "pci",
+        "parentdev": "0000:9b:00.1",
+        "vfinfo_list": [],
+        "altnames": [
+          "enp155s0f1np1"
+        ]
+      },
+      "ens3f0np0": {
+        "ifindex": 6,
+        "ifname": "ens3f0np0",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 1500,
+        "qdisc": "mq",
+        "operstate": "UP",
+        "linkmode": "DEFAULT",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "b8:3f:d2:e6:d3:46",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "promiscuity": 0,
+        "allmulti": 0,
+        "min_mtu": 68,
+        "max_mtu": 9978,
+        "inet6_addr_gen_mode": "eui64",
+        "num_tx_queues": 768,
+        "num_rx_queues": 63,
+        "gso_max_size": 65536,
+        "gso_max_segs": 65535,
+        "tso_max_size": 524280,
+        "tso_max_segs": 65535,
+        "gro_max_size": 65536,
+        "phys_port_name": "p0",
+        "phys_switch_id": "46d3e60003d23fb8",
+        "parentbus": "pci",
+        "parentdev": "0000:13:00.0",
+        "vfinfo_list": [],
+        "altnames": [
+          "enp19s0f0np0"
+        ]
+      },
+      "ens3f1np1": {
+        "ifindex": 7,
+        "ifname": "ens3f1np1",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 1500,
+        "qdisc": "mq",
+        "operstate": "UP",
+        "linkmode": "DEFAULT",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "b8:3f:d2:e6:d3:47",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "promiscuity": 0,
+        "allmulti": 0,
+        "min_mtu": 68,
+        "max_mtu": 9978,
+        "inet6_addr_gen_mode": "eui64",
+        "num_tx_queues": 768,
+        "num_rx_queues": 63,
+        "gso_max_size": 65536,
+        "gso_max_segs": 65535,
+        "tso_max_size": 524280,
+        "tso_max_segs": 65535,
+        "gro_max_size": 65536,
+        "phys_port_name": "p1",
+        "phys_switch_id": "46d3e60003d23fb8",
+        "parentbus": "pci",
+        "parentdev": "0000:13:00.1",
+        "vfinfo_list": [],
+        "altnames": [
+          "enp19s0f1np1"
+        ]
+      },
+      "lfb607fb3959": {
+        "ifindex": 8,
+        "ifname": "lfb607fb3959",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 1450,
+        "qdisc": "noqueue",
+        "operstate": "UP",
+        "linkmode": "DEFAULT",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "8e:ca:0c:fe:7c:8b",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "promiscuity": 0,
+        "allmulti": 0,
+        "min_mtu": 68,
+        "max_mtu": 65535,
+        "linkinfo": {
+          "info_kind": "bridge",
+          "info_data": {
+            "forward_delay": 0,
+            "hello_time": 200,
+            "max_age": 2000,
+            "ageing_time": 30000,
+            "stp_state": 0,
+            "priority": 32768,
+            "vlan_filtering": 0,
+            "vlan_protocol": "802.1Q",
+            "bridge_id": "8000.8e:ca:c:fe:7c:8b",
+            "root_id": "8000.8e:ca:c:fe:7c:8b",
+            "root_port": 0,
+            "root_path_cost": 0,
+            "topology_change": 0,
+            "topology_change_detected": 0,
+            "hello_timer": 0.0,
+            "tcn_timer": 0.0,
+            "topology_change_timer": 0.0,
+            "gc_timer": 79.1,
+            "vlan_default_pvid": 1,
+            "vlan_stats_enabled": 0,
+            "vlan_stats_per_port": 0,
+            "group_fwd_mask": "0",
+            "group_addr": "01:80:c2:00:00:00",
+            "mcast_snooping": 1,
+            "no_linklocal_learn": 0,
+            "mcast_vlan_snooping": 0,
+            "mcast_router": 1,
+            "mcast_query_use_ifaddr": 0,
+            "mcast_querier": 0,
+            "mcast_hash_elasticity": 16,
+            "mcast_hash_max": 4096,
+            "mcast_last_member_cnt": 2,
+            "mcast_startup_query_cnt": 2,
+            "mcast_last_member_intvl": 100,
+            "mcast_membership_intvl": 26000,
+            "mcast_querier_intvl": 25500,
+            "mcast_query_intvl": 12500,
+            "mcast_query_response_intvl": 1000,
+            "mcast_startup_query_intvl": 3125,
+            "mcast_stats_enabled": 0,
+            "mcast_igmp_version": 2,
+            "mcast_mld_version": 1,
+            "nf_call_iptables": 0,
+            "nf_call_ip6tables": 0,
+            "nf_call_arptables": 0
+          }
+        },
+        "inet6_addr_gen_mode": "none",
+        "num_tx_queues": 1,
+        "num_rx_queues": 1,
+        "gso_max_size": 65536,
+        "gso_max_segs": 65535,
+        "tso_max_size": 65536,
+        "tso_max_segs": 65535,
+        "gro_max_size": 65536
+      },
+      "lfv51979a724": {
+        "ifindex": 9,
+        "ifname": "lfv51979a724",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 1450,
+        "qdisc": "noqueue",
+        "operstate": "UNKNOWN",
+        "linkmode": "DEFAULT",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "8e:b2:b3:1e:4a:ff",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "promiscuity": 0,
+        "allmulti": 0,
+        "min_mtu": 68,
+        "max_mtu": 65535,
+        "linkinfo": {
+          "info_kind": "vxlan",
+          "info_data": {
+            "id": 4100106,
+            "local": "10.241.4.44",
+            "port_range": {
+              "low": 0,
+              "high": 0
+            },
+            "port": 4789,
+            "learning": true,
+            "ttl": 0,
+            "df": "unset",
+            "ageing": 300,
+            "udp_csum": false,
+            "udp_zero_csum6_tx": false,
+            "udp_zero_csum6_rx": false
+          }
+        },
+        "inet6_addr_gen_mode": "none",
+        "num_tx_queues": 1,
+        "num_rx_queues": 1,
+        "gso_max_size": 65536,
+        "gso_max_segs": 65535,
+        "tso_max_size": 65536,
+        "tso_max_segs": 65535,
+        "gro_max_size": 65536
+      },
+      "lfv607fb3959": {
+        "ifindex": 10,
+        "ifname": "lfv607fb3959",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 1450,
+        "qdisc": "noqueue",
+        "master": "lfb607fb3959",
+        "operstate": "UNKNOWN",
+        "linkmode": "DEFAULT",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "42:c7:4f:d3:4e:f8",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "promiscuity": 1,
+        "allmulti": 1,
+        "min_mtu": 68,
+        "max_mtu": 65535,
+        "linkinfo": {
+          "info_kind": "vxlan",
+          "info_data": {
+            "id": 4100100,
+            "local": "10.241.4.44",
+            "port_range": {
+              "low": 0,
+              "high": 0
+            },
+            "port": 4789,
+            "learning": true,
+            "ttl": 0,
+            "df": "unset",
+            "ageing": 300,
+            "udp_csum": false,
+            "udp_zero_csum6_tx": false,
+            "udp_zero_csum6_rx": false
+          },
+          "info_slave_kind": "bridge",
+          "info_slave_data": {
+            "state": "forwarding",
+            "priority": 32,
+            "cost": 100,
+            "hairpin": false,
+            "guard": false,
+            "root_block": false,
+            "fastleave": false,
+            "learning": true,
+            "flood": true,
+            "id": "0x8001",
+            "no": "0x1",
+            "designated_port": 32769,
+            "designated_cost": 0,
+            "bridge_id": "8000.8e:ca:c:fe:7c:8b",
+            "root_id": "8000.8e:ca:c:fe:7c:8b",
+            "hold_timer": 0.0,
+            "message_age_timer": 0.0,
+            "forward_delay_timer": 0.0,
+            "topology_change_ack": 0,
+            "config_pending": 0,
+            "proxy_arp": false,
+            "proxy_arp_wifi": false,
+            "multicast_router": 1,
+            "mcast_flood": true,
+            "bcast_flood": true,
+            "mcast_to_unicast": false,
+            "neigh_suppress": false,
+            "group_fwd_mask": "0",
+            "group_fwd_mask_str": "0x0",
+            "vlan_tunnel": false,
+            "isolated": false,
+            "locked": false
+          }
+        },
+        "inet6_addr_gen_mode": "none",
+        "num_tx_queues": 1,
+        "num_rx_queues": 1,
+        "gso_max_size": 65536,
+        "gso_max_segs": 65535,
+        "tso_max_size": 65536,
+        "tso_max_segs": 65535,
+        "gro_max_size": 65536
+      }
+    },
+    "addresses": [
+      {
+        "ifindex": 1,
+        "ifname": "lo",
+        "flags": [
+          "LOOPBACK",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 65536,
+        "qdisc": "noqueue",
+        "operstate": "UNKNOWN",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "loopback",
+        "address": "00:00:00:00:00:00",
+        "broadcast": "00:00:00:00:00:00",
+        "addr_info": [
+          {
+            "family": "inet",
+            "local": "127.0.0.1",
+            "prefixlen": 8,
+            "scope": "host",
+            "label": "lo",
+            "valid_life_time": 4294967295,
+            "preferred_life_time": 4294967295
+          },
+          {
+            "family": "inet6",
+            "local": "::1",
+            "prefixlen": 128,
+            "scope": "host",
+            "noprefixroute": true,
+            "valid_life_time": 4294967295,
+            "preferred_life_time": 4294967295
+          }
+        ]
+      },
+      {
+        "ifindex": 2,
+        "ifname": "ens5np0",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST"
+        ],
+        "mtu": 1500,
+        "qdisc": "noop",
+        "operstate": "DOWN",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "6c:92:cf:87:d2:c0",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "altnames": [
+          "enp73s0np0"
+        ],
+        "addr_info": []
+      },
+      {
+        "ifindex": 3,
+        "ifname": "ens6np0",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST"
+        ],
+        "mtu": 1500,
+        "qdisc": "noop",
+        "operstate": "DOWN",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "6c:92:cf:87:cd:50",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "altnames": [
+          "enp82s0np0"
+        ],
+        "addr_info": []
+      },
+      {
+        "ifindex": 4,
+        "ifname": "ens14f0np0",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 1500,
+        "qdisc": "mq",
+        "operstate": "UP",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "00:62:0b:ac:a0:98",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "altnames": [
+          "enp155s0f0np0"
+        ],
+        "addr_info": [
+          {
+            "family": "inet",
+            "local": "10.241.4.44",
+            "prefixlen": 24,
+            "broadcast": "10.241.4.255",
+            "scope": "global",
+            "label": "ens14f0np0",
+            "valid_life_time": 4294967295,
+            "preferred_life_time": 4294967295
+          },
+          {
+            "family": "inet6",
+            "local": "fe80::262:bff:feac:a098",
+            "prefixlen": 64,
+            "scope": "link",
+            "valid_life_time": 4294967295,
+            "preferred_life_time": 4294967295
+          }
+        ]
+      },
+      {
+        "ifindex": 5,
+        "ifname": "ens14f1np1",
+        "flags": [
+          "NO-CARRIER",
+          "BROADCAST",
+          "MULTICAST",
+          "UP"
+        ],
+        "mtu": 1500,
+        "qdisc": "mq",
+        "operstate": "DOWN",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "00:62:0b:ac:a0:99",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "altnames": [
+          "enp155s0f1np1"
+        ],
+        "addr_info": []
+      },
+      {
+        "ifindex": 6,
+        "ifname": "ens3f0np0",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 1500,
+        "qdisc": "mq",
+        "operstate": "UP",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "b8:3f:d2:e6:d3:46",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "altnames": [
+          "enp19s0f0np0"
+        ],
+        "addr_info": [
+          {
+            "family": "inet6",
+            "local": "fe80::ba3f:d2ff:fee6:d346",
+            "prefixlen": 64,
+            "scope": "link",
+            "valid_life_time": 4294967295,
+            "preferred_life_time": 4294967295
+          }
+        ]
+      },
+      {
+        "ifindex": 7,
+        "ifname": "ens3f1np1",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 1500,
+        "qdisc": "mq",
+        "operstate": "UP",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "b8:3f:d2:e6:d3:47",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "altnames": [
+          "enp19s0f1np1"
+        ],
+        "addr_info": [
+          {
+            "family": "inet6",
+            "local": "fe80::ba3f:d2ff:fee6:d347",
+            "prefixlen": 64,
+            "scope": "link",
+            "valid_life_time": 4294967295,
+            "preferred_life_time": 4294967295
+          }
+        ]
+      },
+      {
+        "ifindex": 8,
+        "ifname": "lfb607fb3959",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 1450,
+        "qdisc": "noqueue",
+        "operstate": "UP",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "8e:ca:0c:fe:7c:8b",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "addr_info": [
+          {
+            "family": "inet",
+            "local": "10.231.100.13",
+            "prefixlen": 24,
+            "broadcast": "10.231.100.255",
+            "scope": "global",
+            "label": "lfb607fb3959",
+            "valid_life_time": 4294967295,
+            "preferred_life_time": 4294967295
+          }
+        ]
+      },
+      {
+        "ifindex": 9,
+        "ifname": "lfv51979a724",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 1450,
+        "qdisc": "noqueue",
+        "operstate": "UNKNOWN",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "8e:b2:b3:1e:4a:ff",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "addr_info": [
+          {
+            "family": "inet",
+            "local": "10.231.106.13",
+            "prefixlen": 24,
+            "broadcast": "10.231.106.255",
+            "scope": "global",
+            "label": "lfv51979a724",
+            "valid_life_time": 4294967295,
+            "preferred_life_time": 4294967295
+          }
+        ]
+      },
+      {
+        "ifindex": 10,
+        "ifname": "lfv607fb3959",
+        "flags": [
+          "BROADCAST",
+          "MULTICAST",
+          "UP",
+          "LOWER_UP"
+        ],
+        "mtu": 1450,
+        "qdisc": "noqueue",
+        "master": "lfb607fb3959",
+        "operstate": "UNKNOWN",
+        "group": "default",
+        "txqlen": 1000,
+        "link_type": "ether",
+        "address": "42:c7:4f:d3:4e:f8",
+        "broadcast": "ff:ff:ff:ff:ff:ff",
+        "addr_info": []
+      }
+    ],
+    "routes": [
+      {
+        "dst": "default",
+        "gateway": "10.241.4.1",
+        "dev": "ens14f0np0",
+        "protocol": "static",
+        "flags": []
+      },
+      {
+        "dst": "10.231.100.0/24",
+        "dev": "lfb607fb3959",
+        "protocol": "kernel",
+        "scope": "link",
+        "prefsrc": "10.231.100.13",
+        "flags": []
+      },
+      {
+        "dst": "10.231.106.0/24",
+        "dev": "lfv51979a724",
+        "protocol": "kernel",
+        "scope": "link",
+        "prefsrc": "10.231.106.13",
+        "flags": []
+      },
+      {
+        "dst": "10.241.4.0/24",
+        "dev": "ens14f0np0",
+        "protocol": "kernel",
+        "scope": "link",
+        "prefsrc": "10.241.4.44",
+        "flags": []
+      }
+    ],
+    "fdb": [
+      {
+        "mac": "33:33:00:00:00:01",
+        "ifname": "ens5np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "33:33:00:00:00:01",
+        "ifname": "ens6np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "33:33:00:00:00:01",
+        "ifname": "ens14f0np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:00:5e:00:00:01",
+        "ifname": "ens14f0np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "33:33:ff:ac:a0:98",
+        "ifname": "ens14f0np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:80:c2:00:00:00",
+        "ifname": "ens14f0np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:80:c2:00:00:03",
+        "ifname": "ens14f0np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:80:c2:00:00:0e",
+        "ifname": "ens14f0np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "33:33:00:00:00:01",
+        "ifname": "ens14f1np1",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:00:5e:00:00:01",
+        "ifname": "ens14f1np1",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "33:33:00:00:00:01",
+        "ifname": "ens3f0np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:00:5e:00:00:01",
+        "ifname": "ens3f0np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "33:33:ff:e6:d3:46",
+        "ifname": "ens3f0np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:80:c2:00:00:00",
+        "ifname": "ens3f0np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:80:c2:00:00:03",
+        "ifname": "ens3f0np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:80:c2:00:00:0e",
+        "ifname": "ens3f0np0",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "33:33:00:00:00:01",
+        "ifname": "ens3f1np1",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:00:5e:00:00:01",
+        "ifname": "ens3f1np1",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "33:33:ff:e6:d3:47",
+        "ifname": "ens3f1np1",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:80:c2:00:00:00",
+        "ifname": "ens3f1np1",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:80:c2:00:00:03",
+        "ifname": "ens3f1np1",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:80:c2:00:00:0e",
+        "ifname": "ens3f1np1",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "33:33:00:00:00:01",
+        "ifname": "lfb607fb3959",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:00:5e:00:00:6a",
+        "ifname": "lfb607fb3959",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "33:33:00:00:00:6a",
+        "ifname": "lfb607fb3959",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "01:00:5e:00:00:01",
+        "ifname": "lfb607fb3959",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "8e:ca:0c:fe:7c:8b",
+        "ifname": "lfb607fb3959",
+        "vlan": 1,
+        "flags": [],
+        "master": "lfb607fb3959",
+        "state": "permanent"
+      },
+      {
+        "mac": "8e:ca:0c:fe:7c:8b",
+        "ifname": "lfb607fb3959",
+        "flags": [],
+        "master": "lfb607fb3959",
+        "state": "permanent"
+      },
+      {
+        "mac": "00:00:00:00:00:00",
+        "ifname": "lfv51979a724",
+        "dst": "10.241.26.11",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "00:00:00:00:00:00",
+        "ifname": "lfv51979a724",
+        "dst": "10.241.1.34",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "42:c7:4f:d3:4e:f8",
+        "ifname": "lfv607fb3959",
+        "vlan": 1,
+        "flags": [],
+        "master": "lfb607fb3959",
+        "state": "permanent"
+      },
+      {
+        "mac": "42:c7:4f:d3:4e:f8",
+        "ifname": "lfv607fb3959",
+        "flags": [],
+        "master": "lfb607fb3959",
+        "state": "permanent"
+      },
+      {
+        "mac": "00:00:00:00:00:00",
+        "ifname": "lfv607fb3959",
+        "dst": "10.241.1.34",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      },
+      {
+        "mac": "00:00:00:00:00:00",
+        "ifname": "lfv607fb3959",
+        "dst": "10.241.26.11",
+        "flags": [
+          "self"
+        ],
+        "state": "permanent"
+      }
+    ]
+  },
+  "reboot_confirmed": true,
+  "routes_unchanged": true,
+  "forwarding": "PING 10.231.100.11 (10.231.100.11) 1422(1450) bytes of data.\n1430 bytes from 10.231.100.11: icmp_seq=1 ttl=64 time=1.13 ms\n1430 bytes from 10.231.100.11: icmp_seq=2 ttl=64 time=0.551 ms\n1430 bytes from 10.231.100.11: icmp_seq=3 ttl=64 time=0.512 ms\n1430 bytes from 10.231.100.11: icmp_seq=4 ttl=64 time=0.530 ms\n1430 bytes from 10.231.100.11: icmp_seq=5 ttl=64 time=0.527 ms\n1430 bytes from 10.231.100.11: icmp_seq=6 ttl=64 time=0.530 ms\n1430 bytes from 10.231.100.11: icmp_seq=7 ttl=64 time=0.553 ms\n1430 bytes from 10.231.100.11: icmp_seq=8 ttl=64 time=0.512 ms\n1430 bytes from 10.231.100.11: icmp_seq=9 ttl=64 time=0.501 ms\n1430 bytes from 10.231.100.11: icmp_seq=10 ttl=64 time=0.562 ms\n1430 bytes from 10.231.100.11: icmp_seq=11 ttl=64 time=0.545 ms\n1430 bytes from 10.231.100.11: icmp_seq=12 ttl=64 time=0.530 ms\n1430 bytes from 10.231.100.11: icmp_seq=13 ttl=64 time=0.541 ms\n1430 bytes from 10.231.100.11: icmp_seq=14 ttl=64 time=0.583 ms\n1430 bytes from 10.231.100.11: icmp_seq=15 ttl=64 time=0.513 ms\n1430 bytes from 10.231.100.11: icmp_seq=16 ttl=64 time=0.539 ms\n1430 bytes from 10.231.100.11: icmp_seq=17 ttl=64 time=0.521 ms\n1430 bytes from 10.231.100.11: icmp_seq=18 ttl=64 time=0.531 ms\n1430 bytes from 10.231.100.11: icmp_seq=19 ttl=64 time=0.523 ms\n1430 bytes from 10.231.100.11: icmp_seq=20 ttl=64 time=0.531 ms\n\n--- 10.231.100.11 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 3941ms\nrtt min/avg/max/mdev = 0.501/0.563/1.126/0.130 ms\n"
+}

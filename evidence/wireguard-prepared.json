@@ -1,0 +1,11 @@
+{
+  "prepared": true,
+  "activated": false,
+  "gateway": "gadomski",
+  "workstation_config": "/home/wolsen/Documents/ChatGPT/Acceptance Suite/sunbeam-lab/.private/wireguard/sunbeam/lfwgsunbeam.conf",
+  "gateway_plan": "/home/wolsen/Documents/ChatGPT/Acceptance Suite/sunbeam-lab/.private/wireguard/sunbeam/gateway-plan.json",
+  "workstation_public_key": "BUu4N9Qls1WnJGjaZooAQ8YsJ5J2ANyLd+k/01OHzTE=",
+  "gateway_public_key": "2UELn7joRdlR3AwdUoyEHtVDVVWdwy9OqiMfxLhNeXU=",
+  "mtu_verified": false,
+  "return_path": "Scoped SNAT to gateway fabric addresses; workstation source is hidden."
+}

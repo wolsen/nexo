@@ -1,0 +1,2 @@
+/snap/openstack/1169/bin/python3
+/snap/openstack/1169/lib/python3.12/site-packages/sunbeam/core/manifest.py

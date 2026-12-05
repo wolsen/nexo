@@ -1,0 +1,17 @@
+{
+  "1500": {
+    "returncode": 2,
+    "stdout": "",
+    "stderr": "ping: socktype: SOCK_RAW\nping: socket: Operation not permitted\nping: => missing cap_net_raw+p capability or setuid?\n"
+  },
+  "1450": {
+    "returncode": 2,
+    "stdout": "",
+    "stderr": "ping: socktype: SOCK_RAW\nping: socket: Operation not permitted\nping: => missing cap_net_raw+p capability or setuid?\n"
+  },
+  "1400": {
+    "returncode": 2,
+    "stdout": "",
+    "stderr": "ping: socktype: SOCK_RAW\nping: socket: Operation not permitted\nping: => missing cap_net_raw+p capability or setuid?\n"
+  }
+}

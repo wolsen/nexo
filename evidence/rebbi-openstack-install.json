@@ -1,0 +1,6 @@
+{
+  "returncode": 0,
+  "stdout": "2026-12-05T22:27:28Z INFO Waiting for automatic snapd restart...\n2026-12-05T22:27:29Z INFO Waiting for automatic snapd restart...\n2026-12-05T22:27:30Z INFO Waiting for automatic snapd restart...\n2026-12-05T22:27:31Z INFO Waiting for automatic snapd restart...\nopenstack (2024.1/stable) 2024.1-d392d37a from Canonical** installed\n",
+  "stderr": "Warning: flag --classic ignored for strictly confined snap openstack\n\n",
+  "installed": "Name       Version          Rev   Tracking       Publisher    Notes\nopenstack  2024.1-d392d37a  1169  2024.1/stable  canonical**  -\n"
+}

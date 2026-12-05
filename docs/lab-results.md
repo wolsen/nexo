@@ -142,3 +142,74 @@ retained, with that limitation.
 can read its routes, but `sudo -n true` fails because no-new-privileges remains
 set. Actual workstation interface activation therefore requires a user-run
 command outside this execution environment. No workstation networking was changed.
+
+## Host reboot persistence
+
+Jasperoid was rebooted using a one-shot systemd timer. SSH became available
+after its hardware boot sequence. `jasperoid-post-reboot.json` confirms a new
+boot ID, identical routes, no enhanced fabric drift, and 20/20 full-MTU ICMP
+replies to blades. This verifies an ordinary committed-configuration reboot;
+reboot during an uncommitted transaction remains untested.
+
+## Routed WireGuard access
+
+The user activated `lfwgsunbeam` on the workstation. The gateway handshake
+succeeded, but the initial MTU 1380 caused large packets and SSH key exchange
+to stall. A gateway echo size sweep delivered 3/3 packets at each tested size
+through 1280 bytes and 0/3 at each tested size from 1308 through 1380 bytes.
+These are inner IP sizes, not raw UDP payload lengths. The existing workstation
+VPN interface reported MTU 1500, illustrating why configured link MTU was
+insufficient evidence. Raw checks: `wireguard-size-sweep.json` and
+`wireguard-forwarding-diagnostic.json`.
+
+The owned gateway was destroyed/recreated at MTU 1280; the user applied that
+MTU to the active workstation interface. Authenticated SSH then succeeded to
+blades and jasperoid over both management and external networks. The recorded
+SSH source was the gateway's corresponding fabric address, confirming scoped
+SNAT (`workstation-wireguard-access.json`). Packet capture also showed the
+translation and reverse traffic.
+
+Initial UDP tests lacked an explicit server-readiness check. The harness now
+waits for a unique readiness marker and records endpoint timestamps. The
+controlled repeat delivered 10/10 management and 9/10 external 1280-byte
+packets; the receiver observed the gateway source address. A 1281-byte packet
+was locally rejected with `Message too long`. This demonstrates routed access
+and the configured MTU boundary, **not loss-free access**. Earlier failed
+samples are retained; readiness timing and handshake timing were not controlled
+in those samples. No OpenStack endpoint or optional L2 access is claimed.
+
+## Approved physical offload comparison
+
+The user explicitly approved a temporary test on gadomski `eno3` with a
+host-local restoration watchdog. Baseline packet losses were 5%, 2%, 4%; with
+checksum/segmentation/GRO offloads disabled, 7%, 2%, 4%; after restoration,
+2%, 5%, 3% (100 packets per run). Offload disabling did not remove the loss.
+Raw flags and probes: `offload-experiment-result.json`.
+
+Restoring TSO also enabled dependent `tx-tcp-mangleid-segmentation`, which had
+originally been off. This was detected, explicitly restored to off, and the
+entire feature map then matched the original (`offload-final-restoration.json`).
+The experiment helper now restores dependent differences as well as requested
+flags. No physical addresses or routes were changed.
+
+## Four-host mesh and stock CLI input validation
+
+Rebbi joined the management and external fabric; apply committed on all four
+hosts. Runtime status found no drift. The 100-packet all-pairs soak delivered
+100/100 in both directions on both networks among blades, jasperoid and rebbi.
+Some paths involving gadomski still lost packets (`four-host-mesh-soak.json`).
+The short PMTU probe on rebbi→gadomski lost one 1500-byte packet and its binary
+search returned an ambiguous smaller size; a subsequent full-size run delivered
+18/20. This is intermittent loss, not evidence of an exact 1463-byte PMTU.
+
+Lubbock provisioning ended in MAAS deployment failure after roughly one hour.
+Buzzar was reserved as a replacement test-node candidate.
+
+Stock openstack revision 1169 (`2024.1-d392d37a`) was installed on the three
+cloud-node candidates. No cluster bootstrap has run. Generated network-only
+manifest inputs passed the `Manifest.model_validate` model from that installed
+snap, with explicit virtual external NICs, native Ceph network CIDRs, native
+OVN address selection and separate provider/Geneve MTU inputs. This validates
+the manifest schema; charm deployment and service behavior remain unverified.
+The candidate Sunbeam topology is **not applied**: cloud external interfaces
+remain numbered for independent testing until handoff.

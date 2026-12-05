@@ -1,0 +1,11 @@
+Usage: sunbeam manifest [OPTIONS] COMMAND [ARGS]...
+
+  Manage manifests (read-only commands).
+
+Options:
+  -h, --help  Show this message and exit.
+
+Commands:
+  generate  Generate manifest file.
+  list      List manifests.
+  show      Show Manifest data.

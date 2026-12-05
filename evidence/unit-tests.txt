@@ -13,8 +13,16 @@ test_rejects_reserved_assignment (test_plan.TopologyTests.test_rejects_reserved_
 test_reordered_input_has_same_assignments (test_plan.TopologyTests.test_reordered_input_has_same_assignments) ... ok
 test_rollback_restores_previous_files_and_deletes_only_recorded_links (test_recovery.RecoveryTests.test_rollback_restores_previous_files_and_deletes_only_recorded_links) ... ok
 test_stale_transaction_cannot_roll_back_new_transaction (test_recovery.RecoveryTests.test_stale_transaction_cannot_roll_back_new_transaction) ... ok
+test_native_storage_and_data_with_overlay_provider_mtu (test_sunbeam.SunbeamInputsTests.test_native_storage_and_data_with_overlay_provider_mtu) ... ok
+test_rejects_numbered_product_handoff (test_sunbeam.SunbeamInputsTests.test_rejects_numbered_product_handoff) ... ok
+test_rejects_vip_collision (test_sunbeam.SunbeamInputsTests.test_rejects_vip_collision) ... ok
+test_requires_explicit_discovered_hostnames (test_sunbeam.SunbeamInputsTests.test_requires_explicit_discovered_hostnames) ... ok
+test_rejects_config_injection_in_mtu (test_wireguard.WireGuardTests.test_rejects_config_injection_in_mtu) ... ok
+test_rejects_overlap_and_unnumbered_gateway (test_wireguard.WireGuardTests.test_rejects_overlap_and_unnumbered_gateway) ... ok
+test_routes_are_scoped_and_no_default_route (test_wireguard.WireGuardTests.test_routes_are_scoped_and_no_default_route) ... ok
+test_wireguard_requires_explicit_opt_in (test_wireguard.WireGuardTests.test_wireguard_requires_explicit_opt_in) ... ok
 
 ----------------------------------------------------------------------
-Ran 15 tests in 0.082s
+Ran 23 tests in 0.145s
 
 OK

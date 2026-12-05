@@ -136,6 +136,8 @@ def execute(request):
                 'routes': json.loads(run('ip','-j','route').stdout),
                 'fdb': fdb}
     if operation == 'destroy':
+        if (root/'wireguard'/'state.json').exists():
+            raise RuntimeError('destroy the owned WireGuard gateway before removing fabric interfaces')
         if pending.exists():
             raise RuntimeError('transaction pending; let rollback finish first')
         if not state:

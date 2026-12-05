@@ -28,5 +28,11 @@
     "branch": "3.6",
     "inspected": "6542bf24c10e4b3b46a1188e88bc52009c50992b",
     "installed_revision_verified": false
+  },
+  "k8s-snap": {
+    "url": "https://github.com/canonical/k8s-snap.git",
+    "branch": "release-1.32",
+    "inspected": "91dcf9d57a265880e09cc59f3b70059bd387d277",
+    "matches_snap_5279": false
   }
 }

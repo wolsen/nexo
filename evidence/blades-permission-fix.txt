@@ -1,0 +1,12 @@
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens13f0          UP             10.241.26.11/24 fe80::6e83:75ff:fe51:4d8a/64 
+ens14f0np0       DOWN           
+ens14f1np1       DOWN           
+ens13f1          UP             fe80::6e83:75ff:fe51:4d8b/64 
+ens13f2          DOWN           
+ens13f3          DOWN           
+enx183d2d9bb0a6  DOWN           
+lfb607fb3959     UP             
+lfv51979a724     UNKNOWN        10.231.106.11/24 
+lfv607fb3959     UNKNOWN        
+00:00:00:00:00:00 dst 10.241.1.34 self permanent

@@ -17,7 +17,7 @@ class RecoveryTests(unittest.TestCase):
             (root/'pending.json').write_text(json.dumps({'token':'transaction',
                 'backup':{str(previous):'old',str(added):None},
                 'created':['lfv123456789'],'existing':['lfb987654321']}))
-            with patch('lab_fabric.agent.run') as run:
+            with patch('lab_fabric.agent.run') as run, patch('lab_fabric.agent.generate'):
                 rollback(root,'transaction')
             self.assertEqual(previous.read_text(),'old')
             self.assertFalse(added.exists())

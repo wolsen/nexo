@@ -6,6 +6,8 @@ repositories have been modified. Full commit identifiers are in
 [`source-lock.json`](../evidence/source-lock.json); store responses are preserved
 alongside it. Source trees are excluded from this repository.
 
+See the [commit-pinned symbol index](source-index.md) for navigable file/function/line references.
+
 ## Release provenance
 
 | Component | Published revision | Source inspected |
@@ -197,3 +199,12 @@ The downloaded Kubernetes address library `charms/node_base/address.py`,
 `by_relation_preferred`, uses ingress addresses and egress subnets from the
 cluster binding; it falls back to relation data when needed and selects one
 address per IP version. Its source is preserved with the downloaded charm.
+
+## Bootstrap controller location
+
+The shipped `commands/prepare_node.py` bootstrap template creates the LXD bridge
+`sunbeambr0` with an automatically allocated IPv4 subnet, and bootstraps Juju on
+localhost/LXD. This is a separate bootstrap-controller network, not the selected
+overlay management CIDR. Avoid collision with that automatically chosen subnet;
+inspect it after prepare-node. The local deployment later has controller/model
+migration paths, whose runtime advertised endpoints still need checking.

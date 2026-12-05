@@ -19,16 +19,16 @@ python3 -m unittest discover -s tests -v
 The example uses documentation addresses and illustrative PMTU values. Do not
 apply it to real hosts. Replace addresses, measure all-pairs PMTU, and inspect the
 plan first. `discover`, `apply`, `status` and `destroy` take a topology path.
-The apply agent is experimental and has not yet passed live rollback/lifecycle
-testing. It writes only owned virtual-device configuration, arms a 120-second
+The apply agent is experimental. Timed rollback and two-host Netplan/networkd
+lifecycle tests have passed; reboot recovery remains untested. It writes only owned virtual-device configuration, arms a 120-second
 host-local rollback, then confirms a fresh SSH connection before committing.
 It deliberately refuses topology interface-set migrations and drift overwrites.
 Teardown refuses interfaces still attached to product bridges.
 
 Initial tests cover planning constraints and rollback file ownership. Netplan
-syntax generation passes locally. Fabric forwarding, reboot/network restart,
-Sunbeam deployment, WireGuard, performance and fault injection are not yet
-validated. `validate` and `benchmark` commands are not implemented yet.
+syntax generation passes locally. See [lab results](docs/lab-results.md) for the limited forwarding and restart
+evidence. Sunbeam deployment, WireGuard and performance are not yet validated. `validate` currently covers numbered-network unicast, MTU boundary and drift only.
+`benchmark` is not implemented yet. `pmtu` records directed underlay probes.
 
 Deterministic automatic allocation sorts network membership. Pin explicit
 addresses before changing membership to preserve existing host addresses.

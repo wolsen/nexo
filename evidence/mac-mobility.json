@@ -1,0 +1,34 @@
+{
+  "blades": [
+    {
+      "mac": "02:77:88:99:aa:bb",
+      "flags": [],
+      "master": "lfb607fb3959",
+      "state": ""
+    },
+    {
+      "mac": "02:77:88:99:aa:bb",
+      "dst": "10.241.26.11",
+      "flags": [
+        "self"
+      ],
+      "state": ""
+    }
+  ],
+  "jasperoid": [
+    {
+      "mac": "02:77:88:99:aa:bb",
+      "flags": [],
+      "master": "lfb607fb3959",
+      "state": ""
+    },
+    {
+      "mac": "02:77:88:99:aa:bb",
+      "dst": "10.241.4.44",
+      "flags": [
+        "self"
+      ],
+      "state": ""
+    }
+  ]
+}

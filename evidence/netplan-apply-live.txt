@@ -1,0 +1,1 @@
+netplan apply exited successfully on blades; validation recorded separately

@@ -159,6 +159,21 @@ def compile_topology(topology):
             plans[host]['networks'][network_name] = {'type': 'vxlan', 'vni': vni, 'vxlan': vx,
                 'interface': target, 'address': None if host in unnumbered else str(assigned[host]),
                 'cidr': str(subnet), 'mtu': mtu, 'peers': peers}
+    recovery = f'''[Unit]
+Description=Recover an unconfirmed lab fabric transaction
+After=systemd-networkd.service
+Wants=systemd-networkd.service
+ConditionPathExists=/var/lib/lab-fabric/{fabric}/pending.json
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /var/lib/lab-fabric/{fabric}/agent.py recover /var/lib/lab-fabric/{fabric}
+
+[Install]
+WantedBy=multi-user.target
+'''
+    for host_plan in plans.values():
+        host_plan['files'][f'/etc/systemd/system/lab-fabric-recover-{fabric}.service'] = recovery
     result = {'version': 1, 'name': fabric, 'hosts': plans}
     result['digest'] = hashlib.sha256(json.dumps(result, sort_keys=True).encode()).hexdigest()
     return result

@@ -1,0 +1,10 @@
+PING 10.231.106.11 (10.231.106.11) 1422(1450) bytes of data.
+1430 bytes from 10.231.106.11: icmp_seq=1 ttl=64 time=0.415 ms
+1430 bytes from 10.231.106.11: icmp_seq=2 ttl=64 time=0.388 ms
+1430 bytes from 10.231.106.11: icmp_seq=3 ttl=64 time=0.353 ms
+1430 bytes from 10.231.106.11: icmp_seq=4 ttl=64 time=0.358 ms
+1430 bytes from 10.231.106.11: icmp_seq=5 ttl=64 time=0.347 ms
+
+--- 10.231.106.11 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4112ms
+rtt min/avg/max/mdev = 0.347/0.372/0.415/0.025 ms

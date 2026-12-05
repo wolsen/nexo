@@ -1,0 +1,109 @@
+Get:1 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Hit:2 http://archive.ubuntu.com/ubuntu noble InRelease
+Get:3 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1264 kB]
+Hit:4 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Get:5 http://security.ubuntu.com/ubuntu noble-security/main Translation-en [250 kB]
+Get:6 http://security.ubuntu.com/ubuntu noble-security/main amd64 Components [46.4 kB]
+Hit:7 http://archive.ubuntu.com/ubuntu noble-security InRelease
+Get:8 http://security.ubuntu.com/ubuntu noble-security/main amd64 c-n-f Metadata [11.9 kB]
+Get:9 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1258 kB]
+Get:10 http://security.ubuntu.com/ubuntu noble-security/universe Translation-en [257 kB]
+Hit:11 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Get:12 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Components [76.8 kB]
+Get:13 http://security.ubuntu.com/ubuntu noble-security/universe amd64 c-n-f Metadata [24.2 kB]
+Get:14 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1916 kB]
+Get:15 http://archive.ubuntu.com/ubuntu noble/restricted Translation-en [18.7 kB]
+Get:16 http://security.ubuntu.com/ubuntu noble-security/restricted Translation-en [435 kB]
+Get:17 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Components [212 B]
+Get:18 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 c-n-f Metadata [444 B]
+Get:19 http://archive.ubuntu.com/ubuntu noble/main Translation-en [513 kB]
+Get:20 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+Get:21 http://security.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.2 kB]
+Get:22 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Components [208 B]
+Get:23 http://archive.ubuntu.com/ubuntu noble/universe Translation-en [5982 kB]
+Get:24 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 c-n-f Metadata [468 B]
+Get:25 http://archive.ubuntu.com/ubuntu noble/multiverse Translation-en [118 kB]
+Get:26 http://archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [470 kB]
+Get:27 http://archive.ubuntu.com/ubuntu noble-updates/main Translation-en [326 kB]
+Get:28 http://archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [348 kB]
+Get:29 http://archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [15.1 kB]
+Get:30 http://archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [435 kB]
+Get:31 http://archive.ubuntu.com/ubuntu noble-security/main Translation-en [250 kB]
+Get:32 http://archive.ubuntu.com/ubuntu noble-security/universe Translation-en [257 kB]
+Get:33 http://archive.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.2 kB]
+Get:34 http://archive.ubuntu.com/ubuntu noble-backports/main Translation-en [9172 B]
+Get:35 http://archive.ubuntu.com/ubuntu noble-backports/universe Translation-en [18.6 kB]
+Get:36 http://archive.ubuntu.com/ubuntu noble-backports/multiverse Translation-en [340 B]
+Fetched 14.5 MB in 7s (2138 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+tcpdump is already the newest version (4.99.4-3ubuntu4.24.04.1).
+tcpdump set to manually installed.
+sysstat is already the newest version (12.6.1-2).
+sysstat set to manually installed.
+ethtool is already the newest version (1:6.7-1build1).
+ethtool set to manually installed.
+The following additional packages will be installed:
+  libiperf0 libsctp1
+Suggested packages:
+  lksctp-tools
+The following NEW packages will be installed:
+  iperf3 iputils-arping libiperf0 libsctp1 wireguard-tools
+0 upgraded, 5 newly installed, 0 to remove and 116 not upgraded.
+Need to get 219 kB of archives.
+After this operation, 771 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble/main amd64 libsctp1 amd64 1.0.19+dfsg-2build1 [9146 B]
+Get:2 http://archive.ubuntu.com/ubuntu noble/universe amd64 libiperf0 amd64 3.16-1build2 [87.1 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble/universe amd64 iperf3 amd64 3.16-1build2 [19.0 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 iputils-arping amd64 3:20240117-1ubuntu0.1 [15.1 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble/main amd64 wireguard-tools amd64 1.0.20210914-1ubuntu4 [89.1 kB]
+Preconfiguring packages ...
+Fetched 219 kB in 2s (104 kB/s)
+Selecting previously unselected package libsctp1:amd64.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 88401 files and directories currently installed.)
+Preparing to unpack .../libsctp1_1.0.19+dfsg-2build1_amd64.deb ...
+Unpacking libsctp1:amd64 (1.0.19+dfsg-2build1) ...
+Selecting previously unselected package libiperf0:amd64.
+Preparing to unpack .../libiperf0_3.16-1build2_amd64.deb ...
+Unpacking libiperf0:amd64 (3.16-1build2) ...
+Selecting previously unselected package iperf3.
+Preparing to unpack .../iperf3_3.16-1build2_amd64.deb ...
+Unpacking iperf3 (3.16-1build2) ...
+Selecting previously unselected package iputils-arping.
+Preparing to unpack .../iputils-arping_3%3a20240117-1ubuntu0.1_amd64.deb ...
+Unpacking iputils-arping (3:20240117-1ubuntu0.1) ...
+Selecting previously unselected package wireguard-tools.
+Preparing to unpack .../wireguard-tools_1.0.20210914-1ubuntu4_amd64.deb ...
+Unpacking wireguard-tools (1.0.20210914-1ubuntu4) ...
+Setting up iputils-arping (3:20240117-1ubuntu0.1) ...
+Setting up wireguard-tools (1.0.20210914-1ubuntu4) ...
+wg-quick.target is a disabled or a static unit, not starting it.
+Setting up libsctp1:amd64 (1.0.19+dfsg-2build1) ...
+Setting up libiperf0:amd64 (3.16-1build2) ...
+Setting up iperf3 (3.16-1build2) ...
+Processing triggers for ufw (0.36.2-6) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.12) ...

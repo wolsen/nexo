@@ -11,6 +11,6 @@ test_rollback_restores_previous_files_and_deletes_only_recorded_links (test_reco
 test_stale_transaction_cannot_roll_back_new_transaction (test_recovery.RecoveryTests.test_stale_transaction_cannot_roll_back_new_transaction) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.059s
+Ran 11 tests in 0.058s
 
 OK

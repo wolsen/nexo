@@ -1,0 +1,48 @@
+{
+  "management": {
+    "sent": {
+      "sent": 3
+    },
+    "received": [
+      {
+        "destination": "ff:ff:ff:ff:ff:ff",
+        "source": "32:f8:3a:05:6d:d0",
+        "length": 64
+      },
+      {
+        "destination": "01:00:5e:00:00:7b",
+        "source": "32:f8:3a:05:6d:d0",
+        "length": 64
+      },
+      {
+        "destination": "02:12:34:56:78:99",
+        "source": "32:f8:3a:05:6d:d0",
+        "length": 64
+      }
+    ],
+    "other_network": []
+  },
+  "external": {
+    "sent": {
+      "sent": 3
+    },
+    "received": [
+      {
+        "destination": "ff:ff:ff:ff:ff:ff",
+        "source": "d6:e5:53:85:88:26",
+        "length": 64
+      },
+      {
+        "destination": "01:00:5e:00:00:7b",
+        "source": "d6:e5:53:85:88:26",
+        "length": 64
+      },
+      {
+        "destination": "02:12:34:56:78:99",
+        "source": "d6:e5:53:85:88:26",
+        "length": 64
+      }
+    ],
+    "other_network": []
+  }
+}

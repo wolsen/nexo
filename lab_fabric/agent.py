@@ -26,7 +26,7 @@ def write(path, content):
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_name(path.name + '.new')
     temporary.write_text(content)
-    temporary.chmod(0o600)
+    temporary.chmod(0o644 if str(path).startswith('/etc/systemd/') else 0o600)
     temporary.replace(path)
 
 
@@ -35,7 +35,18 @@ def links():
 
 
 def default_routes():
-    return json.loads(run('ip', '-j', 'route', 'show', 'default').stdout)
+    return {family: json.loads(run('ip', '-'+family, '-j', 'route', 'show', 'default').stdout)
+            for family in ('4', '6')}
+
+
+def generate():
+    # Netplan rewrites even unchanged generated files. Preserve their timestamps
+    # so networkd reload does not unnecessarily reconfigure physical interfaces.
+    previous = {p: (p.read_bytes(), p.stat()) for p in Path('/run/systemd/network').glob('*') if p.is_file()}
+    run('netplan', 'generate')
+    for path, (content, stat) in previous.items():
+        if path.exists() and path.read_bytes() == content:
+            os.utime(path, ns=(stat.st_atime_ns, stat.st_mtime_ns))
 
 
 def rollback(root, token):
@@ -45,12 +56,17 @@ def rollback(root, token):
     state = json.loads(pending.read_text())
     if state['token'] != token:
         raise RuntimeError('transaction token mismatch')
+    recovery_unit = f'lab-fabric-recover-{root.name}.service'
+    recovery_path = '/etc/systemd/system/' + recovery_unit
+    if recovery_path in state['backup'] and state['backup'][recovery_path] is None:
+        run('systemctl', 'disable', recovery_unit, check=False)
     for path, old in state['backup'].items():
         if old is None:
             Path(path).unlink(missing_ok=True)
         else:
             write(path, old)
-    run('netplan', 'generate')
+    generate()
+    run('systemctl', 'daemon-reload')
     run('networkctl', 'reload')
     for interface in reversed(state['created']):
         run('ip', 'link', 'del', 'dev', interface, check=False)
@@ -70,22 +86,23 @@ def execute(request):
     operation = request['operation']
     state = json.loads(state_file.read_text()) if state_file.exists() else None
     if operation == 'status':
+        inspected_plan = request.get('plan') or (state['plan'] if state else None)
         current = links()
         fdb = json.loads(run('bridge','-j','fdb','show').stdout)
         addresses = json.loads(run('ip','-j','address').stdout)
         drift = []
-        if state:
-            for path, content in state['plan']['files'].items():
+        if inspected_plan:
+            for path, content in inspected_plan['files'].items():
                 if not Path(path).exists() or Path(path).read_text() != content:
                     drift.append(path)
-            for interface in state['plan']['interfaces']:
+            for interface in inspected_plan['interfaces']:
                 if interface not in current:
                     drift.append(interface)
-            for network in state['plan']['networks'].values():
+            for network in inspected_plan['networks'].values():
                 if network['type'] != 'vxlan':
                     continue
                 for peer in network['peers']:
-                    if not any(row.get('dev') == network['vxlan'] and row.get('dst') == peer
+                    if not any(row.get('ifname', row.get('dev')) == network['vxlan'] and row.get('dst') == peer
                                and row.get('mac') == '00:00:00:00:00:00' for row in fdb):
                         drift.append(f"FDB {network['vxlan']} -> {peer}")
                 if current.get(network['interface'], {}).get('mtu') != network['mtu']:
@@ -112,9 +129,11 @@ def execute(request):
         for path, content in state['plan']['files'].items():
             if Path(path).exists() and Path(path).read_text() != content:
                 raise RuntimeError('refusing to delete modified file: ' + path)
+        run('systemctl', 'disable', f'lab-fabric-recover-{fabric}.service')
         for path in state['plan']['files']:
             Path(path).unlink(missing_ok=True)
-        run('netplan', 'generate')
+        generate()
+        run('systemctl', 'daemon-reload')
         run('networkctl', 'reload')
         for interface in reversed(state['plan']['interfaces']):
             if interface in current:
@@ -127,6 +146,13 @@ def execute(request):
             raise RuntimeError('transaction token mismatch')
         if default_routes() != transaction['default_routes']:
             raise RuntimeError('default routes changed; rollback remains armed')
+        for attempt in range(20):
+            report = execute({'name': fabric, 'operation': 'status', 'plan': transaction['plan']})
+            if not report['drift']:
+                break
+            time.sleep(0.5)
+        if report['drift']:
+            raise RuntimeError('configuration did not converge; rollback remains armed: ' + str(report['drift']))
         write(state_file, json.dumps({'plan': transaction['plan']}, indent=2))
         run('systemctl', 'stop', transaction['unit'] + '.timer', check=False)
         pending.unlink()
@@ -156,7 +182,8 @@ def execute(request):
                 raise RuntimeError('interface type mismatch: ' + interface)
     for path, content in plan['files'].items():
         allowed = (path.startswith(f'/etc/netplan/80-lab-fabric-{fabric}-') and path.endswith('.yaml')) or (
-            path.startswith('/etc/systemd/network/10-netplan-lfv') and path.endswith('.network.d/80-lab-fabric.conf'))
+            path.startswith('/etc/systemd/network/10-netplan-lfv') and path.endswith('.network.d/80-lab-fabric.conf')) or (
+            path == f'/etc/systemd/system/lab-fabric-recover-{fabric}.service')
         if not allowed or '..' in path or Path(path).is_symlink():
             raise RuntimeError('invalid owned path: ' + path)
         if Path(path).exists() and (path not in oldfiles or Path(path).read_text() != oldfiles[path]):
@@ -190,11 +217,13 @@ def execute(request):
                    'backup': {p: Path(p).read_text() if Path(p).exists() else None for p in plan['files']}}
     write(pending, json.dumps(transaction))
     try:
-        run('systemd-run', '--unit='+unit, '--on-active=120s', '/usr/bin/python3',
+        run('systemd-run', '--unit='+unit, '--on-active=120s', '--timer-property=AccuracySec=1s', '/usr/bin/python3',
             str(root/'agent.py'), 'rollback', str(root), token)
         for path, content in plan['files'].items():
             write(path, content)
-        run('netplan', 'generate')
+        run('systemctl', 'daemon-reload')
+        run('systemctl', 'enable', f'lab-fabric-recover-{fabric}.service')
+        generate()
         run('networkctl', 'reload')
         for interface in plan['interfaces']:
             for _ in range(20):
@@ -212,7 +241,11 @@ def execute(request):
 
 if __name__ == '__main__':
     try:
-        if len(sys.argv) > 1 and sys.argv[1] == 'rollback':
+        if len(sys.argv) > 1 and sys.argv[1] == 'recover':
+            recovery_root = Path(sys.argv[2])
+            recovery_state = json.loads((recovery_root/'pending.json').read_text())
+            rollback(recovery_root, recovery_state['token'])
+        elif len(sys.argv) > 1 and sys.argv[1] == 'rollback':
             rollback(Path(sys.argv[2]), sys.argv[3])
         else:
             print(json.dumps(execute(json.load(sys.stdin))))

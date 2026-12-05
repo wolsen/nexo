@@ -1,0 +1,37 @@
+{
+  "plan": {
+    "version": 1,
+    "name": "recovery-test",
+    "hosts": {
+      "blades": {
+        "files": {
+          "/etc/netplan/80-lab-fabric-recovery-test-probe.yaml": "network:\n  version: 2\n  tunnels:\n    lfvdc8d94116:\n      mode: vxlan\n      id: 4100199\n      local: 10.241.26.11\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfbdc8d94116:\n      renderer: networkd\n      interfaces:\n      - lfvdc8d94116\n      addresses:\n      - 10.231.199.10/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+          "/etc/systemd/network/10-netplan-lfvdc8d94116.network.d/80-lab-fabric.conf": "",
+          "/etc/systemd/system/lab-fabric-recover-recovery-test.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/recovery-test/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/recovery-test/agent.py recover /var/lib/lab-fabric/recovery-test\n\n[Install]\nWantedBy=multi-user.target\n"
+        },
+        "interfaces": [
+          "lfvdc8d94116",
+          "lfbdc8d94116"
+        ],
+        "networks": {
+          "probe": {
+            "type": "vxlan",
+            "vni": 4100199,
+            "vxlan": "lfvdc8d94116",
+            "interface": "lfbdc8d94116",
+            "address": "10.231.199.10",
+            "cidr": "10.231.199.0/24",
+            "mtu": 1450,
+            "peers": []
+          }
+        },
+        "underlay_address": "10.241.26.11"
+      }
+    },
+    "digest": "fbfa62a5a10551d49e63b2c4715ad3c3454c91eb927fb8e2bcc4ceb84deca19b"
+  },
+  "result": {
+    "token": "63ede2b64a2249fb822b550aca4bce35",
+    "rollback_seconds": 120
+  }
+}

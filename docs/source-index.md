@@ -1,0 +1,27 @@
+# Commit-pinned source index
+
+Symbols below refer to the published release commits in the source lock, not branch tips.
+
+| Repository | Symbol | Source |
+|---|---|---|
+| snap-openstack | `get_ifaddresses_by_default_route` | [sunbeam-python/sunbeam/utils.py:166](https://github.com/canonical/snap-openstack/blob/d392d37a25481c28774eec70ab51d1652831fc4a/sunbeam-python/sunbeam/utils.py#L166) |
+| snap-openstack | `get_local_ip_by_cidr` | [sunbeam-python/sunbeam/utils.py:215](https://github.com/canonical/snap-openstack/blob/d392d37a25481c28774eec70ab51d1652831fc4a/sunbeam-python/sunbeam/utils.py#L215) |
+| snap-openstack | `get_local_cidr_matching_token` | [sunbeam-python/sunbeam/utils.py:307](https://github.com/canonical/snap-openstack/blob/d392d37a25481c28774eec70ab51d1652831fc4a/sunbeam-python/sunbeam/utils.py#L307) |
+| snap-openstack | `get_juju_spaces_plans` | [sunbeam-python/sunbeam/provider/local/commands.py:404](https://github.com/canonical/snap-openstack/blob/d392d37a25481c28774eec70ab51d1652831fc4a/sunbeam-python/sunbeam/provider/local/commands.py#L404) |
+| snap-openstack | `join` | [sunbeam-python/sunbeam/provider/local/commands.py:1398](https://github.com/canonical/snap-openstack/blob/d392d37a25481c28774eec70ab51d1652831fc4a/sunbeam-python/sunbeam/provider/local/commands.py#L1398) |
+| snap-openstack | `LocalDeployment.get_space` | [sunbeam-python/sunbeam/provider/local/deployment.py:326](https://github.com/canonical/snap-openstack/blob/d392d37a25481c28774eec70ab51d1652831fc4a/sunbeam-python/sunbeam/provider/local/deployment.py#L326) |
+| snap-openstack | `LocalSetExternalNetworkUnitsOptionsStep.prompt` | [sunbeam-python/sunbeam/provider/local/steps.py:235](https://github.com/canonical/snap-openstack/blob/d392d37a25481c28774eec70ab51d1652831fc4a/sunbeam-python/sunbeam/provider/local/steps.py#L235) |
+| snap-openstack | `ClusterInitStep.run` | [sunbeam-python/sunbeam/steps/clusterd.py:97](https://github.com/canonical/snap-openstack/blob/d392d37a25481c28774eec70ab51d1652831fc4a/sunbeam-python/sunbeam/steps/clusterd.py#L97) |
+| snap-openstack | `_PerHostK8SResourceStep._get_interface` | [sunbeam-python/sunbeam/steps/k8s.py:1317](https://github.com/canonical/snap-openstack/blob/d392d37a25481c28774eec70ab51d1652831fc4a/sunbeam-python/sunbeam/steps/k8s.py#L1317) |
+| snap-openstack | `EnsureL2AdvertisementByHostStep._ensure_l2_advertisement` | [sunbeam-python/sunbeam/steps/k8s.py:1999](https://github.com/canonical/snap-openstack/blob/d392d37a25481c28774eec70ab51d1652831fc4a/sunbeam-python/sunbeam/steps/k8s.py#L1999) |
+| snap-openstack-network-agents | `filter_candidate_nics` | [openstack_network_agents/core/nics.py:98](https://github.com/canonical/snap-openstack-network-agents/blob/ccb154a13a1bd327622e1715ec80f7a74fe90c9e/openstack_network_agents/core/nics.py#L98) |
+| snap-openstack-network-agents | `resolve_bridge_mappings` | [openstack_network_agents/core/bridge_datapath.py:734](https://github.com/canonical/snap-openstack-network-agents/blob/ccb154a13a1bd327622e1715ec80f7a74fe90c9e/openstack_network_agents/core/bridge_datapath.py#L734) |
+| snap-openstack-network-agents | `configure_ovn_external_networking` | [openstack_network_agents/core/external_networking.py:340](https://github.com/canonical/snap-openstack-network-agents/blob/ccb154a13a1bd327622e1715ec80f7a74fe90c9e/openstack_network_agents/core/external_networking.py#L340) |
+| snap-openstack-hypervisor | `_configure_ovn_base` | [openstack_hypervisor/hooks.py:1091](https://github.com/canonical/snap-openstack-hypervisor/blob/10da9a4ba28bf7ea8466d4e05b4a704b8e29b13e/openstack_hypervisor/hooks.py#L1091) |
+| snap-openstack-hypervisor | `_configure_ovn_external_networking` | [openstack_hypervisor/hooks.py:1948](https://github.com/canonical/snap-openstack-hypervisor/blob/10da9a4ba28bf7ea8466d4e05b4a704b8e29b13e/openstack_hypervisor/hooks.py#L1948) |
+| snap-openstack-hypervisor | `filter_candidate_nics` | [openstack_hypervisor/cli/pci_devices.py:187](https://github.com/canonical/snap-openstack-hypervisor/blob/10da9a4ba28bf7ea8466d4e05b4a704b8e29b13e/openstack_hypervisor/cli/pci_devices.py#L187) |
+| sunbeam-charms | `HypervisorOperatorCharm.data_address` | [charms/openstack-hypervisor/src/charm.py:248](https://opendev.org/openstack/sunbeam-charms/src/commit/f784bf7bb320f99946a86d4c5d13ed24176aef84/charms/openstack-hypervisor/src/charm.py#L248) |
+| sunbeam-charms | `HypervisorOperatorCharm._set_hypervisor_local_settings_action` | [charms/openstack-hypervisor/src/charm.py:436](https://opendev.org/openstack/sunbeam-charms/src/commit/f784bf7bb320f99946a86d4c5d13ed24176aef84/charms/openstack-hypervisor/src/charm.py#L436) |
+| sunbeam-charms | `HypervisorOperatorCharm.configure_unit` | [charms/openstack-hypervisor/src/charm.py:1115](https://opendev.org/openstack/sunbeam-charms/src/commit/f784bf7bb320f99946a86d4c5d13ed24176aef84/charms/openstack-hypervisor/src/charm.py#L1115) |
+| sunbeam-charms | `OpenstackNetworkAgentsOperatorCharm._set_network_agents_local_settings_action` | [charms/openstack-network-agents/src/charm.py:259](https://opendev.org/openstack/sunbeam-charms/src/commit/f784bf7bb320f99946a86d4c5d13ed24176aef84/charms/openstack-network-agents/src/charm.py#L259) |
+| sunbeam-charms | `OpenstackNetworkAgentsOperatorCharm.configure_snap` | [charms/openstack-network-agents/src/charm.py:280](https://opendev.org/openstack/sunbeam-charms/src/commit/f784bf7bb320f99946a86d4c5d13ed24176aef84/charms/openstack-network-agents/src/charm.py#L280) |

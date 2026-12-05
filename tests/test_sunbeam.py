@@ -11,7 +11,8 @@ class SunbeamInputsTests(unittest.TestCase):
         m=self.render();charms=m['core']['software']['charms']
         self.assertEqual(charms['neutron-k8s']['config']['physical-network-mtus'],'physnet1:1450')
         self.assertFalse(charms['openstack-hypervisor']['config']['use-data-binding'])
-        self.assertIn('10.241.22.0/24',charms['microceph']['config']['ceph-cluster-network'])
+        self.assertIn('10.241.56.0/21',charms['microceph']['config']['ceph-cluster-network'])
+        self.assertNotIn('10.241.22.0/24',charms['microceph']['config']['ceph-cluster-network'])
     def test_rejects_numbered_product_handoff(self):
         self.top['networks']['external']['unnumbered']=[]
         with self.assertRaisesRegex(ValueError,'unnumbered'):self.render()

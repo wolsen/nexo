@@ -73,3 +73,31 @@ attributing differences to the fabric.
 Raw dataset: `evidence/healthy-pair-udp.json.gz`; derived per-trial metrics:
 `evidence/healthy-pair-udp-summary.csv`. The interrupted transport diagnostic
 retains two completed samples separately as `healthy-pair-udp-preliminary.json.gz`.
+
+## Faster existing path: repeated TCP trials
+
+Rebbi's existing 100G interface (`enp37s0f0`, Intel `ice` driver) and
+ziptoad's 20G-reported interface (`eno5`, Cisco `enic` driver) were used.
+These are negotiated/reported local link rates, not end-to-end guarantees.
+The source retained its original management address for SSH. Three ten-second
+trials used 32 KiB write buffers for each row below.
+
+| Path | Streams | Received Gbit/s, mean [min, max] |
+|---|---:|---:|
+| underlay | 1 | 8.745 [8.733, 8.756] |
+| underlay | 4 | 9.344 [9.100, 9.583] |
+| management | 4 | 9.098 [8.940, 9.178] |
+| external | 4 | 9.013 [8.914, 9.105] |
+
+This confirms materially higher throughput than a 1G path, but does not prove
+20G or 100G routed capacity. TCP retransmissions occurred and are retained in
+the raw datasets. The original 1G survey uses different hardware and UDP;
+it is not a matched performance comparison with this TCP series. No offload
+changes or physical network configuration changes were made.
+
+The first overlay attempt failed because its client started before the server;
+`fast-pair-overlay-startup-failure.json.gz` retains that sample. The rerun uses
+an explicit listener-readiness check. All six rerun trials completed. Counter
+windows include server startup, SSH coordination and background activity; the
+comparison above uses iperf's measured traffic interval. Hardware metadata are
+in `rebbi-fast-hardware.json` and `ziptoad-fast-hardware.json`.

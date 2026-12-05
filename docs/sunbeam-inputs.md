@@ -29,6 +29,12 @@ Neutron must calculate the final tenant MTU; inspect it and verify data packets
 after deployment. Kubernetes/Cilium's nested MTU requires a separate runtime
 check and is not established by these Neutron settings.
 
+The current candidate uses ziptoad as the test/external gateway and rebbi's
+existing 100G address for its VTEP and Ceph CIDR. Gadomski remains a separate
+optional WireGuard access node during the transition. Native OVN still uses
+the default-route selection path; a faster VTEP does not establish faster OVN
+placement.
+
 Before cloud bootstrap, confirm the replacement test-node topology, external
 routing/NAT policy, discovered hostnames, unused OSD disks and product revisions.
 Apply the unnumbered external handoff only after independent fabric validation.

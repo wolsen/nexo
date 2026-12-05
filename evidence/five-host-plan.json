@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "name": "sunbeam",
+  "hosts": {
+    "blades": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-sunbeam-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv607fb3959:\n      mode: vxlan\n      id: 4100100\n      local: 10.241.26.11\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb607fb3959:\n      renderer: networkd\n      interfaces:\n      - lfv607fb3959\n      addresses:\n      - 10.231.100.11/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv607fb3959.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.1.34\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.22.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-sunbeam-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfv51979a724:\n      mode: vxlan\n      id: 4100106\n      local: 10.241.26.11\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.231.106.11/24\n",
+        "/etc/systemd/network/10-netplan-lfv51979a724.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.1.34\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.22.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-sunbeam.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/sunbeam/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/sunbeam/agent.py recover /var/lib/lab-fabric/sunbeam\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfv607fb3959",
+        "lfb607fb3959",
+        "lfv51979a724"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4100100,
+          "vxlan": "lfv607fb3959",
+          "interface": "lfb607fb3959",
+          "address": "10.231.100.11",
+          "cidr": "10.231.100.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.1.34",
+            "10.241.4.44",
+            "10.241.22.12",
+            "10.241.6.26"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4100106,
+          "vxlan": "lfv51979a724",
+          "interface": "lfv51979a724",
+          "address": "10.231.106.11",
+          "cidr": "10.231.106.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.1.34",
+            "10.241.4.44",
+            "10.241.22.12",
+            "10.241.6.26"
+          ]
+        }
+      },
+      "underlay_address": "10.241.26.11"
+    },
+    "gadomski": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-sunbeam-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv607fb3959:\n      mode: vxlan\n      id: 4100100\n      local: 10.241.1.34\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb607fb3959:\n      renderer: networkd\n      interfaces:\n      - lfv607fb3959\n      addresses:\n      - 10.231.100.14/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv607fb3959.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.26.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.22.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-sunbeam-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfv51979a724:\n      mode: vxlan\n      id: 4100106\n      local: 10.241.1.34\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.231.106.14/24\n",
+        "/etc/systemd/network/10-netplan-lfv51979a724.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.26.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.22.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-sunbeam.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/sunbeam/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/sunbeam/agent.py recover /var/lib/lab-fabric/sunbeam\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfv607fb3959",
+        "lfb607fb3959",
+        "lfv51979a724"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4100100,
+          "vxlan": "lfv607fb3959",
+          "interface": "lfb607fb3959",
+          "address": "10.231.100.14",
+          "cidr": "10.231.100.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.26.11",
+            "10.241.4.44",
+            "10.241.22.12",
+            "10.241.6.26"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4100106,
+          "vxlan": "lfv51979a724",
+          "interface": "lfv51979a724",
+          "address": "10.231.106.14",
+          "cidr": "10.231.106.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.26.11",
+            "10.241.4.44",
+            "10.241.22.12",
+            "10.241.6.26"
+          ]
+        }
+      },
+      "underlay_address": "10.241.1.34"
+    },
+    "jasperoid": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-sunbeam-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv607fb3959:\n      mode: vxlan\n      id: 4100100\n      local: 10.241.4.44\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb607fb3959:\n      renderer: networkd\n      interfaces:\n      - lfv607fb3959\n      addresses:\n      - 10.231.100.13/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv607fb3959.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.26.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.1.34\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.22.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-sunbeam-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfv51979a724:\n      mode: vxlan\n      id: 4100106\n      local: 10.241.4.44\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.231.106.13/24\n",
+        "/etc/systemd/network/10-netplan-lfv51979a724.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.26.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.1.34\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.22.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-sunbeam.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/sunbeam/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/sunbeam/agent.py recover /var/lib/lab-fabric/sunbeam\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfv607fb3959",
+        "lfb607fb3959",
+        "lfv51979a724"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4100100,
+          "vxlan": "lfv607fb3959",
+          "interface": "lfb607fb3959",
+          "address": "10.231.100.13",
+          "cidr": "10.231.100.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.26.11",
+            "10.241.1.34",
+            "10.241.22.12",
+            "10.241.6.26"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4100106,
+          "vxlan": "lfv51979a724",
+          "interface": "lfv51979a724",
+          "address": "10.231.106.13",
+          "cidr": "10.231.106.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.26.11",
+            "10.241.1.34",
+            "10.241.22.12",
+            "10.241.6.26"
+          ]
+        }
+      },
+      "underlay_address": "10.241.4.44"
+    },
+    "rebbi": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-sunbeam-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv607fb3959:\n      mode: vxlan\n      id: 4100100\n      local: 10.241.22.12\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb607fb3959:\n      renderer: networkd\n      interfaces:\n      - lfv607fb3959\n      addresses:\n      - 10.231.100.12/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv607fb3959.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.26.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.1.34\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-sunbeam-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfv51979a724:\n      mode: vxlan\n      id: 4100106\n      local: 10.241.22.12\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.231.106.12/24\n",
+        "/etc/systemd/network/10-netplan-lfv51979a724.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.26.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.1.34\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-sunbeam.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/sunbeam/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/sunbeam/agent.py recover /var/lib/lab-fabric/sunbeam\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfv607fb3959",
+        "lfb607fb3959",
+        "lfv51979a724"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4100100,
+          "vxlan": "lfv607fb3959",
+          "interface": "lfb607fb3959",
+          "address": "10.231.100.12",
+          "cidr": "10.231.100.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.26.11",
+            "10.241.1.34",
+            "10.241.4.44",
+            "10.241.6.26"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4100106,
+          "vxlan": "lfv51979a724",
+          "interface": "lfv51979a724",
+          "address": "10.231.106.12",
+          "cidr": "10.231.106.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.26.11",
+            "10.241.1.34",
+            "10.241.4.44",
+            "10.241.6.26"
+          ]
+        }
+      },
+      "underlay_address": "10.241.22.12"
+    },
+    "ziptoad": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-sunbeam-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv607fb3959:\n      mode: vxlan\n      id: 4100100\n      local: 10.241.6.26\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb607fb3959:\n      renderer: networkd\n      interfaces:\n      - lfv607fb3959\n      addresses:\n      - 10.231.100.15/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv607fb3959.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.26.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.1.34\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.22.12\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-sunbeam-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfv51979a724:\n      mode: vxlan\n      id: 4100106\n      local: 10.241.6.26\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.231.106.15/24\n",
+        "/etc/systemd/network/10-netplan-lfv51979a724.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.26.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.1.34\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.22.12\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-sunbeam.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/sunbeam/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/sunbeam/agent.py recover /var/lib/lab-fabric/sunbeam\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfv607fb3959",
+        "lfb607fb3959",
+        "lfv51979a724"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4100100,
+          "vxlan": "lfv607fb3959",
+          "interface": "lfb607fb3959",
+          "address": "10.231.100.15",
+          "cidr": "10.231.100.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.26.11",
+            "10.241.1.34",
+            "10.241.4.44",
+            "10.241.22.12"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4100106,
+          "vxlan": "lfv51979a724",
+          "interface": "lfv51979a724",
+          "address": "10.231.106.15",
+          "cidr": "10.231.106.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.26.11",
+            "10.241.1.34",
+            "10.241.4.44",
+            "10.241.22.12"
+          ]
+        }
+      },
+      "underlay_address": "10.241.6.26"
+    }
+  },
+  "digest": "1a8ac228812926eb373149c2d362498c8a9383a3528283ef81b3220b8f70b5e6"
+}

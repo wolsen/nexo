@@ -251,3 +251,17 @@ between ziptoad and rebbi delivered 100/100 full-size 1500-byte IP packets in
 both directions (`ziptoad-rebbi-underlay.json`). Other peer paths and overlay
 membership remain to be checked after the performance survey. Gadomski remains
 the active optional WireGuard gateway during this transition.
+
+## Faster VTEP and replacement test node
+
+Discovery found existing 100G addressed interfaces on rebbi and a 20G active
+link on ziptoad. Rebbi's VTEP was deliberately recreated using `10.241.56.11`,
+with `ssh_address: 10.241.22.12` retaining the original administration path.
+All five hosts committed the updated virtual-only fabric and reported no drift.
+
+The 100-packet full-MTU overlay soak passed every directed management/external
+path among blades, jasperoid, rebbi and ziptoad. Paths involving the separate
+optional gadomski access node still showed loss. This establishes a four-host
+functional baseline; it does not establish a loss-free five-host fabric or
+workstation path. Evidence: `five-host-fast-apply.json`,
+`five-host-fast-status.json`, `five-host-fast-mesh-soak.json`.

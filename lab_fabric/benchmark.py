@@ -9,6 +9,7 @@ import datetime
 import itertools
 import json
 import time
+import uuid
 from .remote import command
 
 # Both server and client collect host-wide counters. They include background work;
@@ -23,15 +24,36 @@ def counters():
   try:result[name]=Path('/proc/'+name).read_text()
   except OSError as e:result[name]={'error':str(e)}
  return result
+def listening():
+ p=subprocess.run(['ss','-H','-lnt','sport = :'+str(req['port'])],capture_output=True,text=True,check=True)
+ return any(len(parts:=line.split())>3 and parts[3].rsplit(':',1)[0].strip('[]')==req['listen_address'] for line in p.stdout.splitlines())
+if req.get('ready_file') and listening():
+ raise RuntimeError('benchmark endpoint already has a listener')
 before=counters();start=time.time()
 argv=req['command']
 if req.get('perf'):
  argv=['sudo','-n','perf','stat','-a','-x',',','-e','cycles,instructions','--']+argv
-p=subprocess.run(argv,capture_output=True,text=True,timeout=req['timeout'])
-try:output=json.loads(p.stdout)
-except ValueError:output=p.stdout
+p=subprocess.Popen(argv,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+marker=Path(req['ready_file']) if req.get('ready_file') else None
+created_marker=False
+try:
+ if marker:
+  for _ in range(100):
+   if p.poll() is not None:break
+   if listening():
+    fd=os.open(marker,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600);os.close(fd)
+    created_marker=True
+    break
+   time.sleep(.1)
+ stdout,stderr=p.communicate(timeout=req['timeout'])
+except subprocess.TimeoutExpired:
+ p.kill();stdout,stderr=p.communicate();raise
+finally:
+ if created_marker:marker.unlink(missing_ok=True)
+try:output=json.loads(stdout)
+except ValueError:output=stdout
 result={'started_unix':start,'ended_unix':time.time(),
- 'returncode':p.returncode,'iperf':output,'stderr':p.stderr,'perf_enabled':req.get('perf',False),
+ 'returncode':p.returncode,'iperf':output,'stderr':stderr,'perf_enabled':req.get('perf',False),
  'clock_ticks_per_second':os.sysconf('SC_CLK_TCK'),'counters_before':before,'counters_after':counters()}
 print(base64.b64encode(gzip.compress(json.dumps(result).encode())).decode())
 '''
@@ -62,9 +84,9 @@ def run(topology, plan, *, source, target, networks, duration=10, repeats=3,
           'UDP rate is per stream, not the aggregate offered rate.',
           'No offload or physical interface settings are changed.']}
     source_host=topology['hosts'][source];target_host=topology['hosts'][target]
-    def invoke(host,argv,timeout):
+    def invoke(host,argv,timeout,**extra):
         encoded = command(host,['python3','-c',RUN],
-            data=json.dumps({'command':argv,'timeout':timeout,'perf':perf}),timeout=timeout+20)
+            data=json.dumps({'command':argv,'timeout':timeout,'perf':perf,**extra}),timeout=timeout+20)
         return json.loads(gzip.decompress(base64.b64decode(encoded)))
     for (name,src,dst),size,rate,count,repeat in itertools.product(paths,sizes,rates,streams,range(repeats)):
         server=['timeout',str(duration+20),'iperf3','-s','-1','-B',dst,'-p',str(port),'-J']
@@ -73,9 +95,18 @@ def run(topology, plan, *, source, target, networks, duration=10, repeats=3,
         else:client+=['-l',str(size)]
         if reverse:client+=['-R']
         with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
-            receiver=pool.submit(invoke,target_host,server,duration+25)
-            time.sleep(2)
-            try:sender=invoke(source_host,client,duration+15)
+            ready_file='/tmp/lab-fabric-iperf-'+uuid.uuid4().hex
+            receiver=pool.submit(invoke,target_host,server,duration+25,
+                                 ready_file=ready_file,port=port,listen_address=dst)
+            wait_ready = '''import sys,time
+from pathlib import Path
+p=Path(sys.argv[1]);deadline=time.monotonic()+20
+while not p.exists() and time.monotonic()<deadline:time.sleep(.1)
+if not p.exists():raise RuntimeError("benchmark server did not become ready")
+'''
+            try:
+                command(target_host,['python3','-c',wait_ready,ready_file],timeout=35)
+                sender=invoke(source_host,client,duration+15)
             finally:received=receiver.result()
         trial={'network':name,'source_address':src,'target_address':dst,'protocol':protocol,
             'reverse':reverse,'payload_or_buffer_bytes':size,'rate_per_stream_bps':rate if protocol=='udp' else None,

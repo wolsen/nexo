@@ -37,3 +37,10 @@ Server counter windows also include listener startup/wait time.
 `tools/report_benchmark.py` exports CSV and optional matplotlib PNG/PDF curves
 showing the mean and observed min/max. UDP jitter is retained in CSV but is not
 labelled tail latency. There is no idle subtraction or bare-metal correction.
+
+A high-speed overlay trial exposed a server startup race: the client began
+0.258 seconds before the remote server process, despite a two-second local
+delay. The failed sample is retained. The harness now waits for a unique
+host-local readiness marker created only after the exact listening address
+and port appear. It refuses an existing listener and removes its marker after
+the server finishes. This replaces timing assumptions with an observed socket.

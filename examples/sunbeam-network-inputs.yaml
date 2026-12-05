@@ -14,15 +14,15 @@ core:
           jasperoid.maas: lfv51979a724
           rebbi.maas: lfv51979a724
         cidr: 10.231.106.0/24
-        gateway: 10.231.106.14
+        gateway: 10.231.106.15
         range: 10.231.106.100-10.231.106.199
         network_type: flat
   software:
     charms:
       microceph:
         config:
-          ceph-public-network: 10.241.26.0/24,10.241.4.0/24,10.241.22.0/24
-          ceph-cluster-network: 10.241.26.0/24,10.241.4.0/24,10.241.22.0/24
+          ceph-public-network: 10.241.26.0/24,10.241.4.0/24,10.241.56.0/21
+          ceph-cluster-network: 10.241.26.0/24,10.241.4.0/24,10.241.56.0/21
       openstack-hypervisor:
         config:
           use-data-binding: false

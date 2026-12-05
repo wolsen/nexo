@@ -31,6 +31,11 @@ def compile_topology(topology):
     require(isinstance(topology, dict), 'topology must be a mapping')
     require(topology.get('version') == 1, 'version must be 1')
     fabric = name(topology.get('name'))
+    preferences = topology.get('underlay_preferences', {})
+    require(isinstance(preferences, dict), 'underlay_preferences must be a mapping')
+    preferred_speed = preferences.get('preferred_min_speed_mbps', 10000)
+    require(type(preferred_speed) is int and preferred_speed > 0,
+            'preferred_min_speed_mbps must be a positive integer')
     hosts, networks = topology.get('hosts'), topology.get('networks')
     require(isinstance(hosts, dict) and hosts, 'hosts must be a nonempty mapping')
     require(isinstance(networks, dict) and networks, 'networks must be a nonempty mapping')
@@ -46,6 +51,13 @@ def compile_topology(topology):
                 f'{host}: unusable underlay address')
         require(address not in underlays.values(), f'{host}: duplicate underlay address')
         underlays[host] = address
+        if 'ssh_address' in settings:
+            try:
+                ssh_address = ip.ip_address(settings['ssh_address'])
+            except ValueError as e:
+                raise PlanError(f'{host}: ssh_address must be an IP address') from e
+            require(not ssh_address.is_multicast and not ssh_address.is_loopback
+                    and not ssh_address.is_unspecified, f'{host}: unusable SSH address')
     require(len({a.version for a in underlays.values()}) == 1,
             'one underlay address family per fabric is currently supported')
     plans = {host: {'files': {}, 'interfaces': [], 'networks': {},

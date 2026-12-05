@@ -4,10 +4,11 @@ from pathlib import Path
 import re
 import shlex
 import subprocess
+from . import underlay
 
 
 def ssh_args(host):
-    address = host['underlay_address']
+    address = host.get('ssh_address', host['underlay_address'])
     user = host.get('ssh_user', 'ubuntu')
     if not re.fullmatch('[a-z_][a-z0-9_-]*', user):
         raise ValueError('invalid SSH user')
@@ -25,7 +26,7 @@ def command(host, args, *, data=None, timeout=60):
         result = subprocess.run(ssh_args(host) + [shlex.join(args)], input=data,
                                 text=True, capture_output=True, timeout=timeout)
     except subprocess.TimeoutExpired as error:
-        raise RuntimeError(f'SSH command to {host["underlay_address"]} timed out after {timeout}s') from error
+        raise RuntimeError(f'SSH command to {host.get("ssh_address", host["underlay_address"])} timed out after {timeout}s') from error
     if result.returncode:
         raise RuntimeError(result.stderr.strip() or result.stdout.strip())
     return result.stdout
@@ -39,7 +40,7 @@ def agent(host, request):
                               data=json.dumps(request), timeout=90))
 
 
-def discover(host, peers):
+def discover(host, peers, minimum_mbps=10000):
     script = '''import json,subprocess,sys
 peers=json.load(sys.stdin)
 def run(args):
@@ -52,4 +53,10 @@ commands={"addresses":["ip","-j","address"],"links":["ip","-j","-d","link"],
 output={name:run(cmd) for name,cmd in commands.items()}
 output["peer_routes"]={peer:run(["ip","-j","route","get",peer]) for peer in peers}
 print(json.dumps(output))'''
-    return json.loads(command(host, ['python3','-c',script], data=json.dumps(peers)))
+    result = json.loads(command(host, ['python3','-c',script], data=json.dumps(peers)))
+    inventory = json.loads(command(host, ['python3','-c',underlay.INVENTORY],
+                                   data=json.dumps({'peers': peers})))
+    result['physical_network_inventory'] = inventory
+    result['underlay_selection'] = underlay.assess(inventory, host['underlay_address'],
+                                                 peers, minimum_mbps)
+    return result

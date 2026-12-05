@@ -71,3 +71,7 @@ Generate the candidate network-only Sunbeam manifest with `sunbeam-inputs`; see
 `apply`, `status` and `destroy` accept repeated `--host NAME` selectors for
 explicit per-host lifecycle operations. Unselected hosts are never deleted
 automatically when removed from a topology.
+
+Discovery prefers existing active physical links negotiated at 10 Gbit/s or
+faster. See [underlay selection](docs/underlay-selection.md) for speed ranking,
+route checks, slower fallbacks and keeping SSH on a separate address.

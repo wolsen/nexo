@@ -9,6 +9,20 @@ class TopologyTests(unittest.TestCase):
     def setUp(self):
         self.topology = yaml.safe_load(Path('examples/topology.yaml').read_text())
 
+    def test_ssh_address_does_not_change_fabric_plan(self):
+        original = compile_topology(self.topology)
+        host = next(iter(self.topology['hosts']))
+        self.topology['hosts'][host]['ssh_address'] = '203.0.113.20'
+        revised = compile_topology(self.topology)
+        self.assertEqual(original['hosts'], revised['hosts'])
+        from lab_fabric.remote import ssh_args
+        self.assertEqual(ssh_args(self.topology['hosts'][host])[-1], 'ubuntu@203.0.113.20')
+
+    def test_rejects_invalid_speed_preference(self):
+        self.topology['underlay_preferences'] = {'preferred_min_speed_mbps': '10G'}
+        with self.assertRaisesRegex(PlanError, 'positive integer'):
+            compile_topology(self.topology)
+
     def test_configuration_never_defines_physical_interfaces_or_defaults(self):
         plan = compile_topology(self.topology)
         for host in plan['hosts'].values():

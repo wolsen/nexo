@@ -64,7 +64,8 @@ def main():
         elif args.operation == 'pmtu':
             result = probe.pmtu(topology)
         elif args.operation == 'discover':
-            result = {name: remote.discover(host, [h['underlay_address'] for n, h in topology['hosts'].items() if n != name])
+            minimum_mbps = topology.get('underlay_preferences', {}).get('preferred_min_speed_mbps', 10000)
+            result = {name: remote.discover(host, [h['underlay_address'] for n, h in topology['hosts'].items() if n != name], minimum_mbps)
                       for name, host in topology['hosts'].items()}
         elif args.operation == 'destroy' and not args.dry_run:
             result = {name: remote.agent(host, {'name': topology['name'], 'operation': 'destroy'})

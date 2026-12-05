@@ -9,7 +9,10 @@ Opt into WireGuard when direct workstation access is useful, especially for
 browser testing of Horizon or other lab endpoints. A targeted SSH local port
 forward can also serve a single endpoint; WireGuard is convenient when the
 browser needs several endpoints or direct floating-IP access. Neither access
-method is required for inter-node connectivity.
+method is required for inter-node connectivity. The test node reaches management
+VIPs and floating IPs through its own fabric interfaces. WireGuard provides
+workstation ingress only; it is not the external network's Internet egress
+configuration. Any external routing/NAT must be configured independently.
 
 The gateway is a reserved test node. Inter-node VXLAN traffic does not enter
 WireGuard. The current implementation supports selected IPv4 overlay networks,

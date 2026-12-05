@@ -242,3 +242,12 @@ interfaces were absent afterward, and the pending journal was cleared. The
 separate committed Sunbeam fabric remained installed with no drift. Evidence:
 `boot-rollback-start.json` and `boot-rollback-result.json`. This validates boot
 rollback independently of the earlier transient timer rollback test.
+
+## Replacement test-node reservation
+
+Ziptoad provisioned successfully at `10.241.6.26`; discovery found one active
+physical uplink (`eno5`) and a second port without carrier. Native DF probes
+between ziptoad and rebbi delivered 100/100 full-size 1500-byte IP packets in
+both directions (`ziptoad-rebbi-underlay.json`). Other peer paths and overlay
+membership remain to be checked after the performance survey. Gadomski remains
+the active optional WireGuard gateway during this transition.

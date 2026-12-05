@@ -29,6 +29,8 @@ def host_metrics(result):
         return sum(row[i] for i in (0, 1, 2, 5, 6, 7)) / hz
     metrics = {'window_seconds': elapsed,
                'busy_core_equivalents': busy(delta['cpu']) / elapsed,
+               'user_core_equivalents': sum(delta['cpu'][i] for i in (0, 1)) / hz / elapsed,
+               'kernel_core_equivalents': sum(delta['cpu'][i] for i in (2, 5, 6)) / hz / elapsed,
                'softirq_core_equivalents': delta['cpu'][6] / hz / elapsed,
                'busiest_core_fraction': max(busy(v) / elapsed for k, v in delta.items() if k != 'cpu')}
     for line in result.get('stderr', '').splitlines():
@@ -49,7 +51,8 @@ def rows(dataset):
         received = end['sum_received']
         row = {k: trial[k] for k in ('network', 'protocol', 'reverse',
                'payload_or_buffer_bytes', 'rate_per_stream_bps', 'streams', 'repeat')}
-        row.update(received_bps=received['bits_per_second'],
+        row.update(sent_bps=end['sum_sent']['bits_per_second'],
+                   received_bps=received['bits_per_second'],
                    received_bytes=received['bytes'],
                    received_seconds=received['seconds'])
         if trial['protocol'] == 'udp':
@@ -97,7 +100,7 @@ def main():
                ('loss_percent', 'Packet loss (%)', 1),
                ('client_busy_core_equivalents', 'Client busy cores (host-wide)', 1),
                ('server_busy_core_equivalents', 'Server busy cores (host-wide)', 1)]
-    fig, axes = plt.subplots(len(metrics), len(sizes), figsize=(7*len(sizes), 16), squeeze=False)
+    fig, axes = plt.subplots(len(metrics), len(sizes), figsize=(max(10, 7*len(sizes)), 16), squeeze=False)
     for col, size in enumerate(sizes):
         for row, (metric, label, scale) in enumerate(metrics):
             ax = axes[row][col]
@@ -113,11 +116,13 @@ def main():
                 errors = [[ys[i]-min(rates[x]) for i,x in enumerate(xs)],
                           [max(rates[x])-ys[i] for i,x in enumerate(xs)]]
                 ax.errorbar(xs, ys, yerr=errors, marker='o', capsize=3, label=group)
-            ax.set(xlabel='Offered payload Mbit/s', ylabel=label, xscale='log', title=f'{size}-byte UDP payload')
+            ax.set(xlabel='Requested payload Mbit/s', ylabel=label, xscale='log', title=f'{size}-byte UDP payload')
+            ax.set_ylim(bottom=0)
+            ax.ticklabel_format(axis='y', style='plain', useOffset=False)
             ax.grid(alpha=.3)
             if row == 0:
                 ax.legend(fontsize=8)
-    fig.suptitle('Preliminary matched-host measurements — mean and observed min/max\nHost-wide CPU includes traffic generator and background work; no idle subtraction')
+    fig.suptitle('Preliminary matched-host measurements — mean and observed min/max\nHost-wide CPU includes traffic generator and background work; no idle subtraction', fontsize=11)
     fig.tight_layout(rect=(0, 0, 1, .96))
     fig.savefig(args.output.with_suffix('.png'), dpi=160)
     fig.savefig(args.output.with_suffix('.pdf'))

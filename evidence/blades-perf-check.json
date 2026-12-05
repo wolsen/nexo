@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "18112710,,cycles,65208266582,100.00,,\n12128996,,instructions,65207779154,100.00,0.67,insn per cycle\n"
+}

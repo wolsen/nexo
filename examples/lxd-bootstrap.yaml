@@ -1,0 +1,23 @@
+# Temporary Juju controller on the bootstrap node only.
+# Recheck all host routes before applying to another reservation.
+networks:
+- name: sunbeambr0
+  type: bridge
+  config:
+    ipv4.address: 10.232.0.1/24
+    ipv4.nat: "true"
+    ipv6.address: none
+storage_pools:
+- name: default
+  driver: dir
+profiles:
+- name: default
+  devices:
+    eth0:
+      name: eth0
+      network: sunbeambr0
+      type: nic
+    root:
+      path: /
+      pool: default
+      type: disk

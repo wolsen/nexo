@@ -1,7 +1,7 @@
 # Fabric design under evaluation
 
 This design is provisional pending the baseline experiments. It does not claim
-performance, HA or reboot acceptance.
+performance or HA acceptance.
 
 Each network has a VNI and a per-host kernel VXLAN device. The management network
 uses a Linux bridge with host addresses. The external network initially uses a
@@ -18,7 +18,8 @@ static FDB entries, using `[BridgeFDB]` with `MACAddress=00:00:00:00:00:00`,
 [systemd 255](https://www.freedesktop.org/software/systemd/man/255/systemd.network.html).
 Multiple identical MAC entries with distinct destinations were verified on
 three Ubuntu 24.04 hosts; the two-host fabric also survived Netplan apply and
-networkd restart. Reboot recovery remains a separate acceptance check.
+networkd restart. Committed configuration survived a host reboot; a separate
+unconfirmed scratch transaction rolled back successfully during boot.
 Netplan supports VXLAN learning and explicit destination port; see the
 [Netplan reference](https://netplan.readthedocs.io/en/stable/netplan-yaml/).
 No physical interface is enslaved, renumbered, reconfigured or given a new route.
@@ -45,7 +46,9 @@ Both behaviors require runtime confirmation. A management-overlay fallback must
 be recorded if a component cannot use the underlay. Sharing one physical NIC does
 not provide independent bandwidth or failure domains.
 
-For workstation access, terminate WireGuard on the test node, route only selected
+Workstation WireGuard access is optional and requires explicit opt-in. SSH to
+the test node is the default CLI testing workflow; direct browser/GUI testing
+is a principal reason to enable the tunnel. Terminate it on the test node, route only selected
 CIDRs, and permit forwarding only between that tunnel and selected fabric
 interfaces. Prefer explicit return routes. A scoped SNAT rule to the test node's
 fabric address is an alternative when changing every node's route is undesirable;

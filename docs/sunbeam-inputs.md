@@ -1,0 +1,36 @@
+# Generate Sunbeam network inputs
+
+The initial integration targets stock `openstack` snap revision 1169 on
+`2024.1/stable`. Generated inputs use virtual management and external networks,
+with candidate native underlay placement for Ceph and OVN. This is a partial
+network manifest, not a complete unattended deployment configuration.
+
+```sh
+python3 -m lab_fabric sunbeam-inputs examples/sunbeam-baseline.yaml \
+  --output examples/sunbeam-network-inputs.yaml
+```
+
+The `sunbeam` section supplies explicit cloud-node membership, discovered
+Sunbeam hostnames, VIP and floating-IP ranges, the separate external gateway,
+underlay storage CIDRs and measured Geneve path MTU. Generation rejects numbered
+cloud external interfaces, host-address/pool collisions and overlay CIDRs used
+as native storage networks. It writes no credentials and never deploys services.
+
+The current generated manifest passed the model in the installed revision-1169
+snap (`evidence/sunbeam-manifest-schema-validation.json`). This confirms schema
+acceptance, not end-to-end charm or service behavior. The candidate topology has
+not been applied; numbered external interfaces are still used for independent
+fabric testing.
+
+`core.software.charms` supplies native Ceph public/cluster CIDRs, disables the
+hypervisor data-binding preference so the default-route fallback can select the
+underlay, and sets provider MTU separately from Neutron's tunnel-path MTU.
+Neutron must calculate the final tenant MTU; inspect it and verify data packets
+after deployment. Kubernetes/Cilium's nested MTU requires a separate runtime
+check and is not established by these Neutron settings.
+
+Before cloud bootstrap, confirm the replacement test-node topology, external
+routing/NAT policy, discovered hostnames, unused OSD disks and product revisions.
+Apply the unnumbered external handoff only after independent fabric validation.
+Keep disk selection and generated cloud credentials explicit and separate from
+this network-only manifest. Do not silently modify deployed snaps or charms.

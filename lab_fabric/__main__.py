@@ -19,6 +19,8 @@ def main():
         action = sub.add_parser(operation)
         action.add_argument('topology', type=Path)
         action.add_argument('--output', type=Path)
+        if operation in ('apply', 'destroy', 'status'):
+            action.add_argument('--host', action='append', help='target only named hosts; may be repeated')
         if operation in ('apply', 'destroy'):
             action.add_argument('--dry-run', action='store_true')
     action = sub.add_parser('benchmark', help='repeat sequential iperf trials with host counter snapshots')
@@ -33,12 +35,19 @@ def main():
     action.add_argument('--sizes', nargs='+', type=int, default=[1200])
     action.add_argument('--streams', nargs='+', type=int, default=[1])
     action.add_argument('--reverse', action='store_true')
+    action.add_argument('--perf', action='store_true', help='collect host-wide cycles/instructions via sudo perf')
     action.add_argument('--port', type=int, default=25003)
     action.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
     try:
         topology = yaml.safe_load(args.topology.read_text())
         result = compile_topology(topology)
+        selected = getattr(args, 'host', None)
+        if selected and not set(selected) <= topology['hosts'].keys():
+            raise ValueError('unknown host selector')
+        targets = {n:h for n,h in topology['hosts'].items() if not selected or n in selected}
+        if selected and getattr(args, 'dry_run', False):
+            result['target_hosts'] = list(targets)
         if args.operation == 'sunbeam-inputs':
             result = sunbeam.render(topology, result)
         elif args.operation == 'wireguard-prepare':
@@ -49,7 +58,7 @@ def main():
             result = benchmark.run(topology, result, source=args.source, target=args.target,
                 networks=args.networks, duration=args.duration, repeats=args.repeats,
                 protocol=args.protocol, rates=args.rates, sizes=args.sizes, streams=args.streams,
-                reverse=args.reverse, port=args.port, output=args.output)
+                reverse=args.reverse, port=args.port, output=args.output, perf=args.perf)
         elif args.operation == 'validate':
             result = validate.validate(topology, result)
         elif args.operation == 'pmtu':
@@ -59,14 +68,14 @@ def main():
                       for name, host in topology['hosts'].items()}
         elif args.operation == 'destroy' and not args.dry_run:
             result = {name: remote.agent(host, {'name': topology['name'], 'operation': 'destroy'})
-                      for name, host in topology['hosts'].items()}
+                      for name, host in targets.items()}
         elif args.operation == 'status':
             result = {name: remote.agent(host, {'name': topology['name'], 'operation': 'status'})
-                      for name, host in topology['hosts'].items()}
+                      for name, host in targets.items()}
         elif args.operation == 'apply' and not args.dry_run:
             plan = result
             result = {}
-            for name, host in topology['hosts'].items():
+            for name, host in targets.items():
                 response = remote.agent(host, {'name': topology['name'], 'operation': 'apply', 'plan': plan['hosts'][name]})
                 if 'token' in response:
                     # A fresh SSH connection proves the physical access path is still usable.

@@ -243,3 +243,30 @@ selection therefore has a source-supported generic Sunbeam manifest path; it
 does not require editing a charm or deployed snap. The generated inputs passed
 the stock revision-1169 manifest model. Runtime daemon addresses and durable
 reconciliation behavior remain unverified.
+
+## Candidate Cilium MTU override
+
+Cilium 1.17.12 documents per-node configuration overriding agent options, with
+pod recreation required to take effect. Its option parser recognizes `mtu` as
+the underlying-network MTU. A separate lab-owned CiliumNodeConfig is therefore
+a candidate external configuration workaround, not a demonstrated deployment
+result. Use 1450 as the candidate Cilium underlay MTU when its tunnel endpoints
+use the fabric, then verify the resulting pod MTU and encapsulated traffic.
+Do not subtract encapsulation twice by assuming this option is the pod MTU.
+See [versioned per-node configuration](https://github.com/cilium/cilium/blob/v1.17.12/Documentation/configuration/per-node-config.rst)
+and [versioned MTU option](https://github.com/cilium/cilium/blob/v1.17.12/pkg/option/config.go).
+
+Sunbeam's `steps/k8s.py` creates device-selection CiliumNodeConfig resources with
+its own managed-by label. A separate resource without that label should avoid
+that specific reconciliation inventory, but multiple-resource merging and
+restart persistence still need testing. Do not patch Sunbeam's generated object
+and assume the setting survives reconciliation.
+
+The local-provider bootstrap sequence in `deploy_and_migrate_juju_controller`
+first creates the manual model and management space, deploys Kubernetes, then
+bootstraps a Kubernetes Juju controller and migrates the model.
+`get_juju_bootstrap_plans` requests `controller-service-type=loadbalancer` and
+`secret-backend=internal`, then applies the controller external-traffic-policy
+workaround. This explains why the temporary LXD subnet is separate from the
+intended externally reachable controller endpoint. Capture the actual service
+VIP and Juju API addresses after migration; source intent is not runtime proof.

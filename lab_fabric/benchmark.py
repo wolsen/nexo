@@ -2,6 +2,8 @@
 
 This is a measurement harness, not a claim of complete performance coverage.
 """
+import base64
+import gzip
 import concurrent.futures
 import datetime
 import itertools
@@ -12,7 +14,7 @@ from .remote import command
 # Both server and client collect host-wide counters. They include background work;
 # iperf's process CPU percentages must not be mistaken for fabric CPU overhead.
 RUN = r'''
-import json,subprocess,sys,time
+import base64,gzip,json,os,subprocess,sys,time
 from pathlib import Path
 req=json.load(sys.stdin)
 def counters():
@@ -22,18 +24,22 @@ def counters():
   except OSError as e:result[name]={'error':str(e)}
  return result
 before=counters();start=time.time()
-p=subprocess.run(req['command'],capture_output=True,text=True,timeout=req['timeout'])
+argv=req['command']
+if req.get('perf'):
+ argv=['sudo','-n','perf','stat','-a','-x',',','-e','cycles,instructions','--']+argv
+p=subprocess.run(argv,capture_output=True,text=True,timeout=req['timeout'])
 try:output=json.loads(p.stdout)
 except ValueError:output=p.stdout
-print(json.dumps({'started_unix':start,'ended_unix':time.time(),
- 'returncode':p.returncode,'iperf':output,'stderr':p.stderr,
- 'counters_before':before,'counters_after':counters()}))
+result={'started_unix':start,'ended_unix':time.time(),
+ 'returncode':p.returncode,'iperf':output,'stderr':p.stderr,'perf_enabled':req.get('perf',False),
+ 'clock_ticks_per_second':os.sysconf('SC_CLK_TCK'),'counters_before':before,'counters_after':counters()}
+print(base64.b64encode(gzip.compress(json.dumps(result).encode())).decode())
 '''
 
 
 def run(topology, plan, *, source, target, networks, duration=10, repeats=3,
         protocol='udp', rates=(1000000,), sizes=(1200,), streams=(1,), reverse=False,
-        port=25003, output=None):
+        port=25003, output=None, perf=False):
     if source == target or source not in topology['hosts'] or target not in topology['hosts']:
         raise ValueError('benchmark requires two distinct topology hosts')
     if not 1 <= duration <= 3600 or not 1 <= repeats <= 100 or not 1024 <= port <= 65535:
@@ -52,16 +58,17 @@ def run(topology, plan, *, source, target, networks, duration=10, repeats=3,
     dataset={'schema':1,'started_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),
         'source':source,'target':target,'topology_digest':plan['digest'],'trials':[],
         'limitations':['Host-wide CPU counters include background work.',
-          'No cycles attribution, NIC queue profiling or tail-latency sampling in this command.',
+          'Perf counts are host-wide when enabled; no task-level cycles attribution or tail-latency sampling.',
           'UDP rate is per stream, not the aggregate offered rate.',
           'No offload or physical interface settings are changed.']}
     source_host=topology['hosts'][source];target_host=topology['hosts'][target]
     def invoke(host,argv,timeout):
-        return json.loads(command(host,['python3','-c',RUN],
-            data=json.dumps({'command':argv,'timeout':timeout}),timeout=timeout+20))
+        encoded = command(host,['python3','-c',RUN],
+            data=json.dumps({'command':argv,'timeout':timeout,'perf':perf}),timeout=timeout+20)
+        return json.loads(gzip.decompress(base64.b64decode(encoded)))
     for (name,src,dst),size,rate,count,repeat in itertools.product(paths,sizes,rates,streams,range(repeats)):
         server=['timeout',str(duration+20),'iperf3','-s','-1','-B',dst,'-p',str(port),'-J']
-        client=['iperf3','-c',dst,'-B',src,'-p',str(port),'-t',str(duration),'-P',str(count),'-J']
+        client=['timeout',str(duration+10),'iperf3','-c',dst,'-B',src,'-p',str(port),'-t',str(duration),'-P',str(count),'-J']
         if protocol=='udp':client+=['-u','-b',str(rate),'-l',str(size)]
         else:client+=['-l',str(size)]
         if reverse:client+=['-R']

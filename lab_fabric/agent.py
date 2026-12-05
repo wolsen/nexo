@@ -34,6 +34,20 @@ def links():
     return {link['ifname']: link for link in json.loads(run('ip', '-j', '-d', 'link').stdout)}
 
 
+def remove_obsolete_fdb(previous, desired):
+    """Remove only flood entries owned by the previous recorded topology."""
+    wanted = {n['vxlan']: set(n['peers']) for n in desired['networks'].values() if n['type'] == 'vxlan'}
+    obsolete = {(n['vxlan'], peer) for n in previous['networks'].values() if n['type'] == 'vxlan'
+                for peer in n['peers'] if peer not in wanted.get(n['vxlan'], set())}
+    if not obsolete:
+        return
+    current = json.loads(run('bridge', '-j', 'fdb', 'show').stdout)
+    for interface, peer in sorted(obsolete):
+        if any(row.get('ifname', row.get('dev')) == interface and row.get('dst') == peer
+               and row.get('mac') == '00:00:00:00:00:00' for row in current):
+            run('bridge', 'fdb', 'del', '00:00:00:00:00:00', 'dev', interface, 'dst', peer, 'self')
+
+
 def network_drift(plan, current, addresses, fdb):
     """Compare runtime identity and addressing, including both bridge and VTEP."""
     drift = []
@@ -54,6 +68,10 @@ def network_drift(plan, current, addresses, fdb):
             if not any(row.get('ifname', row.get('dev')) == vx and row.get('dst') == peer
                        and row.get('mac') == '00:00:00:00:00:00' for row in fdb):
                 drift.append(f'FDB {vx} -> {peer}')
+        actual_peers = {row.get('dst') for row in fdb if row.get('ifname', row.get('dev')) == vx
+                        and row.get('mac') == '00:00:00:00:00:00' and row.get('dst')}
+        for peer in sorted(actual_peers - set(network['peers'])):
+            drift.append(f'unexpected FDB {vx} -> {peer}')
         assigned = [a for link in addresses if link['ifname'] == network['interface']
                     for a in link.get('addr_info', []) if a.get('scope') != 'link']
         if network['address']:
@@ -104,6 +122,8 @@ def rollback(root, token):
         run('ip', 'link', 'del', 'dev', interface, check=False)
     for interface in state.get('existing', []):
         run('networkctl', 'reconfigure', interface, check=False)
+    if state.get('previous_plan'):
+        remove_obsolete_fdb(state['plan'], state['previous_plan'])
     pending.unlink()
 
 
@@ -189,6 +209,10 @@ def execute(request):
         if not report['drift']:
             return {'unchanged': True}
         raise RuntimeError('drift detected; refusing silent overwrite: ' + str(report['drift']))
+    if state:
+        report = execute({'name': fabric, 'operation': 'status'})
+        if report['drift']:
+            raise RuntimeError('existing runtime drift must be resolved before update: ' + str(report['drift']))
     if state and set(state['plan']['interfaces']) != set(plan['interfaces']):
         raise RuntimeError('membership/interface topology changes need explicit migration support')
     if state:
@@ -240,6 +264,7 @@ def execute(request):
     # Store the exact source so rollback needs neither SSH nor the workstation.
     write(root/'agent.py', request['agent_source'])
     transaction = {'token': token, 'unit': unit, 'plan': plan,
+                   'previous_plan': state['plan'] if state else None,
                    'default_routes': default_routes(),
                    'created': [i for i in plan['interfaces'] if i not in current],
                    'existing': [i for i in plan['interfaces'] if i in current],
@@ -260,6 +285,8 @@ def execute(request):
                     break
                 time.sleep(0.25)
             run('networkctl', 'reconfigure', interface)
+        if state:
+            remove_obsolete_fdb(state['plan'], plan)
         if default_routes() != transaction['default_routes']:
             raise RuntimeError('default routes changed during apply')
     except Exception:

@@ -20,8 +20,8 @@ The example uses documentation addresses and illustrative PMTU values. Do not
 apply it to real hosts. Replace addresses, measure all-pairs PMTU, and inspect the
 plan first. `discover`, `apply`, `status` and `destroy` take a topology path.
 The apply agent is experimental. Timed rollback and two-host Netplan/networkd
-lifecycle tests and an ordinary committed-configuration reboot have passed;
-reboot during an unconfirmed transaction remains untested. It writes only owned virtual-device configuration, arms a 120-second
+lifecycle tests, a committed-configuration reboot and reboot during an
+unconfirmed transaction have passed. It writes only owned virtual-device configuration, arms a 120-second
 host-local rollback, then confirms a fresh SSH connection before committing.
 It deliberately refuses topology interface-set migrations, VNI/underlay changes
 and drift overwrites. Runtime checks include VTEP identity, tunnel/bridge MTUs,
@@ -59,7 +59,15 @@ python3 -m lab_fabric benchmark examples/reserved-three.yaml \
 
 Rates are bits/second **per stream**. TCP ignores offered rate and uses `sizes`
 as write-buffer lengths. Trials run sequentially; `--reverse` reverses traffic.
-Host-wide counters include background activity. The command does not yet collect
-cycles attribution, per-queue profiles, tail latency, or controlled offload
+Host-wide counters include background activity. Optional `--perf` records
+host-wide cycles and instructions; it requires working `sudo perf` on both hosts.
+The command does not yet collect task-level cycles attribution, per-queue
+profiles, tail latency, or controlled offload
 comparisons. A completed iperf trial can still have packet loss. Partial results
 are saved after every trial.
+
+Generate the candidate network-only Sunbeam manifest with `sunbeam-inputs`; see
+[Sunbeam inputs](docs/sunbeam-inputs.md) for validation and deployment limits.
+`apply`, `status` and `destroy` accept repeated `--host NAME` selectors for
+explicit per-host lifecycle operations. Unselected hosts are never deleted
+automatically when removed from a topology.

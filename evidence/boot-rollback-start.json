@@ -1,0 +1,95 @@
+{
+  "boot_id": "ef18bfe9-5e43-4916-9498-2794fde6e238",
+  "routes": [
+    {
+      "dst": "default",
+      "gateway": "10.241.22.1",
+      "dev": "enp65s0f0",
+      "protocol": "static",
+      "flags": []
+    },
+    {
+      "dst": "10.231.100.0/24",
+      "dev": "lfb607fb3959",
+      "protocol": "kernel",
+      "scope": "link",
+      "prefsrc": "10.231.100.12",
+      "flags": []
+    },
+    {
+      "dst": "10.231.106.0/24",
+      "dev": "lfv51979a724",
+      "protocol": "kernel",
+      "scope": "link",
+      "prefsrc": "10.231.106.12",
+      "flags": []
+    },
+    {
+      "dst": "10.241.22.0/24",
+      "dev": "enp65s0f0",
+      "protocol": "kernel",
+      "scope": "link",
+      "prefsrc": "10.241.22.12",
+      "flags": []
+    },
+    {
+      "dst": "10.241.56.0/21",
+      "dev": "enp37s0f0",
+      "protocol": "kernel",
+      "scope": "link",
+      "prefsrc": "10.241.56.11",
+      "flags": []
+    },
+    {
+      "dst": "10.241.56.0/21",
+      "dev": "enp37s0f1",
+      "protocol": "kernel",
+      "scope": "link",
+      "prefsrc": "10.241.56.12",
+      "flags": []
+    },
+    {
+      "dst": "10.241.168.0/21",
+      "dev": "enp65s0f1",
+      "protocol": "kernel",
+      "scope": "link",
+      "prefsrc": "10.241.168.11",
+      "flags": []
+    }
+  ],
+  "plan": {
+    "version": 1,
+    "name": "boot-recovery",
+    "hosts": {
+      "rebbi": {
+        "files": {
+          "/etc/netplan/80-lab-fabric-boot-recovery-scratch.yaml": "network:\n  version: 2\n  tunnels:\n    lfvb6210403e:\n      mode: vxlan\n      id: 4100198\n      local: 10.241.22.12\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfbb6210403e:\n      renderer: networkd\n      interfaces:\n      - lfvb6210403e\n      addresses:\n      - 10.231.198.12/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+          "/etc/systemd/network/10-netplan-lfvb6210403e.network.d/80-lab-fabric.conf": "",
+          "/etc/systemd/system/lab-fabric-recover-boot-recovery.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/boot-recovery/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/boot-recovery/agent.py recover /var/lib/lab-fabric/boot-recovery\n\n[Install]\nWantedBy=multi-user.target\n"
+        },
+        "interfaces": [
+          "lfvb6210403e",
+          "lfbb6210403e"
+        ],
+        "networks": {
+          "scratch": {
+            "type": "vxlan",
+            "vni": 4100198,
+            "vxlan": "lfvb6210403e",
+            "interface": "lfbb6210403e",
+            "address": "10.231.198.12",
+            "cidr": "10.231.198.0/24",
+            "mtu": 1450,
+            "peers": []
+          }
+        },
+        "underlay_address": "10.241.22.12"
+      }
+    },
+    "digest": "0edf89e5b7bd8d372f1e68f45ce187275f852398be4857f2f85f5138d8c52ad6"
+  },
+  "apply": {
+    "token": "340debf53c9d4a4e82d3cdfe4d17166b",
+    "rollback_seconds": 120
+  }
+}

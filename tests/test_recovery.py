@@ -3,7 +3,7 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
-from lab_fabric.agent import rollback
+from lab_fabric.agent import rollback, remove_obsolete_fdb
 
 
 class RecoveryTests(unittest.TestCase):
@@ -34,3 +34,13 @@ class RecoveryTests(unittest.TestCase):
                 with self.assertRaisesRegex(RuntimeError,'token mismatch'):
                     rollback(root,'old')
             run.assert_not_called()
+
+    def test_fdb_removal_is_limited_to_recorded_old_peers(self):
+        from types import SimpleNamespace
+        old={'networks':{'m':{'type':'vxlan','vxlan':'lfv123456789','peers':['192.0.2.1','192.0.2.2']}}}
+        new={'networks':{'m':{'type':'vxlan','vxlan':'lfv123456789','peers':['192.0.2.2']}}}
+        rows=[{'ifname':'lfv123456789','dst':ip,'mac':'00:00:00:00:00:00'} for ip in ['192.0.2.1','192.0.2.2','192.0.2.99']]
+        with patch('lab_fabric.agent.run',return_value=SimpleNamespace(stdout=json.dumps(rows))) as run:
+            remove_obsolete_fdb(old,new)
+        self.assertEqual([c.args for c in run.call_args_list if c.args[:3]==('bridge','fdb','del')],
+            [('bridge','fdb','del','00:00:00:00:00:00','dev','lfv123456789','dst','192.0.2.1','self')])

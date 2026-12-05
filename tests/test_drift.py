@@ -33,3 +33,7 @@ class DriftTests(unittest.TestCase):
         self.assertEqual(self.check(),['unexpected address br'])
         self.addresses[0]['addr_info']=[]
         self.assertEqual(self.check(),[])
+
+    def test_rejects_unexpected_flood_destination(self):
+        self.fdb.append(dict(ifname='vx',dst='192.0.2.99',mac='00:00:00:00:00:00'))
+        self.assertEqual(self.check(),['unexpected FDB vx -> 192.0.2.99'])

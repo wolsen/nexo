@@ -213,3 +213,32 @@ OVN address selection and separate provider/Geneve MTU inputs. This validates
 the manifest schema; charm deployment and service behavior remain unverified.
 The candidate Sunbeam topology is **not applied**: cloud external interfaces
 remain numbered for independent testing until handoff.
+
+## Membership lifecycle correction
+
+The first rebbi removal deleted its owned interfaces and files, but networkd
+left obsolete all-zero static flood entries on the other VTEPs after reload.
+The previous status check also missed extra entries. The raw first attempt is
+retained in `three-host-after-removal-status.json`. This was a tooling defect.
+
+Apply now removes only obsolete flood destinations from the recorded prior
+plan, and status flags unexpected destinations. Rollback similarly removes
+newly added destinations when restoring a previous plan. Unit tests verify
+that foreign destinations are not deleted. A repeated removal found no rebbi
+flood entries and no drift on the remaining three hosts
+(`three-host-removal-fixed-status.json`); re-addition results are recorded
+separately.
+
+Buzzar's installer failed while clearing stale LVM state: curtin attempted to
+wipe `/dev/default/LXDThinPool`, which was no longer present. No manual storage
+repair was attempted. This is separate from the fabric packet-loss issue.
+
+## Reboot during an unconfirmed transaction
+
+An isolated scratch fabric was applied on rebbi without committing, then the
+host rebooted. The new boot ID and current-boot journal show that the persistent
+recovery service ran successfully. All recorded scratch configuration files and
+interfaces were absent afterward, and the pending journal was cleared. The
+separate committed Sunbeam fabric remained installed with no drift. Evidence:
+`boot-rollback-start.json` and `boot-rollback-result.json`. This validates boot
+rollback independently of the earlier transient timer rollback test.

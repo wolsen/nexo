@@ -1,0 +1,82 @@
+"""Sequential, repeatable iperf trials with raw host CPU/network counters.
+
+This is a measurement harness, not a claim of complete performance coverage.
+"""
+import concurrent.futures
+import datetime
+import itertools
+import json
+import time
+from .remote import command
+
+# Both server and client collect host-wide counters. They include background work;
+# iperf's process CPU percentages must not be mistaken for fabric CPU overhead.
+RUN = r'''
+import json,subprocess,sys,time
+from pathlib import Path
+req=json.load(sys.stdin)
+def counters():
+ result={}
+ for name in ['stat','softirqs','net/dev','net/snmp','net/netstat','interrupts']:
+  try:result[name]=Path('/proc/'+name).read_text()
+  except OSError as e:result[name]={'error':str(e)}
+ return result
+before=counters();start=time.time()
+p=subprocess.run(req['command'],capture_output=True,text=True,timeout=req['timeout'])
+try:output=json.loads(p.stdout)
+except ValueError:output=p.stdout
+print(json.dumps({'started_unix':start,'ended_unix':time.time(),
+ 'returncode':p.returncode,'iperf':output,'stderr':p.stderr,
+ 'counters_before':before,'counters_after':counters()}))
+'''
+
+
+def run(topology, plan, *, source, target, networks, duration=10, repeats=3,
+        protocol='udp', rates=(1000000,), sizes=(1200,), streams=(1,), reverse=False,
+        port=25003, output=None):
+    if source == target or source not in topology['hosts'] or target not in topology['hosts']:
+        raise ValueError('benchmark requires two distinct topology hosts')
+    if not 1 <= duration <= 3600 or not 1 <= repeats <= 100 or not 1024 <= port <= 65535:
+        raise ValueError('invalid duration, repeats or port')
+    if any(x <= 0 for x in rates) or any(not 1 <= x <= 65507 for x in sizes) or any(not 1 <= x <= 128 for x in streams):
+        raise ValueError('invalid rates, sizes or stream counts')
+    paths=[]
+    for name in networks:
+        if name == 'underlay':
+            src=topology['hosts'][source]['underlay_address'];dst=topology['hosts'][target]['underlay_address']
+        else:
+            src=plan['hosts'][source]['networks'].get(name,{}).get('address')
+            dst=plan['hosts'][target]['networks'].get(name,{}).get('address')
+        if not src or not dst:raise ValueError('both endpoints need numbered membership: '+name)
+        paths.append((name,src,dst))
+    dataset={'schema':1,'started_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        'source':source,'target':target,'topology_digest':plan['digest'],'trials':[],
+        'limitations':['Host-wide CPU counters include background work.',
+          'No cycles attribution, NIC queue profiling or tail-latency sampling in this command.',
+          'UDP rate is per stream, not the aggregate offered rate.',
+          'No offload or physical interface settings are changed.']}
+    source_host=topology['hosts'][source];target_host=topology['hosts'][target]
+    def invoke(host,argv,timeout):
+        return json.loads(command(host,['python3','-c',RUN],
+            data=json.dumps({'command':argv,'timeout':timeout}),timeout=timeout+20))
+    for (name,src,dst),size,rate,count,repeat in itertools.product(paths,sizes,rates,streams,range(repeats)):
+        server=['timeout',str(duration+20),'iperf3','-s','-1','-B',dst,'-p',str(port),'-J']
+        client=['iperf3','-c',dst,'-B',src,'-p',str(port),'-t',str(duration),'-P',str(count),'-J']
+        if protocol=='udp':client+=['-u','-b',str(rate),'-l',str(size)]
+        else:client+=['-l',str(size)]
+        if reverse:client+=['-R']
+        with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
+            receiver=pool.submit(invoke,target_host,server,duration+25)
+            time.sleep(2)
+            try:sender=invoke(source_host,client,duration+15)
+            finally:received=receiver.result()
+        trial={'network':name,'source_address':src,'target_address':dst,'protocol':protocol,
+            'reverse':reverse,'payload_or_buffer_bytes':size,'rate_per_stream_bps':rate if protocol=='udp' else None,
+            'streams':count,'repeat':repeat+1,'client':sender,'server':received}
+        trial['completed']=(sender['returncode']==0 and received['returncode']==0
+            and isinstance(sender['iperf'],dict) and not sender['iperf'].get('error')
+            and isinstance(received['iperf'],dict) and not received['iperf'].get('error'))
+        dataset['trials'].append(trial)
+        if output:output.write_text(json.dumps(dataset,indent=2)+'\n')
+        if not trial['completed']:raise RuntimeError('benchmark trial failed; partial dataset retained')
+    return dataset

@@ -22,13 +22,17 @@ plan first. `discover`, `apply`, `status` and `destroy` take a topology path.
 The apply agent is experimental. Timed rollback and two-host Netplan/networkd
 lifecycle tests have passed; reboot recovery remains untested. It writes only owned virtual-device configuration, arms a 120-second
 host-local rollback, then confirms a fresh SSH connection before committing.
-It deliberately refuses topology interface-set migrations and drift overwrites.
+It deliberately refuses topology interface-set migrations, VNI/underlay changes
+and drift overwrites. Runtime checks include VTEP identity, tunnel/bridge MTUs,
+address prefix and required replication peers.
 Teardown refuses interfaces still attached to product bridges.
 
 Initial tests cover planning constraints and rollback file ownership. Netplan
 syntax generation passes locally. See [lab results](docs/lab-results.md) for the limited forwarding and restart
 evidence. Sunbeam deployment, WireGuard and performance are not yet validated. `validate` currently covers numbered-network unicast, MTU boundary and drift only.
-`benchmark` is not implemented yet. `pmtu` records directed underlay probes.
+`benchmark` runs sequential iperf trials and records raw host CPU/network counters;
+its initial smoke test reproduced native loss and is not an overhead comparison.
+`pmtu` records directed underlay probes.
 
 Deterministic automatic allocation sorts network membership. Pin explicit
 addresses before changing membership to preserve existing host addresses.
@@ -38,3 +42,19 @@ assign a gateway explicitly rather than putting its address in a reserved range.
 `tools/testflinger` is a local launcher workaround for this workstation's
 snap-confine failure. Its paths are environment-specific; normal installations
 should use the standard `testflinger` command. Reservations use `lp:billy-olsen`.
+
+A low-rate diagnostic comparison (requires iperf3 on both hosts):
+
+```sh
+python3 -m lab_fabric benchmark examples/reserved-three.yaml \
+  --source gadomski --target blades --networks underlay management external \
+  --protocol udp --rates 1000000 --sizes 1200 --streams 1 \
+  --duration 10 --repeats 3 --output evidence/diagnostic.json
+```
+
+Rates are bits/second **per stream**. TCP ignores offered rate and uses `sizes`
+as write-buffer lengths. Trials run sequentially; `--reverse` reverses traffic.
+Host-wide counters include background activity. The command does not yet collect
+cycles attribution, per-queue profiles, tail latency, or controlled offload
+comparisons. A completed iperf trial can still have packet loss. Partial results
+are saved after every trial.

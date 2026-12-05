@@ -16,8 +16,9 @@ Netplan describes only new virtual interfaces. Persistent networkd drop-ins add
 static FDB entries, using `[BridgeFDB]` with `MACAddress=00:00:00:00:00:00`,
 `Destination=<peer>` and `AssociatedWith=self`. This capability exists in
 [systemd 255](https://www.freedesktop.org/software/systemd/man/255/systemd.network.html).
-Multiple identical MAC entries with distinct destinations must be verified on
-Ubuntu 24.04. If networkd cannot preserve them, use an idempotent owned FDB service.
+Multiple identical MAC entries with distinct destinations were verified on
+three Ubuntu 24.04 hosts; the two-host fabric also survived Netplan apply and
+networkd restart. Reboot recovery remains a separate acceptance check.
 Netplan supports VXLAN learning and explicit destination port; see the
 [Netplan reference](https://netplan.readthedocs.io/en/stable/netplan-yaml/).
 No physical interface is enslaved, renumbered, reconfigured or given a new route.

@@ -37,7 +37,8 @@ def validate(topology, plan):
                     checks.append({'network':network_name, 'peer':peer_name,
                         'expect':'too-large' if oversized else 'reply',
                         'command':['ping','-'+str(family),'-n','-I',network['address'],
-                                   '-c','3','-W','2','-M','do','-s',str(size),other['address']]})
+                                   '-c','1' if oversized else '3','-i','0.2','-W','2',
+                                   '-w','2' if oversized else '8','-M','do','-s',str(size),other['address']]})
         result['hosts'][name] = json.loads(command(host,['python3','-c',SCRIPT],data=json.dumps(checks),timeout=max(60,20*len(checks))))
         status = agent(host, {'name':topology['name'],'operation':'status'})
         result['hosts'][name]['drift'] = status['drift']

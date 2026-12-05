@@ -1,0 +1,96 @@
+{
+  "vip": "10.231.100.250",
+  "network": "management",
+  "steps": [
+    {
+      "owner": "blades",
+      "garp": "ARPING 10.231.100.250 from 10.231.100.250 lfb607fb3959\nSent 3 probes (3 broadcast(s))\nReceived 0 response(s)\n",
+      "ping": {
+        "stdout": "PING 10.231.100.250 (10.231.100.250) 56(84) bytes of data.\n64 bytes from 10.231.100.250: icmp_seq=1 ttl=64 time=0.551 ms\n64 bytes from 10.231.100.250: icmp_seq=2 ttl=64 time=0.317 ms\n64 bytes from 10.231.100.250: icmp_seq=3 ttl=64 time=0.295 ms\n64 bytes from 10.231.100.250: icmp_seq=4 ttl=64 time=0.284 ms\n64 bytes from 10.231.100.250: icmp_seq=5 ttl=64 time=0.299 ms\n\n--- 10.231.100.250 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 4086ms\nrtt min/avg/max/mdev = 0.284/0.349/0.551/0.101 ms\n",
+        "stderr": "",
+        "returncode": 0
+      },
+      "capture": {
+        "stdout": "21:55:05.966767 32:f8:3a:05:6d:d0 > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 42: Request who-has 10.231.100.250 (ff:ff:ff:ff:ff:ff) tell 10.231.100.250, length 28\n21:55:06.966807 32:f8:3a:05:6d:d0 > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 42: Request who-has 10.231.100.250 (ff:ff:ff:ff:ff:ff) tell 10.231.100.250, length 28\n21:55:07.966812 32:f8:3a:05:6d:d0 > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 42: Request who-has 10.231.100.250 (ff:ff:ff:ff:ff:ff) tell 10.231.100.250, length 28\n\n",
+        "stderr": "tcpdump: verbose output suppressed, use -v[v]... for full protocol decode\nlistening on lfb607fb3959, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n3 packets captured\n3 packets received by filter\n0 packets dropped by kernel\n",
+        "returncode": 124
+      },
+      "neighbor": [
+        {
+          "dst": "10.231.100.250",
+          "dev": "lfb607fb3959",
+          "lladdr": "32:f8:3a:05:6d:d0",
+          "state": [
+            "REACHABLE"
+          ]
+        }
+      ],
+      "owner_link": [
+        {
+          "ifindex": 9,
+          "ifname": "lfb607fb3959",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 1450,
+          "qdisc": "noqueue",
+          "operstate": "UP",
+          "linkmode": "DEFAULT",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "ether",
+          "address": "32:f8:3a:05:6d:d0",
+          "broadcast": "ff:ff:ff:ff:ff:ff"
+        }
+      ]
+    },
+    {
+      "owner": "jasperoid",
+      "garp": "ARPING 10.231.100.250 from 10.231.100.250 lfb607fb3959\nSent 3 probes (3 broadcast(s))\nReceived 0 response(s)\n",
+      "ping": {
+        "stdout": "PING 10.231.100.250 (10.231.100.250) 56(84) bytes of data.\n64 bytes from 10.231.100.250: icmp_seq=1 ttl=64 time=0.294 ms\n64 bytes from 10.231.100.250: icmp_seq=2 ttl=64 time=0.235 ms\n64 bytes from 10.231.100.250: icmp_seq=3 ttl=64 time=0.229 ms\n64 bytes from 10.231.100.250: icmp_seq=4 ttl=64 time=0.238 ms\n64 bytes from 10.231.100.250: icmp_seq=5 ttl=64 time=0.241 ms\n\n--- 10.231.100.250 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 4099ms\nrtt min/avg/max/mdev = 0.229/0.247/0.294/0.023 ms\n",
+        "stderr": "",
+        "returncode": 0
+      },
+      "capture": {
+        "stdout": "21:55:29.484068 8e:ca:0c:fe:7c:8b > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 42: Request who-has 10.231.100.250 (ff:ff:ff:ff:ff:ff) tell 10.231.100.250, length 28\n21:55:30.484136 8e:ca:0c:fe:7c:8b > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 42: Request who-has 10.231.100.250 (ff:ff:ff:ff:ff:ff) tell 10.231.100.250, length 28\n21:55:31.484139 8e:ca:0c:fe:7c:8b > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 42: Request who-has 10.231.100.250 (ff:ff:ff:ff:ff:ff) tell 10.231.100.250, length 28\n\n",
+        "stderr": "tcpdump: verbose output suppressed, use -v[v]... for full protocol decode\nlistening on lfb607fb3959, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n3 packets captured\n3 packets received by filter\n0 packets dropped by kernel\n",
+        "returncode": 124
+      },
+      "neighbor": [
+        {
+          "dst": "10.231.100.250",
+          "dev": "lfb607fb3959",
+          "lladdr": "8e:ca:0c:fe:7c:8b",
+          "state": [
+            "REACHABLE"
+          ]
+        }
+      ],
+      "owner_link": [
+        {
+          "ifindex": 8,
+          "ifname": "lfb607fb3959",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 1450,
+          "qdisc": "noqueue",
+          "operstate": "UP",
+          "linkmode": "DEFAULT",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "ether",
+          "address": "8e:ca:0c:fe:7c:8b",
+          "broadcast": "ff:ff:ff:ff:ff:ff"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "boot_id": "0cbe3b86-2f49-4120-91a0-f9da8819d1df",
+  "routes": [
+    {
+      "dst": "default",
+      "gateway": "10.241.4.1",
+      "dev": "ens14f0np0",
+      "protocol": "static",
+      "flags": []
+    },
+    {
+      "dst": "10.231.100.0/24",
+      "dev": "lfb607fb3959",
+      "protocol": "kernel",
+      "scope": "link",
+      "prefsrc": "10.231.100.13",
+      "flags": []
+    },
+    {
+      "dst": "10.231.106.0/24",
+      "dev": "lfv51979a724",
+      "protocol": "kernel",
+      "scope": "link",
+      "prefsrc": "10.231.106.13",
+      "flags": []
+    },
+    {
+      "dst": "10.241.4.0/24",
+      "dev": "ens14f0np0",
+      "protocol": "kernel",
+      "scope": "link",
+      "prefsrc": "10.241.4.44",
+      "flags": []
+    }
+  ]
+}

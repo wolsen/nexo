@@ -6,7 +6,7 @@ from pathlib import Path
 import yaml
 
 from .plan import PlanError, compile_topology
-from . import remote, probe, validate
+from . import remote, probe, validate, benchmark
 
 
 def main():
@@ -21,11 +21,30 @@ def main():
         action.add_argument('--output', type=Path)
         if operation in ('apply', 'destroy'):
             action.add_argument('--dry-run', action='store_true')
+    action = sub.add_parser('benchmark', help='repeat sequential iperf trials with host counter snapshots')
+    action.add_argument('topology', type=Path)
+    action.add_argument('--source', required=True)
+    action.add_argument('--target', required=True)
+    action.add_argument('--networks', nargs='+', default=['underlay'])
+    action.add_argument('--protocol', choices=['tcp','udp'], default='udp')
+    action.add_argument('--duration', type=int, default=10)
+    action.add_argument('--repeats', type=int, default=3)
+    action.add_argument('--rates', nargs='+', type=int, default=[1000000])
+    action.add_argument('--sizes', nargs='+', type=int, default=[1200])
+    action.add_argument('--streams', nargs='+', type=int, default=[1])
+    action.add_argument('--reverse', action='store_true')
+    action.add_argument('--port', type=int, default=25003)
+    action.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
     try:
         topology = yaml.safe_load(args.topology.read_text())
         result = compile_topology(topology)
-        if args.operation == 'validate':
+        if args.operation == 'benchmark':
+            result = benchmark.run(topology, result, source=args.source, target=args.target,
+                networks=args.networks, duration=args.duration, repeats=args.repeats,
+                protocol=args.protocol, rates=args.rates, sizes=args.sizes, streams=args.streams,
+                reverse=args.reverse, port=args.port, output=args.output)
+        elif args.operation == 'validate':
             result = validate.validate(topology, result)
         elif args.operation == 'pmtu':
             result = probe.pmtu(topology)

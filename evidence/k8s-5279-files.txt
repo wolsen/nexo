@@ -1,0 +1,593 @@
+drwxr-xr-x root/root               164 2026-05-07 23:09 squashfs-root
+drwxr-xr-x root/root              1133 2026-05-07 23:09 squashfs-root/bin
+-rwxr-xr-x root/root             46520 2026-05-07 23:08 squashfs-root/bin/cat
+-rwxr-xr-x root/root             75416 2026-05-07 23:08 squashfs-root/bin/chgrp
+-rwxr-xr-x root/root             67144 2026-05-07 23:08 squashfs-root/bin/chmod
+-rwxr-xr-x root/root             75432 2026-05-07 23:08 squashfs-root/bin/chown
+-rwxr-xr-x root/root          11116728 2026-05-07 22:55 squashfs-root/bin/cni
+-rwxr-xr-x root/root          40464000 2026-05-07 22:56 squashfs-root/bin/containerd
+-rwxr-xr-x root/root           7803064 2026-05-07 22:56 squashfs-root/bin/containerd-shim
+-rwxr-xr-x root/root           9318584 2026-05-07 22:56 squashfs-root/bin/containerd-shim-runc-v1
+-rwxr-xr-x root/root           9388216 2026-05-07 22:56 squashfs-root/bin/containerd-shim-runc-v2
+-rwxr-xr-x root/root            158360 2026-05-07 23:08 squashfs-root/bin/cp
+-rwxr-xr-x root/root          20545720 2026-05-07 22:56 squashfs-root/bin/ctr
+-rwxr-xr-x root/root            112320 2026-05-07 23:08 squashfs-root/bin/date
+-rwxr-xr-x root/root             83712 2026-05-07 23:08 squashfs-root/bin/dd
+-rwxr-xr-x root/root             96048 2026-05-07 23:08 squashfs-root/bin/df
+-rwxr-xr-x root/root            145624 2026-05-07 23:08 squashfs-root/bin/dir
+-rwxr-xr-x root/root             87904 2026-05-07 23:08 squashfs-root/bin/dmesg
+lrwxrwxrwx root/root                 8 2019-11-07 11:31 squashfs-root/bin/dnsdomainname -> hostname
+lrwxrwxrwx root/root                 8 2019-11-07 11:31 squashfs-root/bin/domainname -> hostname
+-rwxr-xr-x root/root          10482352 2026-05-07 22:59 squashfs-root/bin/dqlite
+-rwxr-xr-x root/root             42368 2026-05-07 23:08 squashfs-root/bin/echo
+-rwxr-xr-x root/root          38300222 2026-05-07 23:05 squashfs-root/bin/etcd
+-rwxr-xr-x root/root          25158078 2026-05-07 23:05 squashfs-root/bin/etcdctl
+-rwxr-xr-x root/root          25288439 2026-05-07 23:05 squashfs-root/bin/etcdutl
+-rwxr-xr-x root/root             42352 2026-05-07 23:08 squashfs-root/bin/false
+-rwxr-xr-x root/root             77272 2026-05-07 23:08 squashfs-root/bin/findmnt
+-rwxr-xr-x root/root          60014776 2026-05-07 22:58 squashfs-root/bin/helm
+-rwxr-xr-x root/root             29888 2026-05-07 23:08 squashfs-root/bin/hostname
+-rwxr-xr-x root/root            623176 2026-05-07 23:08 squashfs-root/bin/ip
+-rwxr-xr-x root/root         117904496 2026-05-07 23:07 squashfs-root/bin/k8s
+lrwxrwxrwx root/root                 3 2026-05-07 23:07 squashfs-root/bin/k8s-apiserver-proxy -> k8s
+-rwxr-xr-x root/root          35000152 2026-05-07 22:59 squashfs-root/bin/k8s-dqlite
+lrwxrwxrwx root/root                 3 2026-05-07 23:07 squashfs-root/bin/k8sd -> k8s
+-rwxr-xr-x root/root             34256 2026-05-07 23:08 squashfs-root/bin/kill
+-rwxr-xr-x root/root            178424 2026-05-07 23:08 squashfs-root/bin/kmod
+lrwxrwxrwx root/root                12 2026-05-07 23:02 squashfs-root/bin/kube-apiserver -> ./kubernetes
+lrwxrwxrwx root/root                12 2026-05-07 23:02 squashfs-root/bin/kube-controller-manager -> ./kubernetes
+lrwxrwxrwx root/root                12 2026-05-07 23:02 squashfs-root/bin/kube-proxy -> ./kubernetes
+lrwxrwxrwx root/root                12 2026-05-07 23:02 squashfs-root/bin/kube-scheduler -> ./kubernetes
+lrwxrwxrwx root/root                12 2026-05-07 23:02 squashfs-root/bin/kubectl -> ./kubernetes
+lrwxrwxrwx root/root                12 2026-05-07 23:02 squashfs-root/bin/kubelet -> ./kubernetes
+-rwxr-xr-x root/root         126152888 2026-05-07 23:02 squashfs-root/bin/kubernetes
+-rwxr-xr-x root/root             79640 2026-05-07 23:08 squashfs-root/bin/ln
+-rwxr-xr-x root/root            145624 2026-05-07 23:08 squashfs-root/bin/ls
+-rwxr-xr-x root/root            138616 2026-05-07 23:08 squashfs-root/bin/lsblk
+lrwxrwxrwx root/root                 4 2026-04-30 12:54 squashfs-root/bin/lsmod -> kmod
+-rwxr-xr-x root/root             98008 2026-05-07 23:08 squashfs-root/bin/machinectl
+-rwxr-xr-x root/root             92104 2026-05-07 23:08 squashfs-root/bin/mkdir
+-rwxr-xr-x root/root             75664 2026-05-07 23:08 squashfs-root/bin/mknod
+-rwxr-xr-x root/root             50768 2026-05-07 23:08 squashfs-root/bin/mktemp
+-rwxr-xr-x root/root             46600 2026-05-07 23:08 squashfs-root/bin/more
+-rwxr-xr-x root/root             17664 2026-05-07 23:08 squashfs-root/bin/mountpoint
+-rwxr-xr-x root/root            154280 2026-05-07 23:08 squashfs-root/bin/mv
+-rwxr-xr-x root/root            326216 2026-05-07 23:08 squashfs-root/bin/nano
+-rwxr-xr-x root/root            161544 2026-05-07 23:08 squashfs-root/bin/netstat
+lrwxrwxrwx root/root                 8 2019-11-07 11:31 squashfs-root/bin/nisdomainname -> hostname
+-rwxr-xr-x root/root             51624 2026-05-07 23:08 squashfs-root/bin/portablectl
+-rwxr-xr-x root/root            141056 2026-05-07 23:08 squashfs-root/bin/ps
+-rwxr-xr-x root/root             46544 2026-05-07 23:08 squashfs-root/bin/pwd
+-rwxr-xr-x root/root             54728 2026-05-07 23:08 squashfs-root/bin/readlink
+-rwxr-xr-x root/root             75416 2026-05-07 23:08 squashfs-root/bin/rm
+-rwxr-xr-x root/root             50632 2026-05-07 23:08 squashfs-root/bin/rmdir
+lrwxrwxrwx root/root                 4 2024-10-09 20:20 squashfs-root/bin/rnano -> nano
+-rwxr-xr-x root/root          13933536 2026-05-07 22:52 squashfs-root/bin/runc
+-rwxr-xr-x root/root             42400 2026-05-07 23:08 squashfs-root/bin/sleep
+-rwxr-xr-x root/root            174272 2026-05-07 23:08 squashfs-root/bin/ss
+-rwxr-xr-x root/root             87616 2026-05-07 23:08 squashfs-root/bin/stty
+-rwxr-xr-x root/root             71816 2026-05-07 23:08 squashfs-root/bin/su
+-rwxr-xr-x root/root             42392 2026-05-07 23:08 squashfs-root/bin/sync
+-rwxr-xr-x root/root            453632 2026-05-07 23:08 squashfs-root/bin/tar
+-rwxr-xr-x root/root            104136 2026-05-07 23:08 squashfs-root/bin/touch
+-rwxr-xr-x root/root             42352 2026-05-07 23:08 squashfs-root/bin/true
+-rwxr-xr-x root/root             42424 2026-05-07 23:08 squashfs-root/bin/uname
+-rwxr-xr-x root/root            145624 2026-05-07 23:08 squashfs-root/bin/vdir
+-rwxr-xr-x root/root             38448 2026-05-07 23:08 squashfs-root/bin/wdctl
+lrwxrwxrwx root/root                 8 2019-11-07 11:31 squashfs-root/bin/ypdomainname -> hostname
+-rw-r--r-- root/root              2581 2026-05-07 23:03 squashfs-root/bom.json
+drwxr-xr-x root/root               148 2026-05-07 23:07 squashfs-root/etc
+drwxr-xr-x root/root               206 2026-05-07 23:07 squashfs-root/etc/iproute2
+-rw-r--r-- root/root                85 2020-01-27 13:53 squashfs-root/etc/iproute2/bpf_pinning
+-rw-r--r-- root/root                81 2020-01-27 13:53 squashfs-root/etc/iproute2/ematch_map
+-rw-r--r-- root/root                31 2020-01-27 13:53 squashfs-root/etc/iproute2/group
+-rw-r--r-- root/root               262 2020-01-27 13:53 squashfs-root/etc/iproute2/nl_protos
+-rw-r--r-- root/root               331 2020-01-27 13:53 squashfs-root/etc/iproute2/rt_dsfield
+-rw-r--r-- root/root               201 2020-01-27 13:53 squashfs-root/etc/iproute2/rt_protos
+drwxr-xr-x root/root                29 2026-05-07 23:07 squashfs-root/etc/iproute2/rt_protos.d
+-rw-r--r-- root/root               144 2020-01-27 13:53 squashfs-root/etc/iproute2/rt_protos.d/README
+-rw-r--r-- root/root               112 2020-01-27 13:53 squashfs-root/etc/iproute2/rt_realms
+-rw-r--r-- root/root                92 2020-01-27 13:53 squashfs-root/etc/iproute2/rt_scopes
+-rw-r--r-- root/root                87 2020-01-27 13:53 squashfs-root/etc/iproute2/rt_tables
+drwxr-xr-x root/root                29 2026-05-07 23:07 squashfs-root/etc/iproute2/rt_tables.d
+-rw-r--r-- root/root               144 2020-01-27 13:53 squashfs-root/etc/iproute2/rt_tables.d/README
+drwxr-xr-x root/root               218 2026-05-07 23:07 squashfs-root/etc/modprobe.d
+-rw-r--r-- root/root               325 2026-04-30 12:54 squashfs-root/etc/modprobe.d/blacklist-ath_pci.conf
+-rw-r--r-- root/root               210 2026-04-30 12:54 squashfs-root/etc/modprobe.d/blacklist-firewire.conf
+-rw-r--r-- root/root               677 2026-04-30 12:54 squashfs-root/etc/modprobe.d/blacklist-framebuffer.conf
+-rw-r--r-- root/root               583 2026-04-30 12:54 squashfs-root/etc/modprobe.d/blacklist-rare-network.conf
+-rw-r--r-- root/root              1518 2026-04-30 12:54 squashfs-root/etc/modprobe.d/blacklist.conf
+-rw-r--r-- root/root               264 2026-04-30 12:54 squashfs-root/etc/modprobe.d/disable-algif_aead.conf
+-rw-r--r-- root/root               347 2026-04-30 12:54 squashfs-root/etc/modprobe.d/iwlwifi.conf
+-rw-r--r-- root/root             10037 2020-02-07 11:27 squashfs-root/etc/nanorc
+drwxr-xr-x root/root                49 2026-05-07 23:07 squashfs-root/etc/network
+drwxr-xr-x root/root                30 2026-05-07 23:07 squashfs-root/etc/network/if-pre-up.d
+-rwxr-xr-x root/root               344 2016-06-30 14:53 squashfs-root/etc/network/if-pre-up.d/ethtool
+drwxr-xr-x root/root                30 2026-05-07 23:07 squashfs-root/etc/network/if-up.d
+-rwxr-xr-x root/root              1685 2016-06-30 14:53 squashfs-root/etc/network/if-up.d/ethtool
+drwxr-xr-x root/root                69 2026-05-07 23:07 squashfs-root/etc/pam.d
+-rw-r--r-- root/root               143 2023-05-30 15:42 squashfs-root/etc/pam.d/runuser
+-rw-r--r-- root/root               138 2023-05-30 15:42 squashfs-root/etc/pam.d/runuser-l
+-rw-r--r-- root/root              2257 2023-05-30 15:42 squashfs-root/etc/pam.d/su
+-rw-r--r-- root/root               137 2023-05-30 15:42 squashfs-root/etc/pam.d/su-l
+lrwxrwxrwx root/root                15 2026-05-07 23:03 squashfs-root/etc/rmt -> ../usr/sbin/rmt
+drwxr-xr-x root/root                62 2026-05-07 23:07 squashfs-root/etc/ssl
+drwxr-xr-x root/root                 3 2026-04-01 14:21 squashfs-root/etc/ssl/certs
+-rw-r--r-- root/root             10909 2026-04-01 14:21 squashfs-root/etc/ssl/openssl.cnf
+drwx------ root/root                 3 2026-04-01 14:21 squashfs-root/etc/ssl/private
+-rw-r--r-- root/root              2351 2021-03-24 18:51 squashfs-root/etc/sysctl.conf
+drwxr-xr-x root/root               266 2026-05-07 23:07 squashfs-root/etc/sysctl.d
+-rw-r--r-- root/root                77 2023-10-31 11:35 squashfs-root/etc/sysctl.d/10-console-messages.conf
+-rw-r--r-- root/root               490 2023-10-31 11:35 squashfs-root/etc/sysctl.d/10-ipv6-privacy.conf
+-rw-r--r-- root/root               726 2023-10-31 11:35 squashfs-root/etc/sysctl.d/10-kernel-hardening.conf
+-rw-r--r-- root/root               257 2023-10-31 11:35 squashfs-root/etc/sysctl.d/10-link-restrictions.conf
+-rw-r--r-- root/root              1184 2023-10-31 11:35 squashfs-root/etc/sysctl.d/10-magic-sysrq.conf
+-rw-r--r-- root/root               158 2023-10-31 11:35 squashfs-root/etc/sysctl.d/10-network-security.conf
+-rw-r--r-- root/root              1292 2023-10-31 11:35 squashfs-root/etc/sysctl.d/10-ptrace.conf
+-rw-r--r-- root/root               506 2023-10-31 11:35 squashfs-root/etc/sysctl.d/10-zeropage.conf
+-rw-r--r-- root/root               792 2021-03-24 18:51 squashfs-root/etc/sysctl.d/README.sysctl
+-rw-r--r-- root/root               650 2026-05-07 23:07 squashfs-root/images.txt
+drwxr-xr-x root/root               158 2026-05-07 23:09 squashfs-root/k8s
+drwxr-xr-x root/root                27 2026-05-07 23:09 squashfs-root/k8s/args
+-rw-r--r-- root/root                46 2026-05-07 22:49 squashfs-root/k8s/args/k8sd
+drwxr-xr-x root/root                44 2026-05-07 23:09 squashfs-root/k8s/crds
+-rw-r--r-- root/root              2581 2026-05-07 22:49 squashfs-root/k8s/crds/k8sd.io_upgrades.yaml
+drwxr-xr-x root/root               112 2026-05-07 23:09 squashfs-root/k8s/hack
+-rwxr-xr-x root/root               516 2026-05-07 22:49 squashfs-root/k8s/hack/connect-interfaces.sh
+-rwxr-xr-x root/root                53 2026-05-07 22:49 squashfs-root/k8s/hack/init.sh
+-rwxr-xr-x root/root              1743 2026-05-07 22:49 squashfs-root/k8s/hack/network-requirements.sh
+-rwxr-xr-x root/root             28775 2026-05-07 22:49 squashfs-root/k8s/hack/two-node-ha.sh
+-rwxr-xr-x root/root              8002 2026-05-07 22:49 squashfs-root/k8s/lib.sh
+drwxr-xr-x root/root                29 2026-05-07 23:09 squashfs-root/k8s/manifests
+drwxr-xr-x root/root               452 2026-05-07 23:09 squashfs-root/k8s/manifests/charts
+-rw-r--r-- root/root            219662 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/cilium-1.17.12.tgz
+-rw-r--r-- root/root             74118 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-contour-common-1.28.2.tgz
+drwxr-xr-x root/root                69 2026-05-07 23:09 squashfs-root/k8s/manifests/charts/ck-gateway-cilium
+-rw-r--r-- root/root               349 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-gateway-cilium/.helmignore
+-rw-r--r-- root/root              1153 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-gateway-cilium/Chart.yaml
+drwxr-xr-x root/root                40 2026-05-07 23:09 squashfs-root/k8s/manifests/charts/ck-gateway-cilium/templates
+-rw-r--r-- root/root               151 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-gateway-cilium/templates/gatewayclass.yaml
+-rw-r--r-- root/root            117617 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-gateway-contour-1.28.2.tgz
+drwxr-xr-x root/root                88 2026-05-07 23:09 squashfs-root/k8s/manifests/charts/ck-ingress-tls
+-rw-r--r-- root/root               349 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-ingress-tls/.helmignore
+-rw-r--r-- root/root              1150 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-ingress-tls/Chart.yaml
+drwxr-xr-x root/root                52 2026-05-07 23:09 squashfs-root/k8s/manifests/charts/ck-ingress-tls/templates
+-rw-r--r-- root/root               247 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-ingress-tls/templates/tlscertificatedelegation.yaml
+-rw-r--r-- root/root               141 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-ingress-tls/values.yaml
+drwxr-xr-x root/root               114 2026-05-07 23:09 squashfs-root/k8s/manifests/charts/ck-loadbalancer
+-rw-r--r-- root/root               349 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-loadbalancer/.helmignore
+-rw-r--r-- root/root              1194 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-loadbalancer/Chart.yaml
+drwxr-xr-x root/root                64 2026-05-07 23:09 squashfs-root/k8s/manifests/charts/ck-loadbalancer/templates
+-rw-r--r-- root/root              1862 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-loadbalancer/templates/_helpers.tpl
+drwxr-xr-x root/root                83 2026-05-07 23:09 squashfs-root/k8s/manifests/charts/ck-loadbalancer/templates/cilium
+-rw-r--r-- root/root               552 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-loadbalancer/templates/cilium/bgp-policy.yaml
+-rw-r--r-- root/root               432 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-loadbalancer/templates/cilium/l2-policy.yaml
+-rw-r--r-- root/root               383 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-loadbalancer/templates/cilium/lb-ip-pool.yaml
+drwxr-xr-x root/root                83 2026-05-07 23:09 squashfs-root/k8s/manifests/charts/ck-loadbalancer/templates/metallb
+-rw-r--r-- root/root               724 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-loadbalancer/templates/metallb/bgp-policy.yaml
+-rw-r--r-- root/root               446 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-loadbalancer/templates/metallb/l2-policy.yaml
+-rw-r--r-- root/root               470 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-loadbalancer/templates/metallb/lb-ip-pool.yaml
+-rw-r--r-- root/root              2031 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-loadbalancer/values.schema.json
+-rw-r--r-- root/root               291 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/ck-loadbalancer/values.yaml
+-rw-r--r-- root/root            136951 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/contour-17.0.4.tgz
+-rw-r--r-- root/root             15494 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/coredns-1.39.2.tgz
+-rw-r--r-- root/root             92676 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/gateway-api-1.2.0.tgz
+-rw-r--r-- root/root              3047 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/hostpath-provisioner-0.1.0.tgz
+-rw-r--r-- root/root             40632 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/metallb-0.14.8.tgz
+-rw-r--r-- root/root             41177 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/metallb-0.14.9.tgz
+-rw-r--r-- root/root             10395 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/metrics-server-3.12.2.tgz
+-rw-r--r-- root/root              8480 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/rawfile-csi-0.9.2.tgz
+-rw-r--r-- root/root            155406 2026-05-07 22:49 squashfs-root/k8s/manifests/charts/tigera-operator-v3.28.0.tgz
+drwxr-xr-x root/root                57 2026-05-07 23:09 squashfs-root/k8s/pebble
+-rw-r--r-- root/root              1545 2026-05-07 22:49 squashfs-root/k8s/pebble/000-k8s.yaml
+-rw-r--r-- root/root               854 2026-05-07 22:49 squashfs-root/k8s/pebble/pebble.service
+drwxr-xr-x root/root                33 2026-05-07 23:09 squashfs-root/k8s/profiles
+-rw-r--r-- root/root              1344 2026-05-07 22:49 squashfs-root/k8s/profiles/containerd
+drwxr-xr-x root/root                44 2026-05-07 23:09 squashfs-root/k8s/scripts
+drwxr-xr-x root/root               166 2026-05-07 23:09 squashfs-root/k8s/scripts/cis
+-rw-r--r-- root/root              2049 2026-05-07 22:49 squashfs-root/k8s/scripts/cis/README.md
+-rw-r--r-- root/root                29 2026-05-07 22:49 squashfs-root/k8s/scripts/cis/cis-disa-mapping.yaml
+-rw-r--r-- root/root               689 2026-05-07 22:49 squashfs-root/k8s/scripts/cis/cis-template.jinja2
+-rw-r--r-- root/root              5507 2026-05-07 22:49 squashfs-root/k8s/scripts/cis/cis-yaml-to-md.py
+-rw-r--r-- root/root              5042 2026-05-07 22:49 squashfs-root/k8s/scripts/cis/expected-outputs.yaml
+-rw-r--r-- root/root                28 2026-05-07 22:49 squashfs-root/k8s/scripts/cis/requirements.txt
+-rwxr-xr-x root/root             11879 2026-05-07 22:49 squashfs-root/k8s/scripts/inspect.sh
+drwxr-xr-x root/root                47 2026-05-07 23:09 squashfs-root/k8s/systemd
+-rw-r--r-- root/root               396 2026-05-07 22:49 squashfs-root/k8s/systemd/containerd-defaults.conf
+drwxr-xr-x root/root                47 2026-05-07 23:09 squashfs-root/k8s/wrappers
+drwxr-xr-x root/root                40 2026-05-07 23:09 squashfs-root/k8s/wrappers/commands
+-rwxr-xr-x root/root                62 2026-05-07 22:49 squashfs-root/k8s/wrappers/commands/dqlite
+-rwxr-xr-x root/root                59 2026-05-07 22:49 squashfs-root/k8s/wrappers/commands/k8s
+drwxr-xr-x root/root               210 2026-05-07 23:09 squashfs-root/k8s/wrappers/services
+-rwxr-xr-x root/root               838 2026-05-07 22:49 squashfs-root/k8s/wrappers/services/containerd
+-rwxr-xr-x root/root                72 2026-05-07 22:49 squashfs-root/k8s/wrappers/services/etcd
+-rwxr-xr-x root/root                87 2026-05-07 22:49 squashfs-root/k8s/wrappers/services/k8s-apiserver-proxy
+-rwxr-xr-x root/root                78 2026-05-07 22:49 squashfs-root/k8s/wrappers/services/k8s-dqlite
+-rwxr-xr-x root/root               172 2026-05-07 22:49 squashfs-root/k8s/wrappers/services/k8sd
+-rwxr-xr-x root/root                82 2026-05-07 22:49 squashfs-root/k8s/wrappers/services/kube-apiserver
+-rwxr-xr-x root/root               122 2026-05-07 22:49 squashfs-root/k8s/wrappers/services/kube-controller-manager
+-rwxr-xr-x root/root               662 2026-05-07 22:49 squashfs-root/k8s/wrappers/services/kube-proxy
+-rwxr-xr-x root/root               113 2026-05-07 22:49 squashfs-root/k8s/wrappers/services/kube-scheduler
+-rwxr-xr-x root/root               229 2026-05-07 22:49 squashfs-root/k8s/wrappers/services/kubelet
+drwxr-xr-x root/root               211 2026-05-07 23:08 squashfs-root/lib
+-rw-r--r-- root/root            212456 2026-05-07 22:52 squashfs-root/lib/libip4tc.a
+-rwxr-xr-x root/root               873 2026-05-07 22:52 squashfs-root/lib/libip4tc.la
+-rw-r--r-- root/root            216302 2026-05-07 22:52 squashfs-root/lib/libip6tc.a
+-rwxr-xr-x root/root               873 2026-05-07 22:52 squashfs-root/lib/libip6tc.la
+-rw-r--r-- root/root            368424 2026-05-07 22:52 squashfs-root/lib/libxtables.a
+-rwxr-xr-x root/root               918 2026-05-07 22:52 squashfs-root/lib/libxtables.la
+drwxr-xr-x root/root                35 2026-05-07 23:07 squashfs-root/lib/modprobe.d
+-rw-r--r-- root/root               655 2026-04-30 12:54 squashfs-root/lib/modprobe.d/aliases.conf
+drwxr-xr-x root/root                34 2026-05-07 23:07 squashfs-root/lib/udev
+-rwxr-xr-x root/root               776 2026-03-06 16:20 squashfs-root/lib/udev/hwclock-set
+drwxr-xr-x root/root               150 2026-05-07 23:08 squashfs-root/lib/x86_64-linux-gnu
+lrwxrwxrwx root/root                18 2021-11-25 09:55 squashfs-root/lib/x86_64-linux-gnu/libipset.so.13 -> libipset.so.13.1.0
+-rw-r--r-- root/root            201368 2026-05-07 23:08 squashfs-root/lib/x86_64-linux-gnu/libipset.so.13.1.0
+-rw-r--r-- root/root            104320 2026-05-07 23:08 squashfs-root/lib/x86_64-linux-gnu/libnss_myhostname.so.2
+-rw-r--r-- root/root            330592 2026-05-07 23:08 squashfs-root/lib/x86_64-linux-gnu/libnss_mymachines.so.2
+-rw-r--r-- root/root            330528 2026-05-07 23:08 squashfs-root/lib/x86_64-linux-gnu/libnss_resolve.so.2
+drwxr-xr-x root/root                 3 2026-05-07 22:52 squashfs-root/lib/xtables
+drwxr-xr-x root/root                45 2026-05-07 23:09 squashfs-root/meta
+drwxr-xr-x root/root               100 2026-05-07 23:09 squashfs-root/meta/hooks
+-rwxr-xr-x root/root               272 2026-05-07 22:49 squashfs-root/meta/hooks/configure
+-rwxr-xr-x root/root               396 2026-05-07 22:49 squashfs-root/meta/hooks/install
+-rwxr-xr-x root/root               390 2026-05-07 22:49 squashfs-root/meta/hooks/post-refresh
+-rwxr-xr-x root/root               280 2026-05-07 22:49 squashfs-root/meta/hooks/pre-refresh
+-rwxr-xr-x root/root               133 2026-05-07 22:49 squashfs-root/meta/hooks/remove
+-rw-r--r-- root/root              2101 2026-05-07 23:09 squashfs-root/meta/snap.yaml
+drwxr-xr-x root/root              1786 2026-05-07 23:08 squashfs-root/sbin
+-rwxr-xr-x root/root             71656 2026-05-07 23:08 squashfs-root/sbin/agetty
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/arptables -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/arptables-nft -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/arptables-nft-restore -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/arptables-nft-save -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/arptables-restore -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/arptables-save -> xtables-nft-multi
+-rwxr-xr-x root/root             38192 2026-05-07 23:08 squashfs-root/sbin/blkdiscard
+-rwxr-xr-x root/root            125768 2026-05-07 23:08 squashfs-root/sbin/blkid
+-rwxr-xr-x root/root             75496 2026-05-07 23:08 squashfs-root/sbin/blkzone
+-rwxr-xr-x root/root             71296 2026-05-07 23:08 squashfs-root/sbin/blockdev
+-rwxr-xr-x root/root            108400 2026-05-07 23:08 squashfs-root/sbin/bridge
+-rwxr-xr-x root/root             50672 2026-05-07 23:08 squashfs-root/sbin/chcpu
+-rwxr-xr-x root/root             42472 2026-05-07 23:08 squashfs-root/sbin/ctrlaltdel
+lrwxrwxrwx root/root                11 2026-05-07 23:03 squashfs-root/sbin/depmod -> ../bin/kmod
+-rwxr-xr-x root/root            158144 2026-05-07 23:08 squashfs-root/sbin/devlink
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/ebtables -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/ebtables-nft -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/ebtables-nft-restore -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/ebtables-nft-save -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/ebtables-restore -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/ebtables-save -> xtables-nft-multi
+-rwxr-xr-x root/root            386344 2026-05-07 23:08 squashfs-root/sbin/ethtool
+-rwxr-xr-x root/root             17440 2026-05-07 23:08 squashfs-root/sbin/findfs
+-rwxr-xr-x root/root             59672 2026-05-07 23:08 squashfs-root/sbin/fsck
+-rwxr-xr-x root/root             42472 2026-05-07 23:08 squashfs-root/sbin/fsck.cramfs
+-rwxr-xr-x root/root            128960 2026-05-07 23:08 squashfs-root/sbin/fsck.minix
+-rwxr-xr-x root/root             17432 2026-05-07 23:08 squashfs-root/sbin/fsfreeze
+-rwxr-xr-x root/root             76104 2026-05-07 23:08 squashfs-root/sbin/fstrim
+lrwxrwxrwx root/root                 6 2026-03-06 16:20 squashfs-root/sbin/getty -> agetty
+-rwxr-xr-x root/root            108496 2026-05-07 23:08 squashfs-root/sbin/hwclock
+-rwxr-xr-x root/root             87568 2026-05-07 23:08 squashfs-root/sbin/ifconfig
+lrwxrwxrwx root/root                11 2026-05-07 23:03 squashfs-root/sbin/insmod -> ../bin/kmod
+lrwxrwxrwx root/root                 9 2026-05-07 23:03 squashfs-root/sbin/ip -> ../bin/ip
+lrwxrwxrwx root/root                20 2026-05-07 22:52 squashfs-root/sbin/ip6tables -> xtables-legacy-multi
+lrwxrwxrwx root/root                14 2026-05-07 22:52 squashfs-root/sbin/ip6tables-apply -> iptables-apply
+lrwxrwxrwx root/root                20 2026-05-07 22:52 squashfs-root/sbin/ip6tables-legacy -> xtables-legacy-multi
+lrwxrwxrwx root/root                20 2026-05-07 22:52 squashfs-root/sbin/ip6tables-legacy-restore -> xtables-legacy-multi
+lrwxrwxrwx root/root                20 2026-05-07 22:52 squashfs-root/sbin/ip6tables-legacy-save -> xtables-legacy-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/ip6tables-nft -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/ip6tables-nft-restore -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/ip6tables-nft-save -> xtables-nft-multi
+lrwxrwxrwx root/root                20 2026-05-07 22:52 squashfs-root/sbin/ip6tables-restore -> xtables-legacy-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/ip6tables-restore-translate -> xtables-nft-multi
+lrwxrwxrwx root/root                20 2026-05-07 22:52 squashfs-root/sbin/ip6tables-save -> xtables-legacy-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/ip6tables-translate -> xtables-nft-multi
+-rwxr-xr-x root/root             21552 2026-05-07 23:08 squashfs-root/sbin/ipmaddr
+-rwxr-xr-x root/root             17336 2026-05-07 23:08 squashfs-root/sbin/ipset
+lrwxrwxrwx root/root                20 2026-05-07 22:52 squashfs-root/sbin/iptables -> xtables-legacy-multi
+-rwxr-xr-x root/root              7057 2026-05-07 22:52 squashfs-root/sbin/iptables-apply
+lrwxrwxrwx root/root                20 2026-05-07 22:52 squashfs-root/sbin/iptables-legacy -> xtables-legacy-multi
+lrwxrwxrwx root/root                20 2026-05-07 22:52 squashfs-root/sbin/iptables-legacy-restore -> xtables-legacy-multi
+lrwxrwxrwx root/root                20 2026-05-07 22:52 squashfs-root/sbin/iptables-legacy-save -> xtables-legacy-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/iptables-nft -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/iptables-nft-restore -> xtables-nft-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/iptables-nft-save -> xtables-nft-multi
+lrwxrwxrwx root/root                20 2026-05-07 22:52 squashfs-root/sbin/iptables-restore -> xtables-legacy-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/iptables-restore-translate -> xtables-nft-multi
+lrwxrwxrwx root/root                20 2026-05-07 22:52 squashfs-root/sbin/iptables-save -> xtables-legacy-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/iptables-translate -> xtables-nft-multi
+-rwxr-xr-x root/root             29744 2026-05-07 23:08 squashfs-root/sbin/iptunnel
+-rwxr-xr-x root/root             34040 2026-05-07 23:08 squashfs-root/sbin/isosize
+lrwxrwxrwx root/root                11 2026-05-07 23:03 squashfs-root/sbin/lsmod -> ../bin/kmod
+-rwxr-xr-x root/root             29832 2026-05-07 23:08 squashfs-root/sbin/mii-tool
+-rwxr-xr-x root/root             17464 2026-05-07 23:08 squashfs-root/sbin/mkfs
+-rwxr-xr-x root/root             38200 2026-05-07 23:08 squashfs-root/sbin/mkfs.bfs
+-rwxr-xr-x root/root             46464 2026-05-07 23:08 squashfs-root/sbin/mkfs.cramfs
+-rwxr-xr-x root/root            112544 2026-05-07 23:08 squashfs-root/sbin/mkfs.minix
+-rwxr-xr-x root/root            113032 2026-05-07 23:08 squashfs-root/sbin/mkswap
+lrwxrwxrwx root/root                11 2026-05-07 23:03 squashfs-root/sbin/modinfo -> ../bin/kmod
+lrwxrwxrwx root/root                11 2026-05-07 23:03 squashfs-root/sbin/modprobe -> ../bin/kmod
+-rwxr-xr-x root/root             21624 2026-05-07 23:08 squashfs-root/sbin/nameif
+-rwxr-xr-x root/root             50288 2026-05-07 23:08 squashfs-root/sbin/nfnl_osf
+-rwxr-xr-x root/root             17376 2026-05-07 23:08 squashfs-root/sbin/pivot_root
+-rwxr-xr-x root/root             17384 2026-05-07 23:08 squashfs-root/sbin/plipconfig
+-rwxr-xr-x root/root             42224 2026-05-07 23:08 squashfs-root/sbin/rarp
+-rwxr-xr-x root/root             17464 2026-05-07 23:08 squashfs-root/sbin/raw
+lrwxrwxrwx root/root                11 2026-05-07 23:03 squashfs-root/sbin/rmmod -> ../bin/kmod
+-rwxr-xr-x root/root             75264 2026-05-07 23:08 squashfs-root/sbin/route
+-rwxr-xr-x root/root             54536 2026-05-07 23:08 squashfs-root/sbin/rtacct
+-rwxr-xr-x root/root             86752 2026-05-07 23:08 squashfs-root/sbin/rtmon
+-rwxr-xr-x root/root             71816 2026-05-07 23:08 squashfs-root/sbin/runuser
+-rwxr-xr-x root/root             50488 2026-05-07 23:08 squashfs-root/sbin/slattach
+-rwxr-xr-x root/root             55256 2026-05-07 23:08 squashfs-root/sbin/sulogin
+-rwxr-xr-x root/root             21840 2026-05-07 23:08 squashfs-root/sbin/swaplabel
+-rwxr-xr-x root/root             17528 2026-05-07 23:08 squashfs-root/sbin/switch_root
+-rwxr-xr-x root/root             34120 2026-05-07 23:08 squashfs-root/sbin/sysctl
+-rwxr-xr-x root/root            554264 2026-05-07 23:08 squashfs-root/sbin/tc
+-rwxr-xr-x root/root            133336 2026-05-07 23:08 squashfs-root/sbin/tipc
+-rwxr-xr-x root/root             51504 2026-05-07 23:08 squashfs-root/sbin/wipefs
+-rwxr-xr-x root/root           3074048 2026-05-07 23:08 squashfs-root/sbin/xtables-legacy-multi
+lrwxrwxrwx root/root                17 2026-05-07 22:52 squashfs-root/sbin/xtables-monitor -> xtables-nft-multi
+-rwxr-xr-x root/root           3585328 2026-05-07 23:08 squashfs-root/sbin/xtables-nft-multi
+-rwxr-xr-x root/root            120928 2026-05-07 23:08 squashfs-root/sbin/zramctl
+drwxr-xr-x root/root                71 2026-05-07 23:09 squashfs-root/snap
+drwxr-xr-x root/root               100 2026-05-07 23:09 squashfs-root/snap/hooks
+-rwxr-xr-x root/root               272 2026-05-07 22:49 squashfs-root/snap/hooks/configure
+-rwxr-xr-x root/root               396 2026-05-07 22:49 squashfs-root/snap/hooks/install
+-rwxr-xr-x root/root               390 2026-05-07 22:49 squashfs-root/snap/hooks/post-refresh
+-rwxr-xr-x root/root               280 2026-05-07 22:49 squashfs-root/snap/hooks/pre-refresh
+-rwxr-xr-x root/root               133 2026-05-07 22:49 squashfs-root/snap/hooks/remove
+-rw-r--r-- root/root             72248 2026-05-07 23:09 squashfs-root/snap/manifest.yaml
+-rw-r--r-- root/root              7174 2026-05-07 22:49 squashfs-root/snap/snapcraft.yaml
+drwxr-xr-x root/root                62 2026-05-07 23:07 squashfs-root/usr
+drwxr-xr-x root/root              2001 2026-05-07 23:08 squashfs-root/usr/bin
+-rwxr-xr-x root/root             62912 2026-05-07 23:08 squashfs-root/usr/bin/[
+-rwxr-xr-x root/root             33984 2026-05-07 23:08 squashfs-root/usr/bin/addpart
+-rwxr-xr-x root/root             42424 2026-05-07 23:08 squashfs-root/usr/bin/arch
+-rwxr-xr-x root/root             63056 2026-05-07 23:08 squashfs-root/usr/bin/b2sum
+-rwxr-xr-x root/root             46592 2026-05-07 23:08 squashfs-root/usr/bin/base32
+-rwxr-xr-x root/root             46592 2026-05-07 23:08 squashfs-root/usr/bin/base64
+-rwxr-xr-x root/root             42384 2026-05-07 23:08 squashfs-root/usr/bin/basename
+-rwxr-xr-x root/root              6806 2026-04-01 14:21 squashfs-root/usr/bin/c_rehash
+-rwxr-xr-x root/root             75576 2026-05-07 23:08 squashfs-root/usr/bin/chcon
+-rwxr-xr-x root/root             54904 2026-05-07 23:08 squashfs-root/usr/bin/choom
+-rwxr-xr-x root/root             42480 2026-05-07 23:08 squashfs-root/usr/bin/chrt
+-rwxr-xr-x root/root             42416 2026-05-07 23:08 squashfs-root/usr/bin/cksum
+-rwxr-xr-x root/root             54768 2026-05-07 23:08 squashfs-root/usr/bin/cmp
+-rwxr-xr-x root/root             46544 2026-05-07 23:08 squashfs-root/usr/bin/comm
+-rwxr-xr-x root/root             59032 2026-05-07 23:08 squashfs-root/usr/bin/csplit
+lrwxrwxrwx root/root                 6 2020-02-13 17:21 squashfs-root/usr/bin/ctstat -> lnstat
+-rwxr-xr-x root/root             50728 2026-05-07 23:08 squashfs-root/usr/bin/cut
+-rwxr-xr-x root/root             33984 2026-05-07 23:08 squashfs-root/usr/bin/delpart
+-rwxr-xr-x root/root            223856 2026-05-07 23:08 squashfs-root/usr/bin/diff
+-rwxr-xr-x root/root             71280 2026-05-07 23:08 squashfs-root/usr/bin/diff3
+-rwxr-xr-x root/root             50760 2026-05-07 23:08 squashfs-root/usr/bin/dircolors
+-rwxr-xr-x root/root             42384 2026-05-07 23:08 squashfs-root/usr/bin/dirname
+-rwxr-xr-x root/root            112624 2026-05-07 23:08 squashfs-root/usr/bin/du
+-rwxr-xr-x root/root             46552 2026-05-07 23:08 squashfs-root/usr/bin/env
+-rwxr-xr-x root/root             46608 2026-05-07 23:08 squashfs-root/usr/bin/expand
+-rwxr-xr-x root/root             58920 2026-05-07 23:08 squashfs-root/usr/bin/expr
+-rwxr-xr-x root/root             83496 2026-05-07 23:08 squashfs-root/usr/bin/factor
+-rwxr-xr-x root/root             38216 2026-05-07 23:08 squashfs-root/usr/bin/fallocate
+-rwxr-xr-x root/root             38560 2026-05-07 23:08 squashfs-root/usr/bin/fincore
+-rwxr-xr-x root/root             38336 2026-05-07 23:08 squashfs-root/usr/bin/flock
+-rwxr-xr-x root/root             50672 2026-05-07 23:08 squashfs-root/usr/bin/fmt
+-rwxr-xr-x root/root             46576 2026-05-07 23:08 squashfs-root/usr/bin/fold
+-rwxr-xr-x root/root             30040 2026-05-07 23:08 squashfs-root/usr/bin/free
+-rwxr-xr-x root/root             25736 2026-05-07 23:08 squashfs-root/usr/bin/getopt
+-rwxr-xr-x root/root             42440 2026-05-07 23:08 squashfs-root/usr/bin/groups
+-rwxr-xr-x root/root             50664 2026-05-07 23:08 squashfs-root/usr/bin/head
+-rwxr-xr-x root/root             42376 2026-05-07 23:08 squashfs-root/usr/bin/hostid
+lrwxrwxrwx root/root                 7 2026-03-06 16:20 squashfs-root/usr/bin/i386 -> setarch
+-rwxr-xr-x root/root             50776 2026-05-07 23:08 squashfs-root/usr/bin/id
+-rwxr-xr-x root/root            162608 2026-05-07 23:08 squashfs-root/usr/bin/install
+-rwxr-xr-x root/root             34056 2026-05-07 23:08 squashfs-root/usr/bin/ionice
+-rwxr-xr-x root/root             38296 2026-05-07 23:08 squashfs-root/usr/bin/ipcmk
+-rwxr-xr-x root/root             38168 2026-05-07 23:08 squashfs-root/usr/bin/ipcrm
+-rwxr-xr-x root/root             71400 2026-05-07 23:08 squashfs-root/usr/bin/ipcs
+-rwxr-xr-x root/root             58904 2026-05-07 23:08 squashfs-root/usr/bin/join
+-rwxr-xr-x root/root             54880 2026-05-07 23:08 squashfs-root/usr/bin/last
+lrwxrwxrwx root/root                 4 2026-03-06 16:20 squashfs-root/usr/bin/lastb -> last
+-rwxr-xr-x root/root             42376 2026-05-07 23:08 squashfs-root/usr/bin/link
+lrwxrwxrwx root/root                 7 2026-03-06 16:20 squashfs-root/usr/bin/linux32 -> setarch
+lrwxrwxrwx root/root                 7 2026-03-06 16:20 squashfs-root/usr/bin/linux64 -> setarch
+-rwxr-xr-x root/root             33888 2026-05-07 23:08 squashfs-root/usr/bin/lnstat
+-rwxr-xr-x root/root             42384 2026-05-07 23:08 squashfs-root/usr/bin/logname
+-rwxr-xr-x root/root            104544 2026-05-07 23:08 squashfs-root/usr/bin/lscpu
+-rwxr-xr-x root/root            100728 2026-05-07 23:08 squashfs-root/usr/bin/lsipc
+-rwxr-xr-x root/root             42872 2026-05-07 23:08 squashfs-root/usr/bin/lslocks
+-rwxr-xr-x root/root             72176 2026-05-07 23:08 squashfs-root/usr/bin/lslogins
+-rwxr-xr-x root/root             71720 2026-05-07 23:08 squashfs-root/usr/bin/lsmem
+-rwxr-xr-x root/root             55464 2026-05-07 23:08 squashfs-root/usr/bin/lsns
+-rwxr-xr-x root/root             38312 2026-05-07 23:08 squashfs-root/usr/bin/mcookie
+-rwxr-xr-x root/root             50696 2026-05-07 23:08 squashfs-root/usr/bin/md5sum
+lrwxrwxrwx root/root                 6 2019-09-05 10:38 squashfs-root/usr/bin/md5sum.textutils -> md5sum
+-rwxr-xr-x root/root             21856 2026-05-07 23:08 squashfs-root/usr/bin/members
+-rwxr-xr-x root/root             17512 2026-05-07 23:08 squashfs-root/usr/bin/mesg
+-rwxr-xr-x root/root             71536 2026-05-07 23:08 squashfs-root/usr/bin/mkfifo
+-rwxr-xr-x root/root             38240 2026-05-07 23:08 squashfs-root/usr/bin/namei
+-rwxr-xr-x root/root             46520 2026-05-07 23:08 squashfs-root/usr/bin/nice
+-rwxr-xr-x root/root             46648 2026-05-07 23:08 squashfs-root/usr/bin/nl
+-rwxr-xr-x root/root             46520 2026-05-07 23:08 squashfs-root/usr/bin/nohup
+-rwxr-xr-x root/root             46568 2026-05-07 23:08 squashfs-root/usr/bin/nproc
+-rwxr-xr-x root/root             38344 2026-05-07 23:08 squashfs-root/usr/bin/nsenter
+-rwxr-xr-x root/root             83944 2026-05-07 23:08 squashfs-root/usr/bin/nstat
+-rwxr-xr-x root/root             71248 2026-05-07 23:08 squashfs-root/usr/bin/numfmt
+-rwxr-xr-x root/root             75368 2026-05-07 23:08 squashfs-root/usr/bin/od
+-rwxr-xr-x root/root            779568 2026-05-07 23:08 squashfs-root/usr/bin/openssl
+-rwxr-xr-x root/root            125768 2026-05-07 23:08 squashfs-root/usr/bin/partx
+-rwxr-xr-x root/root             46544 2026-05-07 23:08 squashfs-root/usr/bin/paste
+-rwxr-xr-x root/root             42392 2026-05-07 23:08 squashfs-root/usr/bin/pathchk
+-rwxr-xr-x root/root             34216 2026-05-07 23:08 squashfs-root/usr/bin/pgrep
+-rwxr-xr-x root/root             46680 2026-05-07 23:08 squashfs-root/usr/bin/pinky
+lrwxrwxrwx root/root                 5 2023-10-31 11:35 squashfs-root/usr/bin/pkill -> pgrep
+-rwxr-xr-x root/root             38280 2026-05-07 23:08 squashfs-root/usr/bin/pmap
+-rwxr-xr-x root/root             79552 2026-05-07 23:08 squashfs-root/usr/bin/pr
+-rwxr-xr-x root/root             42376 2026-05-07 23:08 squashfs-root/usr/bin/printenv
+-rwxr-xr-x root/root             62952 2026-05-07 23:08 squashfs-root/usr/bin/printf
+-rwxr-xr-x root/root             42536 2026-05-07 23:08 squashfs-root/usr/bin/prlimit
+-rwxr-xr-x root/root             83704 2026-05-07 23:08 squashfs-root/usr/bin/ptx
+-rwxr-xr-x root/root             17496 2026-05-07 23:08 squashfs-root/usr/bin/pwdx
+-rwxr-xr-x root/root            137424 2026-05-07 23:08 squashfs-root/usr/bin/rdma
+-rwxr-xr-x root/root             54736 2026-05-07 23:08 squashfs-root/usr/bin/realpath
+-rwxr-xr-x root/root             25760 2026-05-07 23:08 squashfs-root/usr/bin/rename.ul
+-rwxr-xr-x root/root             67288 2026-05-07 23:08 squashfs-root/usr/bin/resizepart
+-rwxr-xr-x root/root             17440 2026-05-07 23:08 squashfs-root/usr/bin/rev
+-rwxr-xr-x root/root               208 2020-02-13 17:21 squashfs-root/usr/bin/routef
+-rwxr-xr-x root/root              1656 2020-02-13 17:21 squashfs-root/usr/bin/routel
+lrwxrwxrwx root/root                 6 2020-02-13 17:21 squashfs-root/usr/bin/rtstat -> lnstat
+-rwxr-xr-x root/root             42648 2026-05-07 23:08 squashfs-root/usr/bin/runcon
+-rwxr-xr-x root/root             54912 2026-05-07 23:08 squashfs-root/usr/bin/sdiff
+-rwxr-xr-x root/root             54800 2026-05-07 23:08 squashfs-root/usr/bin/seq
+-rwxr-xr-x root/root             29744 2026-05-07 23:08 squashfs-root/usr/bin/setarch
+-rwxr-xr-x root/root             50848 2026-05-07 23:08 squashfs-root/usr/bin/setpriv
+-rwxr-xr-x root/root             17448 2026-05-07 23:08 squashfs-root/usr/bin/setsid
+-rwxr-xr-x root/root             50632 2026-05-07 23:08 squashfs-root/usr/bin/setterm
+-rwxr-xr-x root/root             54792 2026-05-07 23:08 squashfs-root/usr/bin/sha1sum
+-rwxr-xr-x root/root             62984 2026-05-07 23:08 squashfs-root/usr/bin/sha224sum
+-rwxr-xr-x root/root             62984 2026-05-07 23:08 squashfs-root/usr/bin/sha256sum
+-rwxr-xr-x root/root             71176 2026-05-07 23:08 squashfs-root/usr/bin/sha384sum
+-rwxr-xr-x root/root             71176 2026-05-07 23:08 squashfs-root/usr/bin/sha512sum
+-rwxr-xr-x root/root             67328 2026-05-07 23:08 squashfs-root/usr/bin/shred
+-rwxr-xr-x root/root             63120 2026-05-07 23:08 squashfs-root/usr/bin/shuf
+-rwxr-xr-x root/root             34256 2026-05-07 23:08 squashfs-root/usr/bin/skill
+-rwxr-xr-x root/root             26008 2026-05-07 23:08 squashfs-root/usr/bin/slabtop
+lrwxrwxrwx root/root                 5 2023-10-31 11:35 squashfs-root/usr/bin/snice -> skill
+-rwxr-xr-x root/root            121192 2026-05-07 23:08 squashfs-root/usr/bin/sort
+-rwxr-xr-x root/root             63168 2026-05-07 23:08 squashfs-root/usr/bin/split
+-rwxr-xr-x root/root             92040 2026-05-07 23:08 squashfs-root/usr/bin/stat
+-rwxr-xr-x root/root             54808 2026-05-07 23:08 squashfs-root/usr/bin/stdbuf
+-rwxr-xr-x root/root             50720 2026-05-07 23:08 squashfs-root/usr/bin/sum
+-rwxr-xr-x root/root            345072 2026-05-07 23:08 squashfs-root/usr/bin/systemd-nspawn
+-rwxr-xr-x root/root             46632 2026-05-07 23:08 squashfs-root/usr/bin/tac
+-rwxr-xr-x root/root             75464 2026-05-07 23:08 squashfs-root/usr/bin/tail
+-rwxr-xr-x root/root             38360 2026-05-07 23:08 squashfs-root/usr/bin/taskset
+-rwxr-xr-x root/root             46584 2026-05-07 23:08 squashfs-root/usr/bin/tee
+-rwxr-xr-x root/root             58792 2026-05-07 23:08 squashfs-root/usr/bin/test
+-rwxr-xr-x root/root             46808 2026-05-07 23:08 squashfs-root/usr/bin/timeout
+-rwxr-xr-x root/root             25832 2026-05-07 23:08 squashfs-root/usr/bin/tload
+-rwxr-xr-x root/root            133264 2026-05-07 23:08 squashfs-root/usr/bin/top
+-rwxr-xr-x root/root             54792 2026-05-07 23:08 squashfs-root/usr/bin/tr
+-rwxr-xr-x root/root             46536 2026-05-07 23:08 squashfs-root/usr/bin/truncate
+-rwxr-xr-x root/root             46528 2026-05-07 23:08 squashfs-root/usr/bin/tsort
+-rwxr-xr-x root/root             42384 2026-05-07 23:08 squashfs-root/usr/bin/tty
+-rwxr-xr-x root/root             46624 2026-05-07 23:08 squashfs-root/usr/bin/unexpand
+-rwxr-xr-x root/root             54816 2026-05-07 23:08 squashfs-root/usr/bin/uniq
+-rwxr-xr-x root/root             42376 2026-05-07 23:08 squashfs-root/usr/bin/unlink
+-rwxr-xr-x root/root             46568 2026-05-07 23:08 squashfs-root/usr/bin/unshare
+-rwxr-xr-x root/root             17504 2026-05-07 23:08 squashfs-root/usr/bin/uptime
+-rwxr-xr-x root/root             42448 2026-05-07 23:08 squashfs-root/usr/bin/users
+-rwxr-xr-x root/root             34144 2026-05-07 23:08 squashfs-root/usr/bin/utmpdump
+-rwxr-xr-x root/root             42384 2026-05-07 23:08 squashfs-root/usr/bin/vmstat
+-rwxr-xr-x root/root             25888 2026-05-07 23:08 squashfs-root/usr/bin/w.procps
+-rwxr-xr-x root/root             30344 2026-05-07 23:08 squashfs-root/usr/bin/watch
+-rwxr-xr-x root/root             50896 2026-05-07 23:08 squashfs-root/usr/bin/wc
+-rwxr-xr-x root/root             38264 2026-05-07 23:08 squashfs-root/usr/bin/whereis
+-rwxr-xr-x root/root             63048 2026-05-07 23:08 squashfs-root/usr/bin/who
+-rwxr-xr-x root/root             42392 2026-05-07 23:08 squashfs-root/usr/bin/whoami
+lrwxrwxrwx root/root                 7 2026-03-06 16:20 squashfs-root/usr/bin/x86_64 -> setarch
+-rwxr-xr-x root/root             42368 2026-05-07 23:08 squashfs-root/usr/bin/yes
+drwxr-xr-x root/root               119 2026-05-07 23:07 squashfs-root/usr/lib
+drwxr-xr-x root/root                31 2026-05-07 23:07 squashfs-root/usr/lib/mime
+drwxr-xr-x root/root                44 2026-05-07 23:07 squashfs-root/usr/lib/mime/packages
+-rw-r--r-- root/root               327 2020-03-14 20:24 squashfs-root/usr/lib/mime/packages/tar
+-rw-r--r-- root/root                90 2023-05-30 15:42 squashfs-root/usr/lib/mime/packages/util-linux
+drwxr-xr-x root/root                 3 2022-02-15 20:03 squashfs-root/usr/lib/sasl2
+drwxr-xr-x root/root                74 2026-05-07 23:07 squashfs-root/usr/lib/ssl
+lrwxrwxrwx root/root                22 2026-05-07 23:03 squashfs-root/usr/lib/ssl/certs -> ../../../etc/ssl/certs
+drwxr-xr-x root/root                57 2026-05-07 23:07 squashfs-root/usr/lib/ssl/misc
+-rwxr-xr-x root/root              7597 2026-04-01 14:21 squashfs-root/usr/lib/ssl/misc/CA.pl
+lrwxrwxrwx root/root                 8 2026-04-01 14:21 squashfs-root/usr/lib/ssl/misc/tsget -> tsget.pl
+-rwxr-xr-x root/root              6575 2026-04-01 14:21 squashfs-root/usr/lib/ssl/misc/tsget.pl
+lrwxrwxrwx root/root                28 2026-05-07 23:03 squashfs-root/usr/lib/ssl/openssl.cnf -> ../../../etc/ssl/openssl.cnf
+lrwxrwxrwx root/root                24 2026-05-07 23:03 squashfs-root/usr/lib/ssl/private -> ../../../etc/ssl/private
+drwxr-xr-x root/root                41 2026-05-07 23:07 squashfs-root/usr/lib/sysctl.d
+-rw-r--r-- root/root               372 2021-03-24 18:51 squashfs-root/usr/lib/sysctl.d/protect-links.conf
+drwxr-xr-x root/root               150 2026-05-07 23:08 squashfs-root/usr/lib/tc
+-rw-r--r-- root/root             23077 2020-02-13 17:21 squashfs-root/usr/lib/tc/experimental.dist
+lrwxrwxrwx root/root                 7 2020-02-13 17:21 squashfs-root/usr/lib/tc/m_ipt.so -> m_xt.so
+-rw-r--r-- root/root             17520 2026-05-07 23:08 squashfs-root/usr/lib/tc/m_xt.so
+-rw-r--r-- root/root             23573 2020-02-13 17:21 squashfs-root/usr/lib/tc/normal.dist
+-rw-r--r-- root/root             23729 2020-02-13 17:21 squashfs-root/usr/lib/tc/pareto.dist
+-rw-r--r-- root/root             23447 2020-02-13 17:21 squashfs-root/usr/lib/tc/paretonormal.dist
+-rw-r--r-- root/root             17456 2026-05-07 23:08 squashfs-root/usr/lib/tc/q_atm.so
+drwxr-xr-x root/root                64 2026-05-07 23:07 squashfs-root/usr/lib/tmpfiles.d
+-rw-r--r-- root/root                96 2020-04-01 17:23 squashfs-root/usr/lib/tmpfiles.d/portables.conf
+-rw-r--r-- root/root               976 2020-04-01 17:23 squashfs-root/usr/lib/tmpfiles.d/systemd-nspawn.conf
+drwxr-xr-x root/root              1110 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu
+drwxr-xr-x root/root                35 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/coreutils
+-rw-r--r-- root/root             17168 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/coreutils/libstdbuf.so
+lrwxrwxrwx root/root                16 2023-02-06 18:32 squashfs-root/usr/lib/x86_64-linux-gnu/libasn1.so.8 -> libasn1.so.8.0.0
+-rw-r--r-- root/root            713632 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libasn1.so.8.0.0
+lrwxrwxrwx root/root                15 2019-07-19 09:14 squashfs-root/usr/lib/x86_64-linux-gnu/libatm.so.1 -> libatm.so.1.0.0
+-rw-r--r-- root/root             46808 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libatm.so.1.0.0
+lrwxrwxrwx root/root                24 2020-09-28 17:25 squashfs-root/usr/lib/x86_64-linux-gnu/libbrotlicommon.so.1 -> libbrotlicommon.so.1.0.7
+-rw-r--r-- root/root            140192 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libbrotlicommon.so.1.0.7
+lrwxrwxrwx root/root                21 2020-09-28 17:25 squashfs-root/usr/lib/x86_64-linux-gnu/libbrotlidec.so.1 -> libbrotlidec.so.1.0.7
+-rw-r--r-- root/root             54624 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libbrotlidec.so.1.0.7
+lrwxrwxrwx root/root                21 2020-09-28 17:25 squashfs-root/usr/lib/x86_64-linux-gnu/libbrotlienc.so.1 -> libbrotlienc.so.1.0.7
+-rw-r--r-- root/root            558408 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libbrotlienc.so.1.0.7
+lrwxrwxrwx root/root                19 2026-03-12 17:32 squashfs-root/usr/lib/x86_64-linux-gnu/libcurl-gnutls.so.3 -> libcurl-gnutls.so.4
+lrwxrwxrwx root/root                23 2026-03-12 17:32 squashfs-root/usr/lib/x86_64-linux-gnu/libcurl-gnutls.so.4 -> libcurl-gnutls.so.4.6.0
+-rw-r--r-- root/root            594608 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libcurl-gnutls.so.4.6.0
+lrwxrwxrwx root/root                18 2023-02-06 18:32 squashfs-root/usr/lib/x86_64-linux-gnu/libgssapi.so.3 -> libgssapi.so.3.0.0
+-rw-r--r-- root/root            290624 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libgssapi.so.3.0.0
+lrwxrwxrwx root/root                19 2023-02-06 18:32 squashfs-root/usr/lib/x86_64-linux-gnu/libhcrypto.so.4 -> libhcrypto.so.4.1.0
+-rw-r--r-- root/root            233048 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libhcrypto.so.4.1.0
+lrwxrwxrwx root/root                20 2023-02-06 18:32 squashfs-root/usr/lib/x86_64-linux-gnu/libheimbase.so.1 -> libheimbase.so.1.0.0
+-rw-r--r-- root/root             72608 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libheimbase.so.1.0.0
+lrwxrwxrwx root/root                20 2023-02-06 18:32 squashfs-root/usr/lib/x86_64-linux-gnu/libheimntlm.so.0 -> libheimntlm.so.0.1.0
+-rw-r--r-- root/root             47448 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libheimntlm.so.0.1.0
+lrwxrwxrwx root/root                17 2023-02-06 18:32 squashfs-root/usr/lib/x86_64-linux-gnu/libhx509.so.5 -> libhx509.so.5.0.0
+-rw-r--r-- root/root            331856 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libhx509.so.5.0.0
+lrwxrwxrwx root/root                17 2023-02-06 18:32 squashfs-root/usr/lib/x86_64-linux-gnu/libkrb5.so.26 -> libkrb5.so.26.0.0
+-rw-r--r-- root/root            625584 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libkrb5.so.26.0.0
+lrwxrwxrwx root/root                22 2024-01-25 18:43 squashfs-root/usr/lib/x86_64-linux-gnu/liblber-2.4.so.2 -> liblber-2.4.so.2.10.12
+-rw-r--r-- root/root             68608 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/liblber-2.4.so.2.10.12
+lrwxrwxrwx root/root                18 2024-01-25 18:43 squashfs-root/usr/lib/x86_64-linux-gnu/libldap-2.4.so.2 -> libldap_r-2.4.so.2
+lrwxrwxrwx root/root                24 2024-01-25 18:43 squashfs-root/usr/lib/x86_64-linux-gnu/libldap_r-2.4.so.2 -> libldap_r-2.4.so.2.10.12
+-rw-r--r-- root/root            355744 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libldap_r-2.4.so.2.10.12
+lrwxrwxrwx root/root                21 2026-04-28 20:19 squashfs-root/usr/lib/x86_64-linux-gnu/libnghttp2.so.14 -> libnghttp2.so.14.19.0
+-rw-r--r-- root/root            174256 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libnghttp2.so.14.19.0
+lrwxrwxrwx root/root                15 2020-03-31 16:33 squashfs-root/usr/lib/x86_64-linux-gnu/libpsl.so.5 -> libpsl.so.5.3.2
+-rw-r--r-- root/root             75256 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libpsl.so.5.3.2
+lrwxrwxrwx root/root                18 2023-02-06 18:32 squashfs-root/usr/lib/x86_64-linux-gnu/libroken.so.18 -> libroken.so.18.1.0
+-rw-r--r-- root/root            102736 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libroken.so.18.1.0
+-rw-r--r-- root/root            131184 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/librtmp.so.1
+lrwxrwxrwx root/root                18 2022-02-15 20:03 squashfs-root/usr/lib/x86_64-linux-gnu/libsasl2.so.2 -> libsasl2.so.2.0.25
+-rw-r--r-- root/root            117264 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libsasl2.so.2.0.25
+lrwxrwxrwx root/root                15 2026-03-11 10:19 squashfs-root/usr/lib/x86_64-linux-gnu/libssh.so.4 -> libssh.so.4.8.4
+-rw-r--r-- root/root            463776 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libssh.so.4.8.4
+lrwxrwxrwx root/root                16 2023-02-06 18:32 squashfs-root/usr/lib/x86_64-linux-gnu/libwind.so.0 -> libwind.so.0.0.0
+-rw-r--r-- root/root            169384 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/libwind.so.0.0.0
+drwxr-xr-x root/root                84 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/sasl2
+lrwxrwxrwx root/root                19 2022-02-15 20:03 squashfs-root/usr/lib/x86_64-linux-gnu/sasl2/libsasldb.so -> libsasldb.so.2.0.25
+lrwxrwxrwx root/root                19 2022-02-15 20:03 squashfs-root/usr/lib/x86_64-linux-gnu/sasl2/libsasldb.so.2 -> libsasldb.so.2.0.25
+-rw-r--r-- root/root             34400 2026-05-07 23:08 squashfs-root/usr/lib/x86_64-linux-gnu/sasl2/libsasldb.so.2.0.25
+drwxr-xr-x root/root                26 2026-05-07 22:51 squashfs-root/usr/local
+drwxr-xr-x root/root               194 2026-05-07 23:08 squashfs-root/usr/local/lib
+-rwxr-xr-x root/root               920 2026-05-07 22:51 squashfs-root/usr/local/lib/libmnl.la
+lrwxrwxrwx root/root                15 2026-05-07 22:51 squashfs-root/usr/local/lib/libmnl.so -> libmnl.so.0.2.0
+lrwxrwxrwx root/root                15 2026-05-07 22:51 squashfs-root/usr/local/lib/libmnl.so.0 -> libmnl.so.0.2.0
+-rwxr-xr-x root/root             88296 2026-05-07 23:08 squashfs-root/usr/local/lib/libmnl.so.0.2.0
+-rwxr-xr-x root/root               932 2026-05-07 22:51 squashfs-root/usr/local/lib/libnftnl.la
+lrwxrwxrwx root/root                18 2026-05-07 22:51 squashfs-root/usr/local/lib/libnftnl.so -> libnftnl.so.11.4.0
+lrwxrwxrwx root/root                18 2026-05-07 22:51 squashfs-root/usr/local/lib/libnftnl.so.11 -> libnftnl.so.11.4.0
+-rwxr-xr-x root/root           1348064 2026-05-07 23:08 squashfs-root/usr/local/lib/libnftnl.so.11.4.0
+drwxr-xr-x root/root                51 2026-05-07 23:08 squashfs-root/usr/local/lib/pkgconfig
+-rw-r--r-- root/root               334 2026-05-07 22:51 squashfs-root/usr/local/lib/pkgconfig/libmnl.pc
+-rw-r--r-- root/root               367 2026-05-07 22:51 squashfs-root/usr/local/lib/pkgconfig/libnftnl.pc
+drwxr-xr-x root/root               200 2026-05-07 23:08 squashfs-root/usr/sbin
+-rwxr-xr-x root/root             71144 2026-05-07 23:08 squashfs-root/usr/sbin/arp
+-rwxr-xr-x root/root             83936 2026-05-07 23:08 squashfs-root/usr/sbin/arpd
+-rwxr-xr-x root/root             67256 2026-05-07 23:08 squashfs-root/usr/sbin/chmem
+-rwxr-xr-x root/root             46656 2026-05-07 23:08 squashfs-root/usr/sbin/chroot
+-rwxr-xr-x root/root             84456 2026-05-07 23:08 squashfs-root/usr/sbin/conntrack
+-rwxr-xr-x root/root             38200 2026-05-07 23:08 squashfs-root/usr/sbin/fdformat
+-rwxr-xr-x root/root             90992 2026-05-07 23:08 squashfs-root/usr/sbin/genl
+-rwxr-xr-x root/root             38256 2026-05-07 23:08 squashfs-root/usr/sbin/ldattach
+-rwxr-xr-x root/root             25752 2026-05-07 23:08 squashfs-root/usr/sbin/readprofile
+-rw-r--r-- root/root             63040 2026-05-07 23:08 squashfs-root/usr/sbin/rmt
+-rwxr-xr-x root/root             63040 2026-05-07 23:08 squashfs-root/usr/sbin/rmt-tar
+-rwxr-xr-x root/root             50664 2026-05-07 23:08 squashfs-root/usr/sbin/rtcwake
+-rwxr-xr-x root/root               936 2023-12-05 05:16 squashfs-root/usr/sbin/tarcat

@@ -34,6 +34,38 @@ def links():
     return {link['ifname']: link for link in json.loads(run('ip', '-j', '-d', 'link').stdout)}
 
 
+def network_drift(plan, current, addresses, fdb):
+    """Compare runtime identity and addressing, including both bridge and VTEP."""
+    drift = []
+    for network in plan['networks'].values():
+        if network['type'] != 'vxlan':
+            continue
+        vx = network['vxlan']
+        info = current.get(vx, {}).get('linkinfo', {})
+        data = info.get('info_data', {})
+        if info.get('info_kind') != 'vxlan' or data.get('id') != network['vni']:
+            drift.append('VNI/type ' + vx)
+        if data.get('local') != plan['underlay_address'] or data.get('port', data.get('dstport')) != 4789:
+            drift.append('VTEP endpoint ' + vx)
+        for interface in {vx, network['interface']}:
+            if current.get(interface, {}).get('mtu') != network['mtu']:
+                drift.append('MTU ' + interface)
+        for peer in network['peers']:
+            if not any(row.get('ifname', row.get('dev')) == vx and row.get('dst') == peer
+                       and row.get('mac') == '00:00:00:00:00:00' for row in fdb):
+                drift.append(f'FDB {vx} -> {peer}')
+        assigned = [a for link in addresses if link['ifname'] == network['interface']
+                    for a in link.get('addr_info', []) if a.get('scope') != 'link']
+        if network['address']:
+            prefix = ipaddress.ip_network(network['cidr']).prefixlen
+            if not any(a.get('local') == network['address'] and a.get('prefixlen') == prefix
+                       for a in assigned):
+                drift.append('address ' + network['interface'])
+        elif assigned:
+            drift.append('unexpected address ' + network['interface'])
+    return drift
+
+
 def default_routes():
     return {family: json.loads(run('ip', '-'+family, '-j', 'route', 'show', 'default').stdout)
             for family in ('4', '6')}
@@ -98,19 +130,7 @@ def execute(request):
             for interface in inspected_plan['interfaces']:
                 if interface not in current:
                     drift.append(interface)
-            for network in inspected_plan['networks'].values():
-                if network['type'] != 'vxlan':
-                    continue
-                for peer in network['peers']:
-                    if not any(row.get('ifname', row.get('dev')) == network['vxlan'] and row.get('dst') == peer
-                               and row.get('mac') == '00:00:00:00:00:00' for row in fdb):
-                        drift.append(f"FDB {network['vxlan']} -> {peer}")
-                if current.get(network['interface'], {}).get('mtu') != network['mtu']:
-                    drift.append('MTU ' + network['interface'])
-                if network['address'] and not any(link['ifname'] == network['interface']
-                    and any(a.get('local') == network['address'] for a in link.get('addr_info', []))
-                    for link in addresses):
-                    drift.append('address ' + network['interface'])
+            drift.extend(network_drift(inspected_plan, current, addresses, fdb))
         return {'installed': state is not None, 'pending': pending.exists(), 'drift': drift,
                 'links': current, 'addresses': addresses,
                 'routes': json.loads(run('ip','-j','route').stdout),
@@ -169,6 +189,13 @@ def execute(request):
         raise RuntimeError('drift detected; refusing silent overwrite: ' + str(report['drift']))
     if state and set(state['plan']['interfaces']) != set(plan['interfaces']):
         raise RuntimeError('membership/interface topology changes need explicit migration support')
+    if state:
+        if state['plan']['underlay_address'] != plan['underlay_address']:
+            raise RuntimeError('VTEP address changes require destroy/recreate')
+        for name, network in plan['networks'].items():
+            old = state['plan']['networks'].get(name, {})
+            if network.get('vni') != old.get('vni'):
+                raise RuntimeError('VNI changes require destroy/recreate: ' + name)
     current = links()
     oldfiles = state['plan']['files'] if state else {}
     for interface in plan['interfaces']:

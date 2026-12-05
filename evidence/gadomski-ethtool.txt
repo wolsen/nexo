@@ -1,0 +1,192 @@
+driver: igb
+version: 6.8.0-155-generic
+firmware-version: 1.67, 0x80000d26, 17.5.10
+expansion-rom-version: 
+bus-info: 0000:06:00.0
+supports-statistics: yes
+supports-test: yes
+supports-eeprom-access: yes
+supports-register-dump: yes
+supports-priv-flags: yes
+Features for eno3:
+rx-checksumming: on
+tx-checksumming: on
+	tx-checksum-ipv4: off [fixed]
+	tx-checksum-ip-generic: on
+	tx-checksum-ipv6: off [fixed]
+	tx-checksum-fcoe-crc: off [fixed]
+	tx-checksum-sctp: on
+scatter-gather: on
+	tx-scatter-gather: on
+	tx-scatter-gather-fraglist: off [fixed]
+tcp-segmentation-offload: on
+	tx-tcp-segmentation: on
+	tx-tcp-ecn-segmentation: off [fixed]
+	tx-tcp-mangleid-segmentation: off
+	tx-tcp6-segmentation: on
+generic-segmentation-offload: on
+generic-receive-offload: on
+large-receive-offload: off [fixed]
+rx-vlan-offload: on
+tx-vlan-offload: on
+ntuple-filters: off
+receive-hashing: on
+highdma: on [fixed]
+rx-vlan-filter: on [fixed]
+vlan-challenged: off [fixed]
+tx-lockless: off [fixed]
+netns-local: off [fixed]
+tx-gso-robust: off [fixed]
+tx-fcoe-segmentation: off [fixed]
+tx-gre-segmentation: on
+tx-gre-csum-segmentation: on
+tx-ipxip4-segmentation: on
+tx-ipxip6-segmentation: on
+tx-udp_tnl-segmentation: on
+tx-udp_tnl-csum-segmentation: on
+tx-gso-partial: on
+tx-tunnel-remcsum-segmentation: off [fixed]
+tx-sctp-segmentation: off [fixed]
+tx-esp-segmentation: off [fixed]
+tx-udp-segmentation: on
+tx-gso-list: off [fixed]
+fcoe-mtu: off [fixed]
+tx-nocache-copy: off
+loopback: off [fixed]
+rx-fcs: off [fixed]
+rx-all: off
+tx-vlan-stag-hw-insert: off [fixed]
+rx-vlan-stag-hw-parse: off [fixed]
+rx-vlan-stag-filter: off [fixed]
+l2-fwd-offload: off [fixed]
+hw-tc-offload: on
+esp-hw-offload: off [fixed]
+esp-tx-csum-hw-offload: off [fixed]
+rx-udp_tunnel-port-offload: off [fixed]
+tls-hw-tx-offload: off [fixed]
+tls-hw-rx-offload: off [fixed]
+rx-gro-hw: off [fixed]
+tls-hw-record: off [fixed]
+rx-gro-list: off
+macsec-hw-offload: off [fixed]
+rx-udp-gro-forwarding: off
+hsr-tag-ins-offload: off [fixed]
+hsr-tag-rm-offload: off [fixed]
+hsr-fwd-offload: off [fixed]
+hsr-dup-offload: off [fixed]
+NIC statistics:
+     rx_packets: 14292
+     tx_packets: 4360
+     rx_bytes: 17343573
+     tx_bytes: 1452140
+     rx_broadcast: 0
+     tx_broadcast: 2
+     rx_multicast: 926
+     tx_multicast: 26
+     multicast: 926
+     collisions: 0
+     rx_crc_errors: 0
+     rx_no_buffer_count: 0
+     rx_missed_errors: 0
+     tx_aborted_errors: 0
+     tx_carrier_errors: 0
+     tx_window_errors: 0
+     tx_abort_late_coll: 0
+     tx_deferred_ok: 0
+     tx_single_coll_ok: 0
+     tx_multi_coll_ok: 0
+     tx_timeout_count: 0
+     rx_long_length_errors: 0
+     rx_short_length_errors: 0
+     rx_align_errors: 0
+     tx_tcp_seg_good: 146
+     tx_tcp_seg_failed: 0
+     rx_flow_control_xon: 0
+     rx_flow_control_xoff: 0
+     tx_flow_control_xon: 0
+     tx_flow_control_xoff: 0
+     rx_long_byte_count: 17343573
+     tx_dma_out_of_sync: 0
+     tx_smbus: 0
+     rx_smbus: 0
+     dropped_smbus: 0
+     os2bmc_rx_by_bmc: 0
+     os2bmc_tx_by_bmc: 0
+     os2bmc_tx_by_host: 0
+     os2bmc_rx_by_host: 0
+     tx_hwtstamp_timeouts: 0
+     tx_hwtstamp_skipped: 0
+     rx_hwtstamp_cleared: 0
+     rx_errors: 0
+     tx_errors: 0
+     tx_dropped: 0
+     rx_length_errors: 0
+     rx_over_errors: 0
+     rx_frame_errors: 0
+     rx_fifo_errors: 0
+     tx_fifo_errors: 0
+     tx_heartbeat_errors: 0
+     tx_queue_0_packets: 374
+     tx_queue_0_bytes: 306333
+     tx_queue_0_restart: 0
+     tx_queue_1_packets: 495
+     tx_queue_1_bytes: 89566
+     tx_queue_1_restart: 0
+     tx_queue_2_packets: 347
+     tx_queue_2_bytes: 248195
+     tx_queue_2_restart: 0
+     tx_queue_3_packets: 315
+     tx_queue_3_bytes: 290184
+     tx_queue_3_restart: 0
+     tx_queue_4_packets: 211
+     tx_queue_4_bytes: 78103
+     tx_queue_4_restart: 0
+     tx_queue_5_packets: 399
+     tx_queue_5_bytes: 141796
+     tx_queue_5_restart: 0
+     tx_queue_6_packets: 1412
+     tx_queue_6_bytes: 184993
+     tx_queue_6_restart: 0
+     tx_queue_7_packets: 807
+     tx_queue_7_bytes: 95350
+     tx_queue_7_restart: 0
+     rx_queue_0_packets: 1426
+     rx_queue_0_bytes: 447315
+     rx_queue_0_drops: 0
+     rx_queue_0_csum_err: 0
+     rx_queue_0_alloc_failed: 0
+     rx_queue_1_packets: 657
+     rx_queue_1_bytes: 686851
+     rx_queue_1_drops: 0
+     rx_queue_1_csum_err: 0
+     rx_queue_1_alloc_failed: 0
+     rx_queue_2_packets: 222
+     rx_queue_2_bytes: 76387
+     rx_queue_2_drops: 0
+     rx_queue_2_csum_err: 0
+     rx_queue_2_alloc_failed: 0
+     rx_queue_3_packets: 249
+     rx_queue_3_bytes: 100023
+     rx_queue_3_drops: 0
+     rx_queue_3_csum_err: 0
+     rx_queue_3_alloc_failed: 0
+     rx_queue_4_packets: 4558
+     rx_queue_4_bytes: 6091597
+     rx_queue_4_drops: 0
+     rx_queue_4_csum_err: 0
+     rx_queue_4_alloc_failed: 0
+     rx_queue_5_packets: 6475
+     rx_queue_5_bytes: 9246095
+     rx_queue_5_drops: 0
+     rx_queue_5_csum_err: 0
+     rx_queue_5_alloc_failed: 0
+     rx_queue_6_packets: 558
+     rx_queue_6_bytes: 596144
+     rx_queue_6_drops: 0
+     rx_queue_6_csum_err: 0
+     rx_queue_6_alloc_failed: 0
+     rx_queue_7_packets: 147
+     rx_queue_7_bytes: 41993
+     rx_queue_7_drops: 0
+     rx_queue_7_csum_err: 0
+     rx_queue_7_alloc_failed: 0

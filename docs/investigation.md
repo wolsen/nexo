@@ -122,6 +122,10 @@ Geneve operation is still unverified.
 ## Kubernetes and API advertisement
 
 `cloud/etc/deploy-k8s/variables.tf` selects charm channel `1.32/stable`.
+The downloaded charm pins its amd64 k8s snap to **revision 5279** in
+`templates/snap_installation.yaml` (arm64: 5280). The charm channel alone
+does not identify the Kubernetes snap revision. Runtime installation still
+needs confirmation.
 `steps/k8s.py`, `DeployK8SApplicationStep.extra_tfvars` supplies default management
 and cluster/internal bindings. Published k8s charm 1921 `src/charm.py`,
 `_get_node_ips` uses `node_address.by_relation_preferred` for the cluster relation.
@@ -155,16 +159,19 @@ Ceph daemon addresses, routing and recovery traffic remain unverified.
 Sunbeam charms expose Neutron `global-physnet-mtu`, `path-mtu` and
 `physical-network-mtus`; `charms/neutron-k8s/src/templates` renders these into
 Neutron/ML2 config. Values must come from measured underlay PMTU and the chosen
-encapsulation stack. No measured PMTU is available yet, and no final MTU has
-been selected.
+encapsulation stack. All directed pairs among the three ready hosts passed
+1500-byte native probes; the independent VXLAN baseline uses MTU 1450.
+Nested product MTUs remain unverified. See the lab-results ledger, including
+the native/overlay packet-loss blocker.
 
 ## Outstanding investigation and acceptance evidence
 
-Juju discovery/controller selection; complete k8sd/CNI source paths; MicroOVN
+Live Juju discovery/controller selection; complete k8sd/CNI source paths; MicroOVN
 address selection; live interface acceptance; manifest parsing against installed
 1169; exact per-service source IPs; all fabric lifecycle tests; all OpenStack
 acceptance tests; workstation routing; performance and fault injection remain
-open. No requirement is labelled lab-verified at this stage.
+open. Limited independent fabric checks are lab-verified in `lab-results.md`;
+no Sunbeam deployment requirement is yet lab-verified.
 
 ## Additional discovery and ownership findings
 

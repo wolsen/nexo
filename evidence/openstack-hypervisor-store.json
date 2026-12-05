@@ -1,0 +1,782 @@
+{
+  "channel-map": [
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2024.1/stable",
+        "released-at": "2026-11-08T06:09:32.734812+00:00",
+        "risk": "stable",
+        "track": "2024.1"
+      },
+      "created-at": "2026-10-08T16:06:43.250548+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "c3187656a2be3e3fe4d4343eefafff3f85c21d183dd8acc59a2fde0725aaaa5d9b69c83f9381ebe40a78f7087402a8a7",
+        "size": 308068352,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_752.snap"
+      },
+      "revision": 752,
+      "type": "app",
+      "version": "2024.1-10da9a4b"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2024.1/stable",
+        "released-at": "2026-11-08T06:09:31.774966+00:00",
+        "risk": "stable",
+        "track": "2024.1"
+      },
+      "created-at": "2026-10-08T16:16:47.196115+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "506a700f49d969aacf69998f3d32e376d708a7a7c2ce1c98320a53447e952ab6a215340b8f0e13656e98106d8b5bb058",
+        "size": 298147840,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_754.snap"
+      },
+      "revision": 754,
+      "type": "app",
+      "version": "2024.1-10da9a4b"
+    },
+    {
+      "channel": {
+        "architecture": "s390x",
+        "name": "2024.1/stable",
+        "released-at": "2026-11-08T06:09:31.047096+00:00",
+        "risk": "stable",
+        "track": "2024.1"
+      },
+      "created-at": "2026-10-08T16:12:37.596424+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "80277aba037bb9fcb8d43b754e4e1328e290fb09f6377a84c9f839ea471413f7a06a3354c3a38082f5ca5af77ddc889f",
+        "size": 274931712,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_753.snap"
+      },
+      "revision": 753,
+      "type": "app",
+      "version": "2024.1-10da9a4b"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2024.1/candidate",
+        "released-at": "2026-11-08T06:04:28.107345+00:00",
+        "risk": "candidate",
+        "track": "2024.1"
+      },
+      "created-at": "2026-10-08T16:06:43.250548+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "c3187656a2be3e3fe4d4343eefafff3f85c21d183dd8acc59a2fde0725aaaa5d9b69c83f9381ebe40a78f7087402a8a7",
+        "size": 308068352,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_752.snap"
+      },
+      "revision": 752,
+      "type": "app",
+      "version": "2024.1-10da9a4b"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2024.1/candidate",
+        "released-at": "2026-11-08T06:04:27.501664+00:00",
+        "risk": "candidate",
+        "track": "2024.1"
+      },
+      "created-at": "2026-10-08T16:16:47.196115+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "506a700f49d969aacf69998f3d32e376d708a7a7c2ce1c98320a53447e952ab6a215340b8f0e13656e98106d8b5bb058",
+        "size": 298147840,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_754.snap"
+      },
+      "revision": 754,
+      "type": "app",
+      "version": "2024.1-10da9a4b"
+    },
+    {
+      "channel": {
+        "architecture": "s390x",
+        "name": "2024.1/candidate",
+        "released-at": "2026-11-08T06:04:28.720719+00:00",
+        "risk": "candidate",
+        "track": "2024.1"
+      },
+      "created-at": "2026-10-08T16:12:37.596424+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "80277aba037bb9fcb8d43b754e4e1328e290fb09f6377a84c9f839ea471413f7a06a3354c3a38082f5ca5af77ddc889f",
+        "size": 274931712,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_753.snap"
+      },
+      "revision": 753,
+      "type": "app",
+      "version": "2024.1-10da9a4b"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2024.1/beta",
+        "released-at": "2026-10-20T03:25:42.264975+00:00",
+        "risk": "beta",
+        "track": "2024.1"
+      },
+      "created-at": "2026-10-08T16:06:43.250548+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "c3187656a2be3e3fe4d4343eefafff3f85c21d183dd8acc59a2fde0725aaaa5d9b69c83f9381ebe40a78f7087402a8a7",
+        "size": 308068352,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_752.snap"
+      },
+      "revision": 752,
+      "type": "app",
+      "version": "2024.1-10da9a4b"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2024.1/beta",
+        "released-at": "2026-10-20T03:25:43.025257+00:00",
+        "risk": "beta",
+        "track": "2024.1"
+      },
+      "created-at": "2026-10-08T16:16:47.196115+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "506a700f49d969aacf69998f3d32e376d708a7a7c2ce1c98320a53447e952ab6a215340b8f0e13656e98106d8b5bb058",
+        "size": 298147840,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_754.snap"
+      },
+      "revision": 754,
+      "type": "app",
+      "version": "2024.1-10da9a4b"
+    },
+    {
+      "channel": {
+        "architecture": "s390x",
+        "name": "2024.1/beta",
+        "released-at": "2026-10-20T03:25:43.817647+00:00",
+        "risk": "beta",
+        "track": "2024.1"
+      },
+      "created-at": "2026-10-08T16:12:37.596424+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "80277aba037bb9fcb8d43b754e4e1328e290fb09f6377a84c9f839ea471413f7a06a3354c3a38082f5ca5af77ddc889f",
+        "size": 274931712,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_753.snap"
+      },
+      "revision": 753,
+      "type": "app",
+      "version": "2024.1-10da9a4b"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2024.1/edge",
+        "released-at": "2026-11-26T02:27:10.930947+00:00",
+        "risk": "edge",
+        "track": "2024.1"
+      },
+      "created-at": "2026-11-26T02:20:19.546565+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "9c63a27a9186cf16e7dadda047bef7bbeff0fa823e43830322fdf63f22e86869681e029ae61433c81eac8c646f7709a3",
+        "size": 308740096,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_769.snap"
+      },
+      "revision": 769,
+      "type": "app",
+      "version": "2024.1-55143d72"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2024.1/edge",
+        "released-at": "2026-11-26T03:58:37.387524+00:00",
+        "risk": "edge",
+        "track": "2024.1"
+      },
+      "created-at": "2026-11-26T03:47:11.457035+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "dbd12cfff4ff8ea91278db2be4bbc9f93321d658cde21b4636e65c8fde0d3237ad80534e7a324a9765faff7b300d2cdd",
+        "size": 298795008,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_773.snap"
+      },
+      "revision": 773,
+      "type": "app",
+      "version": "2024.1-55143d72"
+    },
+    {
+      "channel": {
+        "architecture": "s390x",
+        "name": "2024.1/edge",
+        "released-at": "2026-11-26T02:12:47.918217+00:00",
+        "risk": "edge",
+        "track": "2024.1"
+      },
+      "created-at": "2026-11-26T02:08:29.950751+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "039e6aaf7d9f4af560f0a8beaf5073ef293ec0727d56cb2c8a1d3b09f2aabf4f4041c3cf512eea83a58a20a9fff28603",
+        "size": 275603456,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_766.snap"
+      },
+      "revision": 766,
+      "type": "app",
+      "version": "2024.1-55143d72"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2026.2/edge",
+        "released-at": "2026-12-04T00:04:43.856516+00:00",
+        "risk": "edge",
+        "track": "2026.2"
+      },
+      "created-at": "2026-12-03T23:59:36.700864+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "10f0ed67010c25d478561c2ff1b71f5f31db598e42cf3b40fceaebab462250afa6e198c97442de6e2d4ff44c5d760fa3",
+        "size": 353476608,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_776.snap"
+      },
+      "revision": 776,
+      "type": "app",
+      "version": "2026.2-53753f56"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2026.2/edge",
+        "released-at": "2026-12-03T22:49:26.502282+00:00",
+        "risk": "edge",
+        "track": "2026.2"
+      },
+      "created-at": "2026-12-03T22:43:34.142223+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "e69a1eeecb5cbf2cc37a00ac67909b0609b0a0f7adc19b6e702775b626ced567090a08f170fa7cc4da792fa2eb6faed1",
+        "size": 327282688,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_775.snap"
+      },
+      "revision": 775,
+      "type": "app",
+      "version": "2026.2-53753f56"
+    },
+    {
+      "channel": {
+        "architecture": "s390x",
+        "name": "2026.2/edge",
+        "released-at": "2026-12-03T21:16:16.249166+00:00",
+        "risk": "edge",
+        "track": "2026.2"
+      },
+      "created-at": "2026-12-03T21:09:41.349164+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "32e1ee146d077c3b62a145adc5bc5bbb6166290b24f0f780f5ffdab7a1d49e453a9dfa3f8f4c4f1c97719ae66ec3d592",
+        "size": 318849024,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_774.snap"
+      },
+      "revision": 774,
+      "type": "app",
+      "version": "2026.2-53753f56"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2026.1/beta",
+        "released-at": "2026-10-14T10:39:52.503798+00:00",
+        "risk": "beta",
+        "track": "2026.1"
+      },
+      "created-at": "2026-10-08T10:56:18.460498+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "fe56e6aa94850d8645bbbbc5579df7e0fe7577bf98723acef1e6e628c134d11491a5cfd1ec0f1d59d0a6f91c21ff3aaf",
+        "size": 347480064,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_745.snap"
+      },
+      "revision": 745,
+      "type": "app",
+      "version": "2026.1-33ce10d9"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2026.1/beta",
+        "released-at": "2026-10-14T10:39:53.343574+00:00",
+        "risk": "beta",
+        "track": "2026.1"
+      },
+      "created-at": "2026-10-08T10:52:51.074455+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "82da08ed5e1cbbcf8fb03fbc230f1af7488c88046dcd90f64a6f629b5a8a2265611c7e34cb8982291cbc988d81748d9d",
+        "size": 323190784,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_743.snap"
+      },
+      "revision": 743,
+      "type": "app",
+      "version": "2026.1-33ce10d9"
+    },
+    {
+      "channel": {
+        "architecture": "s390x",
+        "name": "2026.1/beta",
+        "released-at": "2026-10-14T10:39:53.958397+00:00",
+        "risk": "beta",
+        "track": "2026.1"
+      },
+      "created-at": "2026-10-08T10:57:46.275197+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "4d766b1bd8120b0058fc812c57947acb497a0bf43de44dca9e7fe3d9e3a36dc997b15de677c6837b7ce91dc7759c3b74",
+        "size": 313532416,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_748.snap"
+      },
+      "revision": 748,
+      "type": "app",
+      "version": "2026.1-33ce10d9"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2026.1/edge",
+        "released-at": "2026-11-26T02:04:49.386496+00:00",
+        "risk": "edge",
+        "track": "2026.1"
+      },
+      "created-at": "2026-11-26T02:00:17.499288+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "565e4620488e83322a42dde7467946374ed21e8793cfb8fe2fb94aa5c5341c0bfb8325bae21efe529c7dac799fbd763a",
+        "size": 346030080,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_765.snap"
+      },
+      "revision": 765,
+      "type": "app",
+      "version": "2026.1-d7595689"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2026.1/edge",
+        "released-at": "2026-11-26T03:52:13.069498+00:00",
+        "risk": "edge",
+        "track": "2026.1"
+      },
+      "created-at": "2026-11-26T03:46:41.595348+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "50bbbe02542dd9a80bd6d7d139afe5d5fff4f8f4be6454147fae1cd75a2814c8357a2f5c200c4651da34fe88bdca1ff4",
+        "size": 321744896,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_772.snap"
+      },
+      "revision": 772,
+      "type": "app",
+      "version": "2026.1-d7595689"
+    },
+    {
+      "channel": {
+        "architecture": "s390x",
+        "name": "2026.1/edge",
+        "released-at": "2026-11-26T02:39:51.861334+00:00",
+        "risk": "edge",
+        "track": "2026.1"
+      },
+      "created-at": "2026-11-26T02:35:03.635301+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "8fdda21c7507667c229055903170cc5a7385c5c4f5ce6e0e8b775be6b6ef4dbe5be872a0b07a5a76795d333319ad8372",
+        "size": 312107008,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_770.snap"
+      },
+      "revision": 770,
+      "type": "app",
+      "version": "2026.1-d7595689"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2025.1/candidate",
+        "released-at": "2026-11-08T06:26:58.834278+00:00",
+        "risk": "candidate",
+        "track": "2025.1"
+      },
+      "created-at": "2026-10-08T16:03:48.475202+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "14c3caea630261d80eb0cdcb457fc72f25d0df74af1d236bf07b5638617bfc69f4b745bd2e34b2ed02dcb58995b49f3f",
+        "size": 311193600,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_751.snap"
+      },
+      "revision": 751,
+      "type": "app",
+      "version": "2025.1-fa0b9e66"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2025.1/candidate",
+        "released-at": "2026-11-08T06:26:57.588863+00:00",
+        "risk": "candidate",
+        "track": "2025.1"
+      },
+      "created-at": "2026-10-08T16:16:52.451142+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "325ffaa637fd09f60ee5886a4939ebccaacb0f32eef1691b317c375c5b79732a5e1f1e3aa85771423713c8d867f0c2b0",
+        "size": 304992256,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_755.snap"
+      },
+      "revision": 755,
+      "type": "app",
+      "version": "2025.1-fa0b9e66"
+    },
+    {
+      "channel": {
+        "architecture": "s390x",
+        "name": "2025.1/candidate",
+        "released-at": "2026-11-08T06:26:58.247014+00:00",
+        "risk": "candidate",
+        "track": "2025.1"
+      },
+      "created-at": "2026-10-08T16:03:39.189247+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "7823871cc02388e5bc574dc2a8a98e73cd79eada1222457dc36b502b271ace2f7c52ffe4b15d8586f7266c4dd1fdd939",
+        "size": 275046400,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_750.snap"
+      },
+      "revision": 750,
+      "type": "app",
+      "version": "2025.1-fa0b9e66"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2025.1/beta",
+        "released-at": "2026-10-30T17:04:47.758160+00:00",
+        "risk": "beta",
+        "track": "2025.1"
+      },
+      "created-at": "2026-10-08T16:03:48.475202+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "14c3caea630261d80eb0cdcb457fc72f25d0df74af1d236bf07b5638617bfc69f4b745bd2e34b2ed02dcb58995b49f3f",
+        "size": 311193600,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_751.snap"
+      },
+      "revision": 751,
+      "type": "app",
+      "version": "2025.1-fa0b9e66"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2025.1/beta",
+        "released-at": "2026-10-30T17:04:48.609787+00:00",
+        "risk": "beta",
+        "track": "2025.1"
+      },
+      "created-at": "2026-10-08T16:16:52.451142+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "325ffaa637fd09f60ee5886a4939ebccaacb0f32eef1691b317c375c5b79732a5e1f1e3aa85771423713c8d867f0c2b0",
+        "size": 304992256,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_755.snap"
+      },
+      "revision": 755,
+      "type": "app",
+      "version": "2025.1-fa0b9e66"
+    },
+    {
+      "channel": {
+        "architecture": "s390x",
+        "name": "2025.1/beta",
+        "released-at": "2026-10-30T17:04:49.322291+00:00",
+        "risk": "beta",
+        "track": "2025.1"
+      },
+      "created-at": "2026-10-08T16:03:39.189247+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "7823871cc02388e5bc574dc2a8a98e73cd79eada1222457dc36b502b271ace2f7c52ffe4b15d8586f7266c4dd1fdd939",
+        "size": 275046400,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_750.snap"
+      },
+      "revision": 750,
+      "type": "app",
+      "version": "2025.1-fa0b9e66"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2025.1/edge",
+        "released-at": "2026-11-26T02:16:16.306781+00:00",
+        "risk": "edge",
+        "track": "2025.1"
+      },
+      "created-at": "2026-11-26T02:08:44.741097+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "f70bc0946ff1f15c793e9fd57633511ae3054732fb8314cabfba8db9e0da26a160ec2d7983d8ad9e57e0dcdb1ac1b2e8",
+        "size": 311869440,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_767.snap"
+      },
+      "revision": 767,
+      "type": "app",
+      "version": "2025.1-491bb78a"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2025.1/edge",
+        "released-at": "2026-11-26T03:44:43.990322+00:00",
+        "risk": "edge",
+        "track": "2025.1"
+      },
+      "created-at": "2026-11-26T03:39:52.071432+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "5eba67aa5ea3ad663451d90ed0990f7c01b79943ddaa5d51cb7770fecf8025032c20d1ef2eeb92da9f0834af948c6d4a",
+        "size": 305668096,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_771.snap"
+      },
+      "revision": 771,
+      "type": "app",
+      "version": "2025.1-491bb78a"
+    },
+    {
+      "channel": {
+        "architecture": "s390x",
+        "name": "2025.1/edge",
+        "released-at": "2026-11-26T02:23:19.707750+00:00",
+        "risk": "edge",
+        "track": "2025.1"
+      },
+      "created-at": "2026-11-26T02:19:40.929161+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "c17c8f1f0e5a139a56b435fccc2314e40a3360b5d3d45ae12ee3ebb02273c59a6e171edd9ad8ec4f6f0a58144837a6b4",
+        "size": 275726336,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_768.snap"
+      },
+      "revision": 768,
+      "type": "app",
+      "version": "2025.1-491bb78a"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2023.2/stable",
+        "released-at": "2023-12-06T10:45:52.083518+00:00",
+        "risk": "stable",
+        "track": "2023.2"
+      },
+      "created-at": "2023-10-31T15:45:28.071286+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "f518cb8cd631f6342507cd4faeacd75f6040fc87ca2b059134beda8c2d52f36c3f396da2876d9833d91fdc4ac146db62",
+        "size": 196714496,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_123.snap"
+      },
+      "revision": 123,
+      "type": "app",
+      "version": "2023.2"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2023.2/candidate",
+        "released-at": "2024-03-25T10:21:08.739852+00:00",
+        "risk": "candidate",
+        "track": "2023.2"
+      },
+      "created-at": "2024-02-15T13:47:27.724410+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "c24d48c620e49c25bd1ad545c151a7094bdab2ec8c04fd7519275c92a825e3bf5101faaf73f93c35c807bd9f0ecdc714",
+        "size": 197603328,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_129.snap"
+      },
+      "revision": 129,
+      "type": "app",
+      "version": "2023.2"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2023.2/edge",
+        "released-at": "2024-04-09T11:01:04.544861+00:00",
+        "risk": "edge",
+        "track": "2023.2"
+      },
+      "created-at": "2024-04-09T10:58:24.605340+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "4a5a1d7fe23ac6ad893cf01844dfdd61c698d51007de08a2b39937fea39b206bf81faf92a86e1ff9edd4ad5fe0b54147",
+        "size": 197894144,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_132.snap"
+      },
+      "revision": 132,
+      "type": "app",
+      "version": "2023.2"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2023.2/edge",
+        "released-at": "2024-04-09T11:08:45.824723+00:00",
+        "risk": "edge",
+        "track": "2023.2"
+      },
+      "created-at": "2024-04-09T11:06:22.686703+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "49b532dd2a2c1ea6450cc7b6c7ad9304caf879e58d10e09a807522320edf9680e3312beafc2c73e056f3a7dfaa538ead",
+        "size": 182792192,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_134.snap"
+      },
+      "revision": 134,
+      "type": "app",
+      "version": "2023.2"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2023.1/stable",
+        "released-at": "2023-09-26T08:48:22.657623+00:00",
+        "risk": "stable",
+        "track": "2023.1"
+      },
+      "created-at": "2023-08-30T15:11:26.731823+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "70e51769a17d4f46c91c2f9ae63e30d6402702b84d0777a0bb69b2f6b5007528abfe511ded39df3ff9fd0eebcfd8a4f6",
+        "size": 187019264,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_104.snap"
+      },
+      "revision": 104,
+      "type": "app",
+      "version": "2023.1"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2023.1/candidate",
+        "released-at": "2024-01-10T13:39:35.837339+00:00",
+        "risk": "candidate",
+        "track": "2023.1"
+      },
+      "created-at": "2023-12-12T10:45:26.982772+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "0dc5e0973b27089460cfd8e9fe4e5e2f3f6ab5ed6d3d8ed5b84680f4c211f08ca1d99ee7c6987ce9ecd0266a34ff148f",
+        "size": 196259840,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_127.snap"
+      },
+      "revision": 127,
+      "type": "app",
+      "version": "2023.1"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2023.1/beta",
+        "released-at": "2024-09-10T13:28:29.113536+00:00",
+        "risk": "beta",
+        "track": "2023.1"
+      },
+      "created-at": "2023-12-12T10:45:26.982772+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "0dc5e0973b27089460cfd8e9fe4e5e2f3f6ab5ed6d3d8ed5b84680f4c211f08ca1d99ee7c6987ce9ecd0266a34ff148f",
+        "size": 196259840,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_127.snap"
+      },
+      "revision": 127,
+      "type": "app",
+      "version": "2023.1"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2023.1/beta",
+        "released-at": "2024-09-10T13:28:29.523207+00:00",
+        "risk": "beta",
+        "track": "2023.1"
+      },
+      "created-at": "2023-12-12T11:28:22.909302+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "fec48f4125a7fd55fb3549151889211a00c2b72ae45d8110bd208cac8d6063cfe275c93ce4ac15c070a89120499c33fd",
+        "size": 181288960,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_128.snap"
+      },
+      "revision": 128,
+      "type": "app",
+      "version": "2023.1"
+    },
+    {
+      "channel": {
+        "architecture": "amd64",
+        "name": "2023.1/edge",
+        "released-at": "2023-12-12T10:47:56.445651+00:00",
+        "risk": "edge",
+        "track": "2023.1"
+      },
+      "created-at": "2023-12-12T10:45:26.982772+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "0dc5e0973b27089460cfd8e9fe4e5e2f3f6ab5ed6d3d8ed5b84680f4c211f08ca1d99ee7c6987ce9ecd0266a34ff148f",
+        "size": 196259840,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_127.snap"
+      },
+      "revision": 127,
+      "type": "app",
+      "version": "2023.1"
+    },
+    {
+      "channel": {
+        "architecture": "arm64",
+        "name": "2023.1/edge",
+        "released-at": "2023-12-12T11:30:28.386393+00:00",
+        "risk": "edge",
+        "track": "2023.1"
+      },
+      "created-at": "2023-12-12T11:28:22.909302+00:00",
+      "download": {
+        "deltas": [],
+        "sha3-384": "fec48f4125a7fd55fb3549151889211a00c2b72ae45d8110bd208cac8d6063cfe275c93ce4ac15c070a89120499c33fd",
+        "size": 181288960,
+        "url": "https://api.snapcraft.io/api/v1/snaps/download/wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh_128.snap"
+      },
+      "revision": 128,
+      "type": "app",
+      "version": "2023.1"
+    }
+  ],
+  "default-track": "2024.1",
+  "name": "openstack-hypervisor",
+  "snap": {
+    "license": "Apache-2.0",
+    "name": "openstack-hypervisor",
+    "prices": {},
+    "publisher": {
+      "display-name": "Canonical",
+      "id": "canonical",
+      "username": "canonical",
+      "validation": "verified"
+    },
+    "snap-id": "wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh",
+    "store-url": "https://snapcraft.io/openstack-hypervisor",
+    "summary": "OpenStack Hypervisor",
+    "title": "openstack-hypervisor"
+  },
+  "snap-id": "wtnUl2mGUjjFg6QI4N7lLQYVmRZSiPDh"
+}

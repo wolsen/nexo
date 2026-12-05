@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "name": "sunbeam",
+  "hosts": {
+    "node1": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-sunbeam-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv607fb3959:\n      mode: vxlan\n      id: 100\n      local: 192.0.2.11\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb607fb3959:\n      renderer: networkd\n      interfaces:\n      - lfv607fb3959\n      addresses:\n      - 10.100.0.10/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv607fb3959.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=198.51.100.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=203.0.113.13\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=192.0.2.14\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-sunbeam-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfv51979a724:\n      mode: vxlan\n      id: 106\n      local: 192.0.2.11\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses: []\n",
+        "/etc/systemd/network/10-netplan-lfv51979a724.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=198.51.100.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=203.0.113.13\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=192.0.2.14\nAssociatedWith=self\n"
+      },
+      "interfaces": [
+        "lfv607fb3959",
+        "lfb607fb3959",
+        "lfv51979a724"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 100,
+          "vxlan": "lfv607fb3959",
+          "interface": "lfb607fb3959",
+          "address": "10.100.0.10",
+          "cidr": "10.100.0.0/24",
+          "mtu": 1450,
+          "peers": [
+            "198.51.100.12",
+            "203.0.113.13",
+            "192.0.2.14"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 106,
+          "vxlan": "lfv51979a724",
+          "interface": "lfv51979a724",
+          "address": null,
+          "cidr": "10.106.0.0/24",
+          "mtu": 1450,
+          "peers": [
+            "198.51.100.12",
+            "203.0.113.13",
+            "192.0.2.14"
+          ]
+        },
+        "data": {
+          "type": "underlay",
+          "address": "192.0.2.11"
+        },
+        "storage": {
+          "type": "underlay",
+          "address": "192.0.2.11"
+        }
+      },
+      "underlay_address": "192.0.2.11"
+    },
+    "node2": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-sunbeam-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv607fb3959:\n      mode: vxlan\n      id: 100\n      local: 198.51.100.12\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb607fb3959:\n      renderer: networkd\n      interfaces:\n      - lfv607fb3959\n      addresses:\n      - 10.100.0.11/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv607fb3959.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=192.0.2.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=203.0.113.13\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=192.0.2.14\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-sunbeam-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfv51979a724:\n      mode: vxlan\n      id: 106\n      local: 198.51.100.12\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses: []\n",
+        "/etc/systemd/network/10-netplan-lfv51979a724.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=192.0.2.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=203.0.113.13\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=192.0.2.14\nAssociatedWith=self\n"
+      },
+      "interfaces": [
+        "lfv607fb3959",
+        "lfb607fb3959",
+        "lfv51979a724"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 100,
+          "vxlan": "lfv607fb3959",
+          "interface": "lfb607fb3959",
+          "address": "10.100.0.11",
+          "cidr": "10.100.0.0/24",
+          "mtu": 1450,
+          "peers": [
+            "192.0.2.11",
+            "203.0.113.13",
+            "192.0.2.14"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 106,
+          "vxlan": "lfv51979a724",
+          "interface": "lfv51979a724",
+          "address": null,
+          "cidr": "10.106.0.0/24",
+          "mtu": 1450,
+          "peers": [
+            "192.0.2.11",
+            "203.0.113.13",
+            "192.0.2.14"
+          ]
+        },
+        "data": {
+          "type": "underlay",
+          "address": "198.51.100.12"
+        },
+        "storage": {
+          "type": "underlay",
+          "address": "198.51.100.12"
+        }
+      },
+      "underlay_address": "198.51.100.12"
+    },
+    "node3": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-sunbeam-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv607fb3959:\n      mode: vxlan\n      id: 100\n      local: 203.0.113.13\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb607fb3959:\n      renderer: networkd\n      interfaces:\n      - lfv607fb3959\n      addresses:\n      - 10.100.0.12/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv607fb3959.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=192.0.2.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=198.51.100.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=192.0.2.14\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-sunbeam-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfv51979a724:\n      mode: vxlan\n      id: 106\n      local: 203.0.113.13\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses: []\n",
+        "/etc/systemd/network/10-netplan-lfv51979a724.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=192.0.2.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=198.51.100.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=192.0.2.14\nAssociatedWith=self\n"
+      },
+      "interfaces": [
+        "lfv607fb3959",
+        "lfb607fb3959",
+        "lfv51979a724"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 100,
+          "vxlan": "lfv607fb3959",
+          "interface": "lfb607fb3959",
+          "address": "10.100.0.12",
+          "cidr": "10.100.0.0/24",
+          "mtu": 1450,
+          "peers": [
+            "192.0.2.11",
+            "198.51.100.12",
+            "192.0.2.14"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 106,
+          "vxlan": "lfv51979a724",
+          "interface": "lfv51979a724",
+          "address": null,
+          "cidr": "10.106.0.0/24",
+          "mtu": 1450,
+          "peers": [
+            "192.0.2.11",
+            "198.51.100.12",
+            "192.0.2.14"
+          ]
+        },
+        "data": {
+          "type": "underlay",
+          "address": "203.0.113.13"
+        },
+        "storage": {
+          "type": "underlay",
+          "address": "203.0.113.13"
+        }
+      },
+      "underlay_address": "203.0.113.13"
+    },
+    "test": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-sunbeam-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv607fb3959:\n      mode: vxlan\n      id: 100\n      local: 192.0.2.14\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb607fb3959:\n      renderer: networkd\n      interfaces:\n      - lfv607fb3959\n      addresses:\n      - 10.100.0.13/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv607fb3959.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=192.0.2.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=198.51.100.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=203.0.113.13\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-sunbeam-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfv51979a724:\n      mode: vxlan\n      id: 106\n      local: 192.0.2.14\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.106.0.1/24\n",
+        "/etc/systemd/network/10-netplan-lfv51979a724.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=192.0.2.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=198.51.100.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=203.0.113.13\nAssociatedWith=self\n"
+      },
+      "interfaces": [
+        "lfv607fb3959",
+        "lfb607fb3959",
+        "lfv51979a724"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 100,
+          "vxlan": "lfv607fb3959",
+          "interface": "lfb607fb3959",
+          "address": "10.100.0.13",
+          "cidr": "10.100.0.0/24",
+          "mtu": 1450,
+          "peers": [
+            "192.0.2.11",
+            "198.51.100.12",
+            "203.0.113.13"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 106,
+          "vxlan": "lfv51979a724",
+          "interface": "lfv51979a724",
+          "address": "10.106.0.1",
+          "cidr": "10.106.0.0/24",
+          "mtu": 1450,
+          "peers": [
+            "192.0.2.11",
+            "198.51.100.12",
+            "203.0.113.13"
+          ]
+        },
+        "data": {
+          "type": "underlay",
+          "address": "192.0.2.14"
+        },
+        "storage": {
+          "type": "underlay",
+          "address": "192.0.2.14"
+        }
+      },
+      "underlay_address": "192.0.2.14"
+    }
+  },
+  "digest": "0550a74a79a699f777c9f2667e70af6905a7311c42d9b51562b7f10abde62cf1"
+}

@@ -1,0 +1,15 @@
+
+The following job will be submitted:
+{
+  "job_queue": "blades",
+  "reserve_data": {
+    "ssh_keys": [
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIODb4dFaRa7eqk8Dkrwp2WAlgTxY4Zz/mCPE8D0plyY7 billy.olsen@gmail.com"
+    ],
+    "timeout": 21600
+  },
+  "provision_data": {
+    "distro": "noble"
+  }
+}
+ERROR: 2026-12-05 14:11:47 __init__.py:1835 -- Invalid SSH key format: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIODb4dFaRa7eqk8Dkrwp2WAlgTxY4Zz/mCPE8D0plyY7 billy.olsen@gmail.com

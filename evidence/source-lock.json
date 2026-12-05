@@ -1,0 +1,32 @@
+{
+  "snap-openstack-network-agents": {
+    "url": "https://github.com/canonical/snap-openstack-network-agents.git",
+    "inspected": "ccb154a13a1bd327622e1715ec80f7a74fe90c9e",
+    "stable_branch_tip": "59197e0ef3d9c2204034fb74605dfcf76d05518e",
+    "development_tip": "8e5625d83f2b0448235ca4424a94d1b0bea6d11a"
+  },
+  "snap-openstack-hypervisor": {
+    "url": "https://github.com/canonical/snap-openstack-hypervisor.git",
+    "inspected": "10da9a4ba28bf7ea8466d4e05b4a704b8e29b13e",
+    "stable_branch_tip": "55143d728bab4ade37d4ed7448750b6d0ee0ca47",
+    "development_tip": "53753f56a717b7e2e795b03ad02019bb7b66017d"
+  },
+  "snap-openstack": {
+    "url": "https://github.com/canonical/snap-openstack.git",
+    "inspected": "d392d37a25481c28774eec70ab51d1652831fc4a",
+    "stable_branch_tip": "05fab9b46d77acd37b32a524aedace8517892edc",
+    "development_tip": "6f80bb4019c2052bffb48c95be6bccb630cbbe24"
+  },
+  "sunbeam-charms": {
+    "url": "https://opendev.org/openstack/sunbeam-charms",
+    "inspected": "f784bf7bb320f99946a86d4c5d13ed24176aef84",
+    "stable_branch_tip": "ece2839759486d92dd0b0ab13b4c6c92386487c2",
+    "development_tip": "973cd2df8f704224be44a3c16e11ed08612c5dcb"
+  },
+  "juju": {
+    "url": "https://github.com/juju/juju.git",
+    "branch": "3.6",
+    "inspected": "6542bf24c10e4b3b46a1188e88bc52009c50992b",
+    "installed_revision_verified": false
+  }
+}

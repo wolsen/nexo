@@ -1,0 +1,52 @@
+"""SSH transport with per-project host-key storage and bounded commands."""
+import json
+from pathlib import Path
+import re
+import shlex
+import subprocess
+
+
+def ssh_args(host):
+    address = host['underlay_address']
+    user = host.get('ssh_user', 'ubuntu')
+    if not re.fullmatch('[a-z_][a-z0-9_-]*', user):
+        raise ValueError('invalid SSH user')
+    private = Path('.private')
+    private.mkdir(mode=0o700, exist_ok=True)
+    return ['ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=15',
+            '-o', 'ServerAliveInterval=15', '-o', 'ServerAliveCountMax=3',
+            '-o', 'StrictHostKeyChecking=accept-new',
+            '-o', 'UserKnownHostsFile='+str(private.resolve()/'known_hosts'),
+            user+'@'+address]
+
+
+def command(host, args, *, data=None, timeout=60):
+    result = subprocess.run(ssh_args(host) + [shlex.join(args)], input=data,
+                            text=True, capture_output=True, timeout=timeout)
+    if result.returncode:
+        raise RuntimeError(result.stderr.strip() or result.stdout.strip())
+    return result.stdout
+
+
+def agent(host, request):
+    source = Path(__file__).with_name('agent.py').read_text()
+    if request['operation'] == 'apply':
+        request = dict(request, agent_source=source)
+    return json.loads(command(host, ['sudo','-n','python3','-c',source],
+                              data=json.dumps(request), timeout=90))
+
+
+def discover(host, peers):
+    script = '''import json,subprocess,sys
+peers=json.load(sys.stdin)
+def run(args):
+ p=subprocess.run(args,capture_output=True,text=True)
+ return {"returncode":p.returncode,"stdout":p.stdout,"stderr":p.stderr}
+commands={"addresses":["ip","-j","address"],"links":["ip","-j","-d","link"],
+"routes":["ip","-j","route"],"kernel":["uname","-a"],"cpu":["lscpu","-J"],
+"disks":["lsblk","-J","-b","-o","NAME,SIZE,TYPE,FSTYPE,MOUNTPOINTS"],
+"netplan":["sudo","-n","netplan","get"],"hostname":["hostname","-f"]}
+output={name:run(cmd) for name,cmd in commands.items()}
+output["peer_routes"]={peer:run(["ip","-j","route","get",peer]) for peer in peers}
+print(json.dumps(output))'''
+    return json.loads(command(host, ['python3','-c',script], data=json.dumps(peers)))

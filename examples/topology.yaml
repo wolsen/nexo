@@ -1,0 +1,28 @@
+# Documentation addresses only. Replace PMTU with measured all-pairs results.
+version: 1
+name: sunbeam
+hosts:
+  node1: {underlay_address: 192.0.2.11, roles: [control, compute, storage]}
+  node2: {underlay_address: 198.51.100.12, roles: [control, compute, storage]}
+  node3: {underlay_address: 203.0.113.13, roles: [control, compute, storage]}
+  test: {underlay_address: 192.0.2.14, roles: [test, gateway]}
+networks:
+  management:
+    type: vxlan
+    vni: 100
+    cidr: 10.100.0.0/24
+    mtu: 1450
+    underlay_pmtu: 1500
+    reserved: [10.100.0.1-10.100.0.9, 10.100.0.100-10.100.0.199]
+  external:
+    type: vxlan
+    vni: 106
+    cidr: 10.106.0.0/24
+    mtu: 1450
+    underlay_pmtu: 1500
+    presentation: direct
+    unnumbered: [node1, node2, node3]
+    addresses: {test: 10.106.0.1}
+    reserved: [10.106.0.100-10.106.0.199]
+  data: {type: underlay}
+  storage: {type: underlay}

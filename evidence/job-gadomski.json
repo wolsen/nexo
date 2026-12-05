@@ -1,0 +1,12 @@
+{
+  "job_queue": "gadomski",
+  "reserve_data": {
+    "ssh_keys": [
+      "lp:billy-olsen"
+    ],
+    "timeout": 21600
+  },
+  "provision_data": {
+    "distro": "noble"
+  }
+}

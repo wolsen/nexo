@@ -1,0 +1,972 @@
+{
+  "channel-map": [
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "squid/stable",
+        "released-at": "2026-09-03T18:23:34.942541+00:00",
+        "risk": "stable",
+        "track": "squid"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-08-19T15:39:36.265639+00:00",
+        "download": {
+          "hash-sha-256": "4b5aef1f79e24168f3e2f2874da6b0b0debfbe6942180b17e746a0f10d0ef1be",
+          "size": 21976828,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_330.charm"
+        },
+        "revision": 330,
+        "version": "330"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "squid/stable",
+        "released-at": "2026-09-03T18:23:43.781485+00:00",
+        "risk": "stable",
+        "track": "squid"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-08-19T15:39:48.363371+00:00",
+        "download": {
+          "hash-sha-256": "a240b5dff27f8a2a5a881350c4d4a7bdd9b53c301b41b57b96c979bb04c372b6",
+          "size": 24368894,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_331.charm"
+        },
+        "revision": 331,
+        "version": "331"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "squid/candidate",
+        "released-at": "2026-08-19T17:01:09.046544+00:00",
+        "risk": "candidate",
+        "track": "squid"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-08-19T15:39:36.265639+00:00",
+        "download": {
+          "hash-sha-256": "4b5aef1f79e24168f3e2f2874da6b0b0debfbe6942180b17e746a0f10d0ef1be",
+          "size": 21976828,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_330.charm"
+        },
+        "revision": 330,
+        "version": "330"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "squid/candidate",
+        "released-at": "2026-08-19T17:01:20.019514+00:00",
+        "risk": "candidate",
+        "track": "squid"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-08-19T15:39:48.363371+00:00",
+        "download": {
+          "hash-sha-256": "a240b5dff27f8a2a5a881350c4d4a7bdd9b53c301b41b57b96c979bb04c372b6",
+          "size": 24368894,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_331.charm"
+        },
+        "revision": 331,
+        "version": "331"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "squid/beta",
+        "released-at": "2026-07-06T14:41:44.736386+00:00",
+        "risk": "beta",
+        "track": "squid"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-07-02T05:21:39.605519+00:00",
+        "download": {
+          "hash-sha-256": "62ae5a6755dcbf059c4b93911d5848a2da5edcf2a35a4b3ea8a680abe09f0fdd",
+          "size": 24361171,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_296.charm"
+        },
+        "revision": 296,
+        "version": "296"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "squid/edge",
+        "released-at": "2026-10-16T07:31:41.524984+00:00",
+        "risk": "edge",
+        "track": "squid"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-10-16T07:31:38.383953+00:00",
+        "download": {
+          "hash-sha-256": "39157c877151d93a987ad171b24a4754b26c7398012601544a5e85838dc0dbb5",
+          "size": 21975737,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_368.charm"
+        },
+        "revision": 368,
+        "version": "368"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "squid/edge",
+        "released-at": "2026-10-16T07:31:53.423938+00:00",
+        "risk": "edge",
+        "track": "squid"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-10-16T07:31:50.947917+00:00",
+        "download": {
+          "hash-sha-256": "d6768c0d0a96f1f60513d6ae2c84a4cdc2923a93a9afd017f4f7237c7199f2b1",
+          "size": 24368002,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_369.charm"
+        },
+        "revision": 369,
+        "version": "369"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/stable",
+        "released-at": "2024-09-19T13:47:39.066883+00:00",
+        "risk": "stable",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-06-24T10:50:53.263150+00:00",
+        "download": {
+          "hash-sha-256": "ff962e2d5206c2e88ad5e3e8bf1c79ee8fc3e95e45a84ebb9c10fef78841d5b3",
+          "size": 17959379,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_59.charm"
+        },
+        "revision": 59,
+        "version": "59"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/edge",
+        "released-at": "2026-05-29T09:48:43.290198+00:00",
+        "risk": "edge",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-29T09:48:37.457769+00:00",
+        "download": {
+          "hash-sha-256": "d2094e53e4da3372fd219e287e342e55bb8b00cd430a987858e93e694495f16e",
+          "size": 21955092,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_260.charm"
+        },
+        "revision": 260,
+        "version": "260"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/edge",
+        "released-at": "2026-05-07T17:39:11.691537+00:00",
+        "risk": "edge",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-07T17:39:08.580606+00:00",
+        "download": {
+          "hash-sha-256": "eb082dceeb7d41db7bc89bba86b3221f362d36a7157fd045fbb4168ca76b0741",
+          "size": 24347688,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_255.charm"
+        },
+        "revision": 255,
+        "version": "255"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "tentacle/stable",
+        "released-at": "2026-09-03T18:25:23.662289+00:00",
+        "risk": "stable",
+        "track": "tentacle"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-08-17T10:59:25.433046+00:00",
+        "download": {
+          "hash-sha-256": "7cb2217a3e50650983aa719ba56005d9240ca707c673d5c29c3d6e39c7e8b14b",
+          "size": 24363960,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_326.charm"
+        },
+        "revision": 326,
+        "version": "326"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "tentacle/stable",
+        "released-at": "2026-09-03T18:25:33.442897+00:00",
+        "risk": "stable",
+        "track": "tentacle"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-08-17T10:59:39.696546+00:00",
+        "download": {
+          "hash-sha-256": "a41c4c325177f993f29cded9b3250acdbbe412dbae4b554bcad253073e436894",
+          "size": 24964809,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_327.charm"
+        },
+        "revision": 327,
+        "version": "327"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "tentacle/candidate",
+        "released-at": "2026-08-31T14:55:56.325078+00:00",
+        "risk": "candidate",
+        "track": "tentacle"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-08-17T10:59:25.433046+00:00",
+        "download": {
+          "hash-sha-256": "7cb2217a3e50650983aa719ba56005d9240ca707c673d5c29c3d6e39c7e8b14b",
+          "size": 24363960,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_326.charm"
+        },
+        "revision": 326,
+        "version": "326"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "tentacle/candidate",
+        "released-at": "2026-09-29T13:14:51.391323+00:00",
+        "risk": "candidate",
+        "track": "tentacle"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-09-29T12:54:40.472199+00:00",
+        "download": {
+          "hash-sha-256": "f4be5d22dc81dec10a5a3b0144e0960304585f5169b4b2997116123c2304cd59",
+          "size": 24965520,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_333.charm"
+        },
+        "revision": 333,
+        "version": "333"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "tentacle/candidate",
+        "released-at": "2026-09-29T13:14:53.164761+00:00",
+        "risk": "candidate",
+        "track": "tentacle"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-09-29T12:54:51.211529+00:00",
+        "download": {
+          "hash-sha-256": "268629b1ba58ac35fdeb1cf15e52bfce87309e4be0c2eeeb880716b40f5b37b8",
+          "size": 24602523,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_334.charm"
+        },
+        "revision": 334,
+        "version": "334"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "ppc64el",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "tentacle/candidate",
+        "released-at": "2026-09-29T13:14:54.970234+00:00",
+        "risk": "candidate",
+        "track": "tentacle"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "ppc64el",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-09-29T12:55:03.382800+00:00",
+        "download": {
+          "hash-sha-256": "93355800ad48d3b5a75cf2fe0765ac14410aa561e597bc4fedd0cbb4061950c9",
+          "size": 24939651,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_335.charm"
+        },
+        "revision": 335,
+        "version": "335"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "s390x",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "tentacle/candidate",
+        "released-at": "2026-09-29T13:14:56.756358+00:00",
+        "risk": "candidate",
+        "track": "tentacle"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "s390x",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-09-29T12:55:21.882508+00:00",
+        "download": {
+          "hash-sha-256": "d87a8cb9651617f00dcd082ba04d4f97ad422c26623551beed4bce673d7a1767",
+          "size": 28815030,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_336.charm"
+        },
+        "revision": 336,
+        "version": "336"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "tentacle/edge",
+        "released-at": "2026-12-01T07:59:08.990191+00:00",
+        "risk": "edge",
+        "track": "tentacle"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-01T07:59:06.139945+00:00",
+        "download": {
+          "hash-sha-256": "c9d02ca417c4af37f37e2939e5cba76d03b3fad730e5b1d74909aafd762d0db4",
+          "size": 24559436,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_376.charm"
+        },
+        "revision": 376,
+        "version": "376"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "tentacle/edge",
+        "released-at": "2026-12-01T07:59:19.084041+00:00",
+        "risk": "edge",
+        "track": "tentacle"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-01T07:59:16.143680+00:00",
+        "download": {
+          "hash-sha-256": "50e8450ff391cbd39340a1643aa6c69313297e5316e0c19ff14bfd10ce568c72",
+          "size": 25178155,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_377.charm"
+        },
+        "revision": 377,
+        "version": "377"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "tentacle/edge",
+        "released-at": "2026-12-01T07:59:28.063191+00:00",
+        "risk": "edge",
+        "track": "tentacle"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-01T07:59:25.789747+00:00",
+        "download": {
+          "hash-sha-256": "79ed08080bfaae74a39804241762e232f516ceb93e1e4f6c2fcc9d92f9ba4215",
+          "size": 24800434,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_378.charm"
+        },
+        "revision": 378,
+        "version": "378"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "ppc64el",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "tentacle/edge",
+        "released-at": "2026-12-01T07:59:37.408044+00:00",
+        "risk": "edge",
+        "track": "tentacle"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "ppc64el",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-01T07:59:35.336274+00:00",
+        "download": {
+          "hash-sha-256": "43abe01eb1055bba216ef607aa6d4143f5c826d46e455c207771c5c70ebf7e8b",
+          "size": 25123267,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_379.charm"
+        },
+        "revision": 379,
+        "version": "379"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "s390x",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "tentacle/edge",
+        "released-at": "2026-12-01T07:59:47.078246+00:00",
+        "risk": "edge",
+        "track": "tentacle"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "s390x",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-01T07:59:44.936699+00:00",
+        "download": {
+          "hash-sha-256": "dbe4753b2ca1285837072b4df70d16c8643a608afed37afa30b7731b773b67c1",
+          "size": 29011009,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_380.charm"
+        },
+        "revision": 380,
+        "version": "380"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "reef/stable",
+        "released-at": "2024-07-25T17:55:28.796884+00:00",
+        "risk": "stable",
+        "track": "reef"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-06-24T10:50:53.263150+00:00",
+        "download": {
+          "hash-sha-256": "ff962e2d5206c2e88ad5e3e8bf1c79ee8fc3e95e45a84ebb9c10fef78841d5b3",
+          "size": 17959379,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_59.charm"
+        },
+        "revision": 59,
+        "version": "59"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "reef/candidate",
+        "released-at": "2024-08-21T15:52:38.244766+00:00",
+        "risk": "candidate",
+        "track": "reef"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-08-05T13:15:38.165284+00:00",
+        "download": {
+          "hash-sha-256": "e40e7858a84c610ab846e42c7b4a46241523797de476a4f4395880255a6b57dc",
+          "size": 16743581,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_73.charm"
+        },
+        "revision": 73,
+        "version": "73"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "reef/beta",
+        "released-at": "2024-08-21T15:52:32.795356+00:00",
+        "risk": "beta",
+        "track": "reef"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-08-05T13:15:38.165284+00:00",
+        "download": {
+          "hash-sha-256": "e40e7858a84c610ab846e42c7b4a46241523797de476a4f4395880255a6b57dc",
+          "size": 16743581,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_73.charm"
+        },
+        "revision": 73,
+        "version": "73"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "reef/edge",
+        "released-at": "2024-08-21T09:03:17.910584+00:00",
+        "risk": "edge",
+        "track": "reef"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-08-21T09:00:32.591896+00:00",
+        "download": {
+          "hash-sha-256": "c649c92fcf8e0f92959b9fc9454b324cdd241027a016bdda2e4b37658a5db66c",
+          "size": 16795263,
+          "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_76.charm"
+        },
+        "revision": 76,
+        "version": "76"
+      }
+    }
+  ],
+  "default-release": {
+    "channel": {
+      "base": {
+        "architecture": "amd64",
+        "channel": "24.04",
+        "name": "ubuntu"
+      },
+      "name": "squid/stable",
+      "released-at": "2026-09-03T18:23:43.781485+00:00",
+      "risk": "stable",
+      "track": "squid"
+    },
+    "resources": [],
+    "revision": {
+      "actions-yaml": "add-osd:\n  additionalProperties: false\n  description: 'Add ceph disks (OSD) to cluster\n\n    '\n  params:\n    device-id:\n      description: 'Device ID of the disk. Accepts comma separated\n\n        device id''s to specify multiple disks\n\n        '\n      type: string\n    encrypt:\n      default: false\n      description: 'Encrypt the disk prior to use (only block devices)\n\n        '\n      type: boolean\n    loop-spec:\n      description: / The specification of the files to be created and used as OSDs,\n        e.g. 4G,3 would create 3 file based OSDs of size 4GB.\n      type: string\n    wipe:\n      default: false\n      description: 'Wipe the disk before adding it.\n\n        Note: This will destroy all data on the disk.\n\n        '\n      type: boolean\nenter-maintenance:\n  description: 'Put the given unit into maintenance mode.\n\n    '\n  params:\n    check-only:\n      default: false\n      description: 'Only run the sanity checks for entering maintenance mode. Do not\n        confuse with `dry-run`\n\n        option, which only prints the action plan.\n\n        '\n      type: boolean\n    dry-run:\n      default: false\n      description: 'Do not run the operations but print the action plan.\n\n        '\n      type: boolean\n    force:\n      default: false\n      description: 'Force to run the operations to enter maintenance mode even if\n        there are failed operations.\n\n        '\n      type: boolean\n    ignore-check:\n      default: false\n      description: 'Ignore sanity checks and run the operations for entering maintenance\n        mode. Do not confuse\n\n        with `force` option, which will ignore any error in the operations and continue\n        the\n\n        remaining operations.\n\n        '\n      type: boolean\n    set-noout:\n      default: true\n      description: 'Optional to run `ceph osd set noout`. Defaults to set noout when\n        entering maintenance mode.\n\n        '\n      type: boolean\n    stop-osds:\n      default: false\n      description: 'Optional to stop and disable OSD service on that node. Defaults\n        to keep the OSD service\n\n        running when entering maintenance mode.\n\n        '\n      type: boolean\nexit-maintenance:\n  description: 'Bring the given unit out of maintenance mode.\n\n    '\n  params:\n    check-only:\n      default: false\n      description: 'Only run the sanity checks for exiting maintenance mode. Do not\n        confuse with `dry-run`\n\n        option, which only prints the action plan.\n\n        '\n      type: boolean\n    dry-run:\n      default: false\n      description: 'Do not run the operations but print the action plan.\n\n        '\n      type: boolean\n    ignore-check:\n      default: false\n      description: 'Ignore sanity checks and run the operations for exiting maintenance\n        mode.\n\n        '\n      type: boolean\nget-rgw-endpoints:\n  description: 'S3 and swift public endpoints for Rados Gateway.\n\n    '\nlist-disks:\n  description: 'List OSDs on the cluster and unpartitioned disks on the\n\n    node.\n\n    '\n  params:\n    host-only:\n      description: List OSDs on the node instead of cluster.\n      type: boolean\nset-pool-size:\n  description: 'Sets the size for one or several pools.\n\n    '\n  params:\n    pools:\n      description: 'A comma-separated list of pools, or an asterisk (''*'') to set\n\n        the size for every existing pool.\n\n        '\n      type: string\n    size:\n      description: The new pool size\n      type: integer\n  required:\n  - pools\n  - size\n",
+      "attributes": {
+        "framework": "unknown",
+        "language": "unknown"
+      },
+      "bases": [
+        {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        }
+      ],
+      "bundle-yaml": "{}\n",
+      "config-yaml": "options:\n  ceph-cluster-network:\n    default: ''\n    description: 'The IP address and netmask of the cluster (back-side) network (e.g.,\n\n      192.168.0.0/24 or fd00:b::/64).\n\n\n      If multiple networks are to be used, a comma-delimited or\n\n      space-delimited list of subnets in CIDR notation can be provided.\n\n      Every unit must have an address on one of the configured subnets.\n\n\n      Left unset, the cluster network falls back to a single subnet the\n\n      leader unit resides on within the cluster space. Clearing the option\n\n      after it has been set reverts the cluster network to the subnet the\n\n      then-current leader resides on within the cluster space, which can\n\n      differ from the subnet chosen at bootstrap if leadership has moved.\n\n\n      Modifying this configuration option can cause momentary service\n\n      disruption.\n\n      '\n    type: string\n  ceph-public-network:\n    default: ''\n    description: 'The IP address and netmask of the public (front-side) network (e.g.,\n\n      192.168.0.0/24 or fd00:a::/64).\n\n\n      If multiple networks are to be used, a comma-delimited or\n\n      space-delimited list of subnets in CIDR notation can be provided.\n\n      Every unit must have an address on one of the configured subnets.\n\n\n      This configuration option only applies at bootstrap and if changed\n\n      later the unit blocks, as microceph cannot apply a new public network\n\n      to a running cluster. Set it at deploy time with juju deploy --config\n\n      ...; to recover a blocked unit, revert the option to the value shown\n\n      in the unit''s status message.\n\n\n      Left unset, the public network falls back to a single subnet the leader\n\n      unit resides on within the public space.\n\n      '\n    type: string\n  db-devices:\n    default: ''\n    description: 'DSL expression to match block devices used as RocksDB carrier devices\n      for\n\n      config-driven enrollment triggered by osd-devices.\n\n\n      This option is ignored unless osd-devices is also set.\n\n      '\n    type: string\n  db-size:\n    default: ''\n    description: 'Requested RocksDB partition size for devices selected by db-devices.\n\n\n      This option is ignored unless osd-devices is also set.\n\n      '\n    type: string\n  default-pool-size:\n    default: 3\n    description: 'The default replication factor for pools. Note that changing\n\n      this value only sets the default value; it doesn''t change\n\n      the replication factor for existing pools.\n\n      '\n    type: int\n  device-add-flags:\n    default: ''\n    description: \"Comma-separated list of flags controlling config-driven device addition\\n\\\n      with the osd-devices flow.\\n\\nSupported flags:\\n  wipe:osd     - Wipe non-pristine\\\n      \\ OSD devices before enrollment\\n  encrypt:osd  - Encrypt OSD devices\\n  wipe:wal\\\n      \\     - Wipe WAL carrier devices before use\\n  encrypt:wal  - Encrypt WAL partitions/devices\\n\\\n      \\  wipe:db      - Wipe DB carrier devices before use\\n  encrypt:db   - Encrypt\\\n      \\ DB partitions/devices\\n\\nExample: wipe:osd,encrypt:osd,wipe:wal,encrypt:db\\n\\\n      \\nNote: WAL/DB config and these flags only apply to config-driven\\nprovisioning\\\n      \\ initiated by osd-devices. They are not in effect when using\\nthe add-osd action,\\\n      \\ which currently supports only device-level wipe and\\nencryption parameters.\\n\"\n    type: string\n  enable-perf-metrics:\n    default: false\n    description: 'Include Ceph performance metrics in the prometheus endpoint.\n\n      '\n    type: boolean\n  enable-rgw:\n    default: ''\n    description: 'Supported values for this option are\n\n      \"*\" - Enable RGW on all storage nodes\n\n      \"\"  - Disable RGW on all storage nodes\n\n      '\n    type: string\n  namespace-projects:\n    default: false\n    description: 'Enable project namespacing. If project namespacing is enabled, keystone\n\n      projects will be implicitly added to a matching project in radosgw, in\n\n      addition to updating the catalog URL to allow radosgw to support\n\n      publicly-readable containers and temporary URLS. This namespacing\n\n      also allows multiple projects to create buckets with the same names,\n\n      as the bucket names are namespaced into the project namespaces in the\n\n      RADOS gateway.\n\n\n      This configuration option will not be enabled on a charm upgrade, and\n\n      cannot be toggled on in an existing installation as it will remove\n\n      tenant access to existing buckets.\n\n      '\n    type: boolean\n  nfs-use-dedicated-binding:\n    default: false\n    description: 'Controls which network the NFS (Ganesha) service binds to when serving\n\n      shares (e.g. to Manila clients).\n\n\n      When false (the default), NFS binds to the Ceph public network.\n\n\n      When true, NFS binds to the network space the \"nfs\" extra-binding is\n\n      bound to (set with \"juju bind microceph nfs=<space>\"); left unbound, that\n\n      binding resolves to the model''s default space.\n\n\n      Warning: enabling this option without binding the \"nfs\" extra-binding to a\n\n      space resolves to the model''s default space, which in a typical deployment\n\n      is the management network -- not the public network. This can expose NFS\n\n      on an unintended, more restricted network. Always run\n\n      \"juju bind microceph nfs=<space>\" before enabling this option, and verify\n\n      the published nfs-address before pointing clients (e.g. Manila) at it.\n\n\n      Note: this option is applied when a host is added to an NFS cluster, not\n\n      retroactively. Changing it does not rebind NFS services that are already\n\n      running -- those keep the address they were created with. To rebind an\n\n      existing service, remove and re-add the ceph-nfs relation, which recreates\n\n      the cluster on the current address.\n\n      '\n    type: boolean\n  osd-devices:\n    default: ''\n    description: \"DSL expression to match block devices for config-driven OSD enrollment.\\n\\\n      The DSL uses functional syntax with predicates and variables.\\n\\nSupported predicates:\\\n      \\ and(), or(), not(), eq(), ne(), gt(), ge(), lt(), le(), in(), re()\\nSupported\\\n      \\ variables: @type, @vendor, @model, @size, @devnode, @host\\n\\nExamples:\\n \\\n      \\ eq(@type,'nvme')\\n  and(eq(@type,'ssd'), ge(@size,100GiB))\\n  or(eq(@type,'ssd'),\\\n      \\ eq(@type,'nvme'))\\n\\nWhen set, the charm evaluates this expression against\\\n      \\ available\\nblock devices on each unit and enrolls matching devices as OSDs.\\n\\\n      This is additive to action-based and Juju storage-based OSDs.\\n\"\n    type: string\n  rbd-stats-pools:\n    default: ''\n    description: 'Enable RBD IO statistics for specified rbd pools.\n\n      '\n    type: string\n  region:\n    default: RegionOne\n    description: Name of the OpenStack region\n    type: string\n  site-name:\n    default: ''\n    description: 'The local site name. This should be unique amongst the connected\n      remote microceph clusters.\n\n      '\n    type: string\n  snap-channel:\n    default: squid/stable\n    description: 'The snap-channel option determines the MicroCeph snap that is\n\n      being installed via charm. Change this option to perform an\n\n      upgrade of MicroCeph. See https://charmhub.io/microceph for\n\n      details on the upgrade process.\n\n      '\n    type: string\n  wait-to-adopt:\n    default: false\n    description: 'Whether charm microceph should wait for an external ceph cluster\n      to yield admin credentials using which microceph will\n\n      adopt the external cluster rather than bootstrapping a new ceph cluster on microceph\n      bootstrap.\n\n      '\n    type: boolean\n  wal-devices:\n    default: ''\n    description: 'DSL expression to match block devices used as WAL carrier devices\n      for\n\n      config-driven enrollment triggered by osd-devices.\n\n\n      This option is ignored unless osd-devices is also set.\n\n      '\n    type: string\n  wal-size:\n    default: ''\n    description: 'Requested WAL partition size for devices selected by wal-devices.\n\n\n      This option is ignored unless osd-devices is also set.\n\n      '\n    type: string\n",
+      "created-at": "2026-08-19T15:39:48.363371+00:00",
+      "download": {
+        "hash-sha-256": "a240b5dff27f8a2a5a881350c4d4a7bdd9b53c301b41b57b96c979bb04c372b6",
+        "size": 24368894,
+        "url": "https://api.charmhub.io/api/v1/charms/download/BcMT3WaOBBrvzPEVK05CCsugg7iGIG00_331.charm"
+      },
+      "metadata-yaml": "bases:\n- channel: 22.04/stable\n  name: ubuntu\ndescription: 'MicroCeph is a lightweight way of deploying a Ceph cluster designed\n\n  to provide excellent performance, reliability, and scalability.\n\n  '\ndisplay-name: microceph\ndocs: https://discourse.charmhub.io/t/microceph-docs-index/12973\nextra-bindings:\n  admin: null\n  cluster: null\n  nfs: null\n  public: null\nmaintainer: Openstack Charmers <openstack-charmers@lists.ubuntu.com>\nname: microceph\npeers:\n  peers:\n    interface: ceph-peer\nprovides:\n  ceph:\n    interface: ceph-client\n  ceph-nfs:\n    interface: ceph-nfs-client\n  ceph-rgw-ready:\n    interface: ceph-rgw-client\n  cos-agent:\n    interface: cos_agent\n  mds:\n    interface: ceph-mds\n  radosgw:\n    interface: ceph-radosgw\n  remote-provider:\n    interface: microceph-remote\nrequires:\n  adopt-ceph:\n    interface: ceph-admin\n    optional: true\n  identity-service:\n    interface: keystone\n    optional: true\n  receive-ca-cert:\n    interface: certificate_transfer\n    optional: true\n  remote-requirer:\n    interface: microceph-remote\n    optional: true\n  traefik-route-rgw:\n    interface: traefik_route\n    optional: true\nstorage:\n  manual:\n    multiple:\n      range: 0-\n    type: block\n  osd-standalone:\n    minimum-size: 1G\n    multiple:\n      range: 0-\n    type: block\nsummary: MicroCeph is snap-deployed Ceph with built-in clustering\ntags:\n- microceph\n- storage\n- misc\n",
+      "relations": {
+        "provides": {
+          "ceph": {
+            "interface": "ceph-client"
+          },
+          "ceph-nfs": {
+            "interface": "ceph-nfs-client"
+          },
+          "ceph-rgw-ready": {
+            "interface": "ceph-rgw-client"
+          },
+          "cos-agent": {
+            "interface": "cos_agent"
+          },
+          "mds": {
+            "interface": "ceph-mds"
+          },
+          "radosgw": {
+            "interface": "ceph-radosgw"
+          },
+          "remote-provider": {
+            "interface": "microceph-remote"
+          }
+        },
+        "requires": {
+          "adopt-ceph": {
+            "interface": "ceph-admin"
+          },
+          "identity-service": {
+            "interface": "keystone"
+          },
+          "receive-ca-cert": {
+            "interface": "certificate_transfer"
+          },
+          "remote-requirer": {
+            "interface": "microceph-remote"
+          },
+          "traefik-route-rgw": {
+            "interface": "traefik_route"
+          }
+        }
+      },
+      "revision": 331,
+      "version": "331"
+    }
+  },
+  "id": "BcMT3WaOBBrvzPEVK05CCsugg7iGIG00",
+  "name": "microceph",
+  "type": "charm"
+}

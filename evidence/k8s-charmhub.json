@@ -1,0 +1,3561 @@
+{
+  "channel-map": [
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.36/stable",
+        "released-at": "2026-11-30T20:38:00.445709+00:00",
+        "risk": "stable",
+        "track": "1.36"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-28T03:57:41.880295+00:00",
+        "download": {
+          "hash-sha-256": "491c1d150152b03377012a36154d15141961afa6b281afb72a4e57011210e25f",
+          "size": 15566149,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2050.charm"
+        },
+        "revision": 2050,
+        "version": "d62005d8"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.36/stable",
+        "released-at": "2026-11-30T20:38:00.429784+00:00",
+        "risk": "stable",
+        "track": "1.36"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-28T03:57:37.812893+00:00",
+        "download": {
+          "hash-sha-256": "3bbf41ae04ae8ebe6af9dbcd47ec5a14a589f6285ae8132044ff4dcca82a3886",
+          "size": 15190150,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2049.charm"
+        },
+        "revision": 2049,
+        "version": "d62005d8"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "1.36/stable",
+        "released-at": "2026-11-30T20:38:00.414233+00:00",
+        "risk": "stable",
+        "track": "1.36"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-28T03:57:50.609578+00:00",
+        "download": {
+          "hash-sha-256": "f22058b645fae55eac789bcd234bf353c08c2cc5bb23abda38a4202fc5d25c58",
+          "size": 16004246,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2052.charm"
+        },
+        "revision": 2052,
+        "version": "d62005d8"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "1.36/stable",
+        "released-at": "2026-11-30T20:38:00.373915+00:00",
+        "risk": "stable",
+        "track": "1.36"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-28T03:57:47.270876+00:00",
+        "download": {
+          "hash-sha-256": "67d6529abc4be61d91e82dcfc304a4fa5d3872cb199dba2ca2001cd83852f67d",
+          "size": 15639716,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2051.charm"
+        },
+        "revision": 2051,
+        "version": "d62005d8"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.36/candidate",
+        "released-at": "2026-11-29T11:26:19.937108+00:00",
+        "risk": "candidate",
+        "track": "1.36"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-28T03:57:41.880295+00:00",
+        "download": {
+          "hash-sha-256": "491c1d150152b03377012a36154d15141961afa6b281afb72a4e57011210e25f",
+          "size": 15566149,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2050.charm"
+        },
+        "revision": 2050,
+        "version": "d62005d8"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.36/candidate",
+        "released-at": "2026-11-29T11:26:19.932325+00:00",
+        "risk": "candidate",
+        "track": "1.36"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-28T03:57:37.812893+00:00",
+        "download": {
+          "hash-sha-256": "3bbf41ae04ae8ebe6af9dbcd47ec5a14a589f6285ae8132044ff4dcca82a3886",
+          "size": 15190150,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2049.charm"
+        },
+        "revision": 2049,
+        "version": "d62005d8"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "1.36/candidate",
+        "released-at": "2026-11-29T11:26:19.925273+00:00",
+        "risk": "candidate",
+        "track": "1.36"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-28T03:57:50.609578+00:00",
+        "download": {
+          "hash-sha-256": "f22058b645fae55eac789bcd234bf353c08c2cc5bb23abda38a4202fc5d25c58",
+          "size": 16004246,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2052.charm"
+        },
+        "revision": 2052,
+        "version": "d62005d8"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "1.36/candidate",
+        "released-at": "2026-11-29T11:26:19.929714+00:00",
+        "risk": "candidate",
+        "track": "1.36"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-28T03:57:47.270876+00:00",
+        "download": {
+          "hash-sha-256": "67d6529abc4be61d91e82dcfc304a4fa5d3872cb199dba2ca2001cd83852f67d",
+          "size": 15639716,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2051.charm"
+        },
+        "revision": 2051,
+        "version": "d62005d8"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.36/beta",
+        "released-at": "2026-11-28T03:57:44.160407+00:00",
+        "risk": "beta",
+        "track": "1.36"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-28T03:57:41.880295+00:00",
+        "download": {
+          "hash-sha-256": "491c1d150152b03377012a36154d15141961afa6b281afb72a4e57011210e25f",
+          "size": 15566149,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2050.charm"
+        },
+        "revision": 2050,
+        "version": "d62005d8"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.36/beta",
+        "released-at": "2026-11-28T03:57:40.089752+00:00",
+        "risk": "beta",
+        "track": "1.36"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-28T03:57:37.812893+00:00",
+        "download": {
+          "hash-sha-256": "3bbf41ae04ae8ebe6af9dbcd47ec5a14a589f6285ae8132044ff4dcca82a3886",
+          "size": 15190150,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2049.charm"
+        },
+        "revision": 2049,
+        "version": "d62005d8"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "1.36/beta",
+        "released-at": "2026-11-28T03:57:52.915899+00:00",
+        "risk": "beta",
+        "track": "1.36"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-28T03:57:50.609578+00:00",
+        "download": {
+          "hash-sha-256": "f22058b645fae55eac789bcd234bf353c08c2cc5bb23abda38a4202fc5d25c58",
+          "size": 16004246,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2052.charm"
+        },
+        "revision": 2052,
+        "version": "d62005d8"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "1.36/beta",
+        "released-at": "2026-11-28T03:57:49.359429+00:00",
+        "risk": "beta",
+        "track": "1.36"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-28T03:57:47.270876+00:00",
+        "download": {
+          "hash-sha-256": "67d6529abc4be61d91e82dcfc304a4fa5d3872cb199dba2ca2001cd83852f67d",
+          "size": 15639716,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2051.charm"
+        },
+        "revision": 2051,
+        "version": "d62005d8"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/candidate",
+        "released-at": "2026-11-28T04:00:54.834922+00:00",
+        "risk": "candidate",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2025-03-19T16:09:58.688743+00:00",
+        "download": {
+          "hash-sha-256": "caedbe24cadbde3d2970c91822b978ec4bf7bfc03dbd3537585bfb86d2fd9c6f",
+          "size": 9989689,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_578.charm"
+        },
+        "revision": 578,
+        "version": "578"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/candidate",
+        "released-at": "2026-11-28T04:00:54.910023+00:00",
+        "risk": "candidate",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2025-03-19T16:09:50.084204+00:00",
+        "download": {
+          "hash-sha-256": "a321830746f80651bd80349dc845492cb5911a5ba01bab3e7c118b19bce07790",
+          "size": 9576114,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_576.charm"
+        },
+        "revision": 576,
+        "version": "576"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/candidate",
+        "released-at": "2026-11-28T04:00:54.718909+00:00",
+        "risk": "candidate",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-12T13:06:23.397611+00:00",
+        "download": {
+          "hash-sha-256": "483a984ee30bbc9714bba1d82bb9066127cd5dc2b8452932efffea6483ec5ae5",
+          "size": 10508859,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1900.charm"
+        },
+        "revision": 1900,
+        "version": "1900"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/candidate",
+        "released-at": "2026-11-28T04:00:54.836775+00:00",
+        "risk": "candidate",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-12T13:06:37.753672+00:00",
+        "download": {
+          "hash-sha-256": "32837467716f905ddbcbe9e518a8a20b502cbe03277177fdcf5d96a8de78a694",
+          "size": 10151755,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1901.charm"
+        },
+        "revision": 1901,
+        "version": "1901"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/candidate",
+        "released-at": "2026-11-28T04:00:55.025996+00:00",
+        "risk": "candidate",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-19T21:01:48.062968+00:00",
+        "download": {
+          "hash-sha-256": "8106e0e719a8d1e3dca98abf988485178a680f1b32a75463b66523417628841e",
+          "size": 15567315,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2039.charm"
+        },
+        "revision": 2039,
+        "version": "490edda1"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/candidate",
+        "released-at": "2026-11-28T04:00:55.108376+00:00",
+        "risk": "candidate",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-19T21:01:33.634449+00:00",
+        "download": {
+          "hash-sha-256": "2426ac0899aaebd64949683bbc3a4262963788f9ad1750cacc562d5090464368",
+          "size": 15191635,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2037.charm"
+        },
+        "revision": 2037,
+        "version": "490edda1"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/candidate",
+        "released-at": "2026-11-28T04:00:54.995897+00:00",
+        "risk": "candidate",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-19T16:55:57.676769+00:00",
+        "download": {
+          "hash-sha-256": "b5bba08a8f45882149f92b7f6ff2204ea169ecaae8a5ef7eb6dc3fa9bf9a20a4",
+          "size": 16006331,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2034.charm"
+        },
+        "revision": 2034,
+        "version": "2034"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/candidate",
+        "released-at": "2026-11-28T04:00:54.866968+00:00",
+        "risk": "candidate",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-19T21:01:42.478458+00:00",
+        "download": {
+          "hash-sha-256": "977535c69bb432fe17e01c1978a5c15926e3cec3bd9c0e9c66e4cf25b61e78a0",
+          "size": 15642385,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2038.charm"
+        },
+        "revision": 2038,
+        "version": "490edda1"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/beta",
+        "released-at": "2026-11-28T03:59:37.632653+00:00",
+        "risk": "beta",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2025-03-19T16:09:58.688743+00:00",
+        "download": {
+          "hash-sha-256": "caedbe24cadbde3d2970c91822b978ec4bf7bfc03dbd3537585bfb86d2fd9c6f",
+          "size": 9989689,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_578.charm"
+        },
+        "revision": 578,
+        "version": "578"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/beta",
+        "released-at": "2026-11-28T03:59:37.487877+00:00",
+        "risk": "beta",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2025-03-19T16:09:50.084204+00:00",
+        "download": {
+          "hash-sha-256": "a321830746f80651bd80349dc845492cb5911a5ba01bab3e7c118b19bce07790",
+          "size": 9576114,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_576.charm"
+        },
+        "revision": 576,
+        "version": "576"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/beta",
+        "released-at": "2026-11-28T03:59:37.705374+00:00",
+        "risk": "beta",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-12T13:06:23.397611+00:00",
+        "download": {
+          "hash-sha-256": "483a984ee30bbc9714bba1d82bb9066127cd5dc2b8452932efffea6483ec5ae5",
+          "size": 10508859,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1900.charm"
+        },
+        "revision": 1900,
+        "version": "1900"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/beta",
+        "released-at": "2026-11-28T03:59:37.504919+00:00",
+        "risk": "beta",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-12T13:06:37.753672+00:00",
+        "download": {
+          "hash-sha-256": "32837467716f905ddbcbe9e518a8a20b502cbe03277177fdcf5d96a8de78a694",
+          "size": 10151755,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1901.charm"
+        },
+        "revision": 1901,
+        "version": "1901"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/beta",
+        "released-at": "2026-11-28T03:59:37.739361+00:00",
+        "risk": "beta",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-19T21:01:48.062968+00:00",
+        "download": {
+          "hash-sha-256": "8106e0e719a8d1e3dca98abf988485178a680f1b32a75463b66523417628841e",
+          "size": 15567315,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2039.charm"
+        },
+        "revision": 2039,
+        "version": "490edda1"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/beta",
+        "released-at": "2026-11-28T03:59:37.688405+00:00",
+        "risk": "beta",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-19T21:01:33.634449+00:00",
+        "download": {
+          "hash-sha-256": "2426ac0899aaebd64949683bbc3a4262963788f9ad1750cacc562d5090464368",
+          "size": 15191635,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2037.charm"
+        },
+        "revision": 2037,
+        "version": "490edda1"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/beta",
+        "released-at": "2026-11-28T03:59:37.559779+00:00",
+        "risk": "beta",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-19T16:55:57.676769+00:00",
+        "download": {
+          "hash-sha-256": "b5bba08a8f45882149f92b7f6ff2204ea169ecaae8a5ef7eb6dc3fa9bf9a20a4",
+          "size": 16006331,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2034.charm"
+        },
+        "revision": 2034,
+        "version": "2034"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/beta",
+        "released-at": "2026-11-28T03:59:37.596989+00:00",
+        "risk": "beta",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-19T21:01:42.478458+00:00",
+        "download": {
+          "hash-sha-256": "977535c69bb432fe17e01c1978a5c15926e3cec3bd9c0e9c66e4cf25b61e78a0",
+          "size": 15642385,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2038.charm"
+        },
+        "revision": 2038,
+        "version": "490edda1"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/edge",
+        "released-at": "2025-03-19T16:10:00.484422+00:00",
+        "risk": "edge",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2025-03-19T16:09:58.688743+00:00",
+        "download": {
+          "hash-sha-256": "caedbe24cadbde3d2970c91822b978ec4bf7bfc03dbd3537585bfb86d2fd9c6f",
+          "size": 9989689,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_578.charm"
+        },
+        "revision": 578,
+        "version": "578"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/edge",
+        "released-at": "2025-03-19T16:09:51.856744+00:00",
+        "risk": "edge",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2025-03-19T16:09:50.084204+00:00",
+        "download": {
+          "hash-sha-256": "a321830746f80651bd80349dc845492cb5911a5ba01bab3e7c118b19bce07790",
+          "size": 9576114,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_576.charm"
+        },
+        "revision": 576,
+        "version": "576"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/edge",
+        "released-at": "2026-05-12T13:06:27.473018+00:00",
+        "risk": "edge",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-12T13:06:23.397611+00:00",
+        "download": {
+          "hash-sha-256": "483a984ee30bbc9714bba1d82bb9066127cd5dc2b8452932efffea6483ec5ae5",
+          "size": 10508859,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1900.charm"
+        },
+        "revision": 1900,
+        "version": "1900"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/edge",
+        "released-at": "2026-05-12T13:06:39.266228+00:00",
+        "risk": "edge",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-12T13:06:37.753672+00:00",
+        "download": {
+          "hash-sha-256": "32837467716f905ddbcbe9e518a8a20b502cbe03277177fdcf5d96a8de78a694",
+          "size": 10151755,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1901.charm"
+        },
+        "revision": 1901,
+        "version": "1901"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/edge",
+        "released-at": "2026-12-01T14:48:53.390143+00:00",
+        "risk": "edge",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-01T14:48:50.357976+00:00",
+        "download": {
+          "hash-sha-256": "a68a562aad8154718d217975bbeb4bae709350066174e1f8ce599e80603f57a6",
+          "size": 15566935,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2053.charm"
+        },
+        "revision": 2053,
+        "version": "ccbe63c5"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/edge",
+        "released-at": "2026-12-01T14:51:03.797202+00:00",
+        "risk": "edge",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-01T14:51:01.852435+00:00",
+        "download": {
+          "hash-sha-256": "90dc5a957b2e7fc7662b387ab96f4cfb0e3303329de425b768eb9a06befd0957",
+          "size": 15191128,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2055.charm"
+        },
+        "revision": 2055,
+        "version": "ccbe63c5"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/edge",
+        "released-at": "2026-12-01T14:49:00.711711+00:00",
+        "risk": "edge",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-01T14:48:58.721974+00:00",
+        "download": {
+          "hash-sha-256": "876916a2021049d03a6b12f905db14129da0f2cd1eeb8d8933919f6258169a2b",
+          "size": 16005037,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2054.charm"
+        },
+        "revision": 2054,
+        "version": "ccbe63c5"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        },
+        "name": "latest/edge",
+        "released-at": "2026-12-01T14:51:11.959175+00:00",
+        "risk": "edge",
+        "track": "latest"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "26.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-01T14:51:09.316145+00:00",
+        "download": {
+          "hash-sha-256": "ae89adf59eaefc0f2b595be03a2585d43317cb01451e6164bb08a11c1142e167",
+          "size": 15640580,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2056.charm"
+        },
+        "revision": 2056,
+        "version": "ccbe63c5"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.35/stable",
+        "released-at": "2026-02-17T02:50:25.906413+00:00",
+        "risk": "stable",
+        "track": "1.35"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-02-11T23:17:24.414318+00:00",
+        "download": {
+          "hash-sha-256": "c3c01c9d799dcfc1d3c218140c5aedc2dfa38e19ccabf86e14725e1397956a5c",
+          "size": 10585047,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1845.charm"
+        },
+        "revision": 1845,
+        "version": "1845"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.35/stable",
+        "released-at": "2026-02-17T02:50:25.906413+00:00",
+        "risk": "stable",
+        "track": "1.35"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-02-11T23:56:09.159692+00:00",
+        "download": {
+          "hash-sha-256": "243785391eb95f47e568c7a4916b7a059e767d6505c4397e7db4e9f5602bed15",
+          "size": 10230278,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1854.charm"
+        },
+        "revision": 1854,
+        "version": "1854"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.35/stable",
+        "released-at": "2026-02-17T02:50:25.906413+00:00",
+        "risk": "stable",
+        "track": "1.35"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-02-11T23:18:29.025509+00:00",
+        "download": {
+          "hash-sha-256": "1ee7af1fb789bb4f86b2618715782e2da746cbff2c04f79ada689fc9baad62a3",
+          "size": 10856987,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1846.charm"
+        },
+        "revision": 1846,
+        "version": "1846"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.35/stable",
+        "released-at": "2026-02-17T02:50:25.906413+00:00",
+        "risk": "stable",
+        "track": "1.35"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-02-11T23:56:15.050629+00:00",
+        "download": {
+          "hash-sha-256": "2a5566a10a942ed4092128982beab70c8fca9a01c179ce950fe2bb55f86ff1b4",
+          "size": 10479585,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1855.charm"
+        },
+        "revision": 1855,
+        "version": "1855"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.35/candidate",
+        "released-at": "2026-11-03T13:01:05.665628+00:00",
+        "risk": "candidate",
+        "track": "1.35"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-08-20T18:26:01.083072+00:00",
+        "download": {
+          "hash-sha-256": "c7f5229ece15c1ff605501729a4b1bc287ee889b28ca0aed3ef3377f49db0ce6",
+          "size": 14169489,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1947.charm"
+        },
+        "revision": 1947,
+        "version": "04348e61"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.35/candidate",
+        "released-at": "2026-11-03T13:01:06.469953+00:00",
+        "risk": "candidate",
+        "track": "1.35"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-02T03:11:25.480971+00:00",
+        "download": {
+          "hash-sha-256": "e8716105eb2eaac6de7ec4c04721246a3e90e8992b6439cd72d5e5adb3cefb64",
+          "size": 13814477,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2014.charm"
+        },
+        "revision": 2014,
+        "version": "3698bf6d"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.35/candidate",
+        "released-at": "2026-11-03T13:01:05.101569+00:00",
+        "risk": "candidate",
+        "track": "1.35"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-13T06:57:29.998053+00:00",
+        "download": {
+          "hash-sha-256": "9c32ce2370cc4bd46ea01a1fffcbf88b020ff33af94bddaf2460ba00c7a36a1c",
+          "size": 10856983,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1915.charm"
+        },
+        "revision": 1915,
+        "version": "1915"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.35/candidate",
+        "released-at": "2026-11-03T13:01:04.848854+00:00",
+        "risk": "candidate",
+        "track": "1.35"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-13T06:57:15.280935+00:00",
+        "download": {
+          "hash-sha-256": "1e6c673e044e563e75542ab59f032e6cf48b696e0e4ceb7c1e92a73b4c10716a",
+          "size": 10479582,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1911.charm"
+        },
+        "revision": 1911,
+        "version": "1911"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.35/beta",
+        "released-at": "2026-08-20T18:26:03.412439+00:00",
+        "risk": "beta",
+        "track": "1.35"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-08-20T18:26:01.083072+00:00",
+        "download": {
+          "hash-sha-256": "c7f5229ece15c1ff605501729a4b1bc287ee889b28ca0aed3ef3377f49db0ce6",
+          "size": 14169489,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1947.charm"
+        },
+        "revision": 1947,
+        "version": "04348e61"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.35/beta",
+        "released-at": "2026-11-18T08:26:28.964692+00:00",
+        "risk": "beta",
+        "track": "1.35"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-18T08:26:26.064456+00:00",
+        "download": {
+          "hash-sha-256": "d064e037953417247ee8851764d9f4672f19221c07fd46f72639185f6447d07d",
+          "size": 13814355,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2031.charm"
+        },
+        "revision": 2031,
+        "version": "148b1c9a"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.35/beta",
+        "released-at": "2026-05-13T06:57:32.484606+00:00",
+        "risk": "beta",
+        "track": "1.35"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-13T06:57:29.998053+00:00",
+        "download": {
+          "hash-sha-256": "9c32ce2370cc4bd46ea01a1fffcbf88b020ff33af94bddaf2460ba00c7a36a1c",
+          "size": 10856983,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1915.charm"
+        },
+        "revision": 1915,
+        "version": "1915"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.35/beta",
+        "released-at": "2026-05-13T06:57:17.469959+00:00",
+        "risk": "beta",
+        "track": "1.35"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-13T06:57:15.280935+00:00",
+        "download": {
+          "hash-sha-256": "1e6c673e044e563e75542ab59f032e6cf48b696e0e4ceb7c1e92a73b4c10716a",
+          "size": 10479582,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1911.charm"
+        },
+        "revision": 1911,
+        "version": "1911"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.34/stable",
+        "released-at": "2026-02-16T23:06:52.421384+00:00",
+        "risk": "stable",
+        "track": "1.34"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-02-11T23:09:55.408578+00:00",
+        "download": {
+          "hash-sha-256": "24a4ec91ac33b0973ae997d8026b09b9efd6a869a2fe0febde64232e028a7b2c",
+          "size": 10579978,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1843.charm"
+        },
+        "revision": 1843,
+        "version": "1843"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.34/stable",
+        "released-at": "2026-02-16T23:06:52.421384+00:00",
+        "risk": "stable",
+        "track": "1.34"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-02-11T23:50:49.796072+00:00",
+        "download": {
+          "hash-sha-256": "a8fc135a1c48c7ca930cb3a8ae374f134ddc8dceff371faa9ef8b92ffd5ad7bb",
+          "size": 10225205,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1852.charm"
+        },
+        "revision": 1852,
+        "version": "1852"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.34/stable",
+        "released-at": "2026-02-16T23:06:52.421384+00:00",
+        "risk": "stable",
+        "track": "1.34"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-02-11T23:10:11.767249+00:00",
+        "download": {
+          "hash-sha-256": "7fa5cc3373ab0be174ba09e1ecb57f958305b90c27f8822daabbc3627ba86dd8",
+          "size": 10851914,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1844.charm"
+        },
+        "revision": 1844,
+        "version": "1844"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.34/stable",
+        "released-at": "2026-02-16T23:06:52.421384+00:00",
+        "risk": "stable",
+        "track": "1.34"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-02-11T23:50:56.148713+00:00",
+        "download": {
+          "hash-sha-256": "83cb326d4ef713d4d4f45c2eb065bdf0bdc724ded151b923cae7adfc8fcc0ac4",
+          "size": 10474513,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1853.charm"
+        },
+        "revision": 1853,
+        "version": "1853"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.34/candidate",
+        "released-at": "2026-11-03T13:00:54.115003+00:00",
+        "risk": "candidate",
+        "track": "1.34"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-01T03:06:38.860763+00:00",
+        "download": {
+          "hash-sha-256": "1268b438cf28c09ffd3d5819e41a73f8e1c681ddbd104153946f5bb8b0e36f4a",
+          "size": 14156881,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2010.charm"
+        },
+        "revision": 2010,
+        "version": "ea355ae7"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.34/candidate",
+        "released-at": "2026-11-03T13:00:53.761493+00:00",
+        "risk": "candidate",
+        "track": "1.34"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-01T03:07:37.554427+00:00",
+        "download": {
+          "hash-sha-256": "b6dfb2bb94388ee8dc80209a465ad409f2b8ad56e9cb068fbaa6e529f77464ee",
+          "size": 13801303,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2011.charm"
+        },
+        "revision": 2011,
+        "version": "ea355ae7"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.34/candidate",
+        "released-at": "2026-11-03T13:00:53.605176+00:00",
+        "risk": "candidate",
+        "track": "1.34"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-13T06:57:25.740772+00:00",
+        "download": {
+          "hash-sha-256": "7c4f1a64c1fe7d26f20fbdb4a6bfa5ebcb6fa5fcfa7d0e4d761a9aaa5336e97b",
+          "size": 10851910,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1914.charm"
+        },
+        "revision": 1914,
+        "version": "1914"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.34/candidate",
+        "released-at": "2026-11-03T13:00:54.767244+00:00",
+        "risk": "candidate",
+        "track": "1.34"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-13T06:57:03.774983+00:00",
+        "download": {
+          "hash-sha-256": "783953bdb8963b1866f8a88315cdb10fd858f1c2093b18c06031f9b98f8780f4",
+          "size": 10474508,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1907.charm"
+        },
+        "revision": 1907,
+        "version": "1907"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.34/beta",
+        "released-at": "2026-11-16T13:25:50.657586+00:00",
+        "risk": "beta",
+        "track": "1.34"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-16T13:25:47.621266+00:00",
+        "download": {
+          "hash-sha-256": "f5124008c19e4981ca15264a0ec5339910760221279c68192b4854c979acf79f",
+          "size": 14157186,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2027.charm"
+        },
+        "revision": 2027,
+        "version": "c1e98358"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.34/beta",
+        "released-at": "2026-11-16T13:25:49.809952+00:00",
+        "risk": "beta",
+        "track": "1.34"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-16T13:25:47.160377+00:00",
+        "download": {
+          "hash-sha-256": "83794028b8e93771fc44d15a9bd2e4b70614ef2447f958dc66993b9945a98513",
+          "size": 13802061,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2026.charm"
+        },
+        "revision": 2026,
+        "version": "c1e98358"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.34/beta",
+        "released-at": "2026-05-13T06:57:29.673914+00:00",
+        "risk": "beta",
+        "track": "1.34"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-13T06:57:25.740772+00:00",
+        "download": {
+          "hash-sha-256": "7c4f1a64c1fe7d26f20fbdb4a6bfa5ebcb6fa5fcfa7d0e4d761a9aaa5336e97b",
+          "size": 10851910,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1914.charm"
+        },
+        "revision": 1914,
+        "version": "1914"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.34/beta",
+        "released-at": "2026-05-13T06:57:06.910786+00:00",
+        "risk": "beta",
+        "track": "1.34"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-13T06:57:03.774983+00:00",
+        "download": {
+          "hash-sha-256": "783953bdb8963b1866f8a88315cdb10fd858f1c2093b18c06031f9b98f8780f4",
+          "size": 10474508,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1907.charm"
+        },
+        "revision": 1907,
+        "version": "1907"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.33/stable",
+        "released-at": "2026-02-16T23:10:32.735508+00:00",
+        "risk": "stable",
+        "track": "1.33"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-02-11T23:03:22.342187+00:00",
+        "download": {
+          "hash-sha-256": "9a982ffdd075f24c200fc738bfd22021761d0210d8204b84ad143178a202e035",
+          "size": 10454107,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1841.charm"
+        },
+        "revision": 1841,
+        "version": "1841"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.33/stable",
+        "released-at": "2026-02-16T23:10:32.735508+00:00",
+        "risk": "stable",
+        "track": "1.33"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-02-11T23:45:25.048765+00:00",
+        "download": {
+          "hash-sha-256": "a10e3fb75f8f7af4e488bcc6a70821258693415ca479139073e9a74bfe46a1af",
+          "size": 10065710,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1850.charm"
+        },
+        "revision": 1850,
+        "version": "1850"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.33/stable",
+        "released-at": "2026-02-16T23:10:32.735508+00:00",
+        "risk": "stable",
+        "track": "1.33"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-02-11T23:03:37.278099+00:00",
+        "download": {
+          "hash-sha-256": "66a8a6df2a3161594cff49fc733d4a472c47009f393b63def8eb2945577eb071",
+          "size": 10713717,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1842.charm"
+        },
+        "revision": 1842,
+        "version": "1842"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.33/stable",
+        "released-at": "2026-02-16T23:10:32.735508+00:00",
+        "risk": "stable",
+        "track": "1.33"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-02-11T23:45:33.857594+00:00",
+        "download": {
+          "hash-sha-256": "c663d1aed2db734a5826c8ab22893aa46ef3cf75496af527016db768a3678652",
+          "size": 10314213,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1851.charm"
+        },
+        "revision": 1851,
+        "version": "1851"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.33/candidate",
+        "released-at": "2026-11-03T12:59:21.683369+00:00",
+        "risk": "candidate",
+        "track": "1.33"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-02T03:11:20.595225+00:00",
+        "download": {
+          "hash-sha-256": "a8bb5a46a104fd3c4aa09a6aa4229d08cfedf2d8f62edf4ee39897ad52b6d056",
+          "size": 13596268,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2013.charm"
+        },
+        "revision": 2013,
+        "version": "f8d8bc84"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.33/candidate",
+        "released-at": "2026-11-03T12:59:21.691918+00:00",
+        "risk": "candidate",
+        "track": "1.33"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-09-14T14:56:45.318254+00:00",
+        "download": {
+          "hash-sha-256": "0e463271fe2f42a7de071ce270089c2470f407d8b03893cc9dc169a9e4f0c28b",
+          "size": 13175803,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1984.charm"
+        },
+        "revision": 1984,
+        "version": "30b7acf2"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.33/candidate",
+        "released-at": "2026-11-03T12:59:21.727656+00:00",
+        "risk": "candidate",
+        "track": "1.33"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-13T06:57:24.342698+00:00",
+        "download": {
+          "hash-sha-256": "c2af2eb3ae2896f601307c2f4eeae055018095a060cec91bd04bef16a436ca35",
+          "size": 10713714,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1913.charm"
+        },
+        "revision": 1913,
+        "version": "1913"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.33/candidate",
+        "released-at": "2026-11-03T12:59:21.632764+00:00",
+        "risk": "candidate",
+        "track": "1.33"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-13T06:56:55.708799+00:00",
+        "download": {
+          "hash-sha-256": "c6d2dd5b5fcf847f7daaf6bde90d7a713616598a2f9283abe486f99a6f6a0ace",
+          "size": 10314210,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1906.charm"
+        },
+        "revision": 1906,
+        "version": "1906"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.33/beta",
+        "released-at": "2026-11-17T09:21:06.632188+00:00",
+        "risk": "beta",
+        "track": "1.33"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-17T09:21:03.150892+00:00",
+        "download": {
+          "hash-sha-256": "3d3af538596a4a5f0addda9ad3c2bca25d9e7ff60cd3b656b2ce0a11e87821fa",
+          "size": 13595741,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2029.charm"
+        },
+        "revision": 2029,
+        "version": "6bba3513"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.33/beta",
+        "released-at": "2026-11-18T09:22:01.330499+00:00",
+        "risk": "beta",
+        "track": "1.33"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-18T09:21:57.761773+00:00",
+        "download": {
+          "hash-sha-256": "afad0597b007e8b2f367020379567ec2fde34c8b354ee0908df18634d9da223b",
+          "size": 13175088,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2032.charm"
+        },
+        "revision": 2032,
+        "version": "7c7a94fb"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.33/beta",
+        "released-at": "2026-05-13T06:57:26.931490+00:00",
+        "risk": "beta",
+        "track": "1.33"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-13T06:57:24.342698+00:00",
+        "download": {
+          "hash-sha-256": "c2af2eb3ae2896f601307c2f4eeae055018095a060cec91bd04bef16a436ca35",
+          "size": 10713714,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1913.charm"
+        },
+        "revision": 1913,
+        "version": "1913"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.33/beta",
+        "released-at": "2026-05-13T06:56:57.937893+00:00",
+        "risk": "beta",
+        "track": "1.33"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-13T06:56:55.708799+00:00",
+        "download": {
+          "hash-sha-256": "c6d2dd5b5fcf847f7daaf6bde90d7a713616598a2f9283abe486f99a6f6a0ace",
+          "size": 10314210,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1906.charm"
+        },
+        "revision": 1906,
+        "version": "1906"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/stable",
+        "released-at": "2026-05-18T15:23:41.104959+00:00",
+        "risk": "stable",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-18T14:40:45.491418+00:00",
+        "download": {
+          "hash-sha-256": "89d9f27ce08716cabce26c3b712482aa656cf1168edece48f796ad314d03277e",
+          "size": 6159818,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1918.charm"
+        },
+        "revision": 1918,
+        "version": "1918"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/stable",
+        "released-at": "2026-05-18T15:23:40.489117+00:00",
+        "risk": "stable",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-18T14:40:36.045404+00:00",
+        "download": {
+          "hash-sha-256": "2435423fade9b864bc4d767739715d13e6e7a11543cbc09eec368a726e9a92c2",
+          "size": 3137817,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1916.charm"
+        },
+        "revision": 1916,
+        "version": "1916"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/stable",
+        "released-at": "2026-05-18T15:23:40.661786+00:00",
+        "risk": "stable",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-18T14:40:56.330738+00:00",
+        "download": {
+          "hash-sha-256": "939cc561392044bef3d897a2be4ed54499ffd7e456573999ea170c57b6f2e54c",
+          "size": 6489688,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1920.charm"
+        },
+        "revision": 1920,
+        "version": "1920"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/stable",
+        "released-at": "2026-05-18T15:23:40.764001+00:00",
+        "risk": "stable",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-18T14:40:44.797695+00:00",
+        "download": {
+          "hash-sha-256": "0889942a360c89bc3e5268132353e9a7334b0d78ad2204d68c51393c02a9dc54",
+          "size": 3286126,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1917.charm"
+        },
+        "revision": 1917,
+        "version": "1917"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/stable",
+        "released-at": "2026-05-18T15:23:40.661509+00:00",
+        "risk": "stable",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-18T14:41:08.717003+00:00",
+        "download": {
+          "hash-sha-256": "2635f00dc8521f51f9237699f909b4fd696aeb5ec32ecdbbe1d5802bf3f03d59",
+          "size": 6372573,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1921.charm"
+        },
+        "revision": 1921,
+        "version": "1921"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/stable",
+        "released-at": "2026-05-18T15:23:40.646101+00:00",
+        "risk": "stable",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-18T14:40:53.734083+00:00",
+        "download": {
+          "hash-sha-256": "c41e2ba645293499d3166a977e4bf30ad0b204a895ec92238c77f43e19e38763",
+          "size": 3506774,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1919.charm"
+        },
+        "revision": 1919,
+        "version": "1919"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/candidate",
+        "released-at": "2026-05-18T15:01:28.952890+00:00",
+        "risk": "candidate",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-18T14:40:45.491418+00:00",
+        "download": {
+          "hash-sha-256": "89d9f27ce08716cabce26c3b712482aa656cf1168edece48f796ad314d03277e",
+          "size": 6159818,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1918.charm"
+        },
+        "revision": 1918,
+        "version": "1918"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/candidate",
+        "released-at": "2026-05-18T15:01:29.362838+00:00",
+        "risk": "candidate",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-18T14:40:36.045404+00:00",
+        "download": {
+          "hash-sha-256": "2435423fade9b864bc4d767739715d13e6e7a11543cbc09eec368a726e9a92c2",
+          "size": 3137817,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1916.charm"
+        },
+        "revision": 1916,
+        "version": "1916"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/candidate",
+        "released-at": "2026-11-03T12:59:09.844790+00:00",
+        "risk": "candidate",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-01T03:08:07.369716+00:00",
+        "download": {
+          "hash-sha-256": "ab0fa396dc22d1fffc3454fdd26d2dc3f1e04a9d0f6db0a9ba3e8b5db387afbd",
+          "size": 8158298,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2012.charm"
+        },
+        "revision": 2012,
+        "version": "f51cf3c2"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/candidate",
+        "released-at": "2026-11-03T12:59:09.820446+00:00",
+        "risk": "candidate",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-09-21T17:18:05.095345+00:00",
+        "download": {
+          "hash-sha-256": "880f384085ac6b9eb3747dfa7e0aff0f523c58a150599a5a952fdadd0b7b89fc",
+          "size": 5433699,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1987.charm"
+        },
+        "revision": 1987,
+        "version": "8d91a418"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/candidate",
+        "released-at": "2026-05-18T15:01:29.059726+00:00",
+        "risk": "candidate",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-18T14:41:08.717003+00:00",
+        "download": {
+          "hash-sha-256": "2635f00dc8521f51f9237699f909b4fd696aeb5ec32ecdbbe1d5802bf3f03d59",
+          "size": 6372573,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1921.charm"
+        },
+        "revision": 1921,
+        "version": "1921"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/candidate",
+        "released-at": "2026-05-18T15:01:29.076021+00:00",
+        "risk": "candidate",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-18T14:40:53.734083+00:00",
+        "download": {
+          "hash-sha-256": "c41e2ba645293499d3166a977e4bf30ad0b204a895ec92238c77f43e19e38763",
+          "size": 3506774,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1919.charm"
+        },
+        "revision": 1919,
+        "version": "1919"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/beta",
+        "released-at": "2026-12-04T22:59:10.272767+00:00",
+        "risk": "beta",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-04T22:59:08.278304+00:00",
+        "download": {
+          "hash-sha-256": "e828aeb166bf46ba0004ece47af98b85067f7e10c01e89d14cc829463d95ef19",
+          "size": 8030350,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2060.charm"
+        },
+        "revision": 2060,
+        "version": "fd8b4e0a"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/beta",
+        "released-at": "2026-12-05T01:06:46.117858+00:00",
+        "risk": "beta",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-05T01:06:43.979356+00:00",
+        "download": {
+          "hash-sha-256": "b89e28fc3bbaa38bd62954ec4753826679bc4d39cce88bb3ee52756ebe8e5d80",
+          "size": 5429534,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2063.charm"
+        },
+        "revision": 2063,
+        "version": "fd8b4e0a"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/beta",
+        "released-at": "2026-11-01T03:08:09.385705+00:00",
+        "risk": "beta",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-11-01T03:08:07.369716+00:00",
+        "download": {
+          "hash-sha-256": "ab0fa396dc22d1fffc3454fdd26d2dc3f1e04a9d0f6db0a9ba3e8b5db387afbd",
+          "size": 8158298,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2012.charm"
+        },
+        "revision": 2012,
+        "version": "f51cf3c2"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/beta",
+        "released-at": "2026-12-05T01:06:53.713163+00:00",
+        "risk": "beta",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-05T01:06:51.628290+00:00",
+        "download": {
+          "hash-sha-256": "44fa03343bffd75a955bf9eca1509318c951db7ac1859a44a1c7d226df58d845",
+          "size": 5429173,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2064.charm"
+        },
+        "revision": 2064,
+        "version": "fd8b4e0a"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/beta",
+        "released-at": "2026-05-18T14:41:10.880279+00:00",
+        "risk": "beta",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-05-18T14:41:08.717003+00:00",
+        "download": {
+          "hash-sha-256": "2635f00dc8521f51f9237699f909b4fd696aeb5ec32ecdbbe1d5802bf3f03d59",
+          "size": 6372573,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_1921.charm"
+        },
+        "revision": 1921,
+        "version": "1921"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.32/beta",
+        "released-at": "2026-12-05T01:07:01.086660+00:00",
+        "risk": "beta",
+        "track": "1.32"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "unknown",
+          "language": "unknown"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2026-12-05T01:06:58.973185+00:00",
+        "download": {
+          "hash-sha-256": "7e07235a8dec7cd0940050bba1912eb726ba8fa7f582f684fc77776b87815040",
+          "size": 6692791,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2065.charm"
+        },
+        "revision": 2065,
+        "version": "fd8b4e0a"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "1.31/candidate",
+        "released-at": "2024-11-27T15:10:39.893693+00:00",
+        "risk": "candidate",
+        "track": "1.31"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-11-27T15:07:36.483567+00:00",
+        "download": {
+          "hash-sha-256": "aedb871f79ebfe60425410743a5a4eb94511cb5ec9a7e096cae0444738a6edf4",
+          "size": 8877503,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_141.charm"
+        },
+        "revision": 141,
+        "version": "141"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "1.31/candidate",
+        "released-at": "2024-12-11T18:57:20.573077+00:00",
+        "risk": "candidate",
+        "track": "1.31"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-11-27T15:07:37.954661+00:00",
+        "download": {
+          "hash-sha-256": "7d264f4bcec669bf587c2c9c54264a63fe0f04f0515d293f1a445dbd39669acb",
+          "size": 8877824,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_142.charm"
+        },
+        "revision": 142,
+        "version": "142"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.31/candidate",
+        "released-at": "2024-11-27T15:10:39.893693+00:00",
+        "risk": "candidate",
+        "track": "1.31"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-11-27T15:07:36.483567+00:00",
+        "download": {
+          "hash-sha-256": "aedb871f79ebfe60425410743a5a4eb94511cb5ec9a7e096cae0444738a6edf4",
+          "size": 8877503,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_141.charm"
+        },
+        "revision": 141,
+        "version": "141"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.31/candidate",
+        "released-at": "2024-12-11T18:57:20.573077+00:00",
+        "risk": "candidate",
+        "track": "1.31"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-11-27T15:07:37.954661+00:00",
+        "download": {
+          "hash-sha-256": "7d264f4bcec669bf587c2c9c54264a63fe0f04f0515d293f1a445dbd39669acb",
+          "size": 8877824,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_142.charm"
+        },
+        "revision": 142,
+        "version": "142"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.31/candidate",
+        "released-at": "2024-11-27T15:10:39.893693+00:00",
+        "risk": "candidate",
+        "track": "1.31"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-11-27T15:07:36.483567+00:00",
+        "download": {
+          "hash-sha-256": "aedb871f79ebfe60425410743a5a4eb94511cb5ec9a7e096cae0444738a6edf4",
+          "size": 8877503,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_141.charm"
+        },
+        "revision": 141,
+        "version": "141"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "arm64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.31/candidate",
+        "released-at": "2024-12-11T18:57:20.573077+00:00",
+        "risk": "candidate",
+        "track": "1.31"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "arm64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "arm64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "arm64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-11-27T15:07:37.954661+00:00",
+        "download": {
+          "hash-sha-256": "7d264f4bcec669bf587c2c9c54264a63fe0f04f0515d293f1a445dbd39669acb",
+          "size": 8877824,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_142.charm"
+        },
+        "revision": 142,
+        "version": "142"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "20.04",
+          "name": "ubuntu"
+        },
+        "name": "1.30/beta",
+        "released-at": "2024-05-23T20:31:41.370277+00:00",
+        "risk": "beta",
+        "track": "1.30"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-05-23T20:31:39.811311+00:00",
+        "download": {
+          "hash-sha-256": "24890c7f766718443c77a14ad16a516fd79a3bd0216e700cd2ef55f98c72387e",
+          "size": 3605161,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_65.charm"
+        },
+        "revision": 65,
+        "version": "65"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "22.04",
+          "name": "ubuntu"
+        },
+        "name": "1.30/beta",
+        "released-at": "2024-05-23T20:31:41.370277+00:00",
+        "risk": "beta",
+        "track": "1.30"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-05-23T20:31:39.811311+00:00",
+        "download": {
+          "hash-sha-256": "24890c7f766718443c77a14ad16a516fd79a3bd0216e700cd2ef55f98c72387e",
+          "size": 3605161,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_65.charm"
+        },
+        "revision": 65,
+        "version": "65"
+      }
+    },
+    {
+      "channel": {
+        "base": {
+          "architecture": "amd64",
+          "channel": "24.04",
+          "name": "ubuntu"
+        },
+        "name": "1.30/beta",
+        "released-at": "2024-05-23T20:31:41.370277+00:00",
+        "risk": "beta",
+        "track": "1.30"
+      },
+      "revision": {
+        "attributes": {
+          "framework": "operator",
+          "language": "python"
+        },
+        "bases": [
+          {
+            "architecture": "amd64",
+            "channel": "20.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "amd64",
+            "channel": "22.04",
+            "name": "ubuntu"
+          },
+          {
+            "architecture": "amd64",
+            "channel": "24.04",
+            "name": "ubuntu"
+          }
+        ],
+        "created-at": "2024-05-23T20:31:39.811311+00:00",
+        "download": {
+          "hash-sha-256": "24890c7f766718443c77a14ad16a516fd79a3bd0216e700cd2ef55f98c72387e",
+          "size": 3605161,
+          "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_65.charm"
+        },
+        "revision": 65,
+        "version": "65"
+      }
+    }
+  ],
+  "default-release": {
+    "channel": {
+      "base": {
+        "architecture": "amd64",
+        "channel": "26.04",
+        "name": "ubuntu"
+      },
+      "name": "1.36/stable",
+      "released-at": "2026-11-30T20:38:00.414233+00:00",
+      "risk": "stable",
+      "track": "1.36"
+    },
+    "resources": [
+      {
+        "created-at": "2024-11-21T18:16:18.823317",
+        "description": "Override charm defined snap installation script\n\nThis charm is designed to operate with a specific revision of snaps, overriding\nwith anything will indicate that the charm is running an unsupported configuration.\n\nContent Options:\n0-byte resource (Default) -- Use the charm defined snap installation script\n./snap-installation.yaml  -- Overrides the charm defined snap-installation.yaml\n./k8s_XXXX.snap           -- Overrides the charm with a specific snap file installed dangerously\n",
+        "download": {
+          "hash-sha-256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "hash-sha-384": "38b060a751ac96384cd9327eb1b1e36a21fdb71114be07434c0cc7bf63f6e1da274edebfe76f65fbd51ad2f14898b95b",
+          "hash-sha-512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e",
+          "hash-sha3-384": "0c63a75b845e4f7d01107d852e4c2485c51a50aaaa94fc61995e71bbee983a2ac3713831264adb47fb6bd1e058d5f004",
+          "size": 0,
+          "url": "https://api.charmhub.io/api/v1/resources/download/charm_5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij.snap-installation_2"
+        },
+        "filename": "snap-installation.tar.gz",
+        "name": "snap-installation",
+        "revision": 2,
+        "type": "file"
+      }
+    ],
+    "revision": {
+      "actions-yaml": "get-kubeconfig:\n  description: Retrieve Public Kubernetes cluster config, including credentials\n  params:\n    server:\n      description: Override the server endpoint with this field\n      type: string\npre-upgrade-check:\n  description: Run necessary pre-upgrade checks before executing a charm upgrade.\n",
+      "attributes": {
+        "framework": "unknown",
+        "language": "unknown"
+      },
+      "bases": [
+        {
+          "architecture": "amd64",
+          "channel": "26.04",
+          "name": "ubuntu"
+        }
+      ],
+      "bundle-yaml": "{}\n",
+      "config-yaml": "options:\n  bootstrap-datastore:\n    default: ''\n    description: \"The datastore to use in Canonical Kubernetes.\\nThis can only be\\\n      \\ reset after deployment.\\n\\nAllowed values are \\\"\\\", managed-etcd, dqlite and\\\n      \\ etcd.\\n\\n* \\\"\\\":           The charm will automatically bootstrap with the\\\n      \\ default\\n                datastore managed by the k8s snap.\\n* managed-etcd:\\\n      \\ The charm will bootstrap with a managed-etcd datastore.\\n* etcd:         The\\\n      \\ charm will bootstrap with an external etcd datastore.\\n                The\\\n      \\ charm will block until the etcd charm is integrated.\\n\"\n    type: string\n  bootstrap-node-taints:\n    default: ''\n    description: 'Space-separated list of taints to apply to this node at registration\n      time.\n\n\n      This config is only used at bootstrap time when Kubelet first registers the\n\n      node with Kubernetes. To change node taints after deploy time, use kubectl\n\n      instead.\n\n\n      For more information, see the upstream Kubernetes documentation about\n\n      taints:\n\n      https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/\n\n      '\n    type: string\n  bootstrap-pod-cidr:\n    default: ''\n    description: 'Comma-separated CIDR blocks for IP addresses that can be assigned\n\n      to pods within the cluster. Can contain at most 2 blocks, one for IPv4\n\n      and one for IPv6. If the value is \"\", the snap will automatically\n\n      assign a CIDR block for the pods.\n\n\n      After deployment it is not possible to change the size of\n\n      the IP range.\n\n\n      * \"192.0.2.0/24\"\n\n      * \"2001:db8::/32\"\n\n      * \"192.0.2.0/24,2001:db8::/32\"\n\n      * \"2001:db8::/32,192.0.2.0/24\"\n\n      '\n    type: string\n  bootstrap-service-cidr:\n    default: ''\n    description: 'Comma-separated CIDR blocks for IP addresses that can be assigned\n\n      to services within the cluster. Can contain at most 2 blocks, one for IPv4\n\n      and one for IPv6. If the value is \"\", the snap will automatically\n\n      assign a CIDR block for the services.\n\n\n      After deployment it is not possible to change the size of\n\n      the IP range.\n\n\n      * \"\" - The charm will bootstrap with the defaults from the k8s snap\n\n      * \"192.0.2.0/24\"\n\n      * \"2001:db8::/32\"\n\n      * \"192.0.2.0/24,2001:db8::/32\"\n\n      * \"2001:db8::/32,192.0.2.0/24\"\n\n      '\n    type: string\n  cluster-annotations:\n    default: ''\n    description: \"Space-separated list of (key/value) pairs) that can be\\nused to\\\n      \\ add arbitrary metadata configuration to the Canonical\\nKubernetes cluster.\\\n      \\ For more information, see the upstream Canonical\\nKubernetes documentation\\\n      \\ about annotations:\\n\\nhttps://documentation.ubuntu.com/canonical-kubernetes/latest/src/snap/reference/annotations/\\n\\\n      \\nAnnotations are merged with the existing cluster annotations: setting\\na key\\\n      \\ adds or updates its value, while annotations set out-of-band\\n(e.g. via the\\\n      \\ k8s CLI) are left untouched. To remove an annotation\\nfrom the cluster, set\\\n      \\ its value to \\\"-\\\".\\n\\nExample:\\n  e.g.: key1=value1 key2=value2\\nRemove an\\\n      \\ annotation:\\n  e.g.: key1=-\\n\"\n    type: string\n  containerd-custom-registries:\n    default: '[]'\n    description: \"Registry endpoints and credentials. Setting this config allows containerd\\n\\\n      to pull images from registries where auth is required.\\n\\nhttps://documentation.ubuntu.com/canonical-kubernetes/latest/charm/howto/custom-registry/\\n\\\n      \\nThe value for this config must be a JSON array of credential objects, like\\\n      \\ this:\\n  e.g.: [{\\\"url\\\": \\\"https://registry.example.com\\\", \\\"host\\\": \\\"my.registry:port\\\"\\\n      , \\\"username\\\": \\\"user\\\", \\\"password\\\": \\\"pass\\\"}]\\n\\nCredential Object Parameters:\\n\\\n      url: REQUIRED str\\n  the URL to the registry, include the port if not it isn't\\\n      \\ implied from the schema.\\n    e.g: \\\"url\\\": \\\"https://my.registry:8443\\\"\\n\\\n      \\    e.g: \\\"url\\\": \\\"http://my.registry\\\"\\n\\nhost: OPTIONAL str - defaults to\\\n      \\ auto-generated from the url\\n  could be registry host address or a name\\n\\\n      \\    e.g.: myregistry.io:9000, 10.10.10.10:5432\\n    e.g.: myregistry.io, myregistry\\n\\\n      \\  Note: It will be derived from `url` if not provided.\\n    e.g.: \\\"url\\\":\\\n      \\ \\\"http://10.10.10.10:8000\\\" --> \\\"host\\\": \\\"10.10.10.10:8000\\\"\\n\\nusername:\\\n      \\ OPTIONAL str - default ''\\npassword: OPTIONAL str - default ''\\nidentitytoken:\\\n      \\ OPTIONAL str - default ''\\n  Used by containerd for basic authentication to\\\n      \\ the registry.\\n\\nca_file: OPTIONAL str - default ''\\ncert_file: OPTIONAL str\\\n      \\ - default ''\\nkey_file: OPTIONAL str - default ''\\n  For ssl/tls communication\\\n      \\ these should be a base64 encoded file\\n  e.g.:  \\\"ca_file\\\": \\\"'\\\"$(base64\\\n      \\ -w 0 < my.custom.registry.pem)\\\"'\\\"\\n\\noverride_path: OPTIONAL boolean - default\\\n      \\ false\\n  used to indicate the host's API root endpoint is defined in the URL\\n\\\n      \\  path rather than by the API specification.\\n\\n  This is useful when trying\\\n      \\ to set a nested path of a mirror registry.\\n\\nskip_verify: OPTIONAL bool -\\\n      \\ default false\\n  For situations where the registry has self-signed or expired\\\n      \\ certs and a quick work-around is necessary.\\n  e.g.: \\\"skip_verify\\\": true\\n\\\n      \\nExample config:\\njuju config k8s containerd-custom-registries='[{\\n    \\\"\\\n      url\\\": \\\"https://registry.example.com\\\",\\n    \\\"host\\\": \\\"ghcr.io\\\",\\n    \\\"\\\n      ca_file\\\": \\\"'\\\"$(base64 -w 0 < ~/my.custom.ca.pem)\\\"'\\\",\\n    \\\"cert_file\\\"\\\n      : \\\"'\\\"$(base64 -w 0 < ~/my.custom.cert.pem)\\\"'\\\",\\n    \\\"key_file\\\": \\\"'\\\"\\\n      $(base64 -w 0 < ~/my.custom.key.pem)\\\"'\\\",\\n}]'\\n\"\n    type: string\n  datastore-extra-args:\n    default: ''\n    description: \"Space separated list of flags and key=value pairs that will be passed\\\n      \\ as arguments to\\ndatastore if managed-etcd or dqlite is set as datastore.\\n\\\n      \\nNotes:\\n  Options may only be set on charm deployment\\n\\nFor example a value\\\n      \\ like this:\\n  --heartbeat-interval=100 listen-peer-urls=http://10.0.0.1:2380\\n\\\n      will result in the datastore being run with the following options:\\n  --heartbeat-interval=100\\\n      \\ --listen-peer-urls=http://10.0.0.1:2380\\n\"\n    type: string\n  dns-cluster-domain:\n    default: cluster.local\n    description: 'Sets the local domain of the cluster\n\n      '\n    type: string\n  dns-enabled:\n    default: true\n    description: 'Enable/Disable the DNS feature on the cluster.\n\n      '\n    type: boolean\n  dns-service-ip:\n    default: ''\n    description: 'Sets the IP address of the dns service. If omitted defaults to the\n      IP address\n\n      of the Kubernetes service created by the feature.\n\n\n      Can be used to point to an external dns server when feature is disabled.\n\n      '\n    type: string\n  dns-upstream-nameservers:\n    default: ''\n    description: 'Space-separated list of upstream nameservers used to forward queries\n      for out-of-cluster\n\n      endpoints.\n\n\n      If omitted defaults to `/etc/resolv.conf` and uses the nameservers on each node.\n\n      '\n    type: string\n  gateway-enabled:\n    default: false\n    description: 'Enable/Disable the gateway feature on the cluster.\n\n      '\n    type: boolean\n  ingress-enable-proxy-protocol:\n    default: false\n    description: 'Determines if the proxy protocol should be enabled for ingresses.\n\n      '\n    type: boolean\n  ingress-enabled:\n    default: false\n    description: 'Determines if the ingress feature should be enabled.\n\n      '\n    type: boolean\n  kube-apiserver-extra-args:\n    default: ''\n    description: \"Space separated list of flags and key=value pairs that will be passed\\\n      \\ as arguments to\\nkube-apiserver.\\n\\nNotes:\\n  Options may only be set on charm\\\n      \\ deployment\\n\\nFor example a value like this:\\n  runtime-config=batch/v2alpha1=true\\\n      \\ profiling=true\\nwill result in kube-apiserver being run with the following\\\n      \\ options:\\n  --runtime-config=batch/v2alpha1=true --profiling=true\\n\"\n    type: string\n  kube-apiserver-extra-sans:\n    default: ''\n    description: \"Space separated list of extra Subject Alternative Names for the\\\n      \\ kube-apiserver\\nself-signed certificates.\\n\\nExamples:\\n  - \\\"kubernetes\\\"\\\n      \\n  - \\\"kubernetes.default.svc\\\"\\n  - \\\"kubernetes.default.svc.cluster.local\\\"\\\n      \\n\"\n    type: string\n  kube-controller-manager-extra-args:\n    default: ''\n    description: \"Space separated list of flags and key=value pairs that will be passed\\\n      \\ as arguments to\\nkube-controller-manager.\\n\\nNotes:\\n  Options may only be\\\n      \\ set on charm deployment\\n  cluster-name: cannot be overridden\\n\\nFor example\\\n      \\ a value like this:\\n  runtime-config=batch/v2alpha1=true profiling=true\\n\\\n      will result in kube-controller-manager being run with the following options:\\n\\\n      \\  --runtime-config=batch/v2alpha1=true --profiling=true\\n\"\n    type: string\n  kube-proxy-enabled:\n    default: auto\n    description: 'Determines if kube-proxy is going to be running on the nodes.\n\n      The admins can disable kube-proxy in case of a replacement like Cilium.\n\n\n      Allowed values are \"auto\", \"false\", and \"true\".\n\n\n      * auto:     The cluster automatically decides whether or not kube-proxy should\n      be enabled.\n\n      * false:    Disable kube-proxy in the cluster nodes.\n\n      * true:     Enable kube-proxy in the cluster nodes.\n\n      '\n    type: string\n  kube-proxy-extra-args:\n    default: ''\n    description: \"Space separated list of flags and key=value pairs that will be passed\\\n      \\ as arguments to\\nkube-proxy.\\n\\nFor example a value like this:\\n  runtime-config=batch/v2alpha1=true\\\n      \\ profiling=true\\nwill result in kube-proxy being run with the following options:\\n\\\n      \\  --runtime-config=batch/v2alpha1=true --profiling=true\\n\"\n    type: string\n  kube-scheduler-extra-args:\n    default: ''\n    description: \"Space separated list of flags and key=value pairs that will be passed\\\n      \\ as arguments to\\nkube-scheduler.\\n\\nNotes:\\n  Options may only be set on charm\\\n      \\ deployment\\n\\nFor example a value like this:\\n  runtime-config=batch/v2alpha1=true\\\n      \\ profiling=true\\nwill result in kube-scheduler being run with the following\\\n      \\ options:\\n  --runtime-config=batch/v2alpha1=true --profiling=true\\n\"\n    type: string\n  kubelet-extra-args:\n    default: ''\n    description: \"Space separated list of flags and key=value pairs that will be passed\\\n      \\ as arguments to\\nkubelet.\\n\\nFor example a value like this:\\n  runtime-config=batch/v2alpha1=true\\\n      \\ profiling=true\\nwill result in kubelet being run with the following options:\\n\\\n      \\  --runtime-config=batch/v2alpha1=true --profiling=true\\n\"\n    type: string\n  load-balancer-bgp-local-asn:\n    default: 64512\n    description: 'Local ASN for the load balancer. This is only used if load-balancer-bgp-mode\n\n      is set to true.\n\n      '\n    type: int\n  load-balancer-bgp-mode:\n    default: false\n    description: 'Enable/Disable BGP mode for the load balancer. This is only used\n      if\n\n      load-balancer-enabled is set to true.\n\n      '\n    type: boolean\n  load-balancer-bgp-peer-address:\n    default: ''\n    description: 'Address of the BGP peer for the load balancer. This is only used\n      if\n\n      load-balancer-bgp-mode is set to true.\n\n      '\n    type: string\n  load-balancer-bgp-peer-asn:\n    default: 64513\n    description: 'ASN of the BGP peer for the load balancer. This is required if\n\n      load-balancer-bgp-mode is set to true.\n\n      '\n    type: int\n  load-balancer-bgp-peer-port:\n    default: 179\n    description: 'Port of the BGP peer for the load balancer. This is only used if\n\n      load-balancer-bgp-mode is set to true.\n\n      '\n    type: int\n  load-balancer-cidrs:\n    default: ''\n    description: 'Space-separated list of CIDRs to use for the load balancer. This\n      is\n\n      only used if load-balancer-enabled is set to true.\n\n      '\n    type: string\n  load-balancer-enabled:\n    default: false\n    description: 'Enable/Disable the load balancer feature on the cluster.\n\n      '\n    type: boolean\n  load-balancer-l2-interfaces:\n    default: ''\n    description: 'Space-separated list of interfaces to use for the load balancer.\n      This\n\n      is only used if load-balancer-l2-mode is set to true. if unset, all\n\n      interfaces will be used.\n\n      '\n    type: string\n  load-balancer-l2-mode:\n    default: false\n    description: 'Enable/Disable L2 mode for the load balancer. This is only used\n      if\n\n      load-balancer-enabled is set to true.\n\n      '\n    type: boolean\n  local-storage-enabled:\n    default: true\n    description: 'Enable local storage provisioning. This will create a storage class\n\n      named \"local-storage\" that uses the rawfile-localpv provisioner. Local storage\n\n      will not survive node removal, so it may not be suitable for certain\n\n      setups, such as production multi-node clusters.\n\n      '\n    type: boolean\n  local-storage-local-path:\n    default: /var/snap/k8s/common/rawfile-storage\n    description: 'The path on the host where local storage will be provisioned. This\n\n      path must be writable by the kubelet. This is only used if\n\n      local-storage.enabled is set to true.\n\n      '\n    type: string\n  local-storage-reclaim-policy:\n    default: Delete\n    description: 'The reclaim policy for local storage. This can be either \"Delete\"\n      or\n\n      \"Retain\". If set to \"Delete\", the storage will be deleted when the\n\n      PersistentVolumeClaim is deleted. If set to \"Retain\", the storage will\n\n      be retained when the PersistentVolumeClaim is deleted.\n\n      '\n    type: string\n  metrics-server-enabled:\n    default: true\n    description: 'Enable/Disable the metrics-server feature on the cluster.\n\n      '\n    type: boolean\n  network-enabled:\n    default: true\n    description: 'Enables or disables the network feature.\n\n      '\n    type: boolean\n  node-labels:\n    default: ''\n    description: 'Labels can be used to organize and to select subsets of nodes in\n      the\n\n      cluster. Declare node labels in key=value format, separated by spaces.\n\n      '\n    type: string\n  unready-pod-namespaces:\n    default: kube-system metallb-system\n    description: 'Space-separated list of namespaces to check for unready pods. This\n\n      is used to determine the status of the cluster and its components.\n\n      If not set, no namespaces will be checked.\n\n      '\n    type: string\n",
+      "created-at": "2026-11-28T03:57:50.609578+00:00",
+      "download": {
+        "hash-sha-256": "f22058b645fae55eac789bcd234bf353c08c2cc5bb23abda38a4202fc5d25c58",
+        "size": 16004246,
+        "url": "https://api.charmhub.io/api/v1/charms/download/5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij_2052.charm"
+      },
+      "metadata-yaml": "assumes:\n- juju >= 3.3\ndescription: 'A machine charm which operates a complete Kubernetes cluster.\n\n\n  This charm installs and operates a Kubernetes cluster via the k8s snap. It exposes\n\n  relations to co-operate with other kubernetes components such as optional CNIs,\n\n  optional cloud-providers, optional schedulers, external backing stores, and external\n\n  certificate storage.\n\n\n  This charm provides the following running components:\n\n  * kube-apiserver\n\n  * kube-scheduler\n\n  * kube-controller-manager\n\n  * kube-proxy\n\n  * kubelet\n\n  * containerd\n\n\n  This charm can optionally disable the following components:\n\n  * A Kubernetes Backing Store\n\n  * A Kubernetes CNI'\ndisplay-name: Kubernetes\ndocs: https://discourse.charmhub.io/t/k8s-docs-index/13134\nissues:\n- https://github.com/canonical/k8s-operator/issues\nmaintainers:\n- https://launchpad.net/~containers\nname: k8s\npeers:\n  cluster:\n    interface: k8s-cluster\n  cos-tokens:\n    interface: cos-k8s-tokens\n  upgrade:\n    interface: upgrade\nprovides:\n  ceph-k8s-info:\n    interface: kubernetes-info\n  containerd:\n    interface: containerd\n  cos-agent:\n    interface: cos_agent\n  cos-worker-tokens:\n    interface: cos-k8s-tokens\n  k8s-cluster:\n    interface: k8s-cluster\n  kube-control:\n    interface: kube-control\nrequires:\n  aws:\n    interface: aws-integration\n  azure:\n    interface: azure-integration\n  etcd:\n    interface: etcd\n    limit: 1\n  external-cloud-provider:\n    interface: external_cloud_provider\n  external-load-balancer:\n    interface: loadbalancer\n  gcp:\n    interface: gcp-integration\nresources:\n  snap-installation:\n    description: 'Override charm defined snap installation script\n\n\n      This charm is designed to operate with a specific revision of snaps, overriding\n\n      with anything will indicate that the charm is running an unsupported configuration.\n\n\n      Content Options:\n\n      0-byte resource (Default) -- Use the charm defined snap installation script\n\n      ./snap-installation.yaml  -- Overrides the charm defined snap-installation.yaml\n\n      ./k8s_XXXX.snap           -- Overrides the charm with a specific snap file installed\n      dangerously\n\n      '\n    filename: snap-installation.tar.gz\n    type: file\nsource:\n- https://github.com/canonical/k8s-operator\nsummary: A machine charm for K8s\n",
+      "relations": {
+        "provides": {
+          "ceph-k8s-info": {
+            "interface": "kubernetes-info"
+          },
+          "containerd": {
+            "interface": "containerd"
+          },
+          "cos-agent": {
+            "interface": "cos_agent"
+          },
+          "cos-worker-tokens": {
+            "interface": "cos-k8s-tokens"
+          },
+          "k8s-cluster": {
+            "interface": "k8s-cluster"
+          },
+          "kube-control": {
+            "interface": "kube-control"
+          }
+        },
+        "requires": {
+          "aws": {
+            "interface": "aws-integration"
+          },
+          "azure": {
+            "interface": "azure-integration"
+          },
+          "etcd": {
+            "interface": "etcd"
+          },
+          "external-cloud-provider": {
+            "interface": "external_cloud_provider"
+          },
+          "external-load-balancer": {
+            "interface": "loadbalancer"
+          },
+          "gcp": {
+            "interface": "gcp-integration"
+          }
+        }
+      },
+      "revision": 2052,
+      "version": "d62005d8"
+    }
+  },
+  "id": "5GG4ydqob6yLrcZ3rrscqL0gVJvK53Ij",
+  "name": "k8s",
+  "type": "charm"
+}

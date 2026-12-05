@@ -1,0 +1,32 @@
+{
+  "identity": {
+    "returncode": 0,
+    "stdout": "uid=1000(ubuntu) gid=1000(ubuntu) groups=1000(ubuntu),4(adm),24(cdrom),27(sudo),30(dip),105(lxd),584788(snap_daemon)\n",
+    "stderr": ""
+  },
+  "juju": {
+    "returncode": 0,
+    "stdout": "3.6.29-genericlinux-amd64\n",
+    "stderr": "Since Juju 3 is being run for the first time, it has downloaded the latest public cloud information.\n"
+  },
+  "controllers": {
+    "returncode": 0,
+    "stdout": "{\"controllers\":null,\"current-controller\":\"\"}\n",
+    "stderr": ""
+  },
+  "lxd_subnet": {
+    "returncode": 0,
+    "stdout": "10.232.0.1/24\n",
+    "stderr": ""
+  },
+  "lxd_storage": {
+    "returncode": 0,
+    "stdout": "[{\"name\":\"default\",\"description\":\"\",\"driver\":\"dir\",\"status\":\"Created\",\"config\":{\"source\":\"/var/snap/lxd/common/lxd/storage-pools/default\"},\"used_by\":[\"/1.0/profiles/default\"],\"locations\":[\"none\"]}]\n",
+    "stderr": ""
+  },
+  "connections": {
+    "returncode": 0,
+    "stdout": "Interface            Plug                                 Slot             Notes\ncontent[juju]        openstack:juju-bin                   juju:juju-bin    -\nhome                 openstack:home                       :home            -\njuju-client-observe  openstack:juju-client-observe        -                -\nnetwork              openstack:network                    :network         -\nnetwork-bind         openstack:network-bind               :network-bind    -\npersonal-files       openstack:dot-config-openstack       :personal-files  -\npersonal-files       openstack:dot-local-share-juju       :personal-files  -\npersonal-files       openstack:dot-local-share-openstack  :personal-files  -\nssh-keys             openstack:ssh-keys                   :ssh-keys        manual\nssh-public-keys      openstack:ssh-public-keys            -                -\nsystem-files         openstack:etc-openstack              :system-files    -\n",
+    "stderr": ""
+  }
+}

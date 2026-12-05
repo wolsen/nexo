@@ -265,3 +265,55 @@ optional gadomski access node still showed loss. This establishes a four-host
 functional baseline; it does not establish a loss-free five-host fabric or
 workstation path. Evidence: `five-host-fast-apply.json`,
 `five-host-fast-status.json`, `five-host-fast-mesh-soak.json`.
+
+## Stock node preparation and initial bootstrap
+
+All three nodes installed Juju 3.6.29 through the unmodified generated scripts.
+Fresh sessions verified the required groups and snap SSH-key connection.
+Physical addresses, physical routes and policy rules remained unchanged
+(`sunbeam-prepare-network-preservation.json`). Blades uses an explicit
+10.232.0.0/24 LXD subnet and a directory storage pool for the temporary controller.
+
+Two launcher issues were corrected without product changes: a transient unit
+interpreted a zero start timeout literally, and the custom service context
+failed Juju snap cgroup tracking. The remaining bootstrap step ran from a normal
+SSH session. LXD then encountered the known stale-mount-namespace symptom after
+parallel snap installation was enabled following LXD initialization. With no
+instances present, stopping LXD, discarding its snap namespace and starting it
+again allowed stock `juju bootstrap localhost` to complete. Future preparation
+should enable the stock parallel-instance setting before initializing LXD.
+See [upstream issue](https://github.com/canonical/lxd/issues/12168); the observed
+recovery is recorded in `lxd-namespace-recovery.json`.
+
+The manifest with explicit, signature-free OSD devices passed the installed
+Sunbeam schema. The cloud external VXLAN addresses were removed for provider
+handoff; the test/access-node addresses remain. Self-SSH in the OpenStack snap
+context succeeded on all three management addresses.
+
+During Sunbeam manual-machine provisioning, an OS package upgrade stopped the
+SSH listener for approximately 107 seconds (23:42:12–23:43:59 UTC). The original
+bootstrap SSH session remained connected, but fresh connections were refused.
+Physical SSH subsequently recovered; addresses and routes remained present.
+The package history records an openssh-server upgrade from Ubuntu revision
+3ubuntu13.19 to 3ubuntu13.20. This is a stock provisioning availability effect,
+not a loss-free SSH acceptance result; see `blades-physical-ssh-diagnostic.json`
+and `blades-bootstrap-ssh-recovery.json`.
+
+The first Kubernetes node became Ready on management address `10.231.100.11`.
+The Juju controller migrated to Kubernetes and received MetalLB VIP
+`10.231.100.100`; ziptoad connected to its TCP API port 17070 from
+`10.231.100.15`. This verifies initial cross-subnet VIP reachability, not HA
+failover. Evidence: `initial-k8s-network-state.json` and
+`initial-controller-vip-test-node.json`.
+
+Cilium's generated device selector names the management bridge, but the initial
+Cilium host/VXLAN devices have MTU 1450 and some existing pod-side host links
+have MTU 1500. The lab overlay itself has MTU 1450. Cross-node pod packet-size
+validation remains required before accepting nested CNI networking; no MTU
+workaround has been applied.
+
+The initial Ceph monitor advertises native address `10.241.26.11` on ports
+3300/6789. Both `public_network` and `cluster_network` contain the three
+configured native CIDRs, including rebbi's fast `10.241.56.0/21` subnet.
+At this snapshot no OSDs had been added yet, so storage health and data transfer
+are not established (`initial-ceph-network-state.json`).

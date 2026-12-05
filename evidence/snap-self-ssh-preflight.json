@@ -1,0 +1,17 @@
+{
+  "blades": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "jasperoid": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "rebbi": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}

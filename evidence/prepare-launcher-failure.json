@@ -1,0 +1,17 @@
+{
+  "unit": {
+    "returncode": 0,
+    "stdout": "TimeoutStartUSec=0\nTimeoutStopUSec=1min 30s\nStatusText=\nExecMainStartTimestamp=Sat 2026-12-05 23:25:47 UTC\nExecMainExitTimestamp=Sat 2026-12-05 23:25:47 UTC\nExecStart={ path=/bin/bash ; argv[]=/bin/bash /home/ubuntu/lab-fabric-sunbeam/run.sh ; ignore_errors=no ; start_time=[Sat 2026-12-05 23:25:47 UTC] ; stop_time=[Sat 2026-12-05 23:25:47 UTC] ; pid=22937 ; code=killed ; status=15/TERM }\nEnvironment=HOME=/home/ubuntu PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin\nUser=ubuntu\nGroup=\n",
+    "stderr": ""
+  },
+  "journal": {
+    "returncode": 0,
+    "stdout": "Dec 05 23:25:47 blades systemd[1]: Starting lab-fabric-sunbeam-prepare.service - /bin/bash /home/ubuntu/lab-fabric-sunbeam/run.sh...\nDec 05 23:25:47 blades systemd[1]: lab-fabric-sunbeam-prepare.service: start operation timed out. Terminating.\nDec 05 23:25:47 blades systemd[1]: lab-fabric-sunbeam-prepare.service: Main process exited, code=killed, status=15/TERM\nDec 05 23:25:47 blades systemd[1]: lab-fabric-sunbeam-prepare.service: Failed with result 'timeout'.\nDec 05 23:25:47 blades systemd[1]: Failed to start lab-fabric-sunbeam-prepare.service - /bin/bash /home/ubuntu/lab-fabric-sunbeam/run.sh.\n",
+    "stderr": ""
+  },
+  "files": {
+    "returncode": 0,
+    "stdout": "total 28\ndrwx------ 2 ubuntu ubuntu 4096 Dec  5 23:25 .\ndrwxr-x--- 8 ubuntu ubuntu 4096 Dec  5 23:25 ..\n-rw------- 1 ubuntu ubuntu  464 Dec  5 23:25 lxd-preseed.yaml\n-rw------- 1 ubuntu ubuntu  429 Dec  5 23:25 run.sh\n-rw------- 1 ubuntu ubuntu 8273 Dec  5 23:25 stock-prepare.sh\n",
+    "stderr": ""
+  }
+}

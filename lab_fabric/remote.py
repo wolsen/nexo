@@ -28,7 +28,8 @@ def command(host, args, *, data=None, timeout=60):
     except subprocess.TimeoutExpired as error:
         raise RuntimeError(f'SSH command to {host.get("ssh_address", host["underlay_address"])} timed out after {timeout}s') from error
     if result.returncode:
-        raise RuntimeError(result.stderr.strip() or result.stdout.strip())
+        raise RuntimeError(result.stderr.strip() or result.stdout.strip() or
+                           f'SSH command to {host.get("ssh_address", host["underlay_address"])} failed with exit code {result.returncode}')
     return result.stdout
 
 

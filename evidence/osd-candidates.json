@@ -1,0 +1,44 @@
+{
+  "blades": {
+    "device": "/dev/nvme1n1",
+    "by_id": [
+      "/dev/disk/by-id/nvme-KIOXIA_KCD8DPUG1T92_XFU0A0E40AM6",
+      "/dev/disk/by-id/nvme-KIOXIA_KCD8DPUG1T92_XFU0A0E40AM6_1",
+      "/dev/disk/by-id/nvme-eui.01000000000000008ce38ee30c226bb9"
+    ],
+    "holders": [],
+    "signature_check": {
+      "returncode": 0,
+      "stdout": "{\n   \"signatures\": [\n\n   ]\n}\n",
+      "stderr": ""
+    }
+  },
+  "jasperoid": {
+    "device": "/dev/nvme1n1",
+    "by_id": [
+      "/dev/disk/by-id/nvme-CT1000P310SSD8_2518500E79D3",
+      "/dev/disk/by-id/nvme-CT1000P310SSD8_2518500E79D3_1",
+      "/dev/disk/by-id/nvme-eui.00a07501500e79d3"
+    ],
+    "holders": [],
+    "signature_check": {
+      "returncode": 0,
+      "stdout": "{\n   \"signatures\": [\n\n   ]\n}\n",
+      "stderr": ""
+    }
+  },
+  "rebbi": {
+    "device": "/dev/sda",
+    "by_id": [
+      "/dev/disk/by-id/scsi-3600062b20c0cc9002f21eb1c2f7f78e8",
+      "/dev/disk/by-id/scsi-SBROADCOM_MR9560-8i_00e8787f2f1ceb212f00c90c0cb26200",
+      "/dev/disk/by-id/wwn-0x600062b20c0cc9002f21eb1c2f7f78e8"
+    ],
+    "holders": [],
+    "signature_check": {
+      "returncode": 0,
+      "stdout": "{\n   \"signatures\": [\n\n   ]\n}\n",
+      "stderr": ""
+    }
+  }
+}

@@ -26,8 +26,12 @@
   "juju": {
     "url": "https://github.com/juju/juju.git",
     "branch": "3.6",
-    "inspected": "6542bf24c10e4b3b46a1188e88bc52009c50992b",
-    "installed_revision_verified": false
+    "inspected": "0e1f039383930a8ce633d2c0d10c3974447a32b2",
+    "installed_revision_verified": false,
+    "branch_inspected": "6542bf24c10e4b3b46a1188e88bc52009c50992b",
+    "release_tag": "v3.6.29",
+    "installed_version": "3.6.29-genericlinux-amd64",
+    "provenance_note": "Matched by installed release version; snap build commit not independently verified."
   },
   "k8s-snap": {
     "url": "https://github.com/canonical/k8s-snap.git",

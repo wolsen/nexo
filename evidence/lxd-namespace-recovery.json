@@ -1,0 +1,47 @@
+[
+  {
+    "command": [
+      "sudo",
+      "-n",
+      "snap",
+      "stop",
+      "lxd"
+    ],
+    "returncode": 0,
+    "stdout": "2026-12-05T23:34:24Z INFO Waiting for \"snap.lxd.daemon.service\" to stop.\nStopped.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "sudo",
+      "-n",
+      "/usr/lib/snapd/snap-discard-ns",
+      "lxd"
+    ],
+    "returncode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "sudo",
+      "-n",
+      "snap",
+      "start",
+      "lxd"
+    ],
+    "returncode": 0,
+    "stdout": "Started.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "lxc",
+      "list",
+      "--format=json"
+    ],
+    "returncode": 0,
+    "stdout": "[]\n",
+    "stderr": ""
+  }
+]

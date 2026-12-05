@@ -44,7 +44,10 @@ Machine selection should prioritize candidates with suitable high-speed NICs,
 then verify active links after reservation. Catalogue capability alone is
 insufficient: the current jasperoid port supports 10G but negotiates at 1G.
 Read-only discovery found an existing 100G addressed path on rebbi and a 20G
-active link on ziptoad; end-to-end throughput still needs measurement. Blades,
+active link on ziptoad. Repeated four-flow TCP measurements reached 9.10–9.58
+Gbit/s on the native path and 8.91–9.18 Gbit/s over VXLAN; see
+[performance results](performance.md#faster-existing-path-repeated-tcp-trials).
+These are measured results for this pair, not a link-capacity guarantee. Blades,
 jasperoid and gadomski currently have only 1G addressed candidates.
 
 This selects fabric underlay paths. Sunbeam services that independently choose

@@ -1,0 +1,23 @@
+{
+  "blades": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Running as unit: lab-fabric-sunbeam-prepare.service\n",
+    "stock_script_sha256": "d1b0243a3aa12cf11de280dcdf33ff47314089a3a3501a5d77a63116aa3ca425",
+    "log_path": "/home/ubuntu/lab-fabric-sunbeam/prepare.log"
+  },
+  "jasperoid": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Running as unit: lab-fabric-sunbeam-prepare.service\n",
+    "stock_script_sha256": "770508518ce6f815c6f70e1649034d92dfaa78a62cd821fa7c8b39b162ed364d",
+    "log_path": "/home/ubuntu/lab-fabric-sunbeam/prepare.log"
+  },
+  "rebbi": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Running as unit: lab-fabric-sunbeam-prepare.service\n",
+    "stock_script_sha256": "770508518ce6f815c6f70e1649034d92dfaa78a62cd821fa7c8b39b162ed364d",
+    "log_path": "/home/ubuntu/lab-fabric-sunbeam/prepare.log"
+  }
+}

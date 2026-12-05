@@ -1,0 +1,17 @@
+{
+  "blades": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Running as unit: lab-fabric-sunbeam-prepare-v2.service\n"
+  },
+  "jasperoid": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Running as unit: lab-fabric-sunbeam-prepare-v2.service\n"
+  },
+  "rebbi": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "Running as unit: lab-fabric-sunbeam-prepare-v2.service\n"
+  }
+}

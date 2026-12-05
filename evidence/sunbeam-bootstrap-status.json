@@ -1,0 +1,276 @@
+{
+  "status": {
+    "model": {
+      "name": "openstack-machines",
+      "type": "iaas",
+      "controller": "localhost-localhost",
+      "cloud": "true-beetle",
+      "region": "default",
+      "version": "3.6.29",
+      "model-status": {
+        "current": "available",
+        "since": "05 Dec 2026 23:41:39Z"
+      },
+      "sla": "unsupported"
+    },
+    "machines": {
+      "0": {
+        "juju-status": {
+          "current": "started",
+          "since": "05 Dec 2026 23:44:19Z",
+          "version": "3.6.29"
+        },
+        "hostname": "blades",
+        "dns-name": "10.231.100.11",
+        "ip-addresses": [
+          "10.231.100.11",
+          "10.232.0.1",
+          "10.241.26.11"
+        ],
+        "instance-id": "manual:10.231.100.11",
+        "machine-status": {
+          "current": "running",
+          "message": "Manually provisioned machine",
+          "since": "05 Dec 2026 23:41:44Z"
+        },
+        "modification-status": {
+          "current": "idle",
+          "since": "05 Dec 2026 23:41:43Z"
+        },
+        "base": {
+          "name": "ubuntu",
+          "channel": "24.04"
+        },
+        "network-interfaces": {
+          "ens13f0": {
+            "ip-addresses": [
+              "10.241.26.11"
+            ],
+            "mac-address": "6c:83:75:51:4d:8a",
+            "gateway": "10.241.26.1",
+            "space": "alpha",
+            "is-up": true
+          },
+          "lfb607fb3959": {
+            "ip-addresses": [
+              "10.231.100.11"
+            ],
+            "mac-address": "32:f8:3a:05:6d:d0",
+            "space": "management",
+            "is-up": true
+          },
+          "sunbeambr0": {
+            "ip-addresses": [
+              "10.232.0.1"
+            ],
+            "mac-address": "00:16:3e:84:6b:67",
+            "space": "alpha",
+            "is-up": true
+          }
+        },
+        "hardware": "arch=amd64 cores=32 mem=257724M"
+      }
+    },
+    "applications": {
+      "epa-orchestrator": {
+        "charm": "epa-orchestrator",
+        "base": {
+          "name": "ubuntu",
+          "channel": "24.04"
+        },
+        "charm-origin": "charmhub",
+        "charm-name": "epa-orchestrator",
+        "charm-rev": 178,
+        "charm-channel": "2024.1/stable",
+        "charm-version": "f784bf7b",
+        "exposed": false,
+        "application-status": {
+          "current": "active",
+          "since": "05 Dec 2026 23:45:15Z"
+        },
+        "relations": {
+          "sunbeam-machine": [
+            {
+              "related-application": "sunbeam-machine",
+              "interface": "sunbeam-machine",
+              "scope": "container"
+            }
+          ]
+        },
+        "subordinate-to": [
+          "sunbeam-machine"
+        ],
+        "endpoint-bindings": {
+          "": "management",
+          "sunbeam-machine": "management",
+          "tracing": "management"
+        }
+      },
+      "k8s": {
+        "charm": "k8s",
+        "base": {
+          "name": "ubuntu",
+          "channel": "24.04"
+        },
+        "charm-origin": "charmhub",
+        "charm-name": "k8s",
+        "charm-rev": 1921,
+        "charm-channel": "1.32/stable",
+        "exposed": false,
+        "application-status": {
+          "current": "active",
+          "message": "Ready",
+          "since": "05 Dec 2026 23:48:09Z"
+        },
+        "relations": {
+          "cluster": [
+            {
+              "related-application": "k8s",
+              "interface": "k8s-cluster",
+              "scope": "global"
+            }
+          ],
+          "cos-tokens": [
+            {
+              "related-application": "k8s",
+              "interface": "cos-k8s-tokens",
+              "scope": "global"
+            }
+          ],
+          "upgrade": [
+            {
+              "related-application": "k8s",
+              "interface": "upgrade",
+              "scope": "global"
+            }
+          ]
+        },
+        "units": {
+          "k8s/0": {
+            "workload-status": {
+              "current": "active",
+              "message": "Ready",
+              "since": "05 Dec 2026 23:48:09Z"
+            },
+            "juju-status": {
+              "current": "idle",
+              "since": "05 Dec 2026 23:48:09Z",
+              "version": "3.6.29"
+            },
+            "leader": true,
+            "machine": "0",
+            "open-ports": [
+              "6443/tcp"
+            ],
+            "public-address": "10.231.100.11"
+          }
+        },
+        "version": "1.32.13",
+        "endpoint-bindings": {
+          "": "management",
+          "aws": "management",
+          "azure": "management",
+          "ceph-k8s-info": "management",
+          "cluster": "management",
+          "containerd": "management",
+          "cos-agent": "management",
+          "cos-tokens": "management",
+          "cos-worker-tokens": "management",
+          "etcd": "management",
+          "external-cloud-provider": "management",
+          "external-load-balancer": "management",
+          "gcp": "management",
+          "k8s-cluster": "management",
+          "kube-control": "management",
+          "upgrade": "management"
+        }
+      },
+      "sunbeam-machine": {
+        "charm": "sunbeam-machine",
+        "base": {
+          "name": "ubuntu",
+          "channel": "24.04"
+        },
+        "charm-origin": "charmhub",
+        "charm-name": "sunbeam-machine",
+        "charm-rev": 259,
+        "charm-channel": "2024.1/stable",
+        "charm-version": "f784bf7b",
+        "exposed": false,
+        "application-status": {
+          "current": "active",
+          "since": "05 Dec 2026 23:44:56Z"
+        },
+        "relations": {
+          "sunbeam-machine": [
+            {
+              "related-application": "epa-orchestrator",
+              "interface": "sunbeam-machine",
+              "scope": "container"
+            }
+          ]
+        },
+        "units": {
+          "sunbeam-machine/0": {
+            "workload-status": {
+              "current": "active",
+              "since": "05 Dec 2026 23:44:56Z"
+            },
+            "juju-status": {
+              "current": "idle",
+              "since": "05 Dec 2026 23:45:12Z",
+              "version": "3.6.29"
+            },
+            "leader": true,
+            "machine": "0",
+            "public-address": "10.231.100.11",
+            "subordinates": {
+              "epa-orchestrator/0": {
+                "workload-status": {
+                  "current": "active",
+                  "since": "05 Dec 2026 23:45:15Z"
+                },
+                "juju-status": {
+                  "current": "idle",
+                  "since": "05 Dec 2026 23:45:20Z",
+                  "version": "3.6.29"
+                },
+                "leader": true,
+                "public-address": "10.231.100.11"
+              }
+            }
+          }
+        },
+        "endpoint-bindings": {
+          "": "management",
+          "sunbeam-machine": "management",
+          "tracing": "management"
+        }
+      }
+    },
+    "storage": {},
+    "controller": {
+      "timestamp": "23:48:36Z"
+    }
+  },
+  "log_tail": [
+    "+ .apps['k8s'].units['k8s/0'].workload_status.message = \"Feature 'load-balancer' is not ready\"",
+    "+ .apps['k8s'].units['k8s/0'].juju_status.current = 'idle'",
+    "23:48:07,489 jubilant.wait INFO wait: status changed:",
+    "- .apps['k8s'].units['k8s/0'].juju_status.current = 'idle'",
+    "+ .apps['k8s'].units['k8s/0'].juju_status.current = 'executing'",
+    "+ .apps['k8s'].units['k8s/0'].juju_status.message = 'running commands'",
+    "23:48:18,2 jubilant.wait INFO wait: status changed:",
+    "- .apps['k8s'].app_status.current = 'blocked'",
+    "- .apps['k8s'].app_status.message = \"Feature 'load-balancer' is not ready\"",
+    "+ .apps['k8s'].app_status.current = 'active'",
+    "+ .apps['k8s'].app_status.message = 'Ready'",
+    "- .apps['k8s'].units['k8s/0'].workload_status.current = 'blocked'",
+    "- .apps['k8s'].units['k8s/0'].workload_status.message = \"Feature 'load-balancer' is not ready\"",
+    "- .apps['k8s'].units['k8s/0'].juju_status.current = 'executing'",
+    "- .apps['k8s'].units['k8s/0'].juju_status.message = 'running commands'",
+    "+ .apps['k8s'].units['k8s/0'].workload_status.current = 'active'",
+    "+ .apps['k8s'].units['k8s/0'].workload_status.message = 'Ready'",
+    "+ .apps['k8s'].units['k8s/0'].juju_status.current = 'idle'"
+  ]
+}

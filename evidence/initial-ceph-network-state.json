@@ -1,0 +1,22 @@
+{
+  "ceph_status": {
+    "rc": 0,
+    "stdout": "\n{\"fsid\":\"24a877de-6c6b-4bb3-b522-8ccf71314fea\",\"health\":{\"status\":\"HEALTH_WARN\",\"checks\":{\"PG_AVAILABILITY\":{\"severity\":\"HEALTH_WARN\",\"summary\":{\"message\":\"Reduced data availability: 1 pg inactive\",\"count\":1},\"muted\":false},\"POOL_NO_REDUNDANCY\":{\"severity\":\"HEALTH_WARN\",\"summary\":{\"message\":\"1 pool(s) have no replicas configured\",\"count\":1},\"muted\":false},\"TOO_FEW_OSDS\":{\"severity\":\"HEALTH_WARN\",\"summary\":{\"message\":\"OSD count 0 < osd_pool_default_size 1\",\"count\":1},\"muted\":false}},\"mutes\":[]},\"election_epoch\":5,\"quorum\":[0],\"quorum_names\":[\"blades\"],\"quorum_age\":114,\"monmap\":{\"epoch\":2,\"min_mon_release_name\":\"squid\",\"num_mons\":1},\"osdmap\":{\"epoch\":7,\"num_osds\":0,\"num_up_osds\":0,\"osd_up_since\":0,\"num_in_osds\":0,\"osd_in_since\":0,\"num_remapped_pgs\":0},\"pgmap\":{\"pgs_by_state\":[{\"state_name\":\"unknown\",\"count\":1}],\"num_pgs\":1,\"num_pools\":1,\"num_objects\":0,\"data_bytes\":0,\"bytes_used\":0,\"bytes_avail\":0,\"bytes_total\":0,\"unknown_pgs_ratio\":1},\"fsmap\":{\"epoch\":2,\"btime\":\"2026-12-05T23:51:37:394038+0000\",\"by_rank\":[],\"up:standby\":1},\"mgrmap\":{\"available\":true,\"num_standbys\":0,\"modules\":[\"iostat\",\"nfs\",\"prometheus\",\"restful\"],\"services\":{\"prometheus\":\"http://10.241.26.11:9283/\"}},\"servicemap\":{\"epoch\":2,\"modified\":\"2026-12-05T23:53:18.942428+0000\",\"services\":{}},\"progress_events\":{}}\n",
+    "stderr": ""
+  },
+  "ceph_network": {
+    "rc": 0,
+    "stdout": "\n[{\"section\":\"global\",\"name\":\"cluster_network\",\"value\":\"10.241.26.0/24,10.241.4.0/24,10.241.56.0/21\",\"level\":\"advanced\",\"can_update_at_runtime\":false,\"mask\":\"\"},{\"section\":\"global\",\"name\":\"mon_allow_pool_size_one\",\"value\":\"true\",\"level\":\"advanced\",\"can_update_at_runtime\":true,\"mask\":\"\"},{\"section\":\"global\",\"name\":\"mon_max_pg_per_osd\",\"value\":\"400\",\"level\":\"advanced\",\"can_update_at_runtime\":true,\"mask\":\"\"},{\"section\":\"global\",\"name\":\"osd_pool_default_crush_rule\",\"value\":\"1\",\"level\":\"advanced\",\"can_update_at_runtime\":true,\"mask\":\"\"},{\"section\":\"global\",\"name\":\"osd_pool_default_size\",\"value\":\"1\",\"level\":\"advanced\",\"can_update_at_runtime\":true,\"mask\":\"\"},{\"section\":\"global\",\"name\":\"public_network\",\"value\":\"10.241.26.0/24,10.241.4.0/24,10.241.56.0/21\",\"level\":\"advanced\",\"can_update_at_runtime\":false,\"mask\":\"\"},{\"section\":\"global\",\"name\":\"rbd_default_features\",\"value\":\"63\",\"level\":\"advanced\",\"can_update_at_runtime\":true,\"mask\":\"\"},{\"section\":\"mgr\",\"name\":\"mgr/prometheus/exclude_perf_counters\",\"value\":\"true\",\"level\":\"advanced\",\"can_update_at_runtime\":true,\"mask\":\"\"}]",
+    "stderr": ""
+  },
+  "ceph_disks": {
+    "rc": 0,
+    "stdout": "{\"ConfiguredDisks\":[],\"AvailableDisks\":[{\"Model\":\"KIOXIA KCD8DPUG1T92\",\"Size\":\"1.75TiB\",\"Type\":\"nvme-subsystem\",\"Path\":\"/dev/disk/by-id/nvme-eui.01000000000000008ce38ee30c226bb9\"},{\"Model\":\"RAID B550i-2i\",\"Size\":\"893.75GiB\",\"Type\":\"scsi\",\"Path\":\"/dev/disk/by-id/wwn-0x6183d2da2929f000316116c2ae3a67fa\"}]}\n",
+    "stderr": ""
+  },
+  "ceph_mon": {
+    "rc": 0,
+    "stdout": "\n{\"epoch\":2,\"fsid\":\"24a877de-6c6b-4bb3-b522-8ccf71314fea\",\"modified\":\"2026-12-05T23:51:36.269827Z\",\"created\":\"2026-12-05T23:51:28.956239Z\",\"min_mon_release\":19,\"min_mon_release_name\":\"squid\",\"election_strategy\":1,\"disallowed_leaders\":\"\",\"stretch_mode\":false,\"tiebreaker_mon\":\"\",\"removed_ranks\":\"\",\"features\":{\"persistent\":[\"kraken\",\"luminous\",\"mimic\",\"osdmap-prune\",\"nautilus\",\"octopus\",\"pacific\",\"elector-pinging\",\"quincy\",\"reef\",\"squid\"],\"optional\":[]},\"mons\":[{\"rank\":0,\"name\":\"blades\",\"public_addrs\":{\"addrvec\":[{\"type\":\"v2\",\"addr\":\"10.241.26.11:3300\",\"nonce\":0},{\"type\":\"v1\",\"addr\":\"10.241.26.11:6789\",\"nonce\":0}]},\"addr\":\"10.241.26.11:6789/0\",\"public_addr\":\"10.241.26.11:6789/0\",\"priority\":0,\"weight\":0,\"crush_location\":\"{}\"}],\"quorum\":[0]}\n",
+    "stderr": "dumped monmap epoch 2\n"
+  }
+}

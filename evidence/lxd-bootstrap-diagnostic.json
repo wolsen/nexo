@@ -1,0 +1,27 @@
+{
+  "version": {
+    "returncode": 0,
+    "stdout": "Name  Version          Rev    Tracking     Publisher    Notes\nlxd   5.21.10-374951f  41505  5.21/stable  canonical**  -\n",
+    "stderr": ""
+  },
+  "instances": {
+    "returncode": 0,
+    "stdout": "[]\n",
+    "stderr": ""
+  },
+  "path": {
+    "returncode": 0,
+    "stdout": "  File: /var/snap/lxd/common/lxd/shmounts -> /var/snap/lxd/common/shmounts/instances\n  Size: 39        \tBlocks: 0          IO Block: 4096   symbolic link\nDevice: 259,5\tInode: 104464431   Links: 1\nAccess: (0777/lrwxrwxrwx)  Uid: (    0/    root)   Gid: (    0/    root)\nAccess: 2026-12-05 23:29:03.222176853 +0000\nModify: 2026-12-05 23:28:58.461186016 +0000\nChange: 2026-12-05 23:28:58.461186016 +0000\n Birth: 2026-12-05 23:28:58.461186016 +0000\n",
+    "stderr": ""
+  },
+  "mount": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": ""
+  },
+  "journal": {
+    "returncode": 0,
+    "stdout": "Dec 05 23:28:59 blades lxd.daemon[24989]: ==> Setting up ZFS (2.2)\nDec 05 23:28:59 blades lxd.daemon[24989]: ==> Escaping the systemd cgroups\nDec 05 23:28:59 blades lxd.daemon[24989]: ====> Detected cgroup V2\nDec 05 23:28:59 blades lxd.daemon[24989]: ==> Escaping the systemd process resource limits\nDec 05 23:28:59 blades lxd.daemon[24989]: ==> Increasing the number of inotify user instances\nDec 05 23:28:59 blades lxd.daemon[24989]: ==> Increasing the number of keys for a nonroot user\nDec 05 23:28:59 blades lxd.daemon[24989]: ==> Increasing the number of bytes for a nonroot user\nDec 05 23:28:59 blades lxd.daemon[24989]: ==> Disabling Apparmor unprivileged userns mediation\nDec 05 23:28:59 blades lxd.daemon[25240]: kernel.apparmor_restrict_unprivileged_userns = 0\nDec 05 23:28:59 blades lxd.daemon[24989]: ==> Enabling LXD UI\nDec 05 23:28:59 blades lxd.daemon[24989]: ==> Exposing LXD documentation\nDec 05 23:28:59 blades lxd.daemon[24989]: => Starting LXCFS\nDec 05 23:28:59 blades lxd.daemon[25253]: Starting LXCFS at lxcfs\nDec 05 23:28:59 blades lxd.daemon[25253]: Ignoring invalid max threads value 4294967295 > max (100000).\nDec 05 23:28:59 blades lxd.daemon[25253]: Using runtime path /run\nDec 05 23:28:59 blades lxd.daemon[25253]: Running lxcfslib_init to reload liblxcfs\nDec 05 23:28:59 blades lxd.daemon[25253]: mount namespace: 7\nDec 05 23:28:59 blades lxd.daemon[25253]: hierarchies:\nDec 05 23:28:59 blades lxd.daemon[25253]:   0: fd:   8: cpuset,cpu,io,memory,hugetlb,pids,rdma,misc\nDec 05 23:28:59 blades lxd.daemon[25253]: Kernel supports pidfds\nDec 05 23:28:59 blades lxd.daemon[25253]: Kernel supports swap accounting\nDec 05 23:28:59 blades lxd.daemon[25253]: api_extensions:\nDec 05 23:28:59 blades lxd.daemon[25253]: - cgroups\nDec 05 23:28:59 blades lxd.daemon[25253]: - sys_cpu_online\nDec 05 23:28:59 blades lxd.daemon[25253]: - proc_cpuinfo\nDec 05 23:28:59 blades lxd.daemon[25253]: - proc_diskstats\nDec 05 23:28:59 blades lxd.daemon[25253]: - proc_loadavg\nDec 05 23:28:59 blades lxd.daemon[25253]: - proc_meminfo\nDec 05 23:28:59 blades lxd.daemon[25253]: - proc_stat\nDec 05 23:28:59 blades lxd.daemon[25253]: - proc_swaps\nDec 05 23:28:59 blades lxd.daemon[25253]: - proc_uptime\nDec 05 23:28:59 blades lxd.daemon[25253]: - proc_slabinfo\nDec 05 23:28:59 blades lxd.daemon[25253]: - shared_pidns\nDec 05 23:28:59 blades lxd.daemon[25253]: - cpuview_daemon\nDec 05 23:28:59 blades lxd.daemon[25253]: - loadavg_daemon\nDec 05 23:28:59 blades lxd.daemon[25253]: - pidfds\nDec 05 23:29:00 blades lxd.daemon[24989]: => Starting LXD\nDec 05 23:29:03 blades lxd.daemon[25261]: time=\"2026-12-05T23:29:03Z\" level=warning msg=\" - Couldn't find the CGroup network priority controller, per-instance network priority will be ignored. Please use per-device limits.priority instead\"\nDec 05 23:29:09 blades lxd.daemon[24989]: => First LXD execution on this system\nDec 05 23:29:09 blades lxd.daemon[24989]: => LXD is ready\n",
+    "stderr": ""
+  }
+}

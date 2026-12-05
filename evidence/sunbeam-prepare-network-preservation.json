@@ -1,0 +1,47 @@
+{
+  "blades": {
+    "physical_addresses_unchanged": true,
+    "physical_routes_unchanged": true,
+    "rules_unchanged": true,
+    "juju": {
+      "returncode": 0,
+      "stdout": "3.6.29-genericlinux-amd64\n",
+      "stderr": ""
+    },
+    "identity": {
+      "returncode": 0,
+      "stdout": "uid=1000(ubuntu) gid=1000(ubuntu) groups=1000(ubuntu),4(adm),24(cdrom),27(sudo),30(dip),105(lxd),584788(snap_daemon)\n",
+      "stderr": ""
+    }
+  },
+  "jasperoid": {
+    "physical_addresses_unchanged": true,
+    "physical_routes_unchanged": true,
+    "rules_unchanged": true,
+    "juju": {
+      "returncode": 0,
+      "stdout": "3.6.29-genericlinux-amd64\n",
+      "stderr": "Since Juju 3 is being run for the first time, it has downloaded the latest public cloud information.\n"
+    },
+    "identity": {
+      "returncode": 0,
+      "stdout": "uid=1000(ubuntu) gid=1000(ubuntu) groups=1000(ubuntu),4(adm),24(cdrom),27(sudo),30(dip),105(lxd),584788(snap_daemon)\n",
+      "stderr": ""
+    }
+  },
+  "rebbi": {
+    "physical_addresses_unchanged": true,
+    "physical_routes_unchanged": true,
+    "rules_unchanged": true,
+    "juju": {
+      "returncode": 0,
+      "stdout": "3.6.29-genericlinux-amd64\n",
+      "stderr": "Since Juju 3 is being run for the first time, it has downloaded the latest public cloud information.\n"
+    },
+    "identity": {
+      "returncode": 0,
+      "stdout": "uid=1000(ubuntu) gid=1000(ubuntu) groups=1000(ubuntu),4(adm),24(cdrom),27(sudo),30(dip),105(lxd),584788(snap_daemon)\n",
+      "stderr": ""
+    }
+  }
+}

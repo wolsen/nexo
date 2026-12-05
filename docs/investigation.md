@@ -174,7 +174,8 @@ no Sunbeam deployment requirement is yet lab-verified.
 
 ## Additional discovery and ownership findings
 
-Juju 3.6 source (commit in source-lock, not yet matched to the installed snap):
+Juju 3.6.29 release source (`0e1f039383930a8ce633d2c0d10c3974447a32b2`),
+matched by the installed client version:
 `core/network/source_netlink.go`, `netlinkNIC.Type` explicitly recognizes bridge,
 VLAN, bond and VXLAN; veth falls back to Ethernet. `core/network/discovery.go`,
 `GetObservedNetworkConfig` includes all discovered interfaces and their global
@@ -270,3 +271,17 @@ bootstraps a Kubernetes Juju controller and migrates the model.
 workaround. This explains why the temporary LXD subnet is separate from the
 intended externally reachable controller endpoint. Capture the actual service
 VIP and Juju API addresses after migration; source intent is not runtime proof.
+
+## Installed Juju release versus the inspected 3.6 branch
+
+The relevant interface classifier, observed-network discovery, machiner and
+manual provider network files are identical between release `v3.6.29` and the
+previously inspected 3.6 branch commit. Two nearby differences need runtime
+attention: the branch deduplicates discovered subnet CIDRs within one
+`updateMachineLinkLayerOp.Build` transaction, and manual SSH provisioning now
+uses explicit private keys for its initial probe and preserves existing
+`authorized_keys` during user initialization. These changes are absent in the
+installed 3.6.29 release. The full source diff is retained in
+`evidence/juju-3.6.29-networking-diff.patch`; none of these product changes have
+been applied. Rebbi has two physical interfaces in the same subnet, making the
+subnet-discovery difference relevant to its eventual admission test.

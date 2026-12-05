@@ -1,0 +1,53 @@
+{
+  "blades": {
+    "status": "TimeoutStartUSec=2h\nResult=exit-code\nExecMainStatus=1\nActiveState=failed\nSubState=failed\n",
+    "log_tail": [
+      "# 10.232.0.1:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.232.0.1:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "10.232.0.1: Connection closed by remote host",
+      "# 10.232.0.1:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "juju (3.6/stable) 3.6.29 from Canonical** installed",
+      "General refreshes of \"openstack\" held indefinitely",
+      "snap \"lxd\" is already installed, see 'snap help refresh'",
+      "To start your first container, try: lxc launch ubuntu:24.04",
+      "Or for a virtual machine: lxc launch ubuntu:24.04 --vm",
+      "",
+      "Bootstrapping Juju onto LXD",
+      "/system.slice/lab-fabric-sunbeam-prepare-v2.service is not a snap cgroup for tag snap.juju.juju"
+    ]
+  },
+  "jasperoid": {
+    "status": "TimeoutStartUSec=2h\nResult=success\nExecMainStatus=0\nActiveState=active\nSubState=exited\n",
+    "log_tail": [
+      "# 10.231.100.13:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.100.13:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.100.13:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.100.13:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.100.13:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.106.13:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.106.13:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.106.13:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.106.13:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.106.13:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "juju (3.6/stable) 3.6.29 from Canonical** installed",
+      "General refreshes of \"openstack\" held indefinitely"
+    ]
+  },
+  "rebbi": {
+    "status": "TimeoutStartUSec=2h\nResult=success\nExecMainStatus=0\nActiveState=active\nSubState=exited\n",
+    "log_tail": [
+      "10.231.100.12: Connection closed by remote host",
+      "# 10.231.100.12:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.100.12:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.100.12:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "10.231.100.12: Connection closed by remote host",
+      "# 10.231.106.12:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.106.12:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "# 10.231.106.12:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "10.231.106.12: Connection closed by remote host",
+      "# 10.231.106.12:22 SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.19",
+      "juju (3.6/stable) 3.6.29 from Canonical** installed",
+      "General refreshes of \"openstack\" held indefinitely"
+    ]
+  }
+}

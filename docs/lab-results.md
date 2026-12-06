@@ -328,3 +328,9 @@ Horizon login-page and six static-asset downloads passed from both access paths,
 with matching asset hashes (`horizon-login-page-access.json`). The public
 dashboard is `http://10.231.100.105/openstack-horizon`. Authenticated operations
 and HA remain pending.
+
+The initial hypervisor snap configuration selected `10.241.26.11` for both
+`node.ip-address` and `network.ip-address`. At that snapshot its OVS database
+socket was not yet present while service integrations initialized, so this is
+configuration evidence rather than a verified running tunnel endpoint
+(`initial-hypervisor-network-state.json`).

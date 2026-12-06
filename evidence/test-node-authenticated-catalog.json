@@ -1,0 +1,249 @@
+{
+  "returncode": 0,
+  "catalog": [
+    {
+      "Name": "swift",
+      "Type": "object-store",
+      "Endpoints": [
+        {
+          "id": "35f931d5602642fa9e73d02d122f1695",
+          "interface": "public",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.103/swift/v1/AUTH_c4c7b278c91a4e42bc0f5d373fbd08ce",
+          "region": "RegionOne"
+        },
+        {
+          "id": "367c03c5289a4dfc8b73094abff6808a",
+          "interface": "internal",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.103/swift/v1/AUTH_c4c7b278c91a4e42bc0f5d373fbd08ce",
+          "region": "RegionOne"
+        },
+        {
+          "id": "f9bc504143044372b807bc7681ef235f",
+          "interface": "admin",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.103/swift/v1",
+          "region": "RegionOne"
+        }
+      ]
+    },
+    {
+      "Name": "cinderv3",
+      "Type": "volumev3",
+      "Endpoints": [
+        {
+          "id": "22df9a8ccae040729abadf3293ba8904",
+          "interface": "admin",
+          "region_id": "RegionOne",
+          "url": "http://10.152.183.80:8776/v3/c4c7b278c91a4e42bc0f5d373fbd08ce",
+          "region": "RegionOne"
+        },
+        {
+          "id": "35046ef9685a431f99b720a84f868c78",
+          "interface": "public",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.105:80/openstack-cinder/v3/c4c7b278c91a4e42bc0f5d373fbd08ce",
+          "region": "RegionOne"
+        },
+        {
+          "id": "b08f06362dec420cb2bcc05349251468",
+          "interface": "internal",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.104:80/openstack-cinder/v3/c4c7b278c91a4e42bc0f5d373fbd08ce",
+          "region": "RegionOne"
+        }
+      ]
+    },
+    {
+      "Name": "neutron",
+      "Type": "network",
+      "Endpoints": [
+        {
+          "id": "988a9cf7a36745daa1619149d7a4e257",
+          "interface": "internal",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.104:80/openstack-neutron",
+          "region": "RegionOne"
+        },
+        {
+          "id": "bfa78f41286b4034bf94771213189ec4",
+          "interface": "public",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.105:80/openstack-neutron",
+          "region": "RegionOne"
+        },
+        {
+          "id": "d6fe103f2ab8415487656511aebec016",
+          "interface": "admin",
+          "region_id": "RegionOne",
+          "url": "http://10.152.183.219:9696",
+          "region": "RegionOne"
+        }
+      ]
+    },
+    {
+      "Name": "placement",
+      "Type": "placement",
+      "Endpoints": [
+        {
+          "id": "57ccfabf3cf2409aa755f898c88517fe",
+          "interface": "admin",
+          "region_id": "RegionOne",
+          "url": "http://10.152.183.245:8778",
+          "region": "RegionOne"
+        },
+        {
+          "id": "aa5b16307f334ac98c0adf286a678898",
+          "interface": "public",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.105:80/openstack-placement",
+          "region": "RegionOne"
+        },
+        {
+          "id": "acc4514335914fc6a5a492f870748a0d",
+          "interface": "internal",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.104:80/openstack-placement",
+          "region": "RegionOne"
+        }
+      ]
+    },
+    {
+      "Name": "glance",
+      "Type": "image",
+      "Endpoints": [
+        {
+          "id": "17ec660102394b7a9e2e63b67851a598",
+          "interface": "admin",
+          "region_id": "RegionOne",
+          "url": "http://10.152.183.89:9292",
+          "region": "RegionOne"
+        },
+        {
+          "id": "6fe54352854a4666aea7bfb0d8bdaeec",
+          "interface": "internal",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.104:80/openstack-glance",
+          "region": "RegionOne"
+        },
+        {
+          "id": "a60b65c06c4a4100a0aa4ba1082e8f45",
+          "interface": "public",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.105:80/openstack-glance",
+          "region": "RegionOne"
+        }
+      ]
+    },
+    {
+      "Name": "s3",
+      "Type": "s3",
+      "Endpoints": [
+        {
+          "id": "32402a9fc3584b31820474a15d06cda6",
+          "interface": "admin",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.103",
+          "region": "RegionOne"
+        },
+        {
+          "id": "4e125cfaf95043f1931831dd487dec04",
+          "interface": "internal",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.103",
+          "region": "RegionOne"
+        },
+        {
+          "id": "dec226d0b60142e2bdd7db8c5f3168ef",
+          "interface": "public",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.103",
+          "region": "RegionOne"
+        }
+      ]
+    },
+    {
+      "Name": "keystone",
+      "Type": "identity",
+      "Endpoints": [
+        {
+          "id": "083825793d50426abdb07981b5e93562",
+          "interface": "internal",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.104/openstack-keystone/v3",
+          "region": "RegionOne"
+        },
+        {
+          "id": "6c626a4f2a234614a99a2b665491af01",
+          "interface": "admin",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.104/openstack-keystone/v3",
+          "region": "RegionOne"
+        },
+        {
+          "id": "80fe8d7231414cb097693b719d88c7d3",
+          "interface": "public",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.105/openstack-keystone/v3",
+          "region": "RegionOne"
+        }
+      ]
+    },
+    {
+      "Name": "nova",
+      "Type": "compute",
+      "Endpoints": [
+        {
+          "id": "4db6658e51d0452da2cd96e8f4893c3c",
+          "interface": "admin",
+          "region_id": "RegionOne",
+          "url": "http://10.152.183.229:8774/v2.1",
+          "region": "RegionOne"
+        },
+        {
+          "id": "5d9279029af94549bb9b6681a39d3d9d",
+          "interface": "public",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.105:80/openstack-nova/v2.1",
+          "region": "RegionOne"
+        },
+        {
+          "id": "f535ba16278543c0b314c99e88151780",
+          "interface": "internal",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.104:80/openstack-nova/v2.1",
+          "region": "RegionOne"
+        }
+      ]
+    },
+    {
+      "Name": "cinder",
+      "Type": "block-storage",
+      "Endpoints": [
+        {
+          "id": "6af26174495c4682b1ed0c09431aea86",
+          "interface": "admin",
+          "region_id": "RegionOne",
+          "url": "http://10.152.183.80:8776/v3/c4c7b278c91a4e42bc0f5d373fbd08ce",
+          "region": "RegionOne"
+        },
+        {
+          "id": "6b506dae6331451fb112d09508d6a611",
+          "interface": "internal",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.104:80/openstack-cinder/v3/c4c7b278c91a4e42bc0f5d373fbd08ce",
+          "region": "RegionOne"
+        },
+        {
+          "id": "e1f44cac575e4239abc571bfab6fc0b4",
+          "interface": "public",
+          "region_id": "RegionOne",
+          "url": "http://10.231.100.105:80/openstack-cinder/v3/c4c7b278c91a4e42bc0f5d373fbd08ce",
+          "region": "RegionOne"
+        }
+      ]
+    }
+  ],
+  "stderr": ""
+}

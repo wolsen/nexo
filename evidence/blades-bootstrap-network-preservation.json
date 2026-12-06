@@ -1,0 +1,29 @@
+{
+  "physical_addresses_unchanged": true,
+  "physical_routes_unchanged": true,
+  "original_rules_preserved": false,
+  "policy_rule_change": {
+    "removed": [
+      {
+        "priority": 0,
+        "src": "all",
+        "table": "local"
+      }
+    ],
+    "added": [
+      {
+        "priority": 9,
+        "src": "all",
+        "fwmark": "0x200",
+        "fwmask": "0xf00",
+        "table": "2004"
+      },
+      {
+        "priority": 100,
+        "src": "all",
+        "table": "local"
+      }
+    ]
+  },
+  "note": "Stock bootstrap changed policy rules. The local-table rule moved from priority 0 to 100; a mark-specific lookup for table 2004 was added."
+}

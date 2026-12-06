@@ -334,3 +334,19 @@ The initial hypervisor snap configuration selected `10.241.26.11` for both
 socket was not yet present while service integrations initialized, so this is
 configuration evidence rather than a verified running tunnel endpoint
 (`initial-hypervisor-network-state.json`).
+
+## First node bootstrapped
+
+Stock `sunbeam cluster bootstrap --role control,compute,storage --topology multi`
+completed on blades (`sunbeam-bootstrap-result.json`). Running OVS reports
+`ovn-encap-ip=10.241.26.11`; `br-int` and `br-ex` exist. The provider VXLAN is
+not yet attached to `br-ex`; that handoff still requires deployment configuration.
+Ceph has an OSD and its remaining warning is the expected lack of pool replicas
+on a single node. This is not HA acceptance.
+
+The complete physical route table and physical addresses match the pre-bootstrap
+snapshot. Stock bootstrap changed policy rules: the local-table lookup moved
+from priority 0 to 100 and a priority-9 `fwmark 0x200/0xf00` lookup of table 2004
+was added. These are recorded as changes, not counted as unchanged state.
+Evidence: `blades-after-bootstrap.json` and
+`blades-bootstrap-network-preservation.json`.

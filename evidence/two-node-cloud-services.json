@@ -1,0 +1,94 @@
+{
+  "compute_services": {
+    "rc": 0,
+    "result": [
+      {
+        "ID": "d9e2018b-df5b-4dc5-9aee-e18037fb15b1",
+        "Binary": "nova-scheduler",
+        "Host": "nova-0",
+        "Zone": "internal",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T00:52:55.000000"
+      },
+      {
+        "ID": "84c993d9-7ffd-49b5-b1ce-ccf382b2c683",
+        "Binary": "nova-conductor",
+        "Host": "nova-0",
+        "Zone": "internal",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T00:52:57.000000"
+      },
+      {
+        "ID": "b247ad17-567e-4cc0-bc7e-e6f3a6037950",
+        "Binary": "nova-compute",
+        "Host": "blades.maas",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T00:53:02.000000"
+      },
+      {
+        "ID": "f2beacfe-c4ba-4866-b8dc-14c9241e237e",
+        "Binary": "nova-compute",
+        "Host": "jasperoid.maas",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T00:52:54.000000"
+      }
+    ],
+    "stderr": ""
+  },
+  "hypervisors": {
+    "rc": 0,
+    "result": [
+      {
+        "ID": "b550a761-b1b3-49b8-905e-9ad75f868747",
+        "Hypervisor Hostname": "blades.maas",
+        "Hypervisor Type": "QEMU",
+        "Host IP": "10.241.26.11",
+        "State": "up"
+      },
+      {
+        "ID": "8467f2d2-712d-4bf6-9849-456977cc20be",
+        "Hypervisor Hostname": "jasperoid.maas",
+        "Hypervisor Type": "QEMU",
+        "Host IP": "10.241.4.44",
+        "State": "up"
+      }
+    ],
+    "stderr": ""
+  },
+  "volume_services": {
+    "rc": 0,
+    "result": [
+      {
+        "Binary": "cinder-scheduler",
+        "Host": "cinder-0",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T00:53:04.000000"
+      },
+      {
+        "Binary": "cinder-volume",
+        "Host": "blades@cinder-volume-ceph",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T00:53:03.000000"
+      },
+      {
+        "Binary": "cinder-volume",
+        "Host": "jasperoid@cinder-volume-ceph",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T00:52:59.000000"
+      }
+    ],
+    "stderr": ""
+  }
+}

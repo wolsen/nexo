@@ -388,3 +388,11 @@ This distinguishes working stock behavior for new pods from the external
 restart workaround needed for existing pods. Product code was not changed.
 See [limitation and candidate improvement](limitations.md) for source paths,
 evidence and the remaining small-fragment-loss question.
+
+## Second node joined
+
+Jasperoid's stock join completed successfully (`jasperoid-join-result.json`).
+Test-node API queries reported both Nova compute services and both Cinder volume
+services enabled/up. Hypervisor host addresses are native `10.241.26.11` and
+`10.241.4.44` (`two-node-cloud-services.json`). A third node and control-plane
+resize are still required for HA validation.

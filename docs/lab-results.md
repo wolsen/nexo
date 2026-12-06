@@ -373,3 +373,18 @@ Evidence: `cni-mtu-probe-resources.json`, `cni-packet-sizes-stock.json`,
 `cni-stock-route-mtu.json`. The diagnostic namespace is owned by this test and
 retained temporarily for three-node checks. This does not yet validate old pod
 routes or application MTUs inside OpenStack instances.
+
+## Existing pod MTU workaround
+
+Five pre-existing system pods retained route MTU 1450. The old rawfile CSI
+controller lost 1401-byte probes and fragmented 1450-byte traffic. Targeted
+controller restarts, with CSI node pods restarted one at a time, recreated their
+network namespaces. All 37 inventoried pods then had route MTU 1400; the
+formerly affected workload passed both 1400-byte boundary tests without captured
+fragmentation and rejected oversized DF probes locally. Authentication, the
+Juju VIP and Horizon remained accessible after the workaround.
+
+This distinguishes working stock behavior for new pods from the external
+restart workaround needed for existing pods. Product code was not changed.
+See [limitation and candidate improvement](limitations.md) for source paths,
+evidence and the remaining small-fragment-loss question.

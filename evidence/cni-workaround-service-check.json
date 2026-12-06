@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-12-06T00:45:31.397406+00:00",
+  "test_node": {
+    "catalog_returncode": 0,
+    "service_count": 9,
+    "stderr": "",
+    "juju_api_tcp_connected": true
+  },
+  "workstation_horizon": {
+    "status": 200,
+    "html_bytes": 9959
+  }
+}

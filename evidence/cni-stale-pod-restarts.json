@@ -1,0 +1,49 @@
+[
+  {
+    "namespace": "kube-system",
+    "kind": "deployment",
+    "name": "metrics-server",
+    "restart": "deployment.apps/metrics-server restarted\n",
+    "ready": "Waiting for deployment \"metrics-server\" rollout to finish: 1 old replicas are pending termination...\nWaiting for deployment \"metrics-server\" rollout to finish: 1 old replicas are pending termination...\ndeployment \"metrics-server\" successfully rolled out\n"
+  },
+  {
+    "namespace": "metallb-system",
+    "kind": "deployment",
+    "name": "metallb-controller",
+    "restart": "deployment.apps/metallb-controller restarted\n",
+    "ready": "Waiting for deployment \"metallb-controller\" rollout to finish: 1 old replicas are pending termination...\nWaiting for deployment \"metallb-controller\" rollout to finish: 1 old replicas are pending termination...\ndeployment \"metallb-controller\" successfully rolled out\n"
+  },
+  {
+    "namespace": "kube-system",
+    "kind": "statefulset",
+    "name": "ck-storage-rawfile-csi-controller",
+    "restart": "statefulset.apps/ck-storage-rawfile-csi-controller restarted\n",
+    "ready": "Waiting for 1 pods to be ready...\npartitioned roll out complete: 1 new pods have been updated...\n"
+  },
+  {
+    "namespace": "kube-system",
+    "kind": "Pod",
+    "name": "ck-storage-rawfile-csi-node-j6qhg",
+    "node": "blades",
+    "old_uid": "0dcd121e-7215-430c-9aba-2892ef9ec2ee",
+    "restart": "pod \"ck-storage-rawfile-csi-node-j6qhg\" deleted\n",
+    "replacement": {
+      "name": "ck-storage-rawfile-csi-node-bmxmq",
+      "uid": "7672ce47-d2ab-4dec-a697-911366f9654c",
+      "ip": "10.1.0.46"
+    }
+  },
+  {
+    "namespace": "kube-system",
+    "kind": "Pod",
+    "name": "ck-storage-rawfile-csi-node-kzcd9",
+    "node": "jasperoid",
+    "old_uid": "22000629-48e3-4bbf-83b8-9ad6ac45f7ca",
+    "restart": "pod \"ck-storage-rawfile-csi-node-kzcd9\" deleted\n",
+    "replacement": {
+      "name": "ck-storage-rawfile-csi-node-zdzf5",
+      "uid": "9e6e11ba-832c-4734-9d0e-778ad4145087",
+      "ip": "10.1.1.91"
+    }
+  }
+]

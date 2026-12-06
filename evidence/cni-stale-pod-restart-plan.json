@@ -1,0 +1,57 @@
+[
+  {
+    "namespace": "kube-system",
+    "kind": "deployment",
+    "name": "metrics-server",
+    "uid": "29a15dbb-f1ac-41dc-b2d5-cdfd50da83d7",
+    "replicas": 1,
+    "strategy": {
+      "rollingUpdate": {
+        "maxSurge": "25%",
+        "maxUnavailable": "25%"
+      },
+      "type": "RollingUpdate"
+    }
+  },
+  {
+    "namespace": "metallb-system",
+    "kind": "deployment",
+    "name": "metallb-controller",
+    "uid": "49cfe0a4-6146-4e3b-9d15-baecd81ac6e3",
+    "replicas": 1,
+    "strategy": {
+      "rollingUpdate": {
+        "maxSurge": "25%",
+        "maxUnavailable": "25%"
+      },
+      "type": "RollingUpdate"
+    }
+  },
+  {
+    "namespace": "kube-system",
+    "kind": "statefulset",
+    "name": "ck-storage-rawfile-csi-controller",
+    "uid": "86f06938-b72b-4cb7-be58-8dcaf0841669",
+    "replicas": 1,
+    "strategy": {
+      "rollingUpdate": {
+        "partition": 0
+      },
+      "type": "RollingUpdate"
+    }
+  },
+  {
+    "namespace": "kube-system",
+    "kind": "daemonset",
+    "name": "ck-storage-rawfile-csi-node",
+    "uid": "78551c96-76bb-42b8-aa98-bec9c8e814a9",
+    "replicas": null,
+    "strategy": {
+      "rollingUpdate": {
+        "maxSurge": 0,
+        "maxUnavailable": "100%"
+      },
+      "type": "RollingUpdate"
+    }
+  }
+]

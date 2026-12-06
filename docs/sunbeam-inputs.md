@@ -43,3 +43,8 @@ routing/NAT policy, discovered hostnames, unused OSD disks and product revisions
 Apply the unnumbered external handoff only after independent fabric validation.
 Keep disk selection and generated cloud credentials explicit and separate from
 this network-only manifest. Do not silently modify deployed snaps or charms.
+
+After Kubernetes interface selection, inventory existing pod route MTUs. Initial
+system pods can retain stale routes even though new pods are configured
+correctly; the [tested lifecycle workaround](limitations.md) uses targeted
+workload restarts. No custom Cilium MTU setting was needed in the two-node test.

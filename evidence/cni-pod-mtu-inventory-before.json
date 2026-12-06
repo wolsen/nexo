@@ -1,0 +1,2204 @@
+[
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "coredns-67fb6bf599-dkfnc",
+      "uid": "d8446261-1f67-4166-b851-1cfd4229e652",
+      "created": "2026-12-06T00:38:25Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "coredns-67fb6bf599",
+          "uid": "fc4c63d5-c952-4c46-93e9-0a402da8497c"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-db475672-a468-244e-6785-6822b64e1f8c",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.109"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "coredns-67fb6bf599-pxz4b",
+      "uid": "53a05471-447a-442f-b9f9-16122c8ea939",
+      "created": "2026-12-06T00:38:24Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "coredns-67fb6bf599",
+          "uid": "fc4c63d5-c952-4c46-93e9-0a402da8497c"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-d7b72c12-c797-2058-1d24-610932ba4bf8",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.171"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "lab-fabric-tests",
+      "name": "mtu-blades",
+      "uid": "53d87ef8-0e2d-4157-ad4c-cc8b2c324687",
+      "created": "2026-12-06T00:32:39Z",
+      "node": "blades",
+      "owners": []
+    },
+    "network": {
+      "namespace": "cni-206a12f5-3247-a852-eeba-49469cafabc1",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.2"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "horizon-0",
+      "uid": "6cb83e29-52c8-4842-b8e0-68a2e0e4f0f3",
+      "created": "2026-12-06T00:09:45Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "horizon",
+          "uid": "1c930cd4-51d0-4453-99f6-9b3741063468"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-670de000-9ea3-4182-341a-7a0b74162687",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.129"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "glance-mysql-router-0",
+      "uid": "e0264507-0f91-4eff-b01b-81e38d8b196a",
+      "created": "2026-12-06T00:00:02Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "glance-mysql-router",
+          "uid": "c7aa8111-676e-4f84-b47c-98f1e36eb49b"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-295dce2f-5ce3-80c8-5bb4-64686aab2200",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.128"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "nova-0",
+      "uid": "6562aad2-b6d3-459e-9c08-0777406a3be7",
+      "created": "2026-12-05T23:59:42Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "nova",
+          "uid": "7ebed9c1-ae3a-4650-b6ae-cc7dee860977"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-c1599651-74ac-f359-63a4-9bffb3613ddd",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.211"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "glance-0",
+      "uid": "5e61744c-e0ce-4641-ab27-ef9f5d9bca3e",
+      "created": "2026-12-05T23:59:34Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "glance",
+          "uid": "d3968ede-fc13-4384-83d5-8c9abcc74394"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-51e5bea5-38c0-2299-c5d9-abaa90ed494e",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.147"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "cinder-mysql-router-0",
+      "uid": "edae54ac-24b5-4082-8586-62292aa389dd",
+      "created": "2026-12-05T23:59:10Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "cinder-mysql-router",
+          "uid": "ee64c2c1-1a29-44d0-8555-c0af7f5e3e27"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-2efd0458-5632-225d-519f-da4d939c1c35",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.146"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "cinder-0",
+      "uid": "2e725dec-e2ab-4c3c-9272-7333b041e6e9",
+      "created": "2026-12-05T23:58:57Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "cinder",
+          "uid": "b2de6489-781b-4833-97e9-0b3a0d1ccf7d"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-2cf0fdb1-c6ff-d08e-0f67-ca69bff239cd",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.116"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "neutron-mysql-router-0",
+      "uid": "04226e9d-0dd8-410c-86d9-df50d9f34061",
+      "created": "2026-12-05T23:58:51Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "neutron-mysql-router",
+          "uid": "d98f403e-fffd-4e6c-9b9d-d88f2d2a4852"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-4ce21989-f875-6274-c274-faf85477588a",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.182"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "placement-mysql-router-0",
+      "uid": "96a311e8-1de6-43cd-9214-30de2f48b465",
+      "created": "2026-12-05T23:58:45Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "placement-mysql-router",
+          "uid": "d183272f-65a4-437c-ac66-01c79c2b9395"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-27aef6dc-daae-212a-1a9c-fb612bed80d5",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.172"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "keystone-0",
+      "uid": "431a7419-a094-44cc-8714-eb09b24adbf8",
+      "created": "2026-12-05T23:58:43Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "keystone",
+          "uid": "868958f3-ab0a-40db-94ed-7452af5bc43a"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-885d2dbe-8f03-1a8d-7519-76fb355b0d7a",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.250"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "nova-mysql-router-0",
+      "uid": "a2fb239e-5e1c-4560-95a5-f74c6c1573ae",
+      "created": "2026-12-05T23:58:44Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "nova-mysql-router",
+          "uid": "a0b6cedd-ff42-4e2f-a91c-79be74ebf03b"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-bc11b278-9261-abfd-667e-adaa2a456b62",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.75"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "placement-0",
+      "uid": "dac92036-16ff-4a4a-96ae-685e970d2523",
+      "created": "2026-12-05T23:58:42Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "placement",
+          "uid": "7c19b7d0-a372-46a9-a560-6604dbbd8684"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-c2697d0e-bb1e-be77-9057-3c54aedefea3",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.63"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "horizon-mysql-router-0",
+      "uid": "e1787fb5-b2f7-4490-b596-6c0b1e6e996e",
+      "created": "2026-12-05T23:58:39Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "horizon-mysql-router",
+          "uid": "06640e4b-9fa0-4b7e-b35d-1cda7007a393"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-d3f25267-4621-1800-1adf-60ee1e186ca2",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.73"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "nova-api-mysql-router-0",
+      "uid": "c0cf5800-d087-41c5-920f-b947a4d8bc7a",
+      "created": "2026-12-05T23:58:20Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "nova-api-mysql-router",
+          "uid": "6ef5bf36-7bfe-4267-87bc-ebd9a524d540"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-3a9a1827-2bc7-4066-34fa-e04641747515",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.49"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "nova-cell-mysql-router-0",
+      "uid": "7710bece-be32-4001-a1b5-ac12708ecce0",
+      "created": "2026-12-05T23:58:12Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "nova-cell-mysql-router",
+          "uid": "a0c18705-fad4-469e-87bb-c970a6bd8f17"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-42b95d00-1406-9e3e-f3ec-77d61a7f63a5",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.222"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "keystone-mysql-router-0",
+      "uid": "44eff25d-25e6-477b-8969-869d16796379",
+      "created": "2026-12-05T23:57:57Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "keystone-mysql-router",
+          "uid": "0b4f60a5-b48b-4964-aac2-c97afa87c6c4"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-9a633202-1a3d-54b6-608e-fc3f8c3ba50b",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.77"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "neutron-0",
+      "uid": "bb06aac5-c9d7-464a-a630-4e1ec2716066",
+      "created": "2026-12-05T23:57:56Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "neutron",
+          "uid": "27106f32-02f5-44e7-944d-b388f50470a8"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-aa10c2b5-e999-d23f-d49e-1ad41ee2cec3",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.111"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "ovn-central-0",
+      "uid": "e47ec988-041d-44d4-9e06-daa125cafcfb",
+      "created": "2026-12-05T23:55:50Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "ovn-central",
+          "uid": "fcf74a55-cf53-4881-b7a3-371b962f4c77"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-4a0e7432-f344-4938-01d0-35d310732730",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.31"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "mysql-0",
+      "uid": "44bad1a1-7f75-4faf-a8d9-5fff78022668",
+      "created": "2026-12-05T23:55:40Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "mysql",
+          "uid": "cc69230e-a3de-42fc-880d-9be9a9bb5480"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-93f2b67f-9265-e699-4666-39f2039bb028",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.110"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "traefik-public-0",
+      "uid": "b0e2ea37-ea49-4d97-af95-1151f1f5f246",
+      "created": "2026-12-05T23:55:28Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "traefik-public",
+          "uid": "b35e723d-e10c-482f-9d95-f5f218103c2c"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-d6bb57fa-9fed-0604-e7f1-30be2e586039",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.202"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "traefik-0",
+      "uid": "5296f30c-b46e-45cd-b130-a2c24beacd4a",
+      "created": "2026-12-05T23:55:24Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "traefik",
+          "uid": "97d553c1-ac57-49cc-b12e-c1def3dd1303"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-4286cf93-d25d-6501-41b9-c3a52c780373",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.56"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "cinder-volume-mysql-router-0",
+      "uid": "bec4e724-8b53-4140-8cdb-f2841dd17e36",
+      "created": "2026-12-05T23:55:03Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "cinder-volume-mysql-router",
+          "uid": "fa97b198-5652-4604-bbac-0d7d3e5d79a1"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-b02d0c52-1d87-1c38-729a-070b2caa5047",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.95"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "rabbitmq-0",
+      "uid": "ea2be6e6-a244-470c-81dd-1c2eca395e75",
+      "created": "2026-12-05T23:54:50Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "rabbitmq",
+          "uid": "6907df46-388b-4010-a2a6-1cb7e6c9c03b"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-a02dfe2e-7e0e-5cab-35cc-b4ad75547f12",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.107"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "certificate-authority-0",
+      "uid": "0cb997cb-151b-4419-a234-e982df154b0f",
+      "created": "2026-12-05T23:54:51Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "certificate-authority",
+          "uid": "a6bb489c-0808-4230-8096-5f097ecc682c"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-02f06e9e-4608-3db9-b4c3-1cff5e7f37db",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.67"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "traefik-rgw-0",
+      "uid": "5775c80c-1624-49a8-85e0-1d60e62788bd",
+      "created": "2026-12-05T23:54:47Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "traefik-rgw",
+          "uid": "9e581019-1e43-429f-9e96-5000bd02e404"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-2fb31f54-ea83-8b25-f2d8-1577be41a99d",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.40"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "ovn-relay-0",
+      "uid": "3997e56c-9328-4aec-988d-1a332a25598e",
+      "created": "2026-12-05T23:54:45Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "ovn-relay",
+          "uid": "b33abdc2-3d4e-4441-9ff5-ae85f9ba3f51"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-5c7cd7bc-f66e-6c28-9092-6816886a2406",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.199"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "openstack",
+      "name": "modeloperator-66958857d9-6p5v6",
+      "uid": "a5d3cdc9-82ff-4489-9306-6c0d3c32d926",
+      "created": "2026-12-05T23:53:58Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "modeloperator-66958857d9",
+          "uid": "9154e4a7-6b06-41f5-88b6-db05661e547b"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-d8bfc584-2b81-ea66-abe7-ae1ae49e7a84",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.205"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "controller-sunbeam-controller",
+      "name": "modeloperator-6464c497b8-9hmb2",
+      "uid": "2e2af186-45cb-435d-9054-7589dc9fa3ab",
+      "created": "2026-12-05T23:50:00Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "modeloperator-6464c497b8",
+          "uid": "840ae37d-2f78-457d-8e1b-b752313a9e20"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-5b7fb142-9c5a-24ed-d0ee-8741914564f9",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.105"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "controller-sunbeam-controller",
+      "name": "controller-0",
+      "uid": "63382f83-fd51-48ae-8689-c26f5527760a",
+      "created": "2026-12-05T23:49:11Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "controller",
+          "uid": "564a87e7-e888-4287-8736-8a8e438e0a7b"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-ba5662f6-9616-98e5-c3bd-eadcb7a607bf",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.0.127"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "metrics-server-55987d6764-9tzxn",
+      "uid": "7000bfa9-2b2a-44d3-9249-40502026b46f",
+      "created": "2026-12-05T23:46:39Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "metrics-server-55987d6764",
+          "uid": "ee38d0db-666e-4f87-9909-9debae62cfef"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-48829a74-ea3b-8b9d-e13a-ddcb9771ee70",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1500,
+          "addresses": [
+            "10.1.0.173"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1450
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1450
+    ],
+    "stale_for_nested_path": true
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "metallb-system",
+      "name": "metallb-controller-676c8f595c-lwmzp",
+      "uid": "e7db9bef-681f-4edf-a145-7f5b4beb84e5",
+      "created": "2026-12-05T23:46:39Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "metallb-controller-676c8f595c",
+          "uid": "594219d8-555a-4db8-adb9-99f1883420c1"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-35faea23-9fb7-f3e8-6993-eb6a94e1ed43",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1500,
+          "addresses": [
+            "10.1.0.25"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1450
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1450
+    ],
+    "stale_for_nested_path": true
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "ck-storage-rawfile-csi-controller-0",
+      "uid": "a31a44b1-03bf-4c73-9411-0c21ab3acf2a",
+      "created": "2026-12-05T23:46:39Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "ck-storage-rawfile-csi-controller",
+          "uid": "86f06938-b72b-4cb7-be58-8dcaf0841669"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-9ea4a464-7d3e-631b-fe44-d1091a8ac52b",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1500,
+          "addresses": [
+            "10.1.0.24"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1450
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1450
+    ],
+    "stale_for_nested_path": true
+  },
+  {
+    "host": "blades",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "ck-storage-rawfile-csi-node-j6qhg",
+      "uid": "0dcd121e-7215-430c-9aba-2892ef9ec2ee",
+      "created": "2026-12-05T23:46:39Z",
+      "node": "blades",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "DaemonSet",
+          "name": "ck-storage-rawfile-csi-node",
+          "uid": "78551c96-76bb-42b8-aa98-bec9c8e814a9"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-75aa4b6d-2e3a-1152-d0f2-8533f22fe82a",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1500,
+          "addresses": [
+            "10.1.0.226"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.43",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1450
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.43",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1450
+    ],
+    "stale_for_nested_path": true
+  },
+  {
+    "host": "jasperoid",
+    "pod": {
+      "namespace": "lab-fabric-tests",
+      "name": "mtu-jasperoid",
+      "uid": "dab9931d-dd2e-466a-8f50-96712c6e3463",
+      "created": "2026-12-06T00:32:39Z",
+      "node": "jasperoid",
+      "owners": []
+    },
+    "network": {
+      "namespace": "cni-8f668a15-4c2c-5ab0-5673-32edf10ea140",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.226"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.8",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.8",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "jasperoid",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "ck-storage-rawfile-csi-node-kzcd9",
+      "uid": "22000629-48e3-4bbf-83b8-9ad6ac45f7ca",
+      "created": "2026-12-06T00:30:11Z",
+      "node": "jasperoid",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "DaemonSet",
+          "name": "ck-storage-rawfile-csi-node",
+          "uid": "78551c96-76bb-42b8-aa98-bec9c8e814a9"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-159a66e8-ae0e-6dc9-e4f1-a4d9b78af43f",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1500,
+          "addresses": [
+            "10.1.1.179"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.8",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1450
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.8",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1450
+    ],
+    "stale_for_nested_path": true
+  }
+]

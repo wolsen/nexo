@@ -1,0 +1,541 @@
+{
+  "pod_ips": {
+    "blades": "10.1.0.24",
+    "jasperoid": "10.1.1.226"
+  },
+  "directions": {
+    "blades->jasperoid": {
+      "namespace": "cni-9ea4a464-7d3e-631b-fe44-d1091a8ac52b",
+      "links": [
+        {
+          "ifindex": 1,
+          "ifname": "lo",
+          "flags": [
+            "LOOPBACK",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 65536,
+          "qdisc": "noqueue",
+          "operstate": "UNKNOWN",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "loopback",
+          "address": "00:00:00:00:00:00",
+          "broadcast": "00:00:00:00:00:00",
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "127.0.0.1",
+              "prefixlen": 8,
+              "scope": "host",
+              "label": "lo",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            },
+            {
+              "family": "inet6",
+              "local": "::1",
+              "prefixlen": 128,
+              "scope": "host",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        },
+        {
+          "ifindex": 34,
+          "link_index": 35,
+          "ifname": "eth0",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 1500,
+          "qdisc": "noqueue",
+          "operstate": "UP",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "ether",
+          "address": "ba:fc:c6:3c:c2:63",
+          "broadcast": "ff:ff:ff:ff:ff:ff",
+          "link_netnsid": 0,
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "10.1.0.24",
+              "prefixlen": 32,
+              "scope": "global",
+              "label": "eth0",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            },
+            {
+              "family": "inet6",
+              "local": "fe80::b8fc:c6ff:fe3c:c263",
+              "prefixlen": 64,
+              "scope": "link",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        }
+      ],
+      "source_ip": "10.1.0.24",
+      "target_ip": "10.1.1.226",
+      "probes": [
+        {
+          "payload": 1200,
+          "returncode": 0,
+          "stdout": "PING 10.1.1.226 (10.1.1.226) 1200(1228) bytes of data.\n1208 bytes from 10.1.1.226: icmp_seq=1 ttl=63 time=1.10 ms\n1208 bytes from 10.1.1.226: icmp_seq=2 ttl=63 time=0.937 ms\n1208 bytes from 10.1.1.226: icmp_seq=3 ttl=63 time=0.827 ms\n1208 bytes from 10.1.1.226: icmp_seq=4 ttl=63 time=0.943 ms\n1208 bytes from 10.1.1.226: icmp_seq=5 ttl=63 time=0.772 ms\n\n--- 10.1.1.226 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 805ms\nrtt min/avg/max/mdev = 0.772/0.915/1.097/0.111 ms\n",
+          "stderr": "",
+          "summary": {
+            "transmitted": 5,
+            "received": 5,
+            "loss_percent": 0.0,
+            "exact_rtt_samples": 5,
+            "upper_bound_samples": 0,
+            "rtt_ms": {
+              "min": 0.772,
+              "median": 0.937,
+              "p95": 1.1,
+              "p99": 1.1,
+              "max": 1.1
+            },
+            "replies": [
+              {
+                "sequence": 1,
+                "milliseconds": 1.1,
+                "comparison": "="
+              },
+              {
+                "sequence": 2,
+                "milliseconds": 0.937,
+                "comparison": "="
+              },
+              {
+                "sequence": 3,
+                "milliseconds": 0.827,
+                "comparison": "="
+              },
+              {
+                "sequence": 4,
+                "milliseconds": 0.943,
+                "comparison": "="
+              },
+              {
+                "sequence": 5,
+                "milliseconds": 0.772,
+                "comparison": "="
+              }
+            ]
+          }
+        },
+        {
+          "payload": 1372,
+          "returncode": 0,
+          "stdout": "PING 10.1.1.226 (10.1.1.226) 1372(1400) bytes of data.\n1380 bytes from 10.1.1.226: icmp_seq=1 ttl=63 time=0.824 ms\n1380 bytes from 10.1.1.226: icmp_seq=2 ttl=63 time=0.837 ms\n1380 bytes from 10.1.1.226: icmp_seq=3 ttl=63 time=0.903 ms\n1380 bytes from 10.1.1.226: icmp_seq=4 ttl=63 time=0.906 ms\n1380 bytes from 10.1.1.226: icmp_seq=5 ttl=63 time=0.838 ms\n\n--- 10.1.1.226 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 805ms\nrtt min/avg/max/mdev = 0.824/0.861/0.906/0.035 ms\n",
+          "stderr": "",
+          "summary": {
+            "transmitted": 5,
+            "received": 5,
+            "loss_percent": 0.0,
+            "exact_rtt_samples": 5,
+            "upper_bound_samples": 0,
+            "rtt_ms": {
+              "min": 0.824,
+              "median": 0.838,
+              "p95": 0.906,
+              "p99": 0.906,
+              "max": 0.906
+            },
+            "replies": [
+              {
+                "sequence": 1,
+                "milliseconds": 0.824,
+                "comparison": "="
+              },
+              {
+                "sequence": 2,
+                "milliseconds": 0.837,
+                "comparison": "="
+              },
+              {
+                "sequence": 3,
+                "milliseconds": 0.903,
+                "comparison": "="
+              },
+              {
+                "sequence": 4,
+                "milliseconds": 0.906,
+                "comparison": "="
+              },
+              {
+                "sequence": 5,
+                "milliseconds": 0.838,
+                "comparison": "="
+              }
+            ]
+          }
+        },
+        {
+          "payload": 1373,
+          "returncode": 1,
+          "stdout": "PING 10.1.1.226 (10.1.1.226) 1373(1401) bytes of data.\n\n--- 10.1.1.226 ping statistics ---\n5 packets transmitted, 0 received, 100% packet loss, time 826ms\n\n",
+          "stderr": "",
+          "summary": {
+            "transmitted": 5,
+            "received": 0,
+            "loss_percent": 100.0,
+            "exact_rtt_samples": 0,
+            "upper_bound_samples": 0,
+            "rtt_ms": {
+              "min": null,
+              "median": null,
+              "p95": null,
+              "p99": null,
+              "max": null
+            },
+            "replies": []
+          }
+        },
+        {
+          "payload": 1422,
+          "returncode": 0,
+          "stdout": "PING 10.1.1.226 (10.1.1.226) 1422(1450) bytes of data.\n1430 bytes from 10.1.1.226: icmp_seq=1 ttl=63 time=0.882 ms\n1430 bytes from 10.1.1.226: icmp_seq=2 ttl=63 time=0.906 ms\n1430 bytes from 10.1.1.226: icmp_seq=3 ttl=63 time=0.789 ms\n1430 bytes from 10.1.1.226: icmp_seq=4 ttl=63 time=0.904 ms\n1430 bytes from 10.1.1.226: icmp_seq=5 ttl=63 time=0.626 ms\n\n--- 10.1.1.226 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 802ms\nrtt min/avg/max/mdev = 0.626/0.821/0.906/0.106 ms\n",
+          "stderr": "",
+          "summary": {
+            "transmitted": 5,
+            "received": 5,
+            "loss_percent": 0.0,
+            "exact_rtt_samples": 5,
+            "upper_bound_samples": 0,
+            "rtt_ms": {
+              "min": 0.626,
+              "median": 0.882,
+              "p95": 0.906,
+              "p99": 0.906,
+              "max": 0.906
+            },
+            "replies": [
+              {
+                "sequence": 1,
+                "milliseconds": 0.882,
+                "comparison": "="
+              },
+              {
+                "sequence": 2,
+                "milliseconds": 0.906,
+                "comparison": "="
+              },
+              {
+                "sequence": 3,
+                "milliseconds": 0.789,
+                "comparison": "="
+              },
+              {
+                "sequence": 4,
+                "milliseconds": 0.904,
+                "comparison": "="
+              },
+              {
+                "sequence": 5,
+                "milliseconds": 0.626,
+                "comparison": "="
+              }
+            ]
+          }
+        },
+        {
+          "payload": 1472,
+          "returncode": 1,
+          "stdout": "PING 10.1.1.226 (10.1.1.226) 1472(1500) bytes of data.\n\n--- 10.1.1.226 ping statistics ---\n5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 828ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=1450\nping: local error: message too long, mtu=1450\nping: local error: message too long, mtu=1450\nping: local error: message too long, mtu=1450\nping: local error: message too long, mtu=1450\n",
+          "summary": {
+            "transmitted": 5,
+            "received": 0,
+            "loss_percent": 100.0,
+            "exact_rtt_samples": 0,
+            "upper_bound_samples": 0,
+            "rtt_ms": {
+              "min": null,
+              "median": null,
+              "p95": null,
+              "p99": null,
+              "max": null
+            },
+            "replies": []
+          }
+        }
+      ],
+      "host_counters_before": {
+        "returncode": 0,
+        "stdout": "Ip: Forwarding DefaultTTL InReceives InHdrErrors InAddrErrors ForwDatagrams InUnknownProtos InDiscards InDelivers OutRequests OutDiscards OutNoRoutes ReasmTimeout ReasmReqds ReasmOKs ReasmFails FragOKs FragFails FragCreates OutTransmits\nIp: 1 64 3481782 8 0 182308 0 0 3299458 66408724 20 5 0 0 0 0 45 0 69 66591071\nIcmp: InMsgs InErrors InCsumErrors InDestUnreachs InTimeExcds InParmProbs InSrcQuenchs InRedirects InEchos InEchoReps InTimestamps InTimestampReps InAddrMasks InAddrMaskReps OutMsgs OutErrors OutRateLimitGlobal OutRateLimitHost OutDestUnreachs OutTimeExcds OutParmProbs OutSrcQuenchs OutRedirects OutEchos OutEchoReps OutTimestamps OutTimestampReps OutAddrMasks OutAddrMaskReps\nIcmp: 6190 0 0 68 8 0 0 0 4228 1886 0 0 0 0 6190 0 0 0 49 8 0 0 0 1905 4228 0 0 0 0\nIcmpMsg: InType0 InType3 InType8 InType11 OutType0 OutType3 OutType8 OutType11\nIcmpMsg: 1886 68 4228 8 4228 49 1905 8\nTcp: RtoAlgorithm RtoMin RtoMax MaxConn ActiveOpens PassiveOpens AttemptFails EstabResets CurrEstab InSegs OutSegs RetransSegs InErrs OutRsts InCsumErrors\nTcp: 1 200 120000 -1 65971 8300 402 5303 340 3189938 2546057 1750 0 5196 0\nUdp: InDatagrams NoPorts InErrors OutDatagrams RcvbufErrors SndbufErrors InCsumErrors IgnoredMulti MemErrors\nUdp: 123234 40 0 38549427 0 0 0 0 0\nUdpLite: InDatagrams NoPorts InErrors OutDatagrams RcvbufErrors SndbufErrors InCsumErrors IgnoredMulti MemErrors\nUdpLite: 0 0 0 0 0 0 0 0 0\n",
+        "stderr": ""
+      },
+      "packet_headers": "00:38:31.355138 IP (tos 0x0, ttl 64, id 62977, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1228)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 43532, seq 1, length 1208\n00:38:31.355761 IP (tos 0x0, ttl 64, id 62020, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 42743, offset 0, flags [none], proto ICMP (1), length 1228)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 43532, seq 1, length 1208\n00:38:31.555611 IP (tos 0x0, ttl 64, id 63100, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1228)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 43532, seq 2, length 1208\n00:38:31.556248 IP (tos 0x0, ttl 64, id 62168, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 42798, offset 0, flags [none], proto ICMP (1), length 1228)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 43532, seq 2, length 1208\n00:38:31.756122 IP (tos 0x0, ttl 64, id 63191, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1228)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 43532, seq 3, length 1208\n00:38:31.756602 IP (tos 0x0, ttl 64, id 62269, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 42949, offset 0, flags [none], proto ICMP (1), length 1228)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 43532, seq 3, length 1208\n00:38:31.960075 IP (tos 0x0, ttl 64, id 63313, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1228)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 43532, seq 4, length 1208\n00:38:31.960683 IP (tos 0x0, ttl 64, id 62324, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 42984, offset 0, flags [none], proto ICMP (1), length 1228)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 43532, seq 4, length 1208\n00:38:32.160430 IP (tos 0x0, ttl 64, id 63381, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1228)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 43532, seq 5, length 1208\n00:38:32.160899 IP (tos 0x0, ttl 64, id 62473, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 43107, offset 0, flags [none], proto ICMP (1), length 1228)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 43532, seq 5, length 1208\n00:38:32.187437 IP (tos 0x0, ttl 64, id 63386, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1400)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 43914, seq 1, length 1380\n00:38:32.187940 IP (tos 0x0, ttl 64, id 62495, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 43111, offset 0, flags [none], proto ICMP (1), length 1400)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 43914, seq 1, length 1380\n00:38:32.391063 IP (tos 0x0, ttl 64, id 63533, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1400)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 43914, seq 2, length 1380\n00:38:32.391584 IP (tos 0x0, ttl 64, id 62627, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 43265, offset 0, flags [none], proto ICMP (1), length 1400)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 43914, seq 2, length 1380\n00:38:32.591459 IP (tos 0x0, ttl 64, id 63652, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1400)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 43914, seq 3, length 1380\n00:38:32.592042 IP (tos 0x0, ttl 64, id 62817, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 43334, offset 0, flags [none], proto ICMP (1), length 1400)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 43914, seq 3, length 1380\n00:38:32.791775 IP (tos 0x0, ttl 64, id 63681, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1400)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 43914, seq 4, length 1380\n00:38:32.792380 IP (tos 0x0, ttl 64, id 62869, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 43485, offset 0, flags [none], proto ICMP (1), length 1400)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 43914, seq 4, length 1380\n00:38:32.992140 IP (tos 0x0, ttl 64, id 63787, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1400)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 43914, seq 5, length 1380\n00:38:32.992689 IP (tos 0x0, ttl 64, id 63057, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 43676, offset 0, flags [none], proto ICMP (1), length 1400)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 43914, seq 5, length 1380\n00:38:33.029136 IP (tos 0x0, ttl 64, id 63788, offset 0, flags [+], proto UDP (17), length 1444)\n    10.231.100.11.44491 > 10.231.100.13.8472: OTV, flags [I] (0x08), overlay 0, instance 2826\nIP truncated-ip - 7 bytes missing! (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1401)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 44256, seq 1, length 1381\n00:38:33.029227 IP (tos 0x0, ttl 64, id 63788, offset 1424, flags [none], proto UDP (17), length 27)\n    10.231.100.11 > 10.231.100.13: ip-proto-17\n00:38:33.029763 IP (tos 0x0, ttl 64, id 63061, offset 0, flags [none], proto UDP (17), length 1446)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 43682, offset 0, flags [+], proto ICMP (1), length 1396)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 44256, seq 1, length 1376\n00:38:33.231055 IP (tos 0x0, ttl 64, id 63869, offset 0, flags [+], proto UDP (17), length 1444)\n    10.231.100.11.44491 > 10.231.100.13.8472: OTV, flags [I] (0x08), overlay 0, instance 2826\nIP truncated-ip - 7 bytes missing! (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1401)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 44256, seq 2, length 1381\n00:38:33.231118 IP (tos 0x0, ttl 64, id 63869, offset 1424, flags [none], proto UDP (17), length 27)\n    10.231.100.11 > 10.231.100.13: ip-proto-17\n00:38:33.231671 IP (tos 0x0, ttl 64, id 63203, offset 0, flags [none], proto UDP (17), length 1446)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 43752, offset 0, flags [+], proto ICMP (1), length 1396)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 44256, seq 2, length 1376\n00:38:33.439068 IP (tos 0x0, ttl 64, id 63941, offset 0, flags [+], proto UDP (17), length 1444)\n    10.231.100.11.44491 > 10.231.100.13.8472: OTV, flags [I] (0x08), overlay 0, instance 2826\nIP truncated-ip - 7 bytes missing! (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1401)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 44256, seq 3, length 1381\n00:38:33.439130 IP (tos 0x0, ttl 64, id 63941, offset 1424, flags [none], proto UDP (17), length 27)\n    10.231.100.11 > 10.231.100.13: ip-proto-17\n00:38:33.439641 IP (tos 0x0, ttl 64, id 63213, offset 0, flags [none], proto UDP (17), length 1446)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 43795, offset 0, flags [+], proto ICMP (1), length 1396)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 44256, seq 3, length 1376\n00:38:33.647083 IP (tos 0x0, ttl 64, id 64091, offset 0, flags [+], proto UDP (17), length 1444)\n    10.231.100.11.44491 > 10.231.100.13.8472: OTV, flags [I] (0x08), overlay 0, instance 2826\nIP truncated-ip - 7 bytes missing! (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1401)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 44256, seq 4, length 1381\n00:38:33.647150 IP (tos 0x0, ttl 64, id 64091, offset 1424, flags [none], proto UDP (17), length 27)\n    10.231.100.11 > 10.231.100.13: ip-proto-17\n00:38:33.647723 IP (tos 0x0, ttl 64, id 63257, offset 0, flags [none], proto UDP (17), length 1446)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 43959, offset 0, flags [+], proto ICMP (1), length 1396)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 44256, seq 4, length 1376\n00:38:33.674943 IP (tos 0x0, ttl 64, id 64095, offset 0, flags [none], proto UDP (17), length 102)\n    10.231.100.11.35221 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 6\nIP (tos 0xc0, ttl 64, id 41858, offset 0, flags [DF], proto ICMP (1), length 52)\n    10.1.0.43 > 10.1.1.38: ICMP echo request, id 64917, seq 0, length 32\n00:38:33.675542 IP (tos 0x0, ttl 64, id 63266, offset 0, flags [none], proto UDP (17), length 102)\n    10.231.100.13.37043 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 4\nIP (tos 0xc0, ttl 64, id 15576, offset 0, flags [none], proto ICMP (1), length 52)\n    10.1.1.38 > 10.1.0.43: ICMP echo reply, id 64917, seq 0, length 32\n00:38:33.855082 IP (tos 0x0, ttl 64, id 64191, offset 0, flags [+], proto UDP (17), length 1444)\n    10.231.100.11.44491 > 10.231.100.13.8472: OTV, flags [I] (0x08), overlay 0, instance 2826\nIP truncated-ip - 7 bytes missing! (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1401)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 44256, seq 5, length 1381\n00:38:33.855141 IP (tos 0x0, ttl 64, id 64191, offset 1424, flags [none], proto UDP (17), length 27)\n    10.231.100.11 > 10.231.100.13: ip-proto-17\n00:38:33.855578 IP (tos 0x0, ttl 64, id 63408, offset 0, flags [none], proto UDP (17), length 1446)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 44049, offset 0, flags [+], proto ICMP (1), length 1396)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 44256, seq 5, length 1376\n00:38:35.378324 IP (tos 0x0, ttl 64, id 64936, offset 0, flags [+], proto UDP (17), length 1444)\n    10.231.100.11.60618 > 10.231.100.13.8472: OTV, flags [I] (0x08), overlay 0, instance 31947\nIP truncated-ip - 56 bytes missing! (tos 0x0, ttl 64, id 25186, offset 0, flags [DF], proto TCP (6), length 1450)\n    10.1.0.173.10250 > 10.1.1.8.43430: Flags [.], seq 4249136731:4249138129, ack 313476994, win 531, options [nop,nop,TS val 2317100792 ecr 1815577887], length 1398\n00:38:35.378354 IP (tos 0x0, ttl 64, id 64936, offset 1424, flags [none], proto UDP (17), length 76)\n    10.231.100.11 > 10.231.100.13: ip-proto-17\n00:38:35.880348 IP (tos 0x0, ttl 64, id 65231, offset 0, flags [+], proto UDP (17), length 1444)\n    10.231.100.11.44491 > 10.231.100.13.8472: OTV, flags [I] (0x08), overlay 0, instance 2826\nIP truncated-ip - 56 bytes missing! (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1450)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 45009, seq 1, length 1430\n00:38:35.880409 IP (tos 0x0, ttl 64, id 65231, offset 1424, flags [none], proto UDP (17), length 76)\n    10.231.100.11 > 10.231.100.13: ip-proto-17\n00:38:35.880866 IP (tos 0x0, ttl 64, id 64328, offset 0, flags [none], proto UDP (17), length 1446)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 45584, offset 0, flags [+], proto ICMP (1), length 1396)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 45009, seq 1, length 1376\n00:38:35.880867 IP (tos 0x0, ttl 64, id 64329, offset 0, flags [none], proto UDP (17), length 124)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 45584, offset 1376, flags [none], proto ICMP (1), length 74)\n    10.1.1.226 > 10.1.0.24: ip-proto-1\n00:38:36.080828 IP (tos 0x0, ttl 64, id 65437, offset 0, flags [+], proto UDP (17), length 1444)\n    10.231.100.11.44491 > 10.231.100.13.8472: OTV, flags [I] (0x08), overlay 0, instance 2826\nIP truncated-ip - 56 bytes missing! (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1450)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 45009, seq 2, length 1430\n00:38:36.080890 IP (tos 0x0, ttl 64, id 65437, offset 1424, flags [none], proto UDP (17), length 76)\n    10.231.100.11 > 10.231.100.13: ip-proto-17\n00:38:36.081391 IP (tos 0x0, ttl 64, id 64513, offset 0, flags [none], proto UDP (17), length 1446)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 45645, offset 0, flags [+], proto ICMP (1), length 1396)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 45009, seq 2, length 1376\n00:38:36.081392 IP (tos 0x0, ttl 64, id 64514, offset 0, flags [none], proto UDP (17), length 124)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 45645, offset 1376, flags [none], proto ICMP (1), length 74)\n    10.1.1.226 > 10.1.0.24: ip-proto-1\n00:38:36.281273 IP (tos 0x0, ttl 64, id 9, offset 0, flags [+], proto UDP (17), length 1444)\n    10.231.100.11.44491 > 10.231.100.13.8472: OTV, flags [I] (0x08), overlay 0, instance 2826\nIP truncated-ip - 56 bytes missing! (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1450)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 45009, seq 3, length 1430\n00:38:36.281333 IP (tos 0x0, ttl 64, id 9, offset 1424, flags [none], proto UDP (17), length 76)\n    10.231.100.11 > 10.231.100.13: ip-proto-17\n00:38:36.281767 IP (tos 0x0, ttl 64, id 64658, offset 0, flags [none], proto UDP (17), length 1446)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 45810, offset 0, flags [+], proto ICMP (1), length 1396)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 45009, seq 3, length 1376\n00:38:36.281767 IP (tos 0x0, ttl 64, id 64659, offset 0, flags [none], proto UDP (17), length 124)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 45810, offset 1376, flags [none], proto ICMP (1), length 74)\n    10.1.1.226 > 10.1.0.24: ip-proto-1\n00:38:36.481533 IP (tos 0x0, ttl 64, id 198, offset 0, flags [+], proto UDP (17), length 1444)\n    10.231.100.11.44491 > 10.231.100.13.8472: OTV, flags [I] (0x08), overlay 0, instance 2826\nIP truncated-ip - 56 bytes missing! (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1450)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 45009, seq 4, length 1430\n00:38:36.481596 IP (tos 0x0, ttl 64, id 198, offset 1424, flags [none], proto UDP (17), length 76)\n    10.231.100.11 > 10.231.100.13: ip-proto-17\n00:38:36.482076 IP (tos 0x0, ttl 64, id 64822, offset 0, flags [none], proto UDP (17), length 1446)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 45923, offset 0, flags [+], proto ICMP (1), length 1396)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 45009, seq 4, length 1376\n00:38:36.482077 IP (tos 0x0, ttl 64, id 64823, offset 0, flags [none], proto UDP (17), length 124)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 45923, offset 1376, flags [none], proto ICMP (1), length 74)\n    10.1.1.226 > 10.1.0.24: ip-proto-1\n00:38:36.681935 IP (tos 0x0, ttl 64, id 336, offset 0, flags [+], proto UDP (17), length 1444)\n    10.231.100.11.44491 > 10.231.100.13.8472: OTV, flags [I] (0x08), overlay 0, instance 2826\nIP truncated-ip - 56 bytes missing! (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1450)\n    10.1.0.24 > 10.1.1.226: ICMP echo request, id 45009, seq 5, length 1430\n00:38:36.681977 IP (tos 0x0, ttl 64, id 336, offset 1424, flags [none], proto UDP (17), length 76)\n    10.231.100.11 > 10.231.100.13: ip-proto-17\n00:38:36.682372 IP (tos 0x0, ttl 64, id 64943, offset 0, flags [none], proto UDP (17), length 1446)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 46007, offset 0, flags [+], proto ICMP (1), length 1396)\n    10.1.1.226 > 10.1.0.24: ICMP echo reply, id 45009, seq 5, length 1376\n00:38:36.682372 IP (tos 0x0, ttl 64, id 64944, offset 0, flags [none], proto UDP (17), length 124)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 46007, offset 1376, flags [none], proto ICMP (1), length 74)\n    10.1.1.226 > 10.1.0.24: ip-proto-1\n\n",
+      "capture_stderr": "tcpdump: listening on lfb607fb3959, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n59 packets captured\n63 packets received by filter\n0 packets dropped by kernel\n",
+      "host_counters_after": {
+        "returncode": 0,
+        "stdout": "Ip: Forwarding DefaultTTL InReceives InHdrErrors InAddrErrors ForwDatagrams InUnknownProtos InDiscards InDelivers OutRequests OutDiscards OutNoRoutes ReasmTimeout ReasmReqds ReasmOKs ReasmFails FragOKs FragFails FragCreates OutTransmits\nIp: 1 64 3487574 8 0 182571 0 0 3304987 66414324 20 5 0 0 0 0 57 0 92 66596946\nIcmp: InMsgs InErrors InCsumErrors InDestUnreachs InTimeExcds InParmProbs InSrcQuenchs InRedirects InEchos InEchoReps InTimestamps InTimestampReps InAddrMasks InAddrMaskReps OutMsgs OutErrors OutRateLimitGlobal OutRateLimitHost OutDestUnreachs OutTimeExcds OutParmProbs OutSrcQuenchs OutRedirects OutEchos OutEchoReps OutTimestamps OutTimestampReps OutAddrMasks OutAddrMaskReps\nIcmp: 6191 0 0 68 8 0 0 0 4228 1887 0 0 0 0 6191 0 0 0 49 8 0 0 0 1906 4228 0 0 0 0\nIcmpMsg: InType0 InType3 InType8 InType11 OutType0 OutType3 OutType8 OutType11\nIcmpMsg: 1887 68 4228 8 4228 49 1906 8\nTcp: RtoAlgorithm RtoMin RtoMax MaxConn ActiveOpens PassiveOpens AttemptFails EstabResets CurrEstab InSegs OutSegs RetransSegs InErrs OutRsts InCsumErrors\nTcp: 1 200 120000 -1 66164 8327 402 5317 337 3194071 2550629 1754 0 5214 0\nUdp: InDatagrams NoPorts InErrors OutDatagrams RcvbufErrors SndbufErrors InCsumErrors IgnoredMulti MemErrors\nUdp: 124678 40 0 38549447 0 0 0 0 0\nUdpLite: InDatagrams NoPorts InErrors OutDatagrams RcvbufErrors SndbufErrors InCsumErrors IgnoredMulti MemErrors\nUdpLite: 0 0 0 0 0 0 0 0 0\n",
+        "stderr": ""
+      }
+    },
+    "jasperoid->blades": {
+      "namespace": "cni-8f668a15-4c2c-5ab0-5673-32edf10ea140",
+      "links": [
+        {
+          "ifindex": 1,
+          "ifname": "lo",
+          "flags": [
+            "LOOPBACK",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 65536,
+          "qdisc": "noqueue",
+          "operstate": "UNKNOWN",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "loopback",
+          "address": "00:00:00:00:00:00",
+          "broadcast": "00:00:00:00:00:00",
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "127.0.0.1",
+              "prefixlen": 8,
+              "scope": "host",
+              "label": "lo",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            },
+            {
+              "family": "inet6",
+              "local": "::1",
+              "prefixlen": 128,
+              "scope": "host",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        },
+        {
+          "ifindex": 24,
+          "link_index": 25,
+          "ifname": "eth0",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 1450,
+          "qdisc": "noqueue",
+          "operstate": "UP",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "ether",
+          "address": "a2:6a:59:5f:93:63",
+          "broadcast": "ff:ff:ff:ff:ff:ff",
+          "link_netnsid": 0,
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "10.1.1.226",
+              "prefixlen": 32,
+              "scope": "global",
+              "label": "eth0",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            },
+            {
+              "family": "inet6",
+              "local": "fe80::a06a:59ff:fe5f:9363",
+              "prefixlen": 64,
+              "scope": "link",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        }
+      ],
+      "source_ip": "10.1.1.226",
+      "target_ip": "10.1.0.24",
+      "probes": [
+        {
+          "payload": 1200,
+          "returncode": 0,
+          "stdout": "PING 10.1.0.24 (10.1.0.24) 1200(1228) bytes of data.\n1208 bytes from 10.1.0.24: icmp_seq=1 ttl=63 time=0.879 ms\n1208 bytes from 10.1.0.24: icmp_seq=2 ttl=63 time=0.825 ms\n1208 bytes from 10.1.0.24: icmp_seq=3 ttl=63 time=0.759 ms\n1208 bytes from 10.1.0.24: icmp_seq=4 ttl=63 time=0.800 ms\n1208 bytes from 10.1.0.24: icmp_seq=5 ttl=63 time=0.837 ms\n\n--- 10.1.0.24 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 822ms\nrtt min/avg/max/mdev = 0.759/0.820/0.879/0.039 ms\n",
+          "stderr": "",
+          "summary": {
+            "transmitted": 5,
+            "received": 5,
+            "loss_percent": 0.0,
+            "exact_rtt_samples": 5,
+            "upper_bound_samples": 0,
+            "rtt_ms": {
+              "min": 0.759,
+              "median": 0.825,
+              "p95": 0.879,
+              "p99": 0.879,
+              "max": 0.879
+            },
+            "replies": [
+              {
+                "sequence": 1,
+                "milliseconds": 0.879,
+                "comparison": "="
+              },
+              {
+                "sequence": 2,
+                "milliseconds": 0.825,
+                "comparison": "="
+              },
+              {
+                "sequence": 3,
+                "milliseconds": 0.759,
+                "comparison": "="
+              },
+              {
+                "sequence": 4,
+                "milliseconds": 0.8,
+                "comparison": "="
+              },
+              {
+                "sequence": 5,
+                "milliseconds": 0.837,
+                "comparison": "="
+              }
+            ]
+          }
+        },
+        {
+          "payload": 1372,
+          "returncode": 0,
+          "stdout": "PING 10.1.0.24 (10.1.0.24) 1372(1400) bytes of data.\n1380 bytes from 10.1.0.24: icmp_seq=1 ttl=63 time=0.854 ms\n1380 bytes from 10.1.0.24: icmp_seq=2 ttl=63 time=0.881 ms\n1380 bytes from 10.1.0.24: icmp_seq=3 ttl=63 time=0.845 ms\n1380 bytes from 10.1.0.24: icmp_seq=4 ttl=63 time=0.836 ms\n1380 bytes from 10.1.0.24: icmp_seq=5 ttl=63 time=0.906 ms\n\n--- 10.1.0.24 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 810ms\nrtt min/avg/max/mdev = 0.836/0.864/0.906/0.025 ms\n",
+          "stderr": "",
+          "summary": {
+            "transmitted": 5,
+            "received": 5,
+            "loss_percent": 0.0,
+            "exact_rtt_samples": 5,
+            "upper_bound_samples": 0,
+            "rtt_ms": {
+              "min": 0.836,
+              "median": 0.854,
+              "p95": 0.906,
+              "p99": 0.906,
+              "max": 0.906
+            },
+            "replies": [
+              {
+                "sequence": 1,
+                "milliseconds": 0.854,
+                "comparison": "="
+              },
+              {
+                "sequence": 2,
+                "milliseconds": 0.881,
+                "comparison": "="
+              },
+              {
+                "sequence": 3,
+                "milliseconds": 0.845,
+                "comparison": "="
+              },
+              {
+                "sequence": 4,
+                "milliseconds": 0.836,
+                "comparison": "="
+              },
+              {
+                "sequence": 5,
+                "milliseconds": 0.906,
+                "comparison": "="
+              }
+            ]
+          }
+        },
+        {
+          "payload": 1373,
+          "returncode": 1,
+          "stdout": "PING 10.1.0.24 (10.1.0.24) 1373(1401) bytes of data.\n\n--- 10.1.0.24 ping statistics ---\n5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 829ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\n",
+          "summary": {
+            "transmitted": 5,
+            "received": 0,
+            "loss_percent": 100.0,
+            "exact_rtt_samples": 0,
+            "upper_bound_samples": 0,
+            "rtt_ms": {
+              "min": null,
+              "median": null,
+              "p95": null,
+              "p99": null,
+              "max": null
+            },
+            "replies": []
+          }
+        },
+        {
+          "payload": 1422,
+          "returncode": 1,
+          "stdout": "PING 10.1.0.24 (10.1.0.24) 1422(1450) bytes of data.\n\n--- 10.1.0.24 ping statistics ---\n5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 825ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\n",
+          "summary": {
+            "transmitted": 5,
+            "received": 0,
+            "loss_percent": 100.0,
+            "exact_rtt_samples": 0,
+            "upper_bound_samples": 0,
+            "rtt_ms": {
+              "min": null,
+              "median": null,
+              "p95": null,
+              "p99": null,
+              "max": null
+            },
+            "replies": []
+          }
+        },
+        {
+          "payload": 1472,
+          "returncode": 1,
+          "stdout": "PING 10.1.0.24 (10.1.0.24) 1472(1500) bytes of data.\n\n--- 10.1.0.24 ping statistics ---\n5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 826ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\n",
+          "summary": {
+            "transmitted": 5,
+            "received": 0,
+            "loss_percent": 100.0,
+            "exact_rtt_samples": 0,
+            "upper_bound_samples": 0,
+            "rtt_ms": {
+              "min": null,
+              "median": null,
+              "p95": null,
+              "p99": null,
+              "max": null
+            },
+            "replies": []
+          }
+        }
+      ],
+      "host_counters_before": {
+        "returncode": 0,
+        "stdout": "Ip: Forwarding DefaultTTL InReceives InHdrErrors InAddrErrors ForwDatagrams InUnknownProtos InDiscards InDelivers OutRequests OutDiscards OutNoRoutes ReasmTimeout ReasmReqds ReasmOKs ReasmFails FragOKs FragFails FragCreates OutTransmits\nIp: 1 64 64239903 7 0 904 0 0 64238951 366510 0 9 0 70 35 0 0 0 0 367390\nIcmp: InMsgs InErrors InCsumErrors InDestUnreachs InTimeExcds InParmProbs InSrcQuenchs InRedirects InEchos InEchoReps InTimestamps InTimestampReps InAddrMasks InAddrMaskReps OutMsgs OutErrors OutRateLimitGlobal OutRateLimitHost OutDestUnreachs OutTimeExcds OutParmProbs OutSrcQuenchs OutRedirects OutEchos OutEchoReps OutTimestamps OutTimestampReps OutAddrMasks OutAddrMaskReps\nIcmp: 3321 0 0 12 7 0 0 0 1632 1670 0 0 0 0 3309 0 0 0 0 7 0 0 0 1670 1632 0 0 0 0\nIcmpMsg: InType0 InType3 InType8 InType11 OutType0 OutType8 OutType11\nIcmpMsg: 1670 12 1632 7 1632 1670 7\nTcp: RtoAlgorithm RtoMin RtoMax MaxConn ActiveOpens PassiveOpens AttemptFails EstabResets CurrEstab InSegs OutSegs RetransSegs InErrs OutRsts InCsumErrors\nTcp: 1 200 120000 -1 1977 1246 323 393 236 283805 272667 582 0 1916 0\nUdp: InDatagrams NoPorts InErrors OutDatagrams RcvbufErrors SndbufErrors InCsumErrors IgnoredMulti MemErrors\nUdp: 62702307 0 1253640 1568 1253640 0 0 494 0\nUdpLite: InDatagrams NoPorts InErrors OutDatagrams RcvbufErrors SndbufErrors InCsumErrors IgnoredMulti MemErrors\nUdpLite: 0 0 0 0 0 0 0 0 0\n",
+        "stderr": ""
+      },
+      "packet_headers": "00:38:42.088148 IP (tos 0x0, ttl 64, id 1563, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1228)\n    10.1.1.226 > 10.1.0.24: ICMP echo request, id 41211, seq 1, length 1208\n00:38:42.088900 IP (tos 0x0, ttl 64, id 2336, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 8662, offset 0, flags [none], proto ICMP (1), length 1228)\n    10.1.0.24 > 10.1.1.226: ICMP echo reply, id 41211, seq 1, length 1208\n00:38:42.294009 IP (tos 0x0, ttl 64, id 1712, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1228)\n    10.1.1.226 > 10.1.0.24: ICMP echo request, id 41211, seq 2, length 1208\n00:38:42.294695 IP (tos 0x0, ttl 64, id 2519, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 8825, offset 0, flags [none], proto ICMP (1), length 1228)\n    10.1.0.24 > 10.1.1.226: ICMP echo reply, id 41211, seq 2, length 1208\n00:38:42.494291 IP (tos 0x0, ttl 64, id 1850, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1228)\n    10.1.1.226 > 10.1.0.24: ICMP echo request, id 41211, seq 3, length 1208\n00:38:42.494950 IP (tos 0x0, ttl 64, id 2671, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 8856, offset 0, flags [none], proto ICMP (1), length 1228)\n    10.1.0.24 > 10.1.1.226: ICMP echo reply, id 41211, seq 3, length 1208\n00:38:42.702010 IP (tos 0x0, ttl 64, id 1905, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1228)\n    10.1.1.226 > 10.1.0.24: ICMP echo request, id 41211, seq 4, length 1208\n00:38:42.702672 IP (tos 0x0, ttl 64, id 2685, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 8954, offset 0, flags [none], proto ICMP (1), length 1228)\n    10.1.0.24 > 10.1.1.226: ICMP echo reply, id 41211, seq 4, length 1208\n00:38:42.910021 IP (tos 0x0, ttl 64, id 1938, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1228)\n    10.1.1.226 > 10.1.0.24: ICMP echo request, id 41211, seq 5, length 1208\n00:38:42.910721 IP (tos 0x0, ttl 64, id 2793, offset 0, flags [none], proto UDP (17), length 1278)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 8972, offset 0, flags [none], proto ICMP (1), length 1228)\n    10.1.0.24 > 10.1.1.226: ICMP echo reply, id 41211, seq 5, length 1208\n00:38:42.916493 IP (tos 0x0, ttl 64, id 1944, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1400)\n    10.1.1.226 > 10.1.0.24: ICMP echo request, id 41734, seq 1, length 1380\n00:38:42.917233 IP (tos 0x0, ttl 64, id 2797, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 8975, offset 0, flags [none], proto ICMP (1), length 1400)\n    10.1.0.24 > 10.1.1.226: ICMP echo reply, id 41734, seq 1, length 1380\n00:38:43.118012 IP (tos 0x0, ttl 64, id 1975, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1400)\n    10.1.1.226 > 10.1.0.24: ICMP echo request, id 41734, seq 2, length 1380\n00:38:43.118755 IP (tos 0x0, ttl 64, id 2955, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 9084, offset 0, flags [none], proto ICMP (1), length 1400)\n    10.1.0.24 > 10.1.1.226: ICMP echo reply, id 41734, seq 2, length 1380\n00:38:43.318300 IP (tos 0x0, ttl 64, id 2088, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1400)\n    10.1.1.226 > 10.1.0.24: ICMP echo request, id 41734, seq 3, length 1380\n00:38:43.319006 IP (tos 0x0, ttl 64, id 3054, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 9149, offset 0, flags [none], proto ICMP (1), length 1400)\n    10.1.0.24 > 10.1.1.226: ICMP echo reply, id 41734, seq 3, length 1380\n00:38:43.518555 IP (tos 0x0, ttl 64, id 2212, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1400)\n    10.1.1.226 > 10.1.0.24: ICMP echo request, id 41734, seq 4, length 1380\n00:38:43.519252 IP (tos 0x0, ttl 64, id 3216, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 9182, offset 0, flags [none], proto ICMP (1), length 1400)\n    10.1.0.24 > 10.1.1.226: ICMP echo reply, id 41734, seq 4, length 1380\n00:38:43.726039 IP (tos 0x0, ttl 64, id 2294, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.13.58310 > 10.231.100.11.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 37797\nIP (tos 0x0, ttl 64, id 0, offset 0, flags [DF], proto ICMP (1), length 1400)\n    10.1.1.226 > 10.1.0.24: ICMP echo request, id 41734, seq 5, length 1380\n00:38:43.726807 IP (tos 0x0, ttl 64, id 3316, offset 0, flags [none], proto UDP (17), length 1450)\n    10.231.100.11.44491 > 10.231.100.13.8472: [no cksum] OTV, flags [I] (0x08), overlay 0, instance 2826\nIP (tos 0x0, ttl 64, id 9325, offset 0, flags [none], proto ICMP (1), length 1400)\n    10.1.0.24 > 10.1.1.226: ICMP echo reply, id 41734, seq 5, length 1380\n\n",
+      "capture_stderr": "libibverbs: Warning: couldn't open config directory '/etc/libibverbs.d'.\ntcpdump: listening on lfb607fb3959, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n20 packets captured\n20 packets received by filter\n0 packets dropped by kernel\n",
+      "host_counters_after": {
+        "returncode": 0,
+        "stdout": "Ip: Forwarding DefaultTTL InReceives InHdrErrors InAddrErrors ForwDatagrams InUnknownProtos InDiscards InDelivers OutRequests OutDiscards OutNoRoutes ReasmTimeout ReasmReqds ReasmOKs ReasmFails FragOKs FragFails FragCreates OutTransmits\nIp: 1 64 64243367 7 0 904 0 0 64242415 370140 0 9 0 70 35 0 0 0 0 371020\nIcmp: InMsgs InErrors InCsumErrors InDestUnreachs InTimeExcds InParmProbs InSrcQuenchs InRedirects InEchos InEchoReps InTimestamps InTimestampReps InAddrMasks InAddrMaskReps OutMsgs OutErrors OutRateLimitGlobal OutRateLimitHost OutDestUnreachs OutTimeExcds OutParmProbs OutSrcQuenchs OutRedirects OutEchos OutEchoReps OutTimestamps OutTimestampReps OutAddrMasks OutAddrMaskReps\nIcmp: 3321 0 0 12 7 0 0 0 1632 1670 0 0 0 0 3309 0 0 0 0 7 0 0 0 1670 1632 0 0 0 0\nIcmpMsg: InType0 InType3 InType8 InType11 OutType0 OutType8 OutType11\nIcmpMsg: 1670 12 1632 7 1632 1670 7\nTcp: RtoAlgorithm RtoMin RtoMax MaxConn ActiveOpens PassiveOpens AttemptFails EstabResets CurrEstab InSegs OutSegs RetransSegs InErrs OutRsts InCsumErrors\nTcp: 1 200 120000 -1 2070 1294 323 399 238 286328 275374 583 0 1988 0\nUdp: InDatagrams NoPorts InErrors OutDatagrams RcvbufErrors SndbufErrors InCsumErrors IgnoredMulti MemErrors\nUdp: 62703257 0 1253640 1575 1253640 0 0 494 0\nUdpLite: InDatagrams NoPorts InErrors OutDatagrams RcvbufErrors SndbufErrors InCsumErrors IgnoredMulti MemErrors\nUdpLite: 0 0 0 0 0 0 0 0 0\n",
+        "stderr": ""
+      }
+    }
+  },
+  "context": "Stock rawfile CSI controller pod ck-storage-rawfile-csi-controller-0 at 10.1.0.24, created before Cilium device selection; compared with a new diagnostic pod on jasperoid. No MTU changes were made for this experiment."
+}

@@ -317,3 +317,9 @@ The initial Ceph monitor advertises native address `10.241.26.11` on ports
 configured native CIDRs, including rebbi's fast `10.241.56.0/21` subnet.
 At this snapshot no OSDs had been added yet, so storage health and data transfer
 are not established (`initial-ceph-network-state.json`).
+
+Initial HTTP requests from both the test node and the workstation over optional
+WireGuard reached all three Traefik VIPs (HTTP 404 at `/`). This verifies
+ingress transport, not application readiness or authentication. The chosen
+blades OSD was subsequently added successfully. OpenStack service integrations
+were still converging at this stage.

@@ -1,0 +1,36 @@
+{
+  "test_node": [
+    {
+      "address": "10.231.100.103",
+      "http_status": 404,
+      "body_bytes": 19
+    },
+    {
+      "address": "10.231.100.104",
+      "http_status": 404,
+      "body_bytes": 19
+    },
+    {
+      "address": "10.231.100.105",
+      "http_status": 404,
+      "body_bytes": 19
+    }
+  ],
+  "workstation_wireguard": [
+    {
+      "address": "10.231.100.103",
+      "http_status": 404,
+      "body_bytes": 19
+    },
+    {
+      "address": "10.231.100.104",
+      "http_status": 404,
+      "body_bytes": 19
+    },
+    {
+      "address": "10.231.100.105",
+      "http_status": 404,
+      "body_bytes": 19
+    }
+  ]
+}

@@ -30,7 +30,10 @@ Teardown refuses interfaces still attached to product bridges.
 
 Initial tests cover planning constraints and rollback file ownership. Netplan
 syntax generation passes locally. See [lab results](docs/lab-results.md) for the limited forwarding and restart
-evidence. Sunbeam deployment and performance characterization remain unvalidated.
+evidence. Sunbeam bootstrap is in progress; HA cloud acceptance remains pending.
+[Preliminary performance results](docs/performance.md) include matched-host UDP
+trials and repeated TCP measurements on the faster path. Complete CPU, latency
+and nested-encapsulation characterization remains pending.
 WireGuard is optional and requires `remote_access.enabled: true` plus explicit
 WireGuard commands. Logging into the test node is sufficient for CLI tests.
 See [remote access](docs/remote-access.md) for browser-access options and its

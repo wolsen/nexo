@@ -14,7 +14,8 @@ VIPs and floating IPs through its own fabric interfaces. WireGuard provides
 workstation ingress only; it is not the external network's Internet egress
 configuration. Any external routing/NAT must be configured independently.
 
-The gateway is a reserved test node. Inter-node VXLAN traffic does not enter
+The gateway is a reserved lab node. The current deployment uses gadomski for
+optional workstation access and ziptoad as the test/external node. Inter-node VXLAN traffic does not enter
 WireGuard. The current implementation supports selected IPv4 overlay networks,
 one workstation peer, and scoped SNAT to gateway fabric addresses. SNAT provides
 return routing without modifying cloud-node routes, but hides the workstation
@@ -50,7 +51,7 @@ administrative rights, using the path returned by preparation. Then check:
 sudo wg show lfwgsunbeam latest-handshakes
 ping -c 3 10.231.254.1
 ping -c 3 10.231.100.11
-ping -c 3 10.231.106.13
+ping -c 3 10.231.106.15
 ```
 
 These addresses and interface name are from the current lab example. Substitute
@@ -78,3 +79,9 @@ separately. The fabric refuses teardown while an owned gateway remains installed
 
 Optional workstation L2 access via VXLAN-over-WireGuard is not implemented or
 validated. No OpenStack endpoint access is claimed before cloud deployment.
+
+Initial ingress checks returned HTTP 404 from the advertised Traefik VIPs
+`10.231.100.103`–`10.231.100.105` from both ziptoad and the workstation. This
+confirms HTTP transport to the ingress services; API authentication and Horizon
+page access still require the cloud services to finish deployment. Evidence:
+`evidence/initial-ingress-http-access.json`.

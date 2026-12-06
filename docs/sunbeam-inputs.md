@@ -18,9 +18,12 @@ as native storage networks. It writes no credentials and never deploys services.
 
 The current generated manifest passed the model in the installed revision-1169
 snap (`evidence/sunbeam-manifest-schema-validation.json`). This confirms schema
-acceptance, not end-to-end charm or service behavior. The candidate topology has
-not been applied; numbered external interfaces are still used for independent
-fabric testing.
+acceptance, not end-to-end charm or service behavior. After independent fabric
+validation, the topology was applied with unnumbered cloud external interfaces
+for product handoff (`evidence/sunbeam-handoff-apply.json`). The separate
+`sunbeam-deployment.yaml` adds explicitly verified unused OSD devices and has
+also passed the installed schema. Stock bootstrap is in progress; see
+[deployment results](lab-results.md#stock-node-preparation-and-initial-bootstrap).
 
 `core.software.charms` supplies native Ceph public/cluster CIDRs, disables the
 hypervisor data-binding preference so the default-route fallback can select the

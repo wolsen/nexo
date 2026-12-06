@@ -101,3 +101,25 @@ an explicit listener-readiness check. All six rerun trials completed. Counter
 windows include server startup, SSH coordination and background activity; the
 comparison above uses iperf's measured traffic interval. Hardware metadata are
 in `rebbi-fast-hardware.json` and `ziptoad-fast-hardware.json`.
+
+## Collect round-trip latency samples
+
+The separate `latency` operation records each ICMP reply, raw ping output, loss
+and nearest-rank median/p95/p99/max. It shuffles the path/size/repetition trial
+order using a recorded seed and saves results after each trial:
+
+```sh
+python3 -m lab_fabric latency examples/sunbeam-baseline.yaml \
+  --source ziptoad --target rebbi --networks underlay management \
+  --sizes 56 1200 --count 1000 --interval 0.02 --repeats 5 --seed 42 \
+  --output evidence/latency.json
+```
+
+Sizes are ICMP payload bytes. Probes require numbered endpoints; the cloud
+external interface is unnumbered after handoff. DF probes do not silently
+fragment oversized packets. Reverse comparisons swap source and target.
+Measurements include host scheduling and ICMP processing and are not one-way
+or application latency. Quantiles exclude lost packets and inequality-only RTT
+reports; loss and such upper-bound samples are recorded separately. A short
+smoke run is not sufficient evidence for an extreme-tail claim. Record whether
+cloud/background workloads were running when comparing datasets.

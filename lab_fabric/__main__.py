@@ -6,7 +6,7 @@ from pathlib import Path
 import yaml
 
 from .plan import PlanError, compile_topology
-from . import remote, probe, validate, benchmark, wireguard, sunbeam
+from . import remote, probe, validate, benchmark, latency, wireguard, sunbeam
 
 
 def main():
@@ -23,6 +23,17 @@ def main():
             action.add_argument('--host', action='append', help='target only named hosts; may be repeated')
         if operation in ('apply', 'destroy'):
             action.add_argument('--dry-run', action='store_true')
+    action = sub.add_parser('latency', help='sample ICMP RTT with randomized trial order')
+    action.add_argument('topology', type=Path)
+    action.add_argument('--source', required=True)
+    action.add_argument('--target', required=True)
+    action.add_argument('--networks', nargs='+', default=['underlay'])
+    action.add_argument('--sizes', nargs='+', type=int, default=[56, 1200])
+    action.add_argument('--count', type=int, default=1000)
+    action.add_argument('--interval', type=float, default=.02)
+    action.add_argument('--repeats', type=int, default=5)
+    action.add_argument('--seed', type=int, default=0)
+    action.add_argument('--output', type=Path, required=True)
     action = sub.add_parser('benchmark', help='repeat sequential iperf trials with host counter snapshots')
     action.add_argument('topology', type=Path)
     action.add_argument('--source', required=True)
@@ -54,6 +65,10 @@ def main():
             result = wireguard.prepare(topology, result)
         elif args.operation.startswith('wireguard-'):
             result = wireguard.gateway_operation(topology, result, args.operation.split('-')[1])
+        elif args.operation == 'latency':
+            result = latency.run(topology, result, source=args.source, target=args.target,
+                networks=args.networks, sizes=args.sizes, count=args.count,
+                interval=args.interval, repeats=args.repeats, seed=args.seed, output=args.output)
         elif args.operation == 'benchmark':
             result = benchmark.run(topology, result, source=args.source, target=args.target,
                 networks=args.networks, duration=args.duration, repeats=args.repeats,

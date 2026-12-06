@@ -1,0 +1,546 @@
+{
+  "schema": 1,
+  "kind": "icmp-rtt",
+  "source": "ziptoad",
+  "target": "rebbi",
+  "started_utc": "2026-12-06T00:07:18.959935+00:00",
+  "topology_digest": "f4ebc932d808fa0da487deafc636adfd87fd1d852fc6882d88e1ae820d152b36",
+  "shuffle_seed": 0,
+  "trials": [
+    {
+      "network": "management",
+      "source_address": "10.231.100.15",
+      "target_address": "10.231.100.12",
+      "payload_bytes": 56,
+      "requested_count": 20,
+      "interval_seconds": 0.02,
+      "repeat": 0,
+      "raw": {
+        "started_unix": 1796515641.778338,
+        "ended_unix": 1796515642.1804092,
+        "returncode": 0,
+        "stdout": "PING 10.231.100.12 (10.231.100.12) from 10.231.100.15 : 56(84) bytes of data.\n[1796515641.780429] 64 bytes from 10.231.100.12: icmp_seq=1 ttl=64 time=0.296 ms\n[1796515641.800936] 64 bytes from 10.231.100.12: icmp_seq=2 ttl=64 time=0.119 ms\n[1796515641.821951] 64 bytes from 10.231.100.12: icmp_seq=3 ttl=64 time=0.113 ms\n[1796515641.842946] 64 bytes from 10.231.100.12: icmp_seq=4 ttl=64 time=0.117 ms\n[1796515641.863950] 64 bytes from 10.231.100.12: icmp_seq=5 ttl=64 time=0.112 ms\n[1796515641.884954] 64 bytes from 10.231.100.12: icmp_seq=6 ttl=64 time=0.116 ms\n[1796515641.905951] 64 bytes from 10.231.100.12: icmp_seq=7 ttl=64 time=0.114 ms\n[1796515641.926951] 64 bytes from 10.231.100.12: icmp_seq=8 ttl=64 time=0.115 ms\n[1796515641.947985] 64 bytes from 10.231.100.12: icmp_seq=9 ttl=64 time=0.130 ms\n[1796515641.968954] 64 bytes from 10.231.100.12: icmp_seq=10 ttl=64 time=0.117 ms\n[1796515641.989960] 64 bytes from 10.231.100.12: icmp_seq=11 ttl=64 time=0.119 ms\n[1796515642.010956] 64 bytes from 10.231.100.12: icmp_seq=12 ttl=64 time=0.117 ms\n[1796515642.031956] 64 bytes from 10.231.100.12: icmp_seq=13 ttl=64 time=0.117 ms\n[1796515642.052977] 64 bytes from 10.231.100.12: icmp_seq=14 ttl=64 time=0.127 ms\n[1796515642.073958] 64 bytes from 10.231.100.12: icmp_seq=15 ttl=64 time=0.116 ms\n[1796515642.094965] 64 bytes from 10.231.100.12: icmp_seq=16 ttl=64 time=0.123 ms\n[1796515642.115958] 64 bytes from 10.231.100.12: icmp_seq=17 ttl=64 time=0.118 ms\n[1796515642.136961] 64 bytes from 10.231.100.12: icmp_seq=18 ttl=64 time=0.119 ms\n[1796515642.157978] 64 bytes from 10.231.100.12: icmp_seq=19 ttl=64 time=0.121 ms\n[1796515642.178970] 64 bytes from 10.231.100.12: icmp_seq=20 ttl=64 time=0.117 ms\n\n--- 10.231.100.12 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 399ms\nrtt min/avg/max/mdev = 0.112/0.127/0.296/0.038 ms\n",
+        "stderr": ""
+      },
+      "summary": {
+        "transmitted": 20,
+        "received": 20,
+        "loss_percent": 0.0,
+        "exact_rtt_samples": 20,
+        "upper_bound_samples": 0,
+        "rtt_ms": {
+          "min": 0.112,
+          "median": 0.117,
+          "p95": 0.13,
+          "p99": 0.296,
+          "max": 0.296
+        },
+        "replies": [
+          {
+            "sequence": 1,
+            "milliseconds": 0.296,
+            "comparison": "="
+          },
+          {
+            "sequence": 2,
+            "milliseconds": 0.119,
+            "comparison": "="
+          },
+          {
+            "sequence": 3,
+            "milliseconds": 0.113,
+            "comparison": "="
+          },
+          {
+            "sequence": 4,
+            "milliseconds": 0.117,
+            "comparison": "="
+          },
+          {
+            "sequence": 5,
+            "milliseconds": 0.112,
+            "comparison": "="
+          },
+          {
+            "sequence": 6,
+            "milliseconds": 0.116,
+            "comparison": "="
+          },
+          {
+            "sequence": 7,
+            "milliseconds": 0.114,
+            "comparison": "="
+          },
+          {
+            "sequence": 8,
+            "milliseconds": 0.115,
+            "comparison": "="
+          },
+          {
+            "sequence": 9,
+            "milliseconds": 0.13,
+            "comparison": "="
+          },
+          {
+            "sequence": 10,
+            "milliseconds": 0.117,
+            "comparison": "="
+          },
+          {
+            "sequence": 11,
+            "milliseconds": 0.119,
+            "comparison": "="
+          },
+          {
+            "sequence": 12,
+            "milliseconds": 0.117,
+            "comparison": "="
+          },
+          {
+            "sequence": 13,
+            "milliseconds": 0.117,
+            "comparison": "="
+          },
+          {
+            "sequence": 14,
+            "milliseconds": 0.127,
+            "comparison": "="
+          },
+          {
+            "sequence": 15,
+            "milliseconds": 0.116,
+            "comparison": "="
+          },
+          {
+            "sequence": 16,
+            "milliseconds": 0.123,
+            "comparison": "="
+          },
+          {
+            "sequence": 17,
+            "milliseconds": 0.118,
+            "comparison": "="
+          },
+          {
+            "sequence": 18,
+            "milliseconds": 0.119,
+            "comparison": "="
+          },
+          {
+            "sequence": 19,
+            "milliseconds": 0.121,
+            "comparison": "="
+          },
+          {
+            "sequence": 20,
+            "milliseconds": 0.117,
+            "comparison": "="
+          }
+        ]
+      }
+    },
+    {
+      "network": "underlay",
+      "source_address": "10.241.6.26",
+      "target_address": "10.241.56.11",
+      "payload_bytes": 56,
+      "requested_count": 20,
+      "interval_seconds": 0.02,
+      "repeat": 0,
+      "raw": {
+        "started_unix": 1796515644.7382321,
+        "ended_unix": 1796515645.140311,
+        "returncode": 0,
+        "stdout": "PING 10.241.56.11 (10.241.56.11) from 10.241.6.26 : 56(84) bytes of data.\n[1796515644.740309] 64 bytes from 10.241.56.11: icmp_seq=1 ttl=59 time=0.205 ms\n[1796515644.760947] 64 bytes from 10.241.56.11: icmp_seq=2 ttl=59 time=0.112 ms\n[1796515644.781946] 64 bytes from 10.241.56.11: icmp_seq=3 ttl=59 time=0.111 ms\n[1796515644.802944] 64 bytes from 10.241.56.11: icmp_seq=4 ttl=59 time=0.111 ms\n[1796515644.823941] 64 bytes from 10.241.56.11: icmp_seq=5 ttl=59 time=0.109 ms\n[1796515644.844943] 64 bytes from 10.241.56.11: icmp_seq=6 ttl=59 time=0.109 ms\n[1796515644.865956] 64 bytes from 10.241.56.11: icmp_seq=7 ttl=59 time=0.112 ms\n[1796515644.886961] 64 bytes from 10.241.56.11: icmp_seq=8 ttl=59 time=0.117 ms\n[1796515644.907956] 64 bytes from 10.241.56.11: icmp_seq=9 ttl=59 time=0.111 ms\n[1796515644.928956] 64 bytes from 10.241.56.11: icmp_seq=10 ttl=59 time=0.113 ms\n[1796515644.949955] 64 bytes from 10.241.56.11: icmp_seq=11 ttl=59 time=0.111 ms\n[1796515644.970960] 64 bytes from 10.241.56.11: icmp_seq=12 ttl=59 time=0.115 ms\n[1796515644.991956] 64 bytes from 10.241.56.11: icmp_seq=13 ttl=59 time=0.113 ms\n[1796515645.012958] 64 bytes from 10.241.56.11: icmp_seq=14 ttl=59 time=0.114 ms\n[1796515645.033958] 64 bytes from 10.241.56.11: icmp_seq=15 ttl=59 time=0.114 ms\n[1796515645.054956] 64 bytes from 10.241.56.11: icmp_seq=16 ttl=59 time=0.112 ms\n[1796515645.075959] 64 bytes from 10.241.56.11: icmp_seq=17 ttl=59 time=0.115 ms\n[1796515645.096956] 64 bytes from 10.241.56.11: icmp_seq=18 ttl=59 time=0.112 ms\n[1796515645.117957] 64 bytes from 10.241.56.11: icmp_seq=19 ttl=59 time=0.113 ms\n[1796515645.138957] 64 bytes from 10.241.56.11: icmp_seq=20 ttl=59 time=0.113 ms\n\n--- 10.241.56.11 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 399ms\nrtt min/avg/max/mdev = 0.109/0.117/0.205/0.020 ms\n",
+        "stderr": ""
+      },
+      "summary": {
+        "transmitted": 20,
+        "received": 20,
+        "loss_percent": 0.0,
+        "exact_rtt_samples": 20,
+        "upper_bound_samples": 0,
+        "rtt_ms": {
+          "min": 0.109,
+          "median": 0.112,
+          "p95": 0.117,
+          "p99": 0.205,
+          "max": 0.205
+        },
+        "replies": [
+          {
+            "sequence": 1,
+            "milliseconds": 0.205,
+            "comparison": "="
+          },
+          {
+            "sequence": 2,
+            "milliseconds": 0.112,
+            "comparison": "="
+          },
+          {
+            "sequence": 3,
+            "milliseconds": 0.111,
+            "comparison": "="
+          },
+          {
+            "sequence": 4,
+            "milliseconds": 0.111,
+            "comparison": "="
+          },
+          {
+            "sequence": 5,
+            "milliseconds": 0.109,
+            "comparison": "="
+          },
+          {
+            "sequence": 6,
+            "milliseconds": 0.109,
+            "comparison": "="
+          },
+          {
+            "sequence": 7,
+            "milliseconds": 0.112,
+            "comparison": "="
+          },
+          {
+            "sequence": 8,
+            "milliseconds": 0.117,
+            "comparison": "="
+          },
+          {
+            "sequence": 9,
+            "milliseconds": 0.111,
+            "comparison": "="
+          },
+          {
+            "sequence": 10,
+            "milliseconds": 0.113,
+            "comparison": "="
+          },
+          {
+            "sequence": 11,
+            "milliseconds": 0.111,
+            "comparison": "="
+          },
+          {
+            "sequence": 12,
+            "milliseconds": 0.115,
+            "comparison": "="
+          },
+          {
+            "sequence": 13,
+            "milliseconds": 0.113,
+            "comparison": "="
+          },
+          {
+            "sequence": 14,
+            "milliseconds": 0.114,
+            "comparison": "="
+          },
+          {
+            "sequence": 15,
+            "milliseconds": 0.114,
+            "comparison": "="
+          },
+          {
+            "sequence": 16,
+            "milliseconds": 0.112,
+            "comparison": "="
+          },
+          {
+            "sequence": 17,
+            "milliseconds": 0.115,
+            "comparison": "="
+          },
+          {
+            "sequence": 18,
+            "milliseconds": 0.112,
+            "comparison": "="
+          },
+          {
+            "sequence": 19,
+            "milliseconds": 0.113,
+            "comparison": "="
+          },
+          {
+            "sequence": 20,
+            "milliseconds": 0.113,
+            "comparison": "="
+          }
+        ]
+      }
+    },
+    {
+      "network": "underlay",
+      "source_address": "10.241.6.26",
+      "target_address": "10.241.56.11",
+      "payload_bytes": 1200,
+      "requested_count": 20,
+      "interval_seconds": 0.02,
+      "repeat": 0,
+      "raw": {
+        "started_unix": 1796515647.7182167,
+        "ended_unix": 1796515648.121457,
+        "returncode": 0,
+        "stdout": "PING 10.241.56.11 (10.241.56.11) from 10.241.6.26 : 1200(1228) bytes of data.\n[1796515647.720693] 1208 bytes from 10.241.56.11: icmp_seq=1 ttl=59 time=0.118 ms\n[1796515647.741953] 1208 bytes from 10.241.56.11: icmp_seq=2 ttl=59 time=0.121 ms\n[1796515647.762953] 1208 bytes from 10.241.56.11: icmp_seq=3 ttl=59 time=0.120 ms\n[1796515647.783953] 1208 bytes from 10.241.56.11: icmp_seq=4 ttl=59 time=0.120 ms\n[1796515647.804953] 1208 bytes from 10.241.56.11: icmp_seq=5 ttl=59 time=0.120 ms\n[1796515647.825950] 1208 bytes from 10.241.56.11: icmp_seq=6 ttl=59 time=0.119 ms\n[1796515647.846968] 1208 bytes from 10.241.56.11: icmp_seq=7 ttl=59 time=0.122 ms\n[1796515647.867965] 1208 bytes from 10.241.56.11: icmp_seq=8 ttl=59 time=0.119 ms\n[1796515647.888972] 1208 bytes from 10.241.56.11: icmp_seq=9 ttl=59 time=0.125 ms\n[1796515647.909971] 1208 bytes from 10.241.56.11: icmp_seq=10 ttl=59 time=0.124 ms\n[1796515647.930940] 1208 bytes from 10.241.56.11: icmp_seq=11 ttl=59 time=0.110 ms\n[1796515647.951969] 1208 bytes from 10.241.56.11: icmp_seq=12 ttl=59 time=0.121 ms\n[1796515647.972926] 1208 bytes from 10.241.56.11: icmp_seq=13 ttl=59 time=0.101 ms\n[1796515647.993969] 1208 bytes from 10.241.56.11: icmp_seq=14 ttl=59 time=0.123 ms\n[1796515648.014969] 1208 bytes from 10.241.56.11: icmp_seq=15 ttl=59 time=0.122 ms\n[1796515648.035972] 1208 bytes from 10.241.56.11: icmp_seq=16 ttl=59 time=0.126 ms\n[1796515648.056969] 1208 bytes from 10.241.56.11: icmp_seq=17 ttl=59 time=0.122 ms\n[1796515648.077968] 1208 bytes from 10.241.56.11: icmp_seq=18 ttl=59 time=0.122 ms\n[1796515648.098969] 1208 bytes from 10.241.56.11: icmp_seq=19 ttl=59 time=0.122 ms\n[1796515648.119968] 1208 bytes from 10.241.56.11: icmp_seq=20 ttl=59 time=0.122 ms\n\n--- 10.241.56.11 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 399ms\nrtt min/avg/max/mdev = 0.101/0.119/0.126/0.005 ms\n",
+        "stderr": ""
+      },
+      "summary": {
+        "transmitted": 20,
+        "received": 20,
+        "loss_percent": 0.0,
+        "exact_rtt_samples": 20,
+        "upper_bound_samples": 0,
+        "rtt_ms": {
+          "min": 0.101,
+          "median": 0.121,
+          "p95": 0.125,
+          "p99": 0.126,
+          "max": 0.126
+        },
+        "replies": [
+          {
+            "sequence": 1,
+            "milliseconds": 0.118,
+            "comparison": "="
+          },
+          {
+            "sequence": 2,
+            "milliseconds": 0.121,
+            "comparison": "="
+          },
+          {
+            "sequence": 3,
+            "milliseconds": 0.12,
+            "comparison": "="
+          },
+          {
+            "sequence": 4,
+            "milliseconds": 0.12,
+            "comparison": "="
+          },
+          {
+            "sequence": 5,
+            "milliseconds": 0.12,
+            "comparison": "="
+          },
+          {
+            "sequence": 6,
+            "milliseconds": 0.119,
+            "comparison": "="
+          },
+          {
+            "sequence": 7,
+            "milliseconds": 0.122,
+            "comparison": "="
+          },
+          {
+            "sequence": 8,
+            "milliseconds": 0.119,
+            "comparison": "="
+          },
+          {
+            "sequence": 9,
+            "milliseconds": 0.125,
+            "comparison": "="
+          },
+          {
+            "sequence": 10,
+            "milliseconds": 0.124,
+            "comparison": "="
+          },
+          {
+            "sequence": 11,
+            "milliseconds": 0.11,
+            "comparison": "="
+          },
+          {
+            "sequence": 12,
+            "milliseconds": 0.121,
+            "comparison": "="
+          },
+          {
+            "sequence": 13,
+            "milliseconds": 0.101,
+            "comparison": "="
+          },
+          {
+            "sequence": 14,
+            "milliseconds": 0.123,
+            "comparison": "="
+          },
+          {
+            "sequence": 15,
+            "milliseconds": 0.122,
+            "comparison": "="
+          },
+          {
+            "sequence": 16,
+            "milliseconds": 0.126,
+            "comparison": "="
+          },
+          {
+            "sequence": 17,
+            "milliseconds": 0.122,
+            "comparison": "="
+          },
+          {
+            "sequence": 18,
+            "milliseconds": 0.122,
+            "comparison": "="
+          },
+          {
+            "sequence": 19,
+            "milliseconds": 0.122,
+            "comparison": "="
+          },
+          {
+            "sequence": 20,
+            "milliseconds": 0.122,
+            "comparison": "="
+          }
+        ]
+      }
+    },
+    {
+      "network": "management",
+      "source_address": "10.231.100.15",
+      "target_address": "10.231.100.12",
+      "payload_bytes": 1200,
+      "requested_count": 20,
+      "interval_seconds": 0.02,
+      "repeat": 0,
+      "raw": {
+        "started_unix": 1796515650.9781952,
+        "ended_unix": 1796515651.3804326,
+        "returncode": 0,
+        "stdout": "PING 10.231.100.12 (10.231.100.12) from 10.231.100.15 : 1200(1228) bytes of data.\n[1796515650.980204] 1208 bytes from 10.231.100.12: icmp_seq=1 ttl=64 time=0.121 ms\n[1796515651.000803] 1208 bytes from 10.231.100.12: icmp_seq=2 ttl=64 time=0.119 ms\n[1796515651.021959] 1208 bytes from 10.231.100.12: icmp_seq=3 ttl=64 time=0.119 ms\n[1796515651.042964] 1208 bytes from 10.231.100.12: icmp_seq=4 ttl=64 time=0.125 ms\n[1796515651.063961] 1208 bytes from 10.231.100.12: icmp_seq=5 ttl=64 time=0.120 ms\n[1796515651.084964] 1208 bytes from 10.231.100.12: icmp_seq=6 ttl=64 time=0.124 ms\n[1796515651.105975] 1208 bytes from 10.231.100.12: icmp_seq=7 ttl=64 time=0.123 ms\n[1796515651.126980] 1208 bytes from 10.231.100.12: icmp_seq=8 ttl=64 time=0.127 ms\n[1796515651.147977] 1208 bytes from 10.231.100.12: icmp_seq=9 ttl=64 time=0.122 ms\n[1796515651.168973] 1208 bytes from 10.231.100.12: icmp_seq=10 ttl=64 time=0.121 ms\n[1796515651.189974] 1208 bytes from 10.231.100.12: icmp_seq=11 ttl=64 time=0.121 ms\n[1796515651.210976] 1208 bytes from 10.231.100.12: icmp_seq=12 ttl=64 time=0.122 ms\n[1796515651.231974] 1208 bytes from 10.231.100.12: icmp_seq=13 ttl=64 time=0.121 ms\n[1796515651.252979] 1208 bytes from 10.231.100.12: icmp_seq=14 ttl=64 time=0.127 ms\n[1796515651.273984] 1208 bytes from 10.231.100.12: icmp_seq=15 ttl=64 time=0.131 ms\n[1796515651.294989] 1208 bytes from 10.231.100.12: icmp_seq=16 ttl=64 time=0.132 ms\n[1796515651.315987] 1208 bytes from 10.231.100.12: icmp_seq=17 ttl=64 time=0.132 ms\n[1796515651.336983] 1208 bytes from 10.231.100.12: icmp_seq=18 ttl=64 time=0.127 ms\n[1796515651.357959] 1208 bytes from 10.231.100.12: icmp_seq=19 ttl=64 time=0.128 ms\n[1796515651.378989] 1208 bytes from 10.231.100.12: icmp_seq=20 ttl=64 time=0.134 ms\n\n--- 10.231.100.12 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 399ms\nrtt min/avg/max/mdev = 0.119/0.124/0.134/0.004 ms\n",
+        "stderr": ""
+      },
+      "summary": {
+        "transmitted": 20,
+        "received": 20,
+        "loss_percent": 0.0,
+        "exact_rtt_samples": 20,
+        "upper_bound_samples": 0,
+        "rtt_ms": {
+          "min": 0.119,
+          "median": 0.123,
+          "p95": 0.132,
+          "p99": 0.134,
+          "max": 0.134
+        },
+        "replies": [
+          {
+            "sequence": 1,
+            "milliseconds": 0.121,
+            "comparison": "="
+          },
+          {
+            "sequence": 2,
+            "milliseconds": 0.119,
+            "comparison": "="
+          },
+          {
+            "sequence": 3,
+            "milliseconds": 0.119,
+            "comparison": "="
+          },
+          {
+            "sequence": 4,
+            "milliseconds": 0.125,
+            "comparison": "="
+          },
+          {
+            "sequence": 5,
+            "milliseconds": 0.12,
+            "comparison": "="
+          },
+          {
+            "sequence": 6,
+            "milliseconds": 0.124,
+            "comparison": "="
+          },
+          {
+            "sequence": 7,
+            "milliseconds": 0.123,
+            "comparison": "="
+          },
+          {
+            "sequence": 8,
+            "milliseconds": 0.127,
+            "comparison": "="
+          },
+          {
+            "sequence": 9,
+            "milliseconds": 0.122,
+            "comparison": "="
+          },
+          {
+            "sequence": 10,
+            "milliseconds": 0.121,
+            "comparison": "="
+          },
+          {
+            "sequence": 11,
+            "milliseconds": 0.121,
+            "comparison": "="
+          },
+          {
+            "sequence": 12,
+            "milliseconds": 0.122,
+            "comparison": "="
+          },
+          {
+            "sequence": 13,
+            "milliseconds": 0.121,
+            "comparison": "="
+          },
+          {
+            "sequence": 14,
+            "milliseconds": 0.127,
+            "comparison": "="
+          },
+          {
+            "sequence": 15,
+            "milliseconds": 0.131,
+            "comparison": "="
+          },
+          {
+            "sequence": 16,
+            "milliseconds": 0.132,
+            "comparison": "="
+          },
+          {
+            "sequence": 17,
+            "milliseconds": 0.132,
+            "comparison": "="
+          },
+          {
+            "sequence": 18,
+            "milliseconds": 0.127,
+            "comparison": "="
+          },
+          {
+            "sequence": 19,
+            "milliseconds": 0.128,
+            "comparison": "="
+          },
+          {
+            "sequence": 20,
+            "milliseconds": 0.134,
+            "comparison": "="
+          }
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "ICMP round-trip latency is not one-way or application latency.",
+    "Nearest-rank percentiles describe received exact samples only; loss is separate.",
+    "Scheduling, ICMP handling and background workloads affect results.",
+    "A p99 from a short run is not a reliable extreme-tail estimate."
+  ],
+  "context": "Tool smoke test during primary-node Sunbeam bootstrap; not a controlled performance comparison."
+}

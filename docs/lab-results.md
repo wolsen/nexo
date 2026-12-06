@@ -358,3 +358,18 @@ also passed Keystone password authentication (HTTP 201) and a service-list reque
 evidence. See `test-node-authenticated-catalog.json` and
 `workstation-authenticated-api.json`. This does not establish VM or volume
 functionality.
+
+## Two-node Cilium packet boundary
+
+Jasperoid joined Juju and Kubernetes on management address `10.231.100.13`.
+New diagnostic pods on blades/jasperoid use default-route MTU 1400 with veth
+MTU 1450. Both directions delivered 5/5 packets at 1400-byte IP size. Sizes
+1401, 1450 and 1500 were rejected locally with `message too long, mtu=1400`;
+these are expected size-limit failures, not unexplained network loss. Captured
+Cilium packets at the valid boundary were 1450 bytes on the management bridge
+and unfragmented. No product or Cilium MTU configuration was changed.
+
+Evidence: `cni-mtu-probe-resources.json`, `cni-packet-sizes-stock.json`,
+`cni-stock-route-mtu.json`. The diagnostic namespace is owned by this test and
+retained temporarily for three-node checks. This does not yet validate old pod
+routes or application MTUs inside OpenStack instances.

@@ -245,7 +245,7 @@ does not require editing a charm or deployed snap. The generated inputs passed
 the stock revision-1169 manifest model. Runtime daemon addresses and durable
 reconciliation behavior remain unverified.
 
-## Candidate Cilium MTU override
+## Candidate Cilium MTU override (not needed in the two-node test)
 
 Cilium 1.17.12 documents per-node configuration overriding agent options, with
 pod recreation required to take effect. Its option parser recognizes `mtu` as
@@ -256,6 +256,11 @@ use the fabric, then verify the resulting pod MTU and encapsulated traffic.
 Do not subtract encapsulation twice by assuming this option is the pod MTU.
 See [versioned per-node configuration](https://github.com/cilium/cilium/blob/v1.17.12/Documentation/configuration/per-node-config.rst)
 and [versioned MTU option](https://github.com/cilium/cilium/blob/v1.17.12/pkg/option/config.go).
+
+Runtime testing subsequently found a stock pod default-route MTU of 1400,
+despite a veth MTU of 1450. Full boundary packets passed both directions and
+oversized DF packets were rejected locally. The proposed override was not
+applied; see [MTU decision](adr/004-mtu.md).
 
 Sunbeam's `steps/k8s.py` creates device-selection CiliumNodeConfig resources with
 its own managed-by label. A separate resource without that label should avoid

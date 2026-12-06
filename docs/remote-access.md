@@ -78,7 +78,7 @@ the meantime. Private keys are retained for deliberate reuse and can be removed
 separately. The fabric refuses teardown while an owned gateway remains installed.
 
 Optional workstation L2 access via VXLAN-over-WireGuard is not implemented or
-validated. Authenticated API and dashboard operations remain pending.
+validated. Authenticated dashboard interaction remains pending.
 
 Initial ingress checks returned HTTP 404 from the advertised Traefik VIPs
 `10.231.100.103`–`10.231.100.105` from both ziptoad and the workstation. This
@@ -92,3 +92,7 @@ assets, including a 1,757,971-byte bundle. Asset hashes matched between the test
 node and workstation. This verifies anonymous dashboard delivery over the
 1280-byte WireGuard path, not authenticated browser interaction. See
 `evidence/horizon-login-page-access.json`.
+
+Authenticated workstation API access also passed: Keystone returned HTTP 201,
+then the service-list request returned HTTP 200 with nine services. Issued tokens
+and credentials are not included in `evidence/workstation-authenticated-api.json`.

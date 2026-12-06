@@ -350,3 +350,11 @@ from priority 0 to 100 and a priority-9 `fwmark 0x200/0xf00` lookup of table 200
 was added. These are recorded as changes, not counted as unchanged state.
 Evidence: `blades-after-bootstrap.json` and
 `blades-bootstrap-network-preservation.json`.
+
+Authenticated API access passed from ziptoad with OpenStackClient 6.6.0: the
+CLI retrieved a nine-service catalog. Workstation access over optional WireGuard
+also passed Keystone password authentication (HTTP 201) and a service-list request
+(HTTP 200, nine services). Credentials and issued tokens are excluded from
+evidence. See `test-node-authenticated-catalog.json` and
+`workstation-authenticated-api.json`. This does not establish VM or volume
+functionality.

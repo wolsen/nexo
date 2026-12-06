@@ -1,0 +1,8 @@
+{
+  "access_path": "optional workstation WireGuard",
+  "auth_url": "http://10.231.100.105/openstack-keystone/v3",
+  "authentication_status": 201,
+  "services_status": 200,
+  "service_count": 9,
+  "catalog_count": 9
+}

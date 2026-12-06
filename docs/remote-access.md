@@ -78,10 +78,17 @@ the meantime. Private keys are retained for deliberate reuse and can be removed
 separately. The fabric refuses teardown while an owned gateway remains installed.
 
 Optional workstation L2 access via VXLAN-over-WireGuard is not implemented or
-validated. No OpenStack endpoint access is claimed before cloud deployment.
+validated. Authenticated API and dashboard operations remain pending.
 
 Initial ingress checks returned HTTP 404 from the advertised Traefik VIPs
 `10.231.100.103`–`10.231.100.105` from both ziptoad and the workstation. This
 confirms HTTP transport to the ingress services; API authentication and Horizon
 page access still require the cloud services to finish deployment. Evidence:
 `evidence/initial-ingress-http-access.json`.
+
+Horizon subsequently became active. Both paths loaded its login page at
+`http://10.231.100.105/openstack-horizon` (HTTP 200) and six CSS/JavaScript
+assets, including a 1,757,971-byte bundle. Asset hashes matched between the test
+node and workstation. This verifies anonymous dashboard delivery over the
+1280-byte WireGuard path, not authenticated browser interaction. See
+`evidence/horizon-login-page-access.json`.

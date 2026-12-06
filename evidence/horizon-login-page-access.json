@@ -1,0 +1,97 @@
+{
+  "test_node": {
+    "requested_url": "http://10.231.100.105:80/openstack-horizon",
+    "final_url": "http://10.231.100.105:80/openstack-horizon/auth/login/?next=/openstack-horizon/",
+    "http_status": 200,
+    "html_bytes": 9953,
+    "title": [
+      "Login - OpenStack Dashboard"
+    ],
+    "assets": [
+      {
+        "url": "http://10.231.100.105:80/openstack-horizon/static/dashboard/css/output.b597bc3299cf.css",
+        "status": 200,
+        "bytes": 40157,
+        "sha256": "b597bc3299cf07de197708069c8601446ba9ccbcb818a0a74e42db08fcfa3ff3"
+      },
+      {
+        "url": "http://10.231.100.105:80/openstack-horizon/static/dashboard/css/output.0a0025a06554.css",
+        "status": 200,
+        "bytes": 279637,
+        "sha256": "0a0025a06554e82f740a6c3f127d808b87cc46b9223e3c3a8d08b11cb9f308e8"
+      },
+      {
+        "url": "http://10.231.100.105:80/openstack-horizon/static/dashboard/js/output.073583fd6d29.js",
+        "status": 200,
+        "bytes": 1757971,
+        "sha256": "073583fd6d29a46514aa83412ef8d5efc3c0b32d9ff809d6be8d38141289d2fb"
+      },
+      {
+        "url": "http://10.231.100.105:80/openstack-horizon/i18n/js/horizon+openstack_dashboard+designatedashboard/",
+        "status": 200,
+        "bytes": 3343,
+        "sha256": "25606f56d89470768333065f9f9d8efcfe9b46dadece2af3420f5b8f05c7da6b"
+      },
+      {
+        "url": "http://10.231.100.105:80/openstack-horizon/static/dashboard/js/output.80b00395266f.js",
+        "status": 200,
+        "bytes": 690609,
+        "sha256": "80b00395266f776c2e2db2277308865b9072209147115b69a72ff59b240f31a3"
+      },
+      {
+        "url": "http://10.231.100.105:80/openstack-horizon/static/dashboard/js/angular_template_cache_preloads.49d0bb5da18b.js",
+        "status": 200,
+        "bytes": 245619,
+        "sha256": "49d0bb5da18b7c732eb733e9689fe20962f48dc0fdc8b392f3e316aceae684b6"
+      }
+    ]
+  },
+  "workstation_wireguard": {
+    "requested_url": "http://10.231.100.105:80/openstack-horizon",
+    "final_url": "http://10.231.100.105:80/openstack-horizon/auth/login/?next=/openstack-horizon/",
+    "http_status": 200,
+    "html_bytes": 9950,
+    "title": [
+      "Login - OpenStack Dashboard"
+    ],
+    "assets": [
+      {
+        "url": "http://10.231.100.105:80/openstack-horizon/static/dashboard/css/output.b597bc3299cf.css",
+        "status": 200,
+        "bytes": 40157,
+        "sha256": "b597bc3299cf07de197708069c8601446ba9ccbcb818a0a74e42db08fcfa3ff3"
+      },
+      {
+        "url": "http://10.231.100.105:80/openstack-horizon/static/dashboard/css/output.0a0025a06554.css",
+        "status": 200,
+        "bytes": 279637,
+        "sha256": "0a0025a06554e82f740a6c3f127d808b87cc46b9223e3c3a8d08b11cb9f308e8"
+      },
+      {
+        "url": "http://10.231.100.105:80/openstack-horizon/static/dashboard/js/output.073583fd6d29.js",
+        "status": 200,
+        "bytes": 1757971,
+        "sha256": "073583fd6d29a46514aa83412ef8d5efc3c0b32d9ff809d6be8d38141289d2fb"
+      },
+      {
+        "url": "http://10.231.100.105:80/openstack-horizon/i18n/js/horizon+openstack_dashboard+designatedashboard/",
+        "status": 200,
+        "bytes": 3343,
+        "sha256": "25606f56d89470768333065f9f9d8efcfe9b46dadece2af3420f5b8f05c7da6b"
+      },
+      {
+        "url": "http://10.231.100.105:80/openstack-horizon/static/dashboard/js/output.80b00395266f.js",
+        "status": 200,
+        "bytes": 690609,
+        "sha256": "80b00395266f776c2e2db2277308865b9072209147115b69a72ff59b240f31a3"
+      },
+      {
+        "url": "http://10.231.100.105:80/openstack-horizon/static/dashboard/js/angular_template_cache_preloads.49d0bb5da18b.js",
+        "status": 200,
+        "bytes": 245619,
+        "sha256": "49d0bb5da18b7c732eb733e9689fe20962f48dc0fdc8b392f3e316aceae684b6"
+      }
+    ]
+  },
+  "limitation": "Anonymous login page and static assets only; no authenticated GUI interaction."
+}

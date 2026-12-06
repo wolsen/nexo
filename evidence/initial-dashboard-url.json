@@ -1,0 +1,1 @@
+{"horizon/0":{"id":"2","results":{"return-code":0,"url":"http://10.231.100.105:80/openstack-horizon"},"status":"completed","timing":{"completed":"2026-12-06 00:11:20 +0000 UTC","enqueued":"2026-12-06 00:11:17 +0000 UTC","started":"2026-12-06 00:11:17 +0000 UTC"},"unit":"horizon/0"}}

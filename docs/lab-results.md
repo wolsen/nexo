@@ -323,3 +323,8 @@ WireGuard reached all three Traefik VIPs (HTTP 404 at `/`). This verifies
 ingress transport, not application readiness or authentication. The chosen
 blades OSD was subsequently added successfully. OpenStack service integrations
 were still converging at this stage.
+
+Horizon login-page and six static-asset downloads passed from both access paths,
+with matching asset hashes (`horizon-login-page-access.json`). The public
+dashboard is `http://10.231.100.105/openstack-horizon`. Authenticated operations
+and HA remain pending.

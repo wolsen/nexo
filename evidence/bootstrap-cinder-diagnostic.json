@@ -1,0 +1,267 @@
+{
+  "cinder_errors": {
+    "rc": 0,
+    "lines": [
+      "unit-cinder-0: 23:58:59 WARNING juju.worker.proxyupdater unable to set snap core settings [proxy.http= proxy.https= proxy.store=]: exec: \"snap\": executable file not found in $PATH, output: \"\"",
+      "unit-cinder-0: 23:58:59 WARNING juju.worker.s3caller Response has no supported checksum. Not validating response payload.%!(EXTRA []interface {}=[])",
+      "unit-cinder-0: 23:59:08 ERROR unit.cinder/0.juju-log ingress-public:142: failed to retrieve ip information from juju",
+      "unit-cinder-0: 23:59:12 ERROR unit.cinder/0.juju-log ingress-internal:144: failed to retrieve ip information from juju",
+      "unit-cinder-0: 23:59:21 WARNING unit.cinder/0.juju-log Relations {'identity-service', 'amqp', 'database'} incomplete",
+      "unit-cinder-0: 23:59:21 WARNING unit.cinder/0.juju-log Charm is waiting in section 'Bootstrapping' due to 'Not all relations are ready'",
+      "unit-cinder-0: 23:59:27 WARNING unit.cinder/0.juju-log ingress-internal:144: 'app' expected but not received, see https://bugs.launchpad.net/juju/+bug/1960934",
+      "unit-cinder-0: 23:59:27 WARNING unit.cinder/0.juju-log ingress-internal:144: 'app_name' expected in snapshot but not found.",
+      "unit-cinder-0: 23:59:27 WARNING unit.cinder/0.juju-log ingress-internal:144: Relations {'database', 'identity-service', 'amqp'} incomplete",
+      "unit-cinder-0: 23:59:27 WARNING unit.cinder/0.juju-log ingress-internal:144: Charm is waiting in section 'Bootstrapping' due to 'Not all relations are ready'",
+      "unit-cinder-0: 23:59:29 WARNING unit.cinder/0.juju-log ingress-public:142: 'app' expected but not received, see https://bugs.launchpad.net/juju/+bug/1960934",
+      "unit-cinder-0: 23:59:29 WARNING unit.cinder/0.juju-log ingress-public:142: 'app_name' expected in snapshot but not found.",
+      "unit-cinder-0: 23:59:29 WARNING unit.cinder/0.juju-log ingress-public:142: Relations {'identity-service', 'database', 'amqp'} incomplete",
+      "unit-cinder-0: 23:59:29 WARNING unit.cinder/0.juju-log ingress-public:142: Charm is waiting in section 'Bootstrapping' due to 'Not all relations are ready'",
+      "unit-cinder-0: 23:59:33 WARNING unit.cinder/0.juju-log receive-ca-cert:143: Provider relation data did not pass JSON Schema validation: {'egress-subnets': '10.152.183.54/32', 'ingress-address': '10.152.183.54', 'private-address': '10.152.183.54'}",
+      "unit-cinder-0: 23:59:41 WARNING unit.cinder/0.juju-log identity-service:145: Relations {'database', 'identity-service'} incomplete",
+      "unit-cinder-0: 23:59:41 WARNING unit.cinder/0.juju-log identity-service:145: Charm is waiting in section 'Bootstrapping' due to 'Not all relations are ready'",
+      "unit-cinder-0: 23:59:47 WARNING unit.cinder/0.juju-log amqp:140: Relations {'database', 'identity-service'} incomplete",
+      "unit-cinder-0: 23:59:47 WARNING unit.cinder/0.juju-log amqp:140: Charm is waiting in section 'Bootstrapping' due to 'Not all relations are ready'",
+      "unit-cinder-0: 23:59:49 WARNING unit.cinder/0.juju-log amqp:140: Relations {'identity-service', 'database'} incomplete",
+      "unit-cinder-0: 23:59:49 WARNING unit.cinder/0.juju-log amqp:140: Charm is waiting in section 'Bootstrapping' due to 'Not all relations are ready'",
+      "unit-cinder-0: 23:59:54 WARNING unit.cinder/0.juju-log storage-backend:152: Relations {'identity-service'} incomplete",
+      "unit-cinder-0: 23:59:54 WARNING unit.cinder/0.juju-log storage-backend:152: Charm is waiting in section 'Bootstrapping' due to 'Not all relations are ready'",
+      "unit-cinder-0: 23:59:56 WARNING unit.cinder/0.juju-log database:141: Relations {'identity-service'} incomplete",
+      "unit-cinder-0: 23:59:56 WARNING unit.cinder/0.juju-log database:141: Charm is waiting in section 'Bootstrapping' due to 'Not all relations are ready'",
+      "unit-cinder-0: 00:00:12 WARNING unit.cinder/0.juju-log receive-ca-cert:143: Relations {'identity-service'} incomplete",
+      "unit-cinder-0: 00:00:12 WARNING unit.cinder/0.juju-log receive-ca-cert:143: Charm is waiting in section 'Bootstrapping' due to 'Not all relations are ready'",
+      "unit-cinder-0: 00:00:41 WARNING unit.cinder/0.juju-log No Loki endpoints available",
+      "unit-cinder-0: 00:00:41 WARNING unit.cinder/0.juju-log Relations {'identity-service'} incomplete",
+      "unit-cinder-0: 00:00:41 WARNING unit.cinder/0.juju-log Charm is waiting in section 'Bootstrapping' due to 'Not all relations are ready'"
+    ],
+    "stderr": ""
+  },
+  "cinder_pod": {
+    "conditions": [
+      {
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-05T23:58:59Z",
+        "status": "True",
+        "type": "PodReadyToStartContainers"
+      },
+      {
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-05T23:58:59Z",
+        "status": "True",
+        "type": "Initialized"
+      },
+      {
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-06T00:00:44Z",
+        "status": "True",
+        "type": "Ready"
+      },
+      {
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-06T00:00:44Z",
+        "status": "True",
+        "type": "ContainersReady"
+      },
+      {
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-05T23:58:57Z",
+        "status": "True",
+        "type": "PodScheduled"
+      }
+    ],
+    "containerStatuses": [
+      {
+        "containerID": "containerd://ddf387691e2e33047fa3e18a34e68410ae95c6e7a0c5b44227d28127457a94c0",
+        "image": "ghcr.io/juju/charm-base:ubuntu-24.04",
+        "imageID": "ghcr.io/juju/charm-base@sha256:29d09362d8862ce0f6771d0c703de50c4614c61038ecdff0575fa416a62bfec5",
+        "lastState": {},
+        "name": "charm",
+        "ready": true,
+        "restartCount": 0,
+        "started": true,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-05T23:58:59Z"
+          }
+        },
+        "volumeMounts": [
+          {
+            "mountPath": "/charm/bin",
+            "name": "charm-data",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          },
+          {
+            "mountPath": "/var/lib/juju",
+            "name": "charm-data"
+          },
+          {
+            "mountPath": "/charm/containers",
+            "name": "charm-data"
+          },
+          {
+            "mountPath": "/var/lib/pebble/default",
+            "name": "charm-data"
+          },
+          {
+            "mountPath": "/var/log/juju",
+            "name": "charm-data"
+          },
+          {
+            "mountPath": "/usr/bin/juju-introspect",
+            "name": "charm-data",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          },
+          {
+            "mountPath": "/usr/bin/juju-exec",
+            "name": "charm-data",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          },
+          {
+            "mountPath": "/etc/profile.d/juju-introspection.sh",
+            "name": "charm-data",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          },
+          {
+            "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+            "name": "kube-api-access-8lmng",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          }
+        ]
+      },
+      {
+        "containerID": "containerd://34e6ff8a9176ecb841a1a9a17c4c432dd79721bf9507e3a5d2929993454f64d8",
+        "image": "sha256:7d202f63121b479ec3f77714536191a102ac1f0a1f194b058d8b99f53fafd808",
+        "imageID": "registry.jujucharms.com/charm/ebs3142hrttofbph7b3nwcdnxsnf9mj4cqefz/cinder-api-image@sha256:954dfd4e069ba642ed45bf7f1338027d848bea1f6dfb478dd34c905d5684b103",
+        "lastState": {},
+        "name": "cinder-api",
+        "ready": true,
+        "restartCount": 0,
+        "started": true,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-06T00:00:39Z"
+          }
+        },
+        "volumeMounts": [
+          {
+            "mountPath": "/charm/bin/pebble",
+            "name": "charm-data",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          },
+          {
+            "mountPath": "/charm/container",
+            "name": "charm-data"
+          },
+          {
+            "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+            "name": "kube-api-access-8lmng",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          }
+        ]
+      },
+      {
+        "containerID": "containerd://9440aace6e2299cb508fba014780f7b7201fcb6526538439a6142645a7bfdeda",
+        "image": "sha256:7d202f63121b479ec3f77714536191a102ac1f0a1f194b058d8b99f53fafd808",
+        "imageID": "registry.jujucharms.com/charm/ebs3142hrttofbph7b3nwcdnxsnf9mj4cqefz/cinder-api-image@sha256:954dfd4e069ba642ed45bf7f1338027d848bea1f6dfb478dd34c905d5684b103",
+        "lastState": {},
+        "name": "cinder-scheduler",
+        "ready": true,
+        "restartCount": 0,
+        "started": true,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-06T00:00:42Z"
+          }
+        },
+        "volumeMounts": [
+          {
+            "mountPath": "/charm/bin/pebble",
+            "name": "charm-data",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          },
+          {
+            "mountPath": "/charm/container",
+            "name": "charm-data"
+          },
+          {
+            "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+            "name": "kube-api-access-8lmng",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          }
+        ]
+      }
+    ],
+    "hostIP": "10.231.100.11",
+    "hostIPs": [
+      {
+        "ip": "10.231.100.11"
+      }
+    ],
+    "initContainerStatuses": [
+      {
+        "containerID": "containerd://2a7bd609eb5c25d9609a1c004261a2fc73b6ae2f40cf017920b44df054f6da87",
+        "image": "ghcr.io/juju/jujud-operator:3.6.29",
+        "imageID": "ghcr.io/juju/jujud-operator@sha256:6c2578bdaf3751c0ce19607fdbcada0808b02398e9e54a05278096f09adf99e9",
+        "lastState": {},
+        "name": "charm-init",
+        "ready": true,
+        "restartCount": 0,
+        "started": false,
+        "state": {
+          "terminated": {
+            "containerID": "containerd://2a7bd609eb5c25d9609a1c004261a2fc73b6ae2f40cf017920b44df054f6da87",
+            "exitCode": 0,
+            "finishedAt": "2026-12-05T23:58:58Z",
+            "reason": "Completed",
+            "startedAt": "2026-12-05T23:58:58Z"
+          }
+        },
+        "volumeMounts": [
+          {
+            "mountPath": "/var/lib/juju",
+            "name": "charm-data"
+          },
+          {
+            "mountPath": "/charm/bin",
+            "name": "charm-data"
+          },
+          {
+            "mountPath": "/charm/containers",
+            "name": "charm-data"
+          },
+          {
+            "mountPath": "/containeragent/pebble",
+            "name": "charm-data"
+          },
+          {
+            "mountPath": "/containeragent/etc/profile.d",
+            "name": "charm-data"
+          },
+          {
+            "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+            "name": "kube-api-access-8lmng",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          }
+        ]
+      }
+    ],
+    "phase": "Running",
+    "podIP": "10.1.0.116",
+    "podIPs": [
+      {
+        "ip": "10.1.0.116"
+      }
+    ],
+    "qosClass": "Burstable",
+    "startTime": "2026-12-05T23:58:57Z"
+  }
+}

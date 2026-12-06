@@ -1,0 +1,51 @@
+{
+  "api_logs": {
+    "rc": 0,
+    "lines": [
+      "2026-12-06T00:06:25.341Z [wsgi-cinder-api] 2026-12-06 00:06:25.341010   warnings.warn(",
+      "2026-12-06T00:06:25.507Z [wsgi-cinder-api] 2026-12-06 00:06:25.507403 /usr/lib/python3/dist-packages/oslo_vmware/image_util.py:16: DeprecationWarning: defusedxml.lxml is no longer supported and will be removed in a future release.",
+      "2026-12-06T00:06:25.507Z [wsgi-cinder-api] 2026-12-06 00:06:25.507427   from defusedxml.lxml import parse",
+      "2026-12-06T00:06:25.555Z [wsgi-cinder-api] 2026-12-06 00:06:25.554901 /usr/lib/python3/dist-packages/cinder/db/sqlalchemy/models.py:37: MovedIn20Warning: Deprecated API features detected! These feature(s) are not compatible with SQLAlchemy 2.0. To prevent incompatible upgrades prior to updating applications, ensure requirements files are pinned to \"sqlalchemy<2.0\". Set environment variable SQLALCHEMY_WARN_20=1 to show all deprecation warnings.  Set environment variable SQLALCHEMY_SILENCE_UBER_WARNING=1 to silence this message. (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)",
+      "2026-12-06T00:06:25.555Z [wsgi-cinder-api] 2026-12-06 00:06:25.554934   BASE = declarative_base()",
+      "2026-12-06T00:06:26.134Z [wsgi-cinder-api] 2026-12-06 00:06:26.134294 2026-12-06 00:06:26.133 140 INFO cinder.rpc [None req-a48d2654-61c9-466b-8dfc-24f302eb8d93 - - - - - -] Automatically selected cinder-scheduler objects version 1.39 as minimum service version.\\x1b[00m",
+      "2026-12-06T00:06:26.140Z [wsgi-cinder-api] 2026-12-06 00:06:26.140447 2026-12-06 00:06:26.140 140 INFO cinder.rpc [None req-a48d2654-61c9-466b-8dfc-24f302eb8d93 - - - - - -] Automatically selected cinder-scheduler RPC version 3.12 as minimum service version.\\x1b[00m",
+      "2026-12-06T00:06:26.145Z [wsgi-cinder-api] 2026-12-06 00:06:26.145526 2026-12-06 00:06:26.145 140 INFO cinder.rpc [None req-a48d2654-61c9-466b-8dfc-24f302eb8d93 - - - - - -] Automatically selected cinder-volume objects version 1.39 as minimum service version.\\x1b[00m",
+      "2026-12-06T00:06:26.150Z [wsgi-cinder-api] 2026-12-06 00:06:26.150626 2026-12-06 00:06:26.150 140 INFO cinder.rpc [None req-a48d2654-61c9-466b-8dfc-24f302eb8d93 - - - - - -] Automatically selected cinder-volume RPC version 3.19 as minimum service version.\\x1b[00m",
+      "2026-12-06T00:06:26.174Z [wsgi-cinder-api] 2026-12-06 00:06:26.174697 2026-12-06 00:06:26.173 140 INFO cinder.rpc [None req-a48d2654-61c9-466b-8dfc-24f302eb8d93 - - - - - -] Automatically selected cinder-backup objects version 1.39 as minimum service version.\\x1b[00m",
+      "2026-12-06T00:06:26.184Z [wsgi-cinder-api] 2026-12-06 00:06:26.184165 2026-12-06 00:06:26.183 140 INFO cinder.rpc [None req-a48d2654-61c9-466b-8dfc-24f302eb8d93 - - - - - -] Automatically selected cinder-backup RPC version 2.4 as minimum service version.\\x1b[00m",
+      "2026-12-06T00:06:26.279Z [wsgi-cinder-api] 2026-12-06 00:06:26.279502 2026-12-06 00:06:26.279 140 WARNING cinder.api.contrib.hosts [None req-a48d2654-61c9-466b-8dfc-24f302eb8d93 - - - - - -] Deprecated: The Host API is deprecated and will be be removed in a future version.\\x1b[00m",
+      "2026-12-06T00:06:26.315Z [wsgi-cinder-api] 2026-12-06 00:06:26.315705 2026-12-06 00:06:26.315 140 WARNING keystonemiddleware._common.config [None req-a48d2654-61c9-466b-8dfc-24f302eb8d93 - - - - - -] The option \"audit_map_file\" is not known to keystonemiddleware\\x1b[00m",
+      "2026-12-06T00:06:26.315Z [wsgi-cinder-api] 2026-12-06 00:06:26.315850 2026-12-06 00:06:26.315 140 WARNING keystonemiddleware._common.config [None req-a48d2654-61c9-466b-8dfc-24f302eb8d93 - - - - - -] The option \"service_name\" is not known to keystonemiddleware\\x1b[00m",
+      "2026-12-06T00:06:26.383Z [wsgi-cinder-api] 2026-12-06 00:06:26.382650 2026-12-06 00:06:26.382 140 WARNING keystonemiddleware._common.config [None req-a48d2654-61c9-466b-8dfc-24f302eb8d93 - - - - - -] The option \"audit_map_file\" is not known to keystonemiddleware\\x1b[00m",
+      "2026-12-06T00:06:26.383Z [wsgi-cinder-api] 2026-12-06 00:06:26.382762 2026-12-06 00:06:26.382 140 WARNING keystonemiddleware._common.config [None req-a48d2654-61c9-466b-8dfc-24f302eb8d93 - - - - - -] The option \"service_name\" is not known to keystonemiddleware\\x1b[00m",
+      "2026-12-06T00:06:26.393Z [wsgi-cinder-api] 10.1.0.202 - - [06/Dec/2026:00:06:24 +0000] \"GET /healthcheck HTTP/1.1\" 200 248 \"-\" \"Go-http-client/1.1\"",
+      "2026-12-06T00:06:28.482Z [pebble] GET /v1/notices?after=2026-12-06T00%3A05%3A28.474095159Z&timeout=30s&users=all 30.00100862s 200 (http+unix)",
+      "2026-12-06T00:06:51.593Z [wsgi-cinder-api] 10.1.0.56 - - [06/Dec/2026:00:06:51 +0000] \"GET /healthcheck HTTP/1.1\" 200 248 \"-\" \"Go-http-client/1.1\"",
+      "2026-12-06T00:06:54.564Z [wsgi-cinder-api] 10.1.0.202 - - [06/Dec/2026:00:06:54 +0000] \"GET /healthcheck HTTP/1.1\" 200 248 \"-\" \"Go-http-client/1.1\"",
+      "2026-12-06T00:06:58.484Z [pebble] GET /v1/notices?after=2026-12-06T00%3A05%3A28.474095159Z&timeout=30s&users=all 30.000454706s 200 (http+unix)",
+      "2026-12-06T00:07:21.621Z [wsgi-cinder-api] 10.1.0.56 - - [06/Dec/2026:00:07:21 +0000] \"GET /healthcheck HTTP/1.1\" 200 248 \"-\" \"Go-http-client/1.1\"",
+      "2026-12-06T00:07:24.560Z [wsgi-cinder-api] 10.1.0.202 - - [06/Dec/2026:00:07:24 +0000] \"GET /healthcheck HTTP/1.1\" 200 248 \"-\" \"Go-http-client/1.1\"",
+      "2026-12-06T00:07:28.486Z [pebble] GET /v1/notices?after=2026-12-06T00%3A05%3A28.474095159Z&timeout=30s&users=all 30.000579444s 200 (http+unix)",
+      "2026-12-06T00:07:51.620Z [wsgi-cinder-api] 10.1.0.56 - - [06/Dec/2026:00:07:51 +0000] \"GET /healthcheck HTTP/1.1\" 200 248 \"-\" \"Go-http-client/1.1\"",
+      "2026-12-06T00:07:54.567Z [wsgi-cinder-api] 10.1.0.202 - - [06/Dec/2026:00:07:54 +0000] \"GET /healthcheck HTTP/1.1\" 200 248 \"-\" \"Go-http-client/1.1\"",
+      "2026-12-06T00:07:58.489Z [pebble] GET /v1/notices?after=2026-12-06T00%3A05%3A28.474095159Z&timeout=30s&users=all 30.000781099s 200 (http+unix)",
+      "2026-12-06T00:08:21.623Z [wsgi-cinder-api] 10.1.0.56 - - [06/Dec/2026:00:08:21 +0000] \"GET /healthcheck HTTP/1.1\" 200 248 \"-\" \"Go-http-client/1.1\"",
+      "2026-12-06T00:08:24.563Z [wsgi-cinder-api] 10.1.0.202 - - [06/Dec/2026:00:08:24 +0000] \"GET /healthcheck HTTP/1.1\" 200 248 \"-\" \"Go-http-client/1.1\"",
+      "2026-12-06T00:08:28.492Z [pebble] GET /v1/notices?after=2026-12-06T00%3A05%3A28.474095159Z&timeout=30s&users=all 30.001270885s 200 (http+unix)",
+      "2026-12-06T00:08:51.608Z [wsgi-cinder-api] 10.1.0.56 - - [06/Dec/2026:00:08:51 +0000] \"GET /healthcheck HTTP/1.1\" 200 248 \"-\" \"Go-http-client/1.1\"",
+      "2026-12-06T00:08:54.560Z [wsgi-cinder-api] 10.1.0.202 - - [06/Dec/2026:00:08:54 +0000] \"GET /healthcheck HTTP/1.1\" 200 248 \"-\" \"Go-http-client/1.1\"",
+      "2026-12-06T00:08:58.495Z [pebble] GET /v1/notices?after=2026-12-06T00%3A05%3A28.474095159Z&timeout=30s&users=all 30.001318164s 200 (http+unix)",
+      "2026-12-06T00:09:00.623Z [pebble] GET /v1/services 144.48\u00b5s 200 (http+unix)",
+      "2026-12-06T00:09:00.627Z [pebble] GET /v1/checks?level=ready 483.066\u00b5s 200 (http+unix)"
+    ],
+    "stderr": ""
+  },
+  "services": {
+    "rc": 0,
+    "lines": [
+      "Service          Startup   Current  Since",
+      "wsgi-cinder-api  disabled  active   today at 00:05 UTC"
+    ],
+    "stderr": ""
+  }
+}

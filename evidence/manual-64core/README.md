@@ -128,3 +128,7 @@ uv run --no-project --python /usr/bin/python3 ~/nexo64/exercise-test-instances.p
 The fixture records resource IDs. Inspect its state before resuming an interrupted run. The exercise script creates a new test volume; do not blindly rerun it after a partial failure. The [fixture](create-test-instances.py) and [exercise](exercise-test-instances.py) use typed function signatures and documented parameters/returns. Full deployment logs and credentials are retained in the protected per-run directory; shareable evidence is linked above.
 
 This test does not establish controller HA, VIP/gateway failover, live migration, node reboot recovery, persistence of the routing workaround, workstation access, or sustained throughput/CPU overhead. The `database: single` manifest setting means a shared database application, not a single MySQL unit: resize created multiple units. Three cloud members and replicated services alone are not a full-stack HA test. No WireGuard components were used.
+
+## Subsequent cross-rack jumbo-frame check
+
+A fresh [TOR3-DH1 cross-rack test](../tor3-jumbo/README.md) on December 6, 2026 (MST), verified unfragmented 9000-byte IPv4 packets in both directions between Ziptoad (I6) and Belome (H6) after temporarily raising their physical endpoint MTUs. Thus the 1500-byte measurement in this deployment was not evidence of a TOR3-wide infrastructure ceiling. The later test used different reservations and does not retroactively change this deployment’s network configuration or results.

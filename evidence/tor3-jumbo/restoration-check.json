@@ -1,0 +1,14 @@
+{
+  "ziptoad": {
+    "addresses": true,
+    "routes": true,
+    "rules": true,
+    "nics": true
+  },
+  "belome": {
+    "addresses": true,
+    "routes": true,
+    "rules": true,
+    "nics": true
+  }
+}

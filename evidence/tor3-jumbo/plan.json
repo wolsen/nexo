@@ -1,0 +1,32 @@
+{
+  "ziptoad": {
+    "interface": "eno5",
+    "source": "10.241.6.26",
+    "target": "10.241.2.15",
+    "original_mtu": 1500,
+    "route": {
+      "dst": "10.241.2.15",
+      "from": "10.241.6.26",
+      "gateway": "10.241.6.1",
+      "dev": "eno5",
+      "flags": [],
+      "uid": 1000,
+      "cache": []
+    }
+  },
+  "belome": {
+    "interface": "ens10f0",
+    "source": "10.241.2.15",
+    "target": "10.241.6.26",
+    "original_mtu": 1500,
+    "route": {
+      "dst": "10.241.6.26",
+      "from": "10.241.2.15",
+      "gateway": "10.241.2.1",
+      "dev": "ens10f0",
+      "flags": [],
+      "uid": 1000,
+      "cache": []
+    }
+  }
+}

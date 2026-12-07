@@ -1,0 +1,15 @@
+List disks configured in MicroCeph and available unpartitioned disks on this system.
+
+Usage:
+  microceph disk list [flags]
+
+Flags:
+      --host-only   Output only the disks configured on current host.
+      --json        Provide output as Json encoded string.
+
+Global Flags:
+  -d, --debug       Show all debug messages
+  -h, --help        Print help
+      --state-dir   Path to store state information
+  -v, --verbose     Show all information messages
+      --version     Print version number

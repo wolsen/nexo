@@ -1,0 +1,7 @@
+{
+  "host": "rebbi",
+  "phase": "install-networkd-policy",
+  "started_utc": "2026-12-07T22:49:04.678808+00:00",
+  "returncode": 0,
+  "finished_utc": "2026-12-07T22:49:13.292581+00:00"
+}

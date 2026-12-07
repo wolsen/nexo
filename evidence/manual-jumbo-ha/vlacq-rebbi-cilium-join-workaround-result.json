@@ -1,0 +1,7 @@
+{
+  "host": "vlacq",
+  "phase": "rebbi-cilium-join-workaround",
+  "started_utc": "2026-12-07T22:14:45.939620+00:00",
+  "returncode": 0,
+  "finished_utc": "2026-12-07T22:14:57.241295+00:00"
+}

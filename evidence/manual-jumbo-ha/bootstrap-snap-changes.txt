@@ -1,0 +1,86 @@
+ID   Status  Spawn               Ready               Summary
+1    Done    today at 20:24 UTC  today at 20:24 UTC  Initialize system state
+2    Done    today at 20:24 UTC  today at 20:24 UTC  Change configuration of "core" snap
+3    Done    today at 20:26 UTC  today at 20:26 UTC  Change configuration of "core" snap
+4    Done    today at 20:26 UTC  today at 20:27 UTC  Install "openstack" snap from "2024.1/stable" channel
+5    Done    today at 20:26 UTC  today at 20:26 UTC  Initialize device
+6    Done    today at 20:27 UTC  today at 20:27 UTC  Hold general refreshes for "openstack"
+7    Done    today at 20:29 UTC  today at 20:29 UTC  Install "lxd" snap from "5.21/stable" channel
+8    Done    today at 20:29 UTC  today at 20:29 UTC  Connect openstack:ssh-keys to snapd:ssh-keys
+9    Done    today at 20:29 UTC  today at 20:30 UTC  Install "juju" snap from "3.6/stable" channel
+10   Done    today at 20:30 UTC  today at 20:30 UTC  Change configuration of "openstack" snap
+11   Done    today at 20:30 UTC  today at 20:30 UTC  Hold general refreshes for "openstack"
+12   Done    today at 20:36 UTC  today at 20:36 UTC  Change configuration of "core" snap
+13   Done    today at 20:36 UTC  today at 20:36 UTC  Change configuration of "core" snap
+14   Done    today at 20:36 UTC  today at 20:36 UTC  Install "epa-orchestrator" snap from "2024.1/stable" channel
+15   Done    today at 20:36 UTC  today at 20:36 UTC  Hold general refreshes for "epa-orchestrator"
+16   Done    today at 20:37 UTC  today at 20:37 UTC  Hold general refreshes for "epa-orchestrator"
+17   Done    today at 20:37 UTC  today at 20:37 UTC  Install "k8s" snap
+18   Done    today at 20:37 UTC  today at 20:37 UTC  Hold general refreshes for "k8s"
+19   Done    today at 20:38 UTC  today at 20:38 UTC  Running service command
+20   Done    today at 20:38 UTC  today at 20:38 UTC  Running service command
+21   Done    today at 20:38 UTC  today at 20:38 UTC  Running service command
+22   Done    today at 20:38 UTC  today at 20:38 UTC  Running service command
+23   Done    today at 20:43 UTC  today at 20:43 UTC  Change configuration of "core" snap
+24   Done    today at 20:43 UTC  today at 20:43 UTC  Change configuration of "core" snap
+25   Done    today at 20:43 UTC  today at 20:43 UTC  Hold general refreshes for "epa-orchestrator"
+26   Done    today at 20:43 UTC  today at 20:43 UTC  Install "microceph" snap from "squid/stable" channel
+27   Done    today at 20:43 UTC  today at 20:43 UTC  Setup alias "ceph" => "ceph" for snap "microceph"
+28   Done    today at 20:43 UTC  today at 20:43 UTC  Hold general refreshes for "microceph"
+29   Done    today at 20:44 UTC  today at 20:44 UTC  Running service command for snap "microceph"
+30   Done    today at 20:44 UTC  today at 20:44 UTC  Running service command for snap "microceph"
+31   Done    today at 20:44 UTC  today at 20:44 UTC  Running service command for snap "microceph"
+32   Done    today at 20:44 UTC  today at 20:44 UTC  Running service command for snap "microceph"
+33   Done    today at 20:44 UTC  today at 20:44 UTC  Running service command for snap "microceph"
+34   Done    today at 20:45 UTC  today at 20:46 UTC  Install "cinder-volume" snap from "2024.1/stable" channel
+35   Done    today at 20:46 UTC  today at 20:46 UTC  Hold general refreshes for "cinder-volume"
+36   Done    today at 20:46 UTC  today at 20:46 UTC  Running service command for snap "microceph"
+37   Done    today at 20:46 UTC  today at 20:46 UTC  Hold general refreshes for "cinder-volume"
+38   Done    today at 20:46 UTC  today at 20:46 UTC  Running service command
+39   Done    today at 20:47 UTC  today at 20:47 UTC  Change configuration of "cinder-volume" snap
+40   Done    today at 20:48 UTC  today at 20:48 UTC  Hold general refreshes for "cinder-volume"
+41   Done    today at 20:48 UTC  today at 20:48 UTC  Running service command
+42   Done    today at 20:48 UTC  today at 20:48 UTC  Change configuration of "cinder-volume" snap
+43   Done    today at 20:57 UTC  today at 20:57 UTC  Hold general refreshes for "cinder-volume"
+44   Done    today at 20:57 UTC  today at 20:57 UTC  Running service command
+45   Done    today at 21:00 UTC  today at 21:00 UTC  Running service command for snap "microceph"
+46   Done    today at 21:01 UTC  today at 21:01 UTC  Hold general refreshes for "cinder-volume"
+47   Done    today at 21:01 UTC  today at 21:01 UTC  Running service command
+48   Done    today at 21:01 UTC  today at 21:01 UTC  Hold general refreshes for "cinder-volume"
+49   Done    today at 21:01 UTC  today at 21:01 UTC  Running service command
+50   Done    today at 21:01 UTC  today at 21:01 UTC  Hold general refreshes for "cinder-volume"
+51   Done    today at 21:01 UTC  today at 21:01 UTC  Running service command
+52   Done    today at 21:02 UTC  today at 21:02 UTC  Hold general refreshes for "cinder-volume"
+53   Done    today at 21:02 UTC  today at 21:02 UTC  Running service command
+54   Done    today at 21:02 UTC  today at 21:02 UTC  Hold general refreshes for "cinder-volume"
+55   Done    today at 21:02 UTC  today at 21:02 UTC  Change configuration of "cinder-volume" snap
+56   Done    today at 21:02 UTC  today at 21:02 UTC  Running service command
+57   Done    today at 21:03 UTC  today at 21:05 UTC  Install "openstack-hypervisor" snap from "2024.1/stable" channel
+58   Done    today at 21:05 UTC  today at 21:05 UTC  Connect openstack-hypervisor:epa-info to epa-orchestrator:epa-info
+59   Done    today at 21:05 UTC  today at 21:05 UTC  Change configuration of "openstack-hypervisor" snap
+60   Done    today at 21:05 UTC  today at 21:06 UTC  Change configuration of "openstack-hypervisor" snap
+61   Done    today at 21:06 UTC  today at 21:06 UTC  Setup alias "ovs-vsctl" => "ovs-vsctl" for snap "openstack-hypervisor"
+62   Done    today at 21:06 UTC  today at 21:06 UTC  Setup alias "ovs-appctl" => "ovs-appctl" for snap "openstack-hypervisor"
+63   Done    today at 21:06 UTC  today at 21:06 UTC  Setup alias "ovs-dpctl" => "ovs-dpctl" for snap "openstack-hypervisor"
+64   Done    today at 21:06 UTC  today at 21:06 UTC  Setup alias "ovs-ofctl" => "ovs-ofctl" for snap "openstack-hypervisor"
+65   Done    today at 21:06 UTC  today at 21:06 UTC  Hold general refreshes for "openstack-hypervisor"
+66   Done    today at 21:08 UTC  today at 21:08 UTC  Connect openstack-hypervisor:epa-info to epa-orchestrator:epa-info
+67   Done    today at 21:08 UTC  today at 21:09 UTC  Change configuration of "openstack-hypervisor" snap
+68   Done    today at 21:09 UTC  today at 21:10 UTC  Change configuration of "openstack-hypervisor" snap
+69   Done    today at 21:10 UTC  today at 21:10 UTC  Setup alias "ovs-vsctl" => "ovs-vsctl" for snap "openstack-hypervisor"
+70   Done    today at 21:10 UTC  today at 21:10 UTC  Setup alias "ovs-appctl" => "ovs-appctl" for snap "openstack-hypervisor"
+71   Done    today at 21:10 UTC  today at 21:10 UTC  Setup alias "ovs-dpctl" => "ovs-dpctl" for snap "openstack-hypervisor"
+72   Done    today at 21:10 UTC  today at 21:10 UTC  Setup alias "ovs-ofctl" => "ovs-ofctl" for snap "openstack-hypervisor"
+73   Done    today at 21:10 UTC  today at 21:10 UTC  Hold general refreshes for "openstack-hypervisor"
+74   Done    today at 21:10 UTC  today at 21:11 UTC  Change configuration of "openstack-hypervisor" snap
+75   Done    today at 21:11 UTC  today at 21:11 UTC  Connect openstack-hypervisor:epa-info to epa-orchestrator:epa-info
+76   Done    today at 21:11 UTC  today at 21:11 UTC  Change configuration of "openstack-hypervisor" snap
+77   Done    today at 21:11 UTC  today at 21:12 UTC  Change configuration of "openstack-hypervisor" snap
+78   Done    today at 21:12 UTC  today at 21:12 UTC  Setup alias "ovs-vsctl" => "ovs-vsctl" for snap "openstack-hypervisor"
+79   Done    today at 21:12 UTC  today at 21:12 UTC  Setup alias "ovs-appctl" => "ovs-appctl" for snap "openstack-hypervisor"
+80   Done    today at 21:12 UTC  today at 21:12 UTC  Setup alias "ovs-dpctl" => "ovs-dpctl" for snap "openstack-hypervisor"
+81   Done    today at 21:12 UTC  today at 21:12 UTC  Setup alias "ovs-ofctl" => "ovs-ofctl" for snap "openstack-hypervisor"
+82   Done    today at 21:12 UTC  today at 21:12 UTC  Hold general refreshes for "openstack-hypervisor"
+83   Doing   today at 21:12 UTC  -                   Change configuration of "openstack-hypervisor" snap
+
+WARNING: There is 1 new warning. See 'snap warnings'.

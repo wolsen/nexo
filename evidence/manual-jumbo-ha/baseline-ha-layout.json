@@ -1,0 +1,2598 @@
+{
+  "pods": [
+    {
+      "namespace": "openstack",
+      "name": "mysql-0",
+      "node": "vlacq",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.0.233"
+    },
+    {
+      "namespace": "openstack",
+      "name": "mysql-1",
+      "node": "parakarry",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.1.179"
+    },
+    {
+      "namespace": "openstack",
+      "name": "mysql-2",
+      "node": "rebbi",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.2.169"
+    },
+    {
+      "namespace": "openstack",
+      "name": "ovn-central-0",
+      "node": "vlacq",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.0.139"
+    },
+    {
+      "namespace": "openstack",
+      "name": "ovn-central-1",
+      "node": "rebbi",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.2.89"
+    },
+    {
+      "namespace": "openstack",
+      "name": "ovn-central-2",
+      "node": "parakarry",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.1.146"
+    },
+    {
+      "namespace": "openstack",
+      "name": "ovn-relay-0",
+      "node": "vlacq",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.0.142"
+    },
+    {
+      "namespace": "openstack",
+      "name": "ovn-relay-1",
+      "node": "parakarry",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.1.85"
+    },
+    {
+      "namespace": "openstack",
+      "name": "ovn-relay-2",
+      "node": "rebbi",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.2.98"
+    },
+    {
+      "namespace": "openstack",
+      "name": "rabbitmq-0",
+      "node": "vlacq",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.0.2"
+    },
+    {
+      "namespace": "openstack",
+      "name": "rabbitmq-1",
+      "node": "rebbi",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.2.120"
+    },
+    {
+      "namespace": "openstack",
+      "name": "rabbitmq-2",
+      "node": "parakarry",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.1.156"
+    },
+    {
+      "namespace": "openstack",
+      "name": "traefik-0",
+      "node": "vlacq",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.0.197"
+    },
+    {
+      "namespace": "openstack",
+      "name": "traefik-1",
+      "node": "parakarry",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.1.51"
+    },
+    {
+      "namespace": "openstack",
+      "name": "traefik-2",
+      "node": "rebbi",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.2.197"
+    },
+    {
+      "namespace": "openstack",
+      "name": "traefik-public-0",
+      "node": "vlacq",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.0.205"
+    },
+    {
+      "namespace": "openstack",
+      "name": "traefik-public-1",
+      "node": "rebbi",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.2.159"
+    },
+    {
+      "namespace": "openstack",
+      "name": "traefik-public-2",
+      "node": "parakarry",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.1.121"
+    },
+    {
+      "namespace": "openstack",
+      "name": "traefik-rgw-0",
+      "node": "vlacq",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.0.44"
+    },
+    {
+      "namespace": "openstack",
+      "name": "traefik-rgw-1",
+      "node": "rebbi",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.2.148"
+    },
+    {
+      "namespace": "openstack",
+      "name": "traefik-rgw-2",
+      "node": "parakarry",
+      "phase": "Running",
+      "ready": true,
+      "ip": "10.1.1.31"
+    }
+  ],
+  "services": [
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f"
+        },
+        "creationTimestamp": "2026-12-07T20:47:04Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "mysql"
+        },
+        "name": "mysql",
+        "namespace": "openstack",
+        "resourceVersion": "3710",
+        "uid": "6b1fc1bf-240a-414a-844c-96d705d947d4"
+      },
+      "spec": {
+        "clusterIP": "10.152.183.29",
+        "clusterIPs": [
+          "10.152.183.29"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "juju-3306-tcp",
+            "port": 3306,
+            "protocol": "TCP",
+            "targetPort": 3306
+          },
+          {
+            "name": "juju-33060-tcp",
+            "port": 33060,
+            "protocol": "TCP",
+            "targetPort": 33060
+          }
+        ],
+        "selector": {
+          "app.kubernetes.io/name": "mysql"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+        },
+        "creationTimestamp": "2026-12-07T20:47:08Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "mysql"
+        },
+        "name": "mysql-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "2614",
+        "uid": "dfdd2397-2a77-4bd7-86c2-0b4b3954481c"
+      },
+      "spec": {
+        "clusterIP": "None",
+        "clusterIPs": [
+          "None"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "publishNotReadyAddresses": true,
+        "selector": {
+          "app.kubernetes.io/name": "mysql"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T20:50:22Z",
+        "labels": {
+          "app.juju.is/created-by": "mysql",
+          "app.kubernetes.io/managed-by": "juju",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "mysql-primary",
+        "namespace": "openstack",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "StatefulSet",
+            "name": "mysql",
+            "uid": "5487f7a1-5e67-44d0-9129-3ce3be0e4458"
+          }
+        ],
+        "resourceVersion": "3965",
+        "uid": "cd8399aa-33d4-44f5-898f-babe24aafcf1"
+      },
+      "spec": {
+        "clusterIP": "10.152.183.116",
+        "clusterIPs": [
+          "10.152.183.116"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "port": 3306,
+            "protocol": "TCP",
+            "targetPort": 3306
+          }
+        ],
+        "selector": {
+          "application-name": "mysql",
+          "cluster-name": "cluster-b7192887ae4f96e986531a7ec91efbc9",
+          "role": "primary"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T20:50:22Z",
+        "labels": {
+          "app.juju.is/created-by": "mysql",
+          "app.kubernetes.io/managed-by": "juju",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "mysql-replicas",
+        "namespace": "openstack",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "StatefulSet",
+            "name": "mysql",
+            "uid": "5487f7a1-5e67-44d0-9129-3ce3be0e4458"
+          }
+        ],
+        "resourceVersion": "3969",
+        "uid": "17d765e7-60bd-4181-9697-97505edf8c0a"
+      },
+      "spec": {
+        "clusterIP": "10.152.183.35",
+        "clusterIPs": [
+          "10.152.183.35"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "port": 3306,
+            "protocol": "TCP",
+            "targetPort": 3306
+          }
+        ],
+        "selector": {
+          "application-name": "mysql",
+          "cluster-name": "cluster-b7192887ae4f96e986531a7ec91efbc9",
+          "role": "replicas"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f"
+        },
+        "creationTimestamp": "2026-12-07T20:47:06Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "ovn-central"
+        },
+        "name": "ovn-central",
+        "namespace": "openstack",
+        "resourceVersion": "3696",
+        "uid": "a9749b68-b176-4125-b3b3-2923afc2fdd9"
+      },
+      "spec": {
+        "clusterIP": "10.152.183.151",
+        "clusterIPs": [
+          "10.152.183.151"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "juju-6641-tcp",
+            "port": 6641,
+            "protocol": "TCP",
+            "targetPort": 6641
+          },
+          {
+            "name": "juju-6642-tcp",
+            "port": 6642,
+            "protocol": "TCP",
+            "targetPort": 6642
+          }
+        ],
+        "selector": {
+          "app.kubernetes.io/name": "ovn-central"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+        },
+        "creationTimestamp": "2026-12-07T20:47:09Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "ovn-central"
+        },
+        "name": "ovn-central-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "2626",
+        "uid": "3b70b79d-a880-4fac-a686-121f047059e8"
+      },
+      "spec": {
+        "clusterIP": "None",
+        "clusterIPs": [
+          "None"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "publishNotReadyAddresses": true,
+        "selector": {
+          "app.kubernetes.io/name": "ovn-central"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f"
+        },
+        "creationTimestamp": "2026-12-07T20:47:00Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "ovn-relay"
+        },
+        "name": "ovn-relay",
+        "namespace": "openstack",
+        "resourceVersion": "2858",
+        "uid": "b6c6b5b4-e362-4d8b-ae55-11d4f8bf99b7"
+      },
+      "spec": {
+        "clusterIP": "10.152.183.166",
+        "clusterIPs": [
+          "10.152.183.166"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "juju-6642-tcp",
+            "port": 6642,
+            "protocol": "TCP",
+            "targetPort": 6642
+          }
+        ],
+        "selector": {
+          "app.kubernetes.io/name": "ovn-relay"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+        },
+        "creationTimestamp": "2026-12-07T20:47:03Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "ovn-relay"
+        },
+        "name": "ovn-relay-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "2582",
+        "uid": "be274c3f-8de1-4a2c-b7cd-c094c03bba2d"
+      },
+      "spec": {
+        "clusterIP": "None",
+        "clusterIPs": [
+          "None"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "publishNotReadyAddresses": true,
+        "selector": {
+          "app.kubernetes.io/name": "ovn-relay"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "metallb.io/ip-allocated-from-pool": "metallb-loadbalancer-ck-loadbalancer",
+          "metallb.io/loadBalancerIPs": "10.233.110.102"
+        },
+        "creationTimestamp": "2026-12-07T20:47:34Z",
+        "labels": {
+          "app.juju.is/created-by": "ovn-relay",
+          "app.kubernetes.io/instance": "ovn-relay-openstack",
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "ovn-relay",
+          "kubernetes-resource-handler-scope": "ovn-relay-lb",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "ovn-relay-lb",
+        "namespace": "openstack",
+        "resourceVersion": "6902",
+        "uid": "86b4751f-606f-4b93-961e-7c86dd8ee7fb"
+      },
+      "spec": {
+        "allocateLoadBalancerNodePorts": true,
+        "clusterIP": "10.152.183.234",
+        "clusterIPs": [
+          "10.152.183.234"
+        ],
+        "externalTrafficPolicy": "Cluster",
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "southbound",
+            "nodePort": 32673,
+            "port": 6642,
+            "protocol": "TCP",
+            "targetPort": 6642
+          }
+        ],
+        "selector": {
+          "app.kubernetes.io/name": "ovn-relay"
+        },
+        "sessionAffinity": "None",
+        "type": "LoadBalancer"
+      },
+      "status": {
+        "loadBalancer": {
+          "ingress": [
+            {
+              "ip": "10.233.110.102",
+              "ipMode": "VIP"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f"
+        },
+        "creationTimestamp": "2026-12-07T20:46:56Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "rabbitmq"
+        },
+        "name": "rabbitmq",
+        "namespace": "openstack",
+        "resourceVersion": "2823",
+        "uid": "5aa29542-8cab-4f17-ae4e-c2042be40d22"
+      },
+      "spec": {
+        "clusterIP": "10.152.183.140",
+        "clusterIPs": [
+          "10.152.183.140"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "juju-5672-tcp",
+            "port": 5672,
+            "protocol": "TCP",
+            "targetPort": 5672
+          },
+          {
+            "name": "juju-15672-tcp",
+            "port": 15672,
+            "protocol": "TCP",
+            "targetPort": 15672
+          },
+          {
+            "name": "juju-15692-tcp",
+            "port": 15692,
+            "protocol": "TCP",
+            "targetPort": 15692
+          }
+        ],
+        "selector": {
+          "app.kubernetes.io/name": "rabbitmq"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+        },
+        "creationTimestamp": "2026-12-07T20:46:59Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "rabbitmq"
+        },
+        "name": "rabbitmq-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "2548",
+        "uid": "875b8acf-ca51-4f31-94d1-852f92ce1969"
+      },
+      "spec": {
+        "clusterIP": "None",
+        "clusterIPs": [
+          "None"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "publishNotReadyAddresses": true,
+        "selector": {
+          "app.kubernetes.io/name": "rabbitmq"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "metallb.io/ip-allocated-from-pool": "metallb-loadbalancer-ck-loadbalancer",
+          "metallb.io/loadBalancerIPs": "10.233.110.101"
+        },
+        "creationTimestamp": "2026-12-07T20:47:31Z",
+        "labels": {
+          "app.juju.is/created-by": "rabbitmq",
+          "app.kubernetes.io/instance": "rabbitmq-openstack",
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "rabbitmq",
+          "kubernetes-resource-handler-scope": "rabbitmq-loadbalancer",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "rabbitmq-lb",
+        "namespace": "openstack",
+        "resourceVersion": "6900",
+        "uid": "709e695c-498b-46e8-a2d1-7036dad0ae8b"
+      },
+      "spec": {
+        "allocateLoadBalancerNodePorts": true,
+        "clusterIP": "10.152.183.87",
+        "clusterIPs": [
+          "10.152.183.87"
+        ],
+        "externalTrafficPolicy": "Cluster",
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "amqp",
+            "nodePort": 31939,
+            "port": 5672,
+            "protocol": "TCP",
+            "targetPort": 5672
+          },
+          {
+            "name": "management",
+            "nodePort": 31961,
+            "port": 15672,
+            "protocol": "TCP",
+            "targetPort": 15672
+          }
+        ],
+        "selector": {
+          "app.kubernetes.io/name": "rabbitmq"
+        },
+        "sessionAffinity": "None",
+        "type": "LoadBalancer"
+      },
+      "status": {
+        "loadBalancer": {
+          "ingress": [
+            {
+              "ip": "10.233.110.101",
+              "ipMode": "VIP"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f"
+        },
+        "creationTimestamp": "2026-12-07T20:47:02Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik"
+        },
+        "name": "traefik",
+        "namespace": "openstack",
+        "resourceVersion": "2564",
+        "uid": "3914953e-7d84-44d9-accb-cd8ab7fe76a2"
+      },
+      "spec": {
+        "clusterIP": "10.152.183.128",
+        "clusterIPs": [
+          "10.152.183.128"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "placeholder",
+            "port": 65535,
+            "protocol": "TCP",
+            "targetPort": 65535
+          }
+        ],
+        "selector": {
+          "app.kubernetes.io/name": "traefik"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+        },
+        "creationTimestamp": "2026-12-07T20:47:05Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik"
+        },
+        "name": "traefik-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "2594",
+        "uid": "09e2d234-0b86-4d87-9efa-91c7ce5c062c"
+      },
+      "spec": {
+        "clusterIP": "None",
+        "clusterIPs": [
+          "None"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "publishNotReadyAddresses": true,
+        "selector": {
+          "app.kubernetes.io/name": "traefik"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "metallb.io/ip-allocated-from-pool": "metallb-loadbalancer-ck-loadbalancer",
+          "metallb.io/loadBalancerIPs": "10.233.110.104"
+        },
+        "creationTimestamp": "2026-12-07T20:48:34Z",
+        "labels": {
+          "app.juju.is/created-by": "traefik",
+          "app.kubernetes.io/instance": "openstack-traefik",
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik",
+          "kubernetes-resource-handler-scope": "traefik-loadbalancer",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "traefik-lb",
+        "namespace": "openstack",
+        "resourceVersion": "6896",
+        "uid": "15ce8502-6dc3-4224-9d13-c4bb8a8d36ff"
+      },
+      "spec": {
+        "allocateLoadBalancerNodePorts": true,
+        "clusterIP": "10.152.183.184",
+        "clusterIPs": [
+          "10.152.183.184"
+        ],
+        "externalTrafficPolicy": "Cluster",
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "traefik",
+            "nodePort": 30180,
+            "port": 80,
+            "protocol": "TCP",
+            "targetPort": 80
+          },
+          {
+            "name": "traefik-tls",
+            "nodePort": 31153,
+            "port": 443,
+            "protocol": "TCP",
+            "targetPort": 443
+          }
+        ],
+        "selector": {
+          "app.kubernetes.io/name": "traefik"
+        },
+        "sessionAffinity": "None",
+        "type": "LoadBalancer"
+      },
+      "status": {
+        "loadBalancer": {
+          "ingress": [
+            {
+              "ip": "10.233.110.104",
+              "ipMode": "VIP"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f"
+        },
+        "creationTimestamp": "2026-12-07T20:47:03Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik-public"
+        },
+        "name": "traefik-public",
+        "namespace": "openstack",
+        "resourceVersion": "2579",
+        "uid": "ff498068-ba27-4bcc-be3e-7d0a8cdb2395"
+      },
+      "spec": {
+        "clusterIP": "10.152.183.81",
+        "clusterIPs": [
+          "10.152.183.81"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "placeholder",
+            "port": 65535,
+            "protocol": "TCP",
+            "targetPort": 65535
+          }
+        ],
+        "selector": {
+          "app.kubernetes.io/name": "traefik-public"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+        },
+        "creationTimestamp": "2026-12-07T20:47:07Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik-public"
+        },
+        "name": "traefik-public-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "2610",
+        "uid": "e17b8df0-762a-4bac-a437-e51be0b0204b"
+      },
+      "spec": {
+        "clusterIP": "None",
+        "clusterIPs": [
+          "None"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "publishNotReadyAddresses": true,
+        "selector": {
+          "app.kubernetes.io/name": "traefik-public"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "metallb.io/ip-allocated-from-pool": "metallb-loadbalancer-ck-loadbalancer",
+          "metallb.io/loadBalancerIPs": "10.233.110.105"
+        },
+        "creationTimestamp": "2026-12-07T20:48:42Z",
+        "labels": {
+          "app.juju.is/created-by": "traefik-public",
+          "app.kubernetes.io/instance": "openstack-traefik-public",
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik-public",
+          "kubernetes-resource-handler-scope": "traefik-loadbalancer",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "traefik-public-lb",
+        "namespace": "openstack",
+        "resourceVersion": "6898",
+        "uid": "f35f0bba-5998-4c23-8809-b695586b4ef6"
+      },
+      "spec": {
+        "allocateLoadBalancerNodePorts": true,
+        "clusterIP": "10.152.183.100",
+        "clusterIPs": [
+          "10.152.183.100"
+        ],
+        "externalTrafficPolicy": "Cluster",
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "traefik",
+            "nodePort": 31043,
+            "port": 80,
+            "protocol": "TCP",
+            "targetPort": 80
+          },
+          {
+            "name": "traefik-tls",
+            "nodePort": 31460,
+            "port": 443,
+            "protocol": "TCP",
+            "targetPort": 443
+          }
+        ],
+        "selector": {
+          "app.kubernetes.io/name": "traefik-public"
+        },
+        "sessionAffinity": "None",
+        "type": "LoadBalancer"
+      },
+      "status": {
+        "loadBalancer": {
+          "ingress": [
+            {
+              "ip": "10.233.110.105",
+              "ipMode": "VIP"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f"
+        },
+        "creationTimestamp": "2026-12-07T20:47:03Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik-rgw"
+        },
+        "name": "traefik-rgw",
+        "namespace": "openstack",
+        "resourceVersion": "2575",
+        "uid": "19184476-849b-43ab-bb0a-06e11184dccf"
+      },
+      "spec": {
+        "clusterIP": "10.152.183.213",
+        "clusterIPs": [
+          "10.152.183.213"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "placeholder",
+            "port": 65535,
+            "protocol": "TCP",
+            "targetPort": 65535
+          }
+        ],
+        "selector": {
+          "app.kubernetes.io/name": "traefik-rgw"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "controller.juju.is/id": "437f2f9c-80b3-472d-8e73-a1891d51b27d",
+          "juju.is/version": "3.6.30",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+        },
+        "creationTimestamp": "2026-12-07T20:47:06Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik-rgw"
+        },
+        "name": "traefik-rgw-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "2607",
+        "uid": "c73d7deb-3463-439d-b5c9-62a43b46c10b"
+      },
+      "spec": {
+        "clusterIP": "None",
+        "clusterIPs": [
+          "None"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "publishNotReadyAddresses": true,
+        "selector": {
+          "app.kubernetes.io/name": "traefik-rgw"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+      },
+      "status": {
+        "loadBalancer": {}
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "annotations": {
+          "metallb.io/ip-allocated-from-pool": "metallb-loadbalancer-ck-loadbalancer",
+          "metallb.io/loadBalancerIPs": "10.233.110.103"
+        },
+        "creationTimestamp": "2026-12-07T20:48:28Z",
+        "labels": {
+          "app.juju.is/created-by": "traefik-rgw",
+          "app.kubernetes.io/instance": "openstack-traefik-rgw",
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik-rgw",
+          "kubernetes-resource-handler-scope": "traefik-loadbalancer",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "traefik-rgw-lb",
+        "namespace": "openstack",
+        "resourceVersion": "6904",
+        "uid": "e550eeed-d786-42df-a3c6-8ddda51fa38d"
+      },
+      "spec": {
+        "allocateLoadBalancerNodePorts": true,
+        "clusterIP": "10.152.183.135",
+        "clusterIPs": [
+          "10.152.183.135"
+        ],
+        "externalTrafficPolicy": "Cluster",
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+          "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+          {
+            "name": "traefik",
+            "nodePort": 30623,
+            "port": 80,
+            "protocol": "TCP",
+            "targetPort": 80
+          },
+          {
+            "name": "traefik-tls",
+            "nodePort": 31929,
+            "port": 443,
+            "protocol": "TCP",
+            "targetPort": 443
+          }
+        ],
+        "selector": {
+          "app.kubernetes.io/name": "traefik-rgw"
+        },
+        "sessionAffinity": "None",
+        "type": "LoadBalancer"
+      },
+      "status": {
+        "loadBalancer": {
+          "ingress": [
+            {
+              "ip": "10.233.110.103",
+              "ipMode": "VIP"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "endpoints": [
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:37:30Z"
+        },
+        "creationTimestamp": "2026-12-07T20:47:04Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "mysql"
+        },
+        "name": "mysql",
+        "namespace": "openstack",
+        "resourceVersion": "28100",
+        "uid": "b8df360d-27a6-4cc2-aee9-352ced403725"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.233",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "mysql-0",
+                "namespace": "openstack",
+                "uid": "173aff77-1f48-426c-9aea-f2dc31400efd"
+              }
+            },
+            {
+              "ip": "10.1.1.179",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "mysql-1",
+                "namespace": "openstack",
+                "uid": "29c3cc20-e01c-4d31-a5ad-ee6f428550da"
+              }
+            },
+            {
+              "ip": "10.1.2.169",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "mysql-2",
+                "namespace": "openstack",
+                "uid": "97251700-40ea-4a6b-bc06-dad2e40a8d8d"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "name": "juju-33060-tcp",
+              "port": 33060,
+              "protocol": "TCP"
+            },
+            {
+              "name": "juju-3306-tcp",
+              "port": 3306,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T20:47:08Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "mysql",
+          "service.kubernetes.io/headless": ""
+        },
+        "name": "mysql-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "25534",
+        "uid": "b4c2bd08-7147-471c-a8d3-741e7d99c12e"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "hostname": "mysql-0",
+              "ip": "10.1.0.233",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "mysql-0",
+                "namespace": "openstack",
+                "uid": "173aff77-1f48-426c-9aea-f2dc31400efd"
+              }
+            },
+            {
+              "hostname": "mysql-1",
+              "ip": "10.1.1.179",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "mysql-1",
+                "namespace": "openstack",
+                "uid": "29c3cc20-e01c-4d31-a5ad-ee6f428550da"
+              }
+            },
+            {
+              "hostname": "mysql-2",
+              "ip": "10.1.2.169",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "mysql-2",
+                "namespace": "openstack",
+                "uid": "97251700-40ea-4a6b-bc06-dad2e40a8d8d"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T20:50:30Z"
+        },
+        "creationTimestamp": "2026-12-07T20:50:22Z",
+        "labels": {
+          "app.juju.is/created-by": "mysql",
+          "app.kubernetes.io/managed-by": "juju",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "mysql-primary",
+        "namespace": "openstack",
+        "resourceVersion": "4020",
+        "uid": "97381396-eabd-41b4-84b2-ba386de2b565"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.233",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "mysql-0",
+                "namespace": "openstack",
+                "uid": "173aff77-1f48-426c-9aea-f2dc31400efd"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "port": 3306,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:37:30Z"
+        },
+        "creationTimestamp": "2026-12-07T20:50:22Z",
+        "labels": {
+          "app.juju.is/created-by": "mysql",
+          "app.kubernetes.io/managed-by": "juju",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "mysql-replicas",
+        "namespace": "openstack",
+        "resourceVersion": "28907",
+        "uid": "b9a7dfd2-e7a1-43de-ad57-6212b2d9798a"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.1.179",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "mysql-1",
+                "namespace": "openstack",
+                "uid": "29c3cc20-e01c-4d31-a5ad-ee6f428550da"
+              }
+            },
+            {
+              "ip": "10.1.2.169",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "mysql-2",
+                "namespace": "openstack",
+                "uid": "97251700-40ea-4a6b-bc06-dad2e40a8d8d"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "port": 3306,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:36:50Z"
+        },
+        "creationTimestamp": "2026-12-07T20:47:06Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "ovn-central"
+        },
+        "name": "ovn-central",
+        "namespace": "openstack",
+        "resourceVersion": "27648",
+        "uid": "60ac0967-2b70-4dd4-aa7a-27ae0439f38f"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.139",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-central-0",
+                "namespace": "openstack",
+                "uid": "21aa92b7-6593-413f-a391-51cd5f0092dd"
+              }
+            },
+            {
+              "ip": "10.1.1.146",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-central-2",
+                "namespace": "openstack",
+                "uid": "df7ca239-46d3-4ae7-9162-d67b134ffdee"
+              }
+            },
+            {
+              "ip": "10.1.2.89",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-central-1",
+                "namespace": "openstack",
+                "uid": "ceac39e5-8534-4e8f-9f21-bfab246ba6d3"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "name": "juju-6641-tcp",
+              "port": 6641,
+              "protocol": "TCP"
+            },
+            {
+              "name": "juju-6642-tcp",
+              "port": 6642,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T20:47:09Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "ovn-central",
+          "service.kubernetes.io/headless": ""
+        },
+        "name": "ovn-central-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "25555",
+        "uid": "945d7bff-e504-4d32-a501-95f94e8d6d1f"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "hostname": "ovn-central-0",
+              "ip": "10.1.0.139",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-central-0",
+                "namespace": "openstack",
+                "uid": "21aa92b7-6593-413f-a391-51cd5f0092dd"
+              }
+            },
+            {
+              "hostname": "ovn-central-2",
+              "ip": "10.1.1.146",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-central-2",
+                "namespace": "openstack",
+                "uid": "df7ca239-46d3-4ae7-9162-d67b134ffdee"
+              }
+            },
+            {
+              "hostname": "ovn-central-1",
+              "ip": "10.1.2.89",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-central-1",
+                "namespace": "openstack",
+                "uid": "ceac39e5-8534-4e8f-9f21-bfab246ba6d3"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:36:39Z"
+        },
+        "creationTimestamp": "2026-12-07T20:47:00Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "ovn-relay"
+        },
+        "name": "ovn-relay",
+        "namespace": "openstack",
+        "resourceVersion": "27481",
+        "uid": "c315b5cb-81bb-4c9e-81ef-e843f643dc21"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.142",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-relay-0",
+                "namespace": "openstack",
+                "uid": "0affa61a-88af-4c86-9fec-4a12784a7ad6"
+              }
+            },
+            {
+              "ip": "10.1.1.85",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-relay-1",
+                "namespace": "openstack",
+                "uid": "98609dd8-d6b5-4bd4-b396-0e06a371f867"
+              }
+            },
+            {
+              "ip": "10.1.2.98",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-relay-2",
+                "namespace": "openstack",
+                "uid": "7ff04b6f-45fe-4f25-af22-e0846d2e503f"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "name": "juju-6642-tcp",
+              "port": 6642,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T20:47:03Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "ovn-relay",
+          "service.kubernetes.io/headless": ""
+        },
+        "name": "ovn-relay-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "25563",
+        "uid": "77d7e7ce-0ea1-4678-84c9-fc315e8ffb65"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "hostname": "ovn-relay-0",
+              "ip": "10.1.0.142",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-relay-0",
+                "namespace": "openstack",
+                "uid": "0affa61a-88af-4c86-9fec-4a12784a7ad6"
+              }
+            },
+            {
+              "hostname": "ovn-relay-1",
+              "ip": "10.1.1.85",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-relay-1",
+                "namespace": "openstack",
+                "uid": "98609dd8-d6b5-4bd4-b396-0e06a371f867"
+              }
+            },
+            {
+              "hostname": "ovn-relay-2",
+              "ip": "10.1.2.98",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-relay-2",
+                "namespace": "openstack",
+                "uid": "7ff04b6f-45fe-4f25-af22-e0846d2e503f"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:36:39Z"
+        },
+        "creationTimestamp": "2026-12-07T20:47:34Z",
+        "labels": {
+          "app.juju.is/created-by": "ovn-relay",
+          "app.kubernetes.io/instance": "ovn-relay-openstack",
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "ovn-relay",
+          "kubernetes-resource-handler-scope": "ovn-relay-lb",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "ovn-relay-lb",
+        "namespace": "openstack",
+        "resourceVersion": "27483",
+        "uid": "ef83197c-0658-4e3c-9aa0-9d46063bd47d"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.142",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-relay-0",
+                "namespace": "openstack",
+                "uid": "0affa61a-88af-4c86-9fec-4a12784a7ad6"
+              }
+            },
+            {
+              "ip": "10.1.1.85",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-relay-1",
+                "namespace": "openstack",
+                "uid": "98609dd8-d6b5-4bd4-b396-0e06a371f867"
+              }
+            },
+            {
+              "ip": "10.1.2.98",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "ovn-relay-2",
+                "namespace": "openstack",
+                "uid": "7ff04b6f-45fe-4f25-af22-e0846d2e503f"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "name": "southbound",
+              "port": 6642,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:37:20Z"
+        },
+        "creationTimestamp": "2026-12-07T20:46:56Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "rabbitmq"
+        },
+        "name": "rabbitmq",
+        "namespace": "openstack",
+        "resourceVersion": "28000",
+        "uid": "336b144d-f918-4564-bec6-1d4451dbd69c"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.2",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "rabbitmq-0",
+                "namespace": "openstack",
+                "uid": "e1c68602-50c2-4ccb-bfa3-5bae34d7202a"
+              }
+            },
+            {
+              "ip": "10.1.1.156",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "rabbitmq-2",
+                "namespace": "openstack",
+                "uid": "deb016f4-31c1-4bbe-9254-3ce7776dc7ff"
+              }
+            },
+            {
+              "ip": "10.1.2.120",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "rabbitmq-1",
+                "namespace": "openstack",
+                "uid": "a4ea167a-5a6d-4a04-a1b7-d8dc0f4dc59d"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "name": "juju-15672-tcp",
+              "port": 15672,
+              "protocol": "TCP"
+            },
+            {
+              "name": "juju-5672-tcp",
+              "port": 5672,
+              "protocol": "TCP"
+            },
+            {
+              "name": "juju-15692-tcp",
+              "port": 15692,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T20:46:59Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "rabbitmq",
+          "service.kubernetes.io/headless": ""
+        },
+        "name": "rabbitmq-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "25529",
+        "uid": "49ff4c4a-abb1-4051-a758-7ba99af36411"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "hostname": "rabbitmq-0",
+              "ip": "10.1.0.2",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "rabbitmq-0",
+                "namespace": "openstack",
+                "uid": "e1c68602-50c2-4ccb-bfa3-5bae34d7202a"
+              }
+            },
+            {
+              "hostname": "rabbitmq-2",
+              "ip": "10.1.1.156",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "rabbitmq-2",
+                "namespace": "openstack",
+                "uid": "deb016f4-31c1-4bbe-9254-3ce7776dc7ff"
+              }
+            },
+            {
+              "hostname": "rabbitmq-1",
+              "ip": "10.1.2.120",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "rabbitmq-1",
+                "namespace": "openstack",
+                "uid": "a4ea167a-5a6d-4a04-a1b7-d8dc0f4dc59d"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:37:20Z"
+        },
+        "creationTimestamp": "2026-12-07T20:47:31Z",
+        "labels": {
+          "app.juju.is/created-by": "rabbitmq",
+          "app.kubernetes.io/instance": "rabbitmq-openstack",
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "rabbitmq",
+          "kubernetes-resource-handler-scope": "rabbitmq-loadbalancer",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "rabbitmq-lb",
+        "namespace": "openstack",
+        "resourceVersion": "27997",
+        "uid": "8f18cd92-5dc2-4a66-ba0d-350a24d19af6"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.2",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "rabbitmq-0",
+                "namespace": "openstack",
+                "uid": "e1c68602-50c2-4ccb-bfa3-5bae34d7202a"
+              }
+            },
+            {
+              "ip": "10.1.1.156",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "rabbitmq-2",
+                "namespace": "openstack",
+                "uid": "deb016f4-31c1-4bbe-9254-3ce7776dc7ff"
+              }
+            },
+            {
+              "ip": "10.1.2.120",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "rabbitmq-1",
+                "namespace": "openstack",
+                "uid": "a4ea167a-5a6d-4a04-a1b7-d8dc0f4dc59d"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "name": "amqp",
+              "port": 5672,
+              "protocol": "TCP"
+            },
+            {
+              "name": "management",
+              "port": 15672,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:50:18Z"
+        },
+        "creationTimestamp": "2026-12-07T20:47:02Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik"
+        },
+        "name": "traefik",
+        "namespace": "openstack",
+        "resourceVersion": "30784",
+        "uid": "bb72e4c3-c0eb-45cd-b70f-ffb9d6834603"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.197",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-0",
+                "namespace": "openstack",
+                "uid": "a4af9816-3aee-4b1f-b221-106a32f49662"
+              }
+            },
+            {
+              "ip": "10.1.1.51",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-1",
+                "namespace": "openstack",
+                "uid": "265dc774-0ce6-4244-b2cb-97596b8e2cf4"
+              }
+            },
+            {
+              "ip": "10.1.2.197",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-2",
+                "namespace": "openstack",
+                "uid": "c7b5128f-7999-49d3-b19e-7a8391b3a6f4"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "name": "placeholder",
+              "port": 65535,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T20:47:05Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik",
+          "service.kubernetes.io/headless": ""
+        },
+        "name": "traefik-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "25549",
+        "uid": "d4eea11c-4725-4228-9a83-789b5900cb5c"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "hostname": "traefik-0",
+              "ip": "10.1.0.197",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-0",
+                "namespace": "openstack",
+                "uid": "a4af9816-3aee-4b1f-b221-106a32f49662"
+              }
+            },
+            {
+              "hostname": "traefik-1",
+              "ip": "10.1.1.51",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-1",
+                "namespace": "openstack",
+                "uid": "265dc774-0ce6-4244-b2cb-97596b8e2cf4"
+              }
+            },
+            {
+              "hostname": "traefik-2",
+              "ip": "10.1.2.197",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-2",
+                "namespace": "openstack",
+                "uid": "c7b5128f-7999-49d3-b19e-7a8391b3a6f4"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:50:18Z"
+        },
+        "creationTimestamp": "2026-12-07T20:48:34Z",
+        "labels": {
+          "app.juju.is/created-by": "traefik",
+          "app.kubernetes.io/instance": "openstack-traefik",
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik",
+          "kubernetes-resource-handler-scope": "traefik-loadbalancer",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "traefik-lb",
+        "namespace": "openstack",
+        "resourceVersion": "30788",
+        "uid": "5e27ebe6-6bc7-4f35-a8d2-62701f37d7da"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.197",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-0",
+                "namespace": "openstack",
+                "uid": "a4af9816-3aee-4b1f-b221-106a32f49662"
+              }
+            },
+            {
+              "ip": "10.1.1.51",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-1",
+                "namespace": "openstack",
+                "uid": "265dc774-0ce6-4244-b2cb-97596b8e2cf4"
+              }
+            },
+            {
+              "ip": "10.1.2.197",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-2",
+                "namespace": "openstack",
+                "uid": "c7b5128f-7999-49d3-b19e-7a8391b3a6f4"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "name": "traefik",
+              "port": 80,
+              "protocol": "TCP"
+            },
+            {
+              "name": "traefik-tls",
+              "port": 443,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:50:19Z"
+        },
+        "creationTimestamp": "2026-12-07T20:47:03Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik-public"
+        },
+        "name": "traefik-public",
+        "namespace": "openstack",
+        "resourceVersion": "30797",
+        "uid": "6d894af1-f747-45b8-9e74-10dbe748ca32"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.205",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-public-0",
+                "namespace": "openstack",
+                "uid": "42f82e1b-0c51-46a7-9303-13f873283e3a"
+              }
+            },
+            {
+              "ip": "10.1.1.121",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-public-2",
+                "namespace": "openstack",
+                "uid": "653ec10d-9271-4cda-82b4-8add24d2ddeb"
+              }
+            },
+            {
+              "ip": "10.1.2.159",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-public-1",
+                "namespace": "openstack",
+                "uid": "cce86ec6-5ff6-4aec-b990-bd247d17721d"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "name": "placeholder",
+              "port": 65535,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T20:47:07Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik-public",
+          "service.kubernetes.io/headless": ""
+        },
+        "name": "traefik-public-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "25539",
+        "uid": "79af18dd-e2fe-49de-8ae8-4b914161a367"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "hostname": "traefik-public-0",
+              "ip": "10.1.0.205",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-public-0",
+                "namespace": "openstack",
+                "uid": "42f82e1b-0c51-46a7-9303-13f873283e3a"
+              }
+            },
+            {
+              "hostname": "traefik-public-2",
+              "ip": "10.1.1.121",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-public-2",
+                "namespace": "openstack",
+                "uid": "653ec10d-9271-4cda-82b4-8add24d2ddeb"
+              }
+            },
+            {
+              "hostname": "traefik-public-1",
+              "ip": "10.1.2.159",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-public-1",
+                "namespace": "openstack",
+                "uid": "cce86ec6-5ff6-4aec-b990-bd247d17721d"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:50:19Z"
+        },
+        "creationTimestamp": "2026-12-07T20:48:42Z",
+        "labels": {
+          "app.juju.is/created-by": "traefik-public",
+          "app.kubernetes.io/instance": "openstack-traefik-public",
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik-public",
+          "kubernetes-resource-handler-scope": "traefik-loadbalancer",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "traefik-public-lb",
+        "namespace": "openstack",
+        "resourceVersion": "30800",
+        "uid": "d0c4d751-d967-4b89-aa26-ef6e8ad95579"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.205",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-public-0",
+                "namespace": "openstack",
+                "uid": "42f82e1b-0c51-46a7-9303-13f873283e3a"
+              }
+            },
+            {
+              "ip": "10.1.1.121",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-public-2",
+                "namespace": "openstack",
+                "uid": "653ec10d-9271-4cda-82b4-8add24d2ddeb"
+              }
+            },
+            {
+              "ip": "10.1.2.159",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-public-1",
+                "namespace": "openstack",
+                "uid": "cce86ec6-5ff6-4aec-b990-bd247d17721d"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "name": "traefik",
+              "port": 80,
+              "protocol": "TCP"
+            },
+            {
+              "name": "traefik-tls",
+              "port": 443,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:50:21Z"
+        },
+        "creationTimestamp": "2026-12-07T20:47:03Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik-rgw"
+        },
+        "name": "traefik-rgw",
+        "namespace": "openstack",
+        "resourceVersion": "30813",
+        "uid": "3bc3646c-459e-4a28-878b-85a85238fa5c"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.44",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-rgw-0",
+                "namespace": "openstack",
+                "uid": "c461d3ce-de89-4177-b742-7435572cbe91"
+              }
+            },
+            {
+              "ip": "10.1.1.31",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-rgw-2",
+                "namespace": "openstack",
+                "uid": "053f0ad7-df29-4d97-a5a1-b2a135e7fdb8"
+              }
+            },
+            {
+              "ip": "10.1.2.148",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-rgw-1",
+                "namespace": "openstack",
+                "uid": "3cca7faf-07a0-43b6-bdf4-3db872a60a5c"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "name": "placeholder",
+              "port": 65535,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "creationTimestamp": "2026-12-07T20:47:06Z",
+        "labels": {
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik-rgw",
+          "service.kubernetes.io/headless": ""
+        },
+        "name": "traefik-rgw-endpoints",
+        "namespace": "openstack",
+        "resourceVersion": "25510",
+        "uid": "43d0b054-9c7f-4e78-a5fe-30af23518d7b"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "hostname": "traefik-rgw-0",
+              "ip": "10.1.0.44",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-rgw-0",
+                "namespace": "openstack",
+                "uid": "c461d3ce-de89-4177-b742-7435572cbe91"
+              }
+            },
+            {
+              "hostname": "traefik-rgw-2",
+              "ip": "10.1.1.31",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-rgw-2",
+                "namespace": "openstack",
+                "uid": "053f0ad7-df29-4d97-a5a1-b2a135e7fdb8"
+              }
+            },
+            {
+              "hostname": "traefik-rgw-1",
+              "ip": "10.1.2.148",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-rgw-1",
+                "namespace": "openstack",
+                "uid": "3cca7faf-07a0-43b6-bdf4-3db872a60a5c"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T22:50:21Z"
+        },
+        "creationTimestamp": "2026-12-07T20:48:28Z",
+        "labels": {
+          "app.juju.is/created-by": "traefik-rgw",
+          "app.kubernetes.io/instance": "openstack-traefik-rgw",
+          "app.kubernetes.io/managed-by": "juju",
+          "app.kubernetes.io/name": "traefik-rgw",
+          "kubernetes-resource-handler-scope": "traefik-loadbalancer",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "traefik-rgw-lb",
+        "namespace": "openstack",
+        "resourceVersion": "30812",
+        "uid": "dd342088-8497-4d2b-80e2-2db314db05ef"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.44",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-rgw-0",
+                "namespace": "openstack",
+                "uid": "c461d3ce-de89-4177-b742-7435572cbe91"
+              }
+            },
+            {
+              "ip": "10.1.1.31",
+              "nodeName": "parakarry",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-rgw-2",
+                "namespace": "openstack",
+                "uid": "053f0ad7-df29-4d97-a5a1-b2a135e7fdb8"
+              }
+            },
+            {
+              "ip": "10.1.2.148",
+              "nodeName": "rebbi",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "traefik-rgw-1",
+                "namespace": "openstack",
+                "uid": "3cca7faf-07a0-43b6-bdf4-3db872a60a5c"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "name": "traefik",
+              "port": 80,
+              "protocol": "TCP"
+            },
+            {
+              "name": "traefik-tls",
+              "port": 443,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vip": "10.233.110.105",
+  "vip_neighbor": [
+    {
+      "dst": "10.233.110.105",
+      "dev": "lfb2f4069903",
+      "lladdr": "1e:12:9e:ac:bb:a7",
+      "state": [
+        "DELAY"
+      ]
+    }
+  ],
+  "bridges": {
+    "vlacq": "1e:12:9e:ac:bb:a7",
+    "parakarry": "72:38:cf:8f:37:0e",
+    "rebbi": "2a:34:3c:7c:f5:c0"
+  },
+  "vip_owner": [
+    "vlacq"
+  ],
+  "mysql_primary_endpoints": [
+    {
+      "apiVersion": "v1",
+      "kind": "Endpoints",
+      "metadata": {
+        "annotations": {
+          "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-07T20:50:30Z"
+        },
+        "creationTimestamp": "2026-12-07T20:50:22Z",
+        "labels": {
+          "app.juju.is/created-by": "mysql",
+          "app.kubernetes.io/managed-by": "juju",
+          "model.juju.is/id": "8e828b5f-28ef-44fc-8e26-0347f5d3dc9f",
+          "model.juju.is/name": "openstack"
+        },
+        "name": "mysql-primary",
+        "namespace": "openstack",
+        "resourceVersion": "4020",
+        "uid": "97381396-eabd-41b4-84b2-ba386de2b565"
+      },
+      "subsets": [
+        {
+          "addresses": [
+            {
+              "ip": "10.1.0.233",
+              "nodeName": "vlacq",
+              "targetRef": {
+                "kind": "Pod",
+                "name": "mysql-0",
+                "namespace": "openstack",
+                "uid": "173aff77-1f48-426c-9aea-f2dc31400efd"
+              }
+            }
+          ],
+          "ports": [
+            {
+              "port": 3306,
+              "protocol": "TCP"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

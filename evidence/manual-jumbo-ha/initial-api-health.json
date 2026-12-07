@@ -1,0 +1,125 @@
+{
+  "services": {
+    "returncode": 0,
+    "data": [
+      {
+        "ID": "207753726d354c3eb9b9c845dbdbe4a6",
+        "Name": "glance",
+        "Type": "image"
+      },
+      {
+        "ID": "48b825732d9c413892c4dbd3a206e033",
+        "Name": "swift",
+        "Type": "object-store"
+      },
+      {
+        "ID": "59237af4fbec44d49d67bcc7a8fa9e08",
+        "Name": "placement",
+        "Type": "placement"
+      },
+      {
+        "ID": "a0ed2b3693324584a4586fc86a7addbc",
+        "Name": "cinder",
+        "Type": "block-storage"
+      },
+      {
+        "ID": "a9382d1298d04ad4ba845498b6ca9cbd",
+        "Name": "s3",
+        "Type": "s3"
+      },
+      {
+        "ID": "b64aed3c84ef4520ae352d6b21324629",
+        "Name": "cinderv3",
+        "Type": "volumev3"
+      },
+      {
+        "ID": "bfea30a92c1f4d5fb28daeb8017254b3",
+        "Name": "keystone",
+        "Type": "identity"
+      },
+      {
+        "ID": "d08dd73dbc16484c99089bc05c8975c3",
+        "Name": "nova",
+        "Type": "compute"
+      },
+      {
+        "ID": "d6ba24f3d0374470a4eaaca0fa58ade5",
+        "Name": "neutron",
+        "Type": "network"
+      }
+    ]
+  },
+  "compute_services": {
+    "returncode": 0,
+    "data": [
+      {
+        "ID": "43ae563e-9541-4b2f-9c8e-5b6a3c6c8e6c",
+        "Binary": "nova-scheduler",
+        "Host": "nova-0",
+        "Zone": "internal",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-07T21:14:52.000000"
+      },
+      {
+        "ID": "39b7881d-5440-4124-922f-c38787bbf5f6",
+        "Binary": "nova-conductor",
+        "Host": "nova-0",
+        "Zone": "internal",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-07T21:14:54.000000"
+      },
+      {
+        "ID": "d61f4d17-13d0-4b39-87be-7010e103c268",
+        "Binary": "nova-compute",
+        "Host": "vlacq.maas",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-07T21:14:55.000000"
+      }
+    ]
+  },
+  "hypervisors": {
+    "returncode": 0,
+    "data": [
+      {
+        "ID": "be239c8c-0caf-488f-8dbf-0d30ff12cb18",
+        "Hypervisor Hostname": "vlacq.maas",
+        "Hypervisor Type": "QEMU",
+        "Host IP": "10.241.5.38",
+        "State": "up"
+      }
+    ]
+  },
+  "volume_services": {
+    "returncode": 0,
+    "data": [
+      {
+        "Binary": "cinder-scheduler",
+        "Host": "cinder-0",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-07T21:15:06.000000"
+      },
+      {
+        "Binary": "cinder-volume",
+        "Host": "vlacq@cinder-volume-ceph",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-07T21:15:08.000000"
+      }
+    ]
+  },
+  "images": {
+    "returncode": 0,
+    "data": []
+  },
+  "networks": {
+    "returncode": 0,
+    "data": []
+  }
+}

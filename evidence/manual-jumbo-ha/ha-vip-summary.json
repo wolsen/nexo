@@ -1,0 +1,120 @@
+{
+  "phase": "ha-vip",
+  "samples": 65,
+  "start_utc": "2026-12-07T23:07:41.114504+00:00",
+  "end_utc": "2026-12-07T23:19:35.191998+00:00",
+  "checks": {
+    "api": {
+      "passed": 50,
+      "total": 65,
+      "first_failure_utc": "2026-12-07T23:09:06.141184+00:00",
+      "last_failure_utc": "2026-12-07T23:13:14.284625+00:00",
+      "final_passed": true
+    },
+    "http": {
+      "passed": 59,
+      "total": 65,
+      "first_failure_utc": "2026-12-07T23:09:16.141381+00:00",
+      "last_failure_utc": "2026-12-07T23:11:12.235055+00:00",
+      "final_passed": true
+    },
+    "volume": {
+      "passed": 64,
+      "total": 65,
+      "first_failure_utc": "2026-12-07T23:08:31.115555+00:00",
+      "last_failure_utc": "2026-12-07T23:08:31.115555+00:00",
+      "final_passed": true
+    },
+    "fault_host": {
+      "passed": 9,
+      "total": 65,
+      "first_failure_utc": "2026-12-07T23:09:16.141381+00:00",
+      "last_failure_utc": "2026-12-07T23:19:35.191998+00:00",
+      "final_passed": false
+    },
+    "vlacq.maas": {
+      "passed": 5,
+      "total": 65,
+      "first_failure_utc": "2026-12-07T23:08:31.115555+00:00",
+      "last_failure_utc": "2026-12-07T23:19:35.191998+00:00",
+      "final_passed": false
+    },
+    "rebbi.maas": {
+      "passed": 65,
+      "total": 65,
+      "first_failure_utc": null,
+      "last_failure_utc": null,
+      "final_passed": true
+    },
+    "parakarry.maas": {
+      "passed": 65,
+      "total": 65,
+      "first_failure_utc": null,
+      "last_failure_utc": null,
+      "final_passed": true
+    }
+  },
+  "ceph": {
+    "samples": 37,
+    "min_up_osds": 2,
+    "min_monitor_quorum": 2,
+    "health_states": [
+      "HEALTH_OK",
+      "HEALTH_WARN"
+    ]
+  },
+  "vip_mac_changes": [
+    {
+      "utc": "2026-12-07T23:07:41.114504+00:00",
+      "mac": "1e:12:9e:ac:bb:a7"
+    },
+    {
+      "utc": "2026-12-07T23:09:06.141184+00:00",
+      "mac": "72:38:cf:8f:37:0e"
+    }
+  ],
+  "volume_creation": {
+    "phase": "ha-vip",
+    "name": "nexojumbo-ha-vip",
+    "started_utc": "2026-12-07T23:07:41.105223+00:00",
+    "host_before_create": {
+      "started_utc": "2026-12-07T23:09:19.320001+00:00",
+      "finished_utc": "2026-12-07T23:09:21.324213+00:00",
+      "returncode": 1,
+      "stdout": "PING 10.241.5.38 (10.241.5.38) 56(84) bytes of data.\n\n--- 10.241.5.38 ping statistics ---\n1 packets transmitted, 0 received, 100% packet loss, time 0ms\n\n",
+      "stderr": ""
+    },
+    "create": {
+      "started_utc": "2026-12-07T23:09:21.324245+00:00",
+      "finished_utc": "2026-12-07T23:09:36.029580+00:00",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Internal Server Error (HTTP 500)\n"
+    },
+    "outcome": "Create failed or timed out; request was not repeated"
+  },
+  "event": {
+    "phase": "ha-vip",
+    "target": "vlacq",
+    "boot_id_before": "cbc1030d-1c3d-4f48-ab64-7f31303da74d",
+    "scheduled_utc": "2026-12-07T23:08:09.244827+00:00",
+    "graceful_reboot": true,
+    "baseline_sequences": [
+      0,
+      1,
+      2
+    ],
+    "schedule_returncode": 0,
+    "schedule_output": "Running timer as unit: nexojumbo-ha-vip-reboot.timer\nWill run service as unit: nexojumbo-ha-vip-reboot.service\n",
+    "recovery_checked_utc": "2026-12-07T23:29:58.732302+00:00",
+    "host_returncode": 255,
+    "boot_id_after": null,
+    "boot_id_changed": null,
+    "recovery_status": "unreachable",
+    "roles_before": [
+      "public ingress VIP owner",
+      "MySQL primary",
+      "single Juju-controller host"
+    ]
+  }
+}

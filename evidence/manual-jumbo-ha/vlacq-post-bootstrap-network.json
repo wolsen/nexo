@@ -1,0 +1,22 @@
+{
+  "physical_link": {
+    "returncode": 0,
+    "stdout": "[{\"ifindex\":2,\"ifname\":\"eno5\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":9000,\"qdisc\":\"mq\",\"operstate\":\"UP\",\"linkmode\":\"DEFAULT\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"48:df:37:b0:a3:10\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\",\"vfinfo_list\":[],\"altnames\":[\"enp100s0f0\"]}]\n",
+    "stderr": ""
+  },
+  "external_link": {
+    "returncode": 0,
+    "stdout": "[{\"ifindex\":9,\"ifname\":\"lfve26c62c4f\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":8950,\"qdisc\":\"noqueue\",\"operstate\":\"UNKNOWN\",\"linkmode\":\"DEFAULT\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"4e:71:aa:7f:07:62\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\"}]\n",
+    "stderr": ""
+  },
+  "ovn_encap_ip": {
+    "returncode": 0,
+    "stdout": "\"10.241.5.38\"\n",
+    "stderr": ""
+  },
+  "ovn_encap_type": {
+    "returncode": 0,
+    "stdout": "geneve\n",
+    "stderr": ""
+  }
+}

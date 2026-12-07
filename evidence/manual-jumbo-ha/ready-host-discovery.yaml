@@ -1,0 +1,13 @@
+version: 1
+name: nexojumbo-discovery
+hosts:
+  rebbi:
+    underlay_address: 10.241.56.11
+    ssh_address: 10.241.22.12
+  parakarry:
+    underlay_address: 10.241.5.30
+  beldam:
+    underlay_address: 10.241.6.12
+networks:
+  native:
+    type: underlay

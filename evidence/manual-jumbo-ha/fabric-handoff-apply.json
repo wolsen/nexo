@@ -1,0 +1,182 @@
+{
+  "vlacq": {
+    "committed": true,
+    "underlay_probes": {
+      "10.241.56.11": {
+        "route": "[{\"dst\":\"10.241.56.11\",\"from\":\"10.241.5.38\",\"gateway\":\"10.241.5.1\",\"dev\":\"eno5\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.56.11 (10.241.56.11) from 10.241.5.38 : 8972(9000) bytes of data.\n8980 bytes from 10.241.56.11: icmp_seq=1 ttl=59 time=0.439 ms\n8980 bytes from 10.241.56.11: icmp_seq=2 ttl=59 time=0.500 ms\n8980 bytes from 10.241.56.11: icmp_seq=3 ttl=59 time=0.357 ms\n\n--- 10.241.56.11 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 415ms\nrtt min/avg/max/mdev = 0.357/0.432/0.500/0.058 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      },
+      "10.241.5.30": {
+        "route": "[{\"dst\":\"10.241.5.30\",\"from\":\"10.241.5.38\",\"dev\":\"eno5\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.5.30 (10.241.5.30) from 10.241.5.38 : 8972(9000) bytes of data.\n8980 bytes from 10.241.5.30: icmp_seq=1 ttl=64 time=0.565 ms\n8980 bytes from 10.241.5.30: icmp_seq=2 ttl=64 time=0.628 ms\n8980 bytes from 10.241.5.30: icmp_seq=3 ttl=64 time=0.616 ms\n\n--- 10.241.5.30 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 411ms\nrtt min/avg/max/mdev = 0.565/0.603/0.628/0.027 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      },
+      "10.241.6.12": {
+        "route": "[{\"dst\":\"10.241.6.12\",\"from\":\"10.241.5.38\",\"gateway\":\"10.241.5.1\",\"dev\":\"eno5\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.6.12 (10.241.6.12) from 10.241.5.38 : 8972(9000) bytes of data.\n8980 bytes from 10.241.6.12: icmp_seq=1 ttl=61 time=0.646 ms\n8980 bytes from 10.241.6.12: icmp_seq=2 ttl=61 time=0.550 ms\n8980 bytes from 10.241.6.12: icmp_seq=3 ttl=61 time=0.709 ms\n\n--- 10.241.6.12 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.550/0.635/0.709/0.065 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      }
+    },
+    "route_observations": []
+  },
+  "rebbi": {
+    "committed": true,
+    "underlay_probes": {
+      "10.241.5.38": {
+        "route": "[{\"dst\":\"10.241.5.38\",\"from\":\"10.241.56.11\",\"gateway\":\"10.241.56.1\",\"dev\":\"enp37s0f0\",\"table\":\"1\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.5.38 (10.241.5.38) from 10.241.56.11 : 8972(9000) bytes of data.\n8980 bytes from 10.241.5.38: icmp_seq=1 ttl=59 time=0.473 ms\n8980 bytes from 10.241.5.38: icmp_seq=2 ttl=59 time=0.495 ms\n8980 bytes from 10.241.5.38: icmp_seq=3 ttl=59 time=0.493 ms\n\n--- 10.241.5.38 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 416ms\nrtt min/avg/max/mdev = 0.473/0.487/0.495/0.009 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      },
+      "10.241.5.30": {
+        "route": "[{\"dst\":\"10.241.5.30\",\"from\":\"10.241.56.11\",\"gateway\":\"10.241.56.1\",\"dev\":\"enp37s0f0\",\"table\":\"1\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.5.30 (10.241.5.30) from 10.241.56.11 : 8972(9000) bytes of data.\n8980 bytes from 10.241.5.30: icmp_seq=1 ttl=59 time=0.373 ms\n8980 bytes from 10.241.5.30: icmp_seq=2 ttl=59 time=0.340 ms\n8980 bytes from 10.241.5.30: icmp_seq=3 ttl=59 time=0.337 ms\n\n--- 10.241.5.30 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 410ms\nrtt min/avg/max/mdev = 0.337/0.350/0.373/0.016 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      },
+      "10.241.6.12": {
+        "route": "[{\"dst\":\"10.241.6.12\",\"from\":\"10.241.56.11\",\"gateway\":\"10.241.56.1\",\"dev\":\"enp37s0f0\",\"table\":\"1\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.6.12 (10.241.6.12) from 10.241.56.11 : 8972(9000) bytes of data.\n8980 bytes from 10.241.6.12: icmp_seq=1 ttl=59 time=0.493 ms\n8980 bytes from 10.241.6.12: icmp_seq=2 ttl=59 time=0.410 ms\n8980 bytes from 10.241.6.12: icmp_seq=3 ttl=59 time=0.400 ms\n\n--- 10.241.6.12 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 411ms\nrtt min/avg/max/mdev = 0.400/0.434/0.493/0.041 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      }
+    },
+    "route_observations": []
+  },
+  "parakarry": {
+    "committed": true,
+    "underlay_probes": {
+      "10.241.5.38": {
+        "route": "[{\"dst\":\"10.241.5.38\",\"from\":\"10.241.5.30\",\"dev\":\"eno5\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.5.38 (10.241.5.38) from 10.241.5.30 : 8972(9000) bytes of data.\n8980 bytes from 10.241.5.38: icmp_seq=1 ttl=64 time=0.547 ms\n8980 bytes from 10.241.5.38: icmp_seq=2 ttl=64 time=0.456 ms\n8980 bytes from 10.241.5.38: icmp_seq=3 ttl=64 time=0.454 ms\n\n--- 10.241.5.38 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 416ms\nrtt min/avg/max/mdev = 0.454/0.485/0.547/0.043 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      },
+      "10.241.56.11": {
+        "route": "[{\"dst\":\"10.241.56.11\",\"from\":\"10.241.5.30\",\"gateway\":\"10.241.5.1\",\"dev\":\"eno5\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.56.11 (10.241.56.11) from 10.241.5.30 : 8972(9000) bytes of data.\n8980 bytes from 10.241.56.11: icmp_seq=1 ttl=59 time=0.498 ms\n8980 bytes from 10.241.56.11: icmp_seq=2 ttl=59 time=0.450 ms\n8980 bytes from 10.241.56.11: icmp_seq=3 ttl=59 time=0.432 ms\n\n--- 10.241.56.11 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 411ms\nrtt min/avg/max/mdev = 0.432/0.460/0.498/0.027 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      },
+      "10.241.6.12": {
+        "route": "[{\"dst\":\"10.241.6.12\",\"from\":\"10.241.5.30\",\"gateway\":\"10.241.5.1\",\"dev\":\"eno5\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.6.12 (10.241.6.12) from 10.241.5.30 : 8972(9000) bytes of data.\n8980 bytes from 10.241.6.12: icmp_seq=1 ttl=61 time=0.732 ms\n8980 bytes from 10.241.6.12: icmp_seq=2 ttl=61 time=0.558 ms\n8980 bytes from 10.241.6.12: icmp_seq=3 ttl=61 time=0.549 ms\n\n--- 10.241.6.12 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.549/0.613/0.732/0.084 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      }
+    },
+    "route_observations": []
+  },
+  "beldam": {
+    "unchanged": true,
+    "underlay_probes": {
+      "10.241.5.38": {
+        "route": "[{\"dst\":\"10.241.5.38\",\"from\":\"10.241.6.12\",\"gateway\":\"10.241.6.1\",\"dev\":\"eno1\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.5.38 (10.241.5.38) from 10.241.6.12 : 8972(9000) bytes of data.\n8980 bytes from 10.241.5.38: icmp_seq=1 ttl=61 time=0.619 ms\n8980 bytes from 10.241.5.38: icmp_seq=2 ttl=61 time=0.672 ms\n8980 bytes from 10.241.5.38: icmp_seq=3 ttl=61 time=0.588 ms\n\n--- 10.241.5.38 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 411ms\nrtt min/avg/max/mdev = 0.588/0.626/0.672/0.034 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      },
+      "10.241.56.11": {
+        "route": "[{\"dst\":\"10.241.56.11\",\"from\":\"10.241.6.12\",\"gateway\":\"10.241.6.1\",\"dev\":\"eno1\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.56.11 (10.241.56.11) from 10.241.6.12 : 8972(9000) bytes of data.\n8980 bytes from 10.241.56.11: icmp_seq=1 ttl=59 time=0.509 ms\n8980 bytes from 10.241.56.11: icmp_seq=2 ttl=59 time=0.399 ms\n8980 bytes from 10.241.56.11: icmp_seq=3 ttl=59 time=0.436 ms\n\n--- 10.241.56.11 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 413ms\nrtt min/avg/max/mdev = 0.399/0.448/0.509/0.045 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      },
+      "10.241.5.30": {
+        "route": "[{\"dst\":\"10.241.5.30\",\"from\":\"10.241.6.12\",\"gateway\":\"10.241.6.1\",\"dev\":\"eno1\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.5.30 (10.241.5.30) from 10.241.6.12 : 8972(9000) bytes of data.\n8980 bytes from 10.241.5.30: icmp_seq=1 ttl=61 time=0.585 ms\n8980 bytes from 10.241.5.30: icmp_seq=2 ttl=61 time=0.568 ms\n8980 bytes from 10.241.5.30: icmp_seq=3 ttl=61 time=0.563 ms\n\n--- 10.241.5.30 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 414ms\nrtt min/avg/max/mdev = 0.563/0.572/0.585/0.009 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      }
+    },
+    "route_observations": []
+  }
+}

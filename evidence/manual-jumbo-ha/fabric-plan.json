@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "name": "nexojumbo",
+  "hosts": {
+    "vlacq": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-nexojumbo-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv2f4069903:\n      mode: vxlan\n      id: 4110110\n      local: 10.241.5.38\n      port: 4789\n      mtu: 8950\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb2f4069903:\n      renderer: networkd\n      interfaces:\n      - lfv2f4069903\n      addresses:\n      - 10.233.110.11/24\n      mtu: 8950\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv2f4069903.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.5.30\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.56.11\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-nexojumbo-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfve26c62c4f:\n      mode: vxlan\n      id: 4110116\n      local: 10.241.5.38\n      port: 4789\n      mtu: 8950\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.233.116.11/24\n",
+        "/etc/systemd/network/10-netplan-lfve26c62c4f.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.5.30\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.56.11\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-nexojumbo.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/nexojumbo/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/nexojumbo/agent.py recover /var/lib/lab-fabric/nexojumbo\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfv2f4069903",
+        "lfb2f4069903",
+        "lfve26c62c4f"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4110110,
+          "vxlan": "lfv2f4069903",
+          "interface": "lfb2f4069903",
+          "address": "10.233.110.11",
+          "cidr": "10.233.110.0/24",
+          "mtu": 8950,
+          "peers": [
+            "10.241.6.12",
+            "10.241.5.30",
+            "10.241.56.11"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4110116,
+          "vxlan": "lfve26c62c4f",
+          "interface": "lfve26c62c4f",
+          "address": "10.233.116.11",
+          "cidr": "10.233.116.0/24",
+          "mtu": 8950,
+          "peers": [
+            "10.241.6.12",
+            "10.241.5.30",
+            "10.241.56.11"
+          ]
+        }
+      },
+      "underlay_address": "10.241.5.38",
+      "underlay_mtu": 9000,
+      "underlay_peers": [
+        "10.241.6.12",
+        "10.241.5.30",
+        "10.241.56.11"
+      ]
+    },
+    "rebbi": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-nexojumbo-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv2f4069903:\n      mode: vxlan\n      id: 4110110\n      local: 10.241.56.11\n      port: 4789\n      mtu: 8950\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb2f4069903:\n      renderer: networkd\n      interfaces:\n      - lfv2f4069903\n      addresses:\n      - 10.233.110.12/24\n      mtu: 8950\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv2f4069903.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.5.30\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.5.38\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-nexojumbo-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfve26c62c4f:\n      mode: vxlan\n      id: 4110116\n      local: 10.241.56.11\n      port: 4789\n      mtu: 8950\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.233.116.12/24\n",
+        "/etc/systemd/network/10-netplan-lfve26c62c4f.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.5.30\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.5.38\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-nexojumbo.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/nexojumbo/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/nexojumbo/agent.py recover /var/lib/lab-fabric/nexojumbo\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfv2f4069903",
+        "lfb2f4069903",
+        "lfve26c62c4f"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4110110,
+          "vxlan": "lfv2f4069903",
+          "interface": "lfb2f4069903",
+          "address": "10.233.110.12",
+          "cidr": "10.233.110.0/24",
+          "mtu": 8950,
+          "peers": [
+            "10.241.6.12",
+            "10.241.5.30",
+            "10.241.5.38"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4110116,
+          "vxlan": "lfve26c62c4f",
+          "interface": "lfve26c62c4f",
+          "address": "10.233.116.12",
+          "cidr": "10.233.116.0/24",
+          "mtu": 8950,
+          "peers": [
+            "10.241.6.12",
+            "10.241.5.30",
+            "10.241.5.38"
+          ]
+        }
+      },
+      "underlay_address": "10.241.56.11",
+      "underlay_mtu": 9000,
+      "underlay_peers": [
+        "10.241.6.12",
+        "10.241.5.30",
+        "10.241.5.38"
+      ]
+    },
+    "parakarry": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-nexojumbo-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv2f4069903:\n      mode: vxlan\n      id: 4110110\n      local: 10.241.5.30\n      port: 4789\n      mtu: 8950\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb2f4069903:\n      renderer: networkd\n      interfaces:\n      - lfv2f4069903\n      addresses:\n      - 10.233.110.13/24\n      mtu: 8950\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv2f4069903.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.56.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.5.38\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-nexojumbo-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfve26c62c4f:\n      mode: vxlan\n      id: 4110116\n      local: 10.241.5.30\n      port: 4789\n      mtu: 8950\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.233.116.13/24\n",
+        "/etc/systemd/network/10-netplan-lfve26c62c4f.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.12\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.56.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.5.38\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-nexojumbo.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/nexojumbo/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/nexojumbo/agent.py recover /var/lib/lab-fabric/nexojumbo\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfv2f4069903",
+        "lfb2f4069903",
+        "lfve26c62c4f"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4110110,
+          "vxlan": "lfv2f4069903",
+          "interface": "lfb2f4069903",
+          "address": "10.233.110.13",
+          "cidr": "10.233.110.0/24",
+          "mtu": 8950,
+          "peers": [
+            "10.241.6.12",
+            "10.241.56.11",
+            "10.241.5.38"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4110116,
+          "vxlan": "lfve26c62c4f",
+          "interface": "lfve26c62c4f",
+          "address": "10.233.116.13",
+          "cidr": "10.233.116.0/24",
+          "mtu": 8950,
+          "peers": [
+            "10.241.6.12",
+            "10.241.56.11",
+            "10.241.5.38"
+          ]
+        }
+      },
+      "underlay_address": "10.241.5.30",
+      "underlay_mtu": 9000,
+      "underlay_peers": [
+        "10.241.6.12",
+        "10.241.56.11",
+        "10.241.5.38"
+      ]
+    },
+    "beldam": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-nexojumbo-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv2f4069903:\n      mode: vxlan\n      id: 4110110\n      local: 10.241.6.12\n      port: 4789\n      mtu: 8950\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb2f4069903:\n      renderer: networkd\n      interfaces:\n      - lfv2f4069903\n      addresses:\n      - 10.233.110.15/24\n      mtu: 8950\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfv2f4069903.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.5.30\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.56.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.5.38\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-nexojumbo-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfve26c62c4f:\n      mode: vxlan\n      id: 4110116\n      local: 10.241.6.12\n      port: 4789\n      mtu: 8950\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.233.116.15/24\n",
+        "/etc/systemd/network/10-netplan-lfve26c62c4f.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.5.30\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.56.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.5.38\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-nexojumbo.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/nexojumbo/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/nexojumbo/agent.py recover /var/lib/lab-fabric/nexojumbo\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfv2f4069903",
+        "lfb2f4069903",
+        "lfve26c62c4f"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4110110,
+          "vxlan": "lfv2f4069903",
+          "interface": "lfb2f4069903",
+          "address": "10.233.110.15",
+          "cidr": "10.233.110.0/24",
+          "mtu": 8950,
+          "peers": [
+            "10.241.5.30",
+            "10.241.56.11",
+            "10.241.5.38"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4110116,
+          "vxlan": "lfve26c62c4f",
+          "interface": "lfve26c62c4f",
+          "address": "10.233.116.15",
+          "cidr": "10.233.116.0/24",
+          "mtu": 8950,
+          "peers": [
+            "10.241.5.30",
+            "10.241.56.11",
+            "10.241.5.38"
+          ]
+        }
+      },
+      "underlay_address": "10.241.6.12",
+      "underlay_mtu": 9000,
+      "underlay_peers": [
+        "10.241.5.30",
+        "10.241.56.11",
+        "10.241.5.38"
+      ]
+    }
+  },
+  "digest": "4b921fd206ebc4e7cd2b9fe21526bb5a7907cdb92a2d3adee5bd09fa18a82432"
+}

@@ -1,0 +1,15 @@
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=38534,fd=15))
+LISTEN 0      4096   10.233.110.11:7000      0.0.0.0:*    users:(("sunbeamd",pid=7689,fd=32))
+LISTEN 0      32       10.234.13.1:53        0.0.0.0:*    users:(("dnsmasq",pid=13617,fd=7))
+LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=38534,fd=17))
+LISTEN 0      4096         0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=44007,fd=3),("systemd",pid=1,fd=192))
+LISTEN 0      4096               *:8443            *:*    users:(("lxd",pid=13414,fd=26))
+LISTEN 0      4096            [::]:22           [::]:*    users:(("sshd",pid=44007,fd=4),("systemd",pid=1,fd=193))
+port 22
+listenaddress [::]:22
+listenaddress 0.0.0.0:22
+ 20:36:22 up 14 min,  2 users,  load average: 1.27, 1.31, 0.73
+32194 python3 /snap/openstack/1169/bin/sunbeam cluster bootstrap --role compute,storage --accept-defaults --manifest /home/ubuntu/nexojumbo/deployment.yaml
+49859 bash -c sudo ss -lntp | head -15; sudo sshd -T | grep -E "^(port|listenaddress) "; uptime; pgrep -af "sunbeam cluster bootstrap"; sudo cat /etc/ssh/sshd_config.d/*
+PasswordAuthentication no

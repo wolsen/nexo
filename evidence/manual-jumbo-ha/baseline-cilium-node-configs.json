@@ -1,0 +1,96 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "cilium.io/v2",
+            "kind": "CiliumNodeConfig",
+            "metadata": {
+                "annotations": {
+                    "sunbeam/restart-pending": "false"
+                },
+                "creationTimestamp": "2026-12-07T21:29:23Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "chief-grouse",
+                    "sunbeam/hostname": "parakarry.maas"
+                },
+                "name": "cilium-devices-parakarry.maas",
+                "namespace": "kube-system",
+                "resourceVersion": "11178",
+                "uid": "e7b20362-763b-4ca3-bd7f-96056a9cd961"
+            },
+            "spec": {
+                "defaults": {
+                    "devices": "lfb2f4069903"
+                },
+                "nodeSelector": {
+                    "matchLabels": {
+                        "sunbeam/hostname": "parakarry.maas"
+                    }
+                }
+            }
+        },
+        {
+            "apiVersion": "cilium.io/v2",
+            "kind": "CiliumNodeConfig",
+            "metadata": {
+                "annotations": {
+                    "sunbeam/restart-pending": "false"
+                },
+                "creationTimestamp": "2026-12-07T22:17:08Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "chief-grouse",
+                    "sunbeam/hostname": "rebbi.maas"
+                },
+                "name": "cilium-devices-rebbi.maas",
+                "namespace": "kube-system",
+                "resourceVersion": "21737",
+                "uid": "3bc6d878-1feb-4284-97d1-ffb69bfe1dd3"
+            },
+            "spec": {
+                "defaults": {
+                    "devices": "lfb2f4069903"
+                },
+                "nodeSelector": {
+                    "matchLabels": {
+                        "sunbeam/hostname": "rebbi.maas"
+                    }
+                }
+            }
+        },
+        {
+            "apiVersion": "cilium.io/v2",
+            "kind": "CiliumNodeConfig",
+            "metadata": {
+                "annotations": {
+                    "sunbeam/restart-pending": "false"
+                },
+                "creationTimestamp": "2026-12-07T20:41:35Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "chief-grouse",
+                    "sunbeam/hostname": "vlacq.maas"
+                },
+                "name": "cilium-devices-vlacq.maas",
+                "namespace": "kube-system",
+                "resourceVersion": "1388",
+                "uid": "5f6b5230-1363-479b-8383-73bbfa700481"
+            },
+            "spec": {
+                "defaults": {
+                    "devices": "lfb2f4069903"
+                },
+                "nodeSelector": {
+                    "matchLabels": {
+                        "sunbeam/hostname": "vlacq.maas"
+                    }
+                }
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

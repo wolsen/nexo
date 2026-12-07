@@ -1,0 +1,34 @@
+{
+  "pod": {
+    "namespace": "kube-system",
+    "name": "coredns-6fd4d9dc4c-945w8",
+    "node": "rebbi",
+    "owners": [
+      {
+        "apiVersion": "apps/v1",
+        "blockOwnerDeletion": true,
+        "controller": true,
+        "kind": "ReplicaSet",
+        "name": "coredns-6fd4d9dc4c",
+        "uid": "3e37aded-cb96-4764-acc6-689a0fa17a32"
+      }
+    ]
+  },
+  "namespace": "cni-1014cba6-82f9-541e-6497-1e968b853995",
+  "pod_ip": "10.1.2.16",
+  "reply_route": {
+    "returncode": 0,
+    "stdout": "[{\"dst\":\"10.1.2.16\",\"from\":\"10.241.56.11\",\"gateway\":\"10.241.56.1\",\"dev\":\"enp37s0f0\",\"table\":\"1\",\"flags\":[],\"uid\":1000,\"cache\":[]}]\n",
+    "stderr": ""
+  },
+  "pod_to_native_ceph_ip": {
+    "returncode": 1,
+    "stdout": "PING 10.241.56.11 (10.241.56.11) 56(84) bytes of data.\n\n--- 10.241.56.11 ping statistics ---\n3 packets transmitted, 0 received, 100% packet loss, time 2054ms\n\n",
+    "stderr": ""
+  },
+  "pod_to_management_ip": {
+    "returncode": 0,
+    "stdout": "PING 10.233.110.12 (10.233.110.12) 56(84) bytes of data.\n64 bytes from 10.233.110.12: icmp_seq=1 ttl=63 time=0.066 ms\n64 bytes from 10.233.110.12: icmp_seq=2 ttl=63 time=0.073 ms\n64 bytes from 10.233.110.12: icmp_seq=3 ttl=63 time=0.025 ms\n\n--- 10.233.110.12 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 2042ms\nrtt min/avg/max/mdev = 0.025/0.054/0.073/0.021 ms\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,36 @@
+{
+    "apiVersion": "v1",
+    "kind": "Endpoints",
+    "metadata": {
+        "creationTimestamp": "2026-12-07T20:38:16Z",
+        "labels": {
+            "endpointslice.kubernetes.io/skip-mirror": "true"
+        },
+        "name": "kubernetes",
+        "namespace": "default",
+        "resourceVersion": "22816",
+        "uid": "94382b64-3d8f-4a8e-b7ca-221824f3a65f"
+    },
+    "subsets": [
+        {
+            "addresses": [
+                {
+                    "ip": "10.233.110.11"
+                },
+                {
+                    "ip": "10.233.110.12"
+                },
+                {
+                    "ip": "10.233.110.13"
+                }
+            ],
+            "ports": [
+                {
+                    "name": "https",
+                    "port": 6443,
+                    "protocol": "TCP"
+                }
+            ]
+        }
+    ]
+}

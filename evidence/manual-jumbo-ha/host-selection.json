@@ -1,0 +1,30 @@
+{
+  "vlacq": {
+    "physical_cores": 64,
+    "interface": "eno5",
+    "speed_mbps": 1000,
+    "address": "10.241.5.38",
+    "ssh_address": "10.241.5.38"
+  },
+  "rebbi": {
+    "physical_cores": 64,
+    "interface": "enp37s0f0",
+    "speed_mbps": 100000,
+    "address": "10.241.56.11",
+    "ssh_address": "10.241.22.12"
+  },
+  "parakarry": {
+    "physical_cores": 64,
+    "interface": "eno5",
+    "speed_mbps": 1000,
+    "address": "10.241.5.30",
+    "ssh_address": "10.241.5.30"
+  },
+  "beldam": {
+    "physical_cores": 40,
+    "interface": "eno1",
+    "speed_mbps": 1000,
+    "address": "10.241.6.12",
+    "ssh_address": "10.241.6.12"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "returncode": 0,
+  "services": [
+    {
+      "ID": "207753726d354c3eb9b9c845dbdbe4a6",
+      "Name": "glance",
+      "Type": "image"
+    },
+    {
+      "ID": "48b825732d9c413892c4dbd3a206e033",
+      "Name": "swift",
+      "Type": "object-store"
+    },
+    {
+      "ID": "59237af4fbec44d49d67bcc7a8fa9e08",
+      "Name": "placement",
+      "Type": "placement"
+    },
+    {
+      "ID": "a0ed2b3693324584a4586fc86a7addbc",
+      "Name": "cinder",
+      "Type": "block-storage"
+    },
+    {
+      "ID": "a9382d1298d04ad4ba845498b6ca9cbd",
+      "Name": "s3",
+      "Type": "s3"
+    },
+    {
+      "ID": "b64aed3c84ef4520ae352d6b21324629",
+      "Name": "cinderv3",
+      "Type": "volumev3"
+    },
+    {
+      "ID": "bfea30a92c1f4d5fb28daeb8017254b3",
+      "Name": "keystone",
+      "Type": "identity"
+    },
+    {
+      "ID": "d08dd73dbc16484c99089bc05c8975c3",
+      "Name": "nova",
+      "Type": "compute"
+    },
+    {
+      "ID": "d6ba24f3d0374470a4eaaca0fa58ade5",
+      "Name": "neutron",
+      "Type": "network"
+    }
+  ]
+}

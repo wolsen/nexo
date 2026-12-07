@@ -1,0 +1,5 @@
+2026-12-07T21:42:56.015Z [pebble] Started daemon.
+2026-12-07T21:42:56.174Z [pebble] POST /v1/services 3.188318ms 202
+2026-12-07T21:42:56.176Z [pebble] Service "coredns" starting: /coredns [ -conf /etc/coredns/Corefile ]
+2026-12-07T21:42:57.274Z [pebble] GET /v1/changes/1/wait 1.061419413s 200
+2026-12-07T21:42:57.274Z [pebble] Started default services with change 1.

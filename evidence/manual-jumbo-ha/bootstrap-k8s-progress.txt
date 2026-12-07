@@ -1,0 +1,22 @@
+Name              Version          Rev    Tracking       Publisher    Notes
+core20            20261023         3015   latest/stable  canonical**  base
+core24            20261022         2307   latest/stable  canonical**  base
+epa-orchestrator  2024.1-1f4d0353  43     2024.1/stable  canonical**  held
+juju              3.6.30           37192  3.6/stable     canonical**  -
+k8s               v1.32.13         5279   latest/stable  canonical**  classic,held
+lxd               5.21.11-f090daf  41630  5.21/stable    canonical**  -
+openstack         2024.1-d392d37a  1169   2024.1/stable  canonical**  held
+snapd             2.78             28332  latest/stable  canonical**  snapd
+NAME    STATUS   ROLES                  AGE    VERSION    INTERNAL-IP     EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION      CONTAINER-RUNTIME
+vlacq   Ready    control-plane,worker   103s   v1.32.13   10.233.110.11   <none>        Ubuntu 24.04.5 LTS   6.8.0-155-generic   containerd://1.6.39
+NAMESPACE        NAME                                  READY   STATUS    RESTARTS   AGE    IP              NODE    NOMINATED NODE   READINESS GATES
+kube-system      cilium-7mndl                          1/1     Running   0          64s    10.233.110.11   vlacq   <none>           <none>
+kube-system      cilium-operator-675d8b8f5b-2l26n      1/1     Running   0          99s    10.233.110.11   vlacq   <none>           <none>
+kube-system      ck-storage-rawfile-csi-controller-0   2/2     Running   0          100s   10.1.0.98       vlacq   <none>           <none>
+kube-system      ck-storage-rawfile-csi-node-qxqk2     4/4     Running   0          99s    10.1.0.205      vlacq   <none>           <none>
+kube-system      coredns-646d668679-28p87              1/1     Running   0          85s    10.1.0.180      vlacq   <none>           <none>
+kube-system      coredns-646d668679-h2dh5              1/1     Running   0          99s    10.1.0.159      vlacq   <none>           <none>
+kube-system      metrics-server-55987d6764-l7qlg       1/1     Running   0          99s    10.1.0.239      vlacq   <none>           <none>
+metallb-system   metallb-controller-676c8f595c-n6t2l   1/1     Running   0          99s    10.1.0.37       vlacq   <none>           <none>
+metallb-system   metallb-speaker-cqmpz                 1/1     Running   0          52s    10.233.110.11   vlacq   <none>           <none>
+WARNING: There is 1 new warning. See 'snap warnings'.

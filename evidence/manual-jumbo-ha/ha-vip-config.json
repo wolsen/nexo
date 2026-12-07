@@ -1,0 +1,8 @@
+{
+  "phase": "ha-vip",
+  "fault_host": "vlacq",
+  "fault_address": "10.241.5.38",
+  "volume_host": "parakarry.maas",
+  "auth_url": "http://10.233.110.105/openstack-keystone/v3",
+  "vip": "10.233.110.105"
+}

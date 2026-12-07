@@ -1,0 +1,10 @@
+{
+  "ConfiguredDisks": [
+    {
+      "osd": 1,
+      "path": "/dev/disk/by-id/wwn-0x600508b1001cfb75d2123c400b210715",
+      "location": "vlacq"
+    }
+  ],
+  "AvailableDisks": []
+}

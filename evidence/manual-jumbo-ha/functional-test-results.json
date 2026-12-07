@@ -1,0 +1,541 @@
+{
+  "guests": {
+    "vlacq.maas": {
+      "server_id": "4bf491b1-8c7f-4cb6-ae69-6bd2424c2b8a",
+      "floating_ip": "10.233.116.182",
+      "private_ip": "10.235.10.17",
+      "ssh_passed": true,
+      "cloud_init": {
+        "boot_status_code": "enabled-by-generator",
+        "datasource": "openstack",
+        "detail": "DataSourceOpenStack [net,ver=2]",
+        "errors": [],
+        "extended_status": "degraded done",
+        "init": {
+          "errors": [],
+          "finished": 29.32,
+          "recoverable_errors": {
+            "WARNING": [
+              "No active metadata service found"
+            ]
+          },
+          "start": 14.06
+        },
+        "init-local": {
+          "errors": [],
+          "finished": 12.25,
+          "recoverable_errors": {
+            "WARNING": [
+              "No active metadata service found"
+            ]
+          },
+          "start": 8.57
+        },
+        "last_update": "Thu, 01 Jan 1970 00:00:36 +0000",
+        "modules-config": {
+          "errors": [],
+          "finished": 31.45,
+          "recoverable_errors": {
+            "WARNING": [
+              "No active metadata service found"
+            ]
+          },
+          "start": 30.92
+        },
+        "modules-final": {
+          "errors": [],
+          "finished": 36.37,
+          "recoverable_errors": {
+            "WARNING": [
+              "No active metadata service found"
+            ]
+          },
+          "start": 36.16
+        },
+        "recoverable_errors": {
+          "WARNING": [
+            "No active metadata service found",
+            "No active metadata service found",
+            "No active metadata service found",
+            "No active metadata service found"
+          ]
+        },
+        "stage": null,
+        "status": "done"
+      },
+      "addresses": [
+        {
+          "ifindex": 1,
+          "ifname": "lo",
+          "flags": [
+            "LOOPBACK",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 65536,
+          "qdisc": "noqueue",
+          "operstate": "UNKNOWN",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "loopback",
+          "address": "00:00:00:00:00:00",
+          "broadcast": "00:00:00:00:00:00",
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "127.0.0.1",
+              "prefixlen": 8,
+              "scope": "host",
+              "label": "lo",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            },
+            {
+              "family": "inet6",
+              "local": "::1",
+              "prefixlen": 128,
+              "scope": "host",
+              "noprefixroute": true,
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        },
+        {
+          "ifindex": 2,
+          "ifname": "ens3",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 8942,
+          "qdisc": "fq_codel",
+          "operstate": "UP",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "ether",
+          "address": "fa:16:3e:87:cb:db",
+          "broadcast": "ff:ff:ff:ff:ff:ff",
+          "altnames": [
+            "enp0s3"
+          ],
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "10.235.10.17",
+              "prefixlen": 24,
+              "metric": 100,
+              "broadcast": "10.235.10.255",
+              "scope": "global",
+              "dynamic": true,
+              "label": "ens3",
+              "valid_life_time": 43089,
+              "preferred_life_time": 43089
+            },
+            {
+              "family": "inet6",
+              "local": "fe80::f816:3eff:fe87:cbdb",
+              "prefixlen": 64,
+              "scope": "link",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        }
+      ],
+      "internet_https_status": "200",
+      "internet_https_passed": true
+    },
+    "rebbi.maas": {
+      "server_id": "c482e778-e8dc-42e3-ade0-4589d85bc240",
+      "floating_ip": "10.233.116.133",
+      "private_ip": "10.235.10.43",
+      "ssh_passed": true,
+      "cloud_init": {
+        "boot_status_code": "enabled-by-generator",
+        "datasource": "openstack",
+        "detail": "DataSourceOpenStack [net,ver=2]",
+        "errors": [],
+        "extended_status": "degraded done",
+        "init": {
+          "errors": [],
+          "finished": 18.05,
+          "recoverable_errors": {
+            "WARNING": [
+              "No active metadata service found"
+            ]
+          },
+          "start": 8.03
+        },
+        "init-local": {
+          "errors": [],
+          "finished": 6.2,
+          "recoverable_errors": {
+            "WARNING": [
+              "No active metadata service found"
+            ]
+          },
+          "start": 4.68
+        },
+        "last_update": "Thu, 01 Jan 1970 00:00:20 +0000",
+        "modules-config": {
+          "errors": [],
+          "finished": 19.29,
+          "recoverable_errors": {
+            "WARNING": [
+              "No active metadata service found"
+            ]
+          },
+          "start": 19.01
+        },
+        "modules-final": {
+          "errors": [],
+          "finished": 20.53,
+          "recoverable_errors": {
+            "WARNING": [
+              "No active metadata service found"
+            ]
+          },
+          "start": 20.39
+        },
+        "recoverable_errors": {
+          "WARNING": [
+            "No active metadata service found",
+            "No active metadata service found",
+            "No active metadata service found",
+            "No active metadata service found"
+          ]
+        },
+        "stage": null,
+        "status": "done"
+      },
+      "addresses": [
+        {
+          "ifindex": 1,
+          "ifname": "lo",
+          "flags": [
+            "LOOPBACK",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 65536,
+          "qdisc": "noqueue",
+          "operstate": "UNKNOWN",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "loopback",
+          "address": "00:00:00:00:00:00",
+          "broadcast": "00:00:00:00:00:00",
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "127.0.0.1",
+              "prefixlen": 8,
+              "scope": "host",
+              "label": "lo",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            },
+            {
+              "family": "inet6",
+              "local": "::1",
+              "prefixlen": 128,
+              "scope": "host",
+              "noprefixroute": true,
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        },
+        {
+          "ifindex": 2,
+          "ifname": "ens3",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 8942,
+          "qdisc": "fq_codel",
+          "operstate": "UP",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "ether",
+          "address": "fa:16:3e:fa:ec:62",
+          "broadcast": "ff:ff:ff:ff:ff:ff",
+          "altnames": [
+            "enp0s3"
+          ],
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "10.235.10.43",
+              "prefixlen": 24,
+              "metric": 100,
+              "broadcast": "10.235.10.255",
+              "scope": "global",
+              "dynamic": true,
+              "label": "ens3",
+              "valid_life_time": 43122,
+              "preferred_life_time": 43122
+            },
+            {
+              "family": "inet6",
+              "local": "fe80::f816:3eff:fefa:ec62",
+              "prefixlen": 64,
+              "scope": "link",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        }
+      ],
+      "internet_https_status": "200",
+      "internet_https_passed": true
+    },
+    "parakarry.maas": {
+      "server_id": "963fc883-8094-4506-94c8-87a202d5fe55",
+      "floating_ip": "10.233.116.153",
+      "private_ip": "10.235.10.179",
+      "ssh_passed": true,
+      "cloud_init": {
+        "boot_status_code": "enabled-by-generator",
+        "datasource": "openstack",
+        "detail": "DataSourceOpenStack [net,ver=2]",
+        "errors": [],
+        "extended_status": "degraded done",
+        "init": {
+          "errors": [],
+          "finished": 40.06,
+          "recoverable_errors": {
+            "WARNING": [
+              "No active metadata service found"
+            ]
+          },
+          "start": 23.92
+        },
+        "init-local": {
+          "errors": [],
+          "finished": 21.28,
+          "recoverable_errors": {
+            "WARNING": [
+              "No active metadata service found"
+            ]
+          },
+          "start": 8.44
+        },
+        "last_update": "Thu, 01 Jan 1970 00:00:47 +0000",
+        "modules-config": {
+          "errors": [],
+          "finished": 42.38,
+          "recoverable_errors": {
+            "WARNING": [
+              "No active metadata service found"
+            ]
+          },
+          "start": 41.8
+        },
+        "modules-final": {
+          "errors": [],
+          "finished": 47.35,
+          "recoverable_errors": {
+            "WARNING": [
+              "No active metadata service found"
+            ]
+          },
+          "start": 47.05
+        },
+        "recoverable_errors": {
+          "WARNING": [
+            "No active metadata service found",
+            "No active metadata service found",
+            "No active metadata service found",
+            "No active metadata service found"
+          ]
+        },
+        "stage": null,
+        "status": "done"
+      },
+      "addresses": [
+        {
+          "ifindex": 1,
+          "ifname": "lo",
+          "flags": [
+            "LOOPBACK",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 65536,
+          "qdisc": "noqueue",
+          "operstate": "UNKNOWN",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "loopback",
+          "address": "00:00:00:00:00:00",
+          "broadcast": "00:00:00:00:00:00",
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "127.0.0.1",
+              "prefixlen": 8,
+              "scope": "host",
+              "label": "lo",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            },
+            {
+              "family": "inet6",
+              "local": "::1",
+              "prefixlen": 128,
+              "scope": "host",
+              "noprefixroute": true,
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        },
+        {
+          "ifindex": 2,
+          "ifname": "ens3",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 8942,
+          "qdisc": "fq_codel",
+          "operstate": "UP",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "ether",
+          "address": "fa:16:3e:5f:c9:20",
+          "broadcast": "ff:ff:ff:ff:ff:ff",
+          "altnames": [
+            "enp0s3"
+          ],
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "10.235.10.179",
+              "prefixlen": 24,
+              "metric": 100,
+              "broadcast": "10.235.10.255",
+              "scope": "global",
+              "dynamic": true,
+              "label": "ens3",
+              "valid_life_time": 43189,
+              "preferred_life_time": 43189
+            },
+            {
+              "family": "inet6",
+              "local": "fe80::f816:3eff:fe5f:c920",
+              "prefixlen": 64,
+              "scope": "link",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        }
+      ],
+      "internet_https_status": "200",
+      "internet_https_passed": true
+    }
+  },
+  "packet_checks": [
+    {
+      "source": "vlacq.maas",
+      "target": "rebbi.maas",
+      "ip_size": 8942,
+      "passed": true,
+      "stdout": "PING 10.235.10.43 (10.235.10.43) 8914(8942) bytes of data.\n8922 bytes from 10.235.10.43: icmp_seq=1 ttl=64 time=4.80 ms\n8922 bytes from 10.235.10.43: icmp_seq=2 ttl=64 time=1.88 ms\n8922 bytes from 10.235.10.43: icmp_seq=3 ttl=64 time=0.823 ms\n8922 bytes from 10.235.10.43: icmp_seq=4 ttl=64 time=1.19 ms\n8922 bytes from 10.235.10.43: icmp_seq=5 ttl=64 time=0.785 ms\n8922 bytes from 10.235.10.43: icmp_seq=6 ttl=64 time=1.17 ms\n8922 bytes from 10.235.10.43: icmp_seq=7 ttl=64 time=1.11 ms\n8922 bytes from 10.235.10.43: icmp_seq=8 ttl=64 time=0.877 ms\n8922 bytes from 10.235.10.43: icmp_seq=9 ttl=64 time=1.33 ms\n8922 bytes from 10.235.10.43: icmp_seq=10 ttl=64 time=0.834 ms\n8922 bytes from 10.235.10.43: icmp_seq=11 ttl=64 time=1.35 ms\n8922 bytes from 10.235.10.43: icmp_seq=12 ttl=64 time=0.784 ms\n8922 bytes from 10.235.10.43: icmp_seq=13 ttl=64 time=0.836 ms\n8922 bytes from 10.235.10.43: icmp_seq=14 ttl=64 time=1.14 ms\n8922 bytes from 10.235.10.43: icmp_seq=15 ttl=64 time=0.872 ms\n8922 bytes from 10.235.10.43: icmp_seq=16 ttl=64 time=0.877 ms\n8922 bytes from 10.235.10.43: icmp_seq=17 ttl=64 time=0.934 ms\n8922 bytes from 10.235.10.43: icmp_seq=18 ttl=64 time=0.912 ms\n8922 bytes from 10.235.10.43: icmp_seq=19 ttl=64 time=0.795 ms\n8922 bytes from 10.235.10.43: icmp_seq=20 ttl=64 time=0.810 ms\n\n--- 10.235.10.43 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 1958ms\nrtt min/avg/max/mdev = 0.784/1.205/4.796/0.865 ms\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "source": "vlacq.maas",
+      "target": "parakarry.maas",
+      "ip_size": 8942,
+      "passed": true,
+      "stdout": "PING 10.235.10.179 (10.235.10.179) 8914(8942) bytes of data.\n8922 bytes from 10.235.10.179: icmp_seq=1 ttl=64 time=7.16 ms\n8922 bytes from 10.235.10.179: icmp_seq=2 ttl=64 time=1.55 ms\n8922 bytes from 10.235.10.179: icmp_seq=3 ttl=64 time=0.904 ms\n8922 bytes from 10.235.10.179: icmp_seq=4 ttl=64 time=0.941 ms\n8922 bytes from 10.235.10.179: icmp_seq=5 ttl=64 time=0.881 ms\n8922 bytes from 10.235.10.179: icmp_seq=6 ttl=64 time=0.917 ms\n8922 bytes from 10.235.10.179: icmp_seq=7 ttl=64 time=1.06 ms\n8922 bytes from 10.235.10.179: icmp_seq=8 ttl=64 time=0.949 ms\n8922 bytes from 10.235.10.179: icmp_seq=9 ttl=64 time=0.905 ms\n8922 bytes from 10.235.10.179: icmp_seq=10 ttl=64 time=0.924 ms\n8922 bytes from 10.235.10.179: icmp_seq=11 ttl=64 time=0.944 ms\n8922 bytes from 10.235.10.179: icmp_seq=12 ttl=64 time=1.03 ms\n8922 bytes from 10.235.10.179: icmp_seq=13 ttl=64 time=0.967 ms\n8922 bytes from 10.235.10.179: icmp_seq=14 ttl=64 time=1.01 ms\n8922 bytes from 10.235.10.179: icmp_seq=15 ttl=64 time=0.986 ms\n8922 bytes from 10.235.10.179: icmp_seq=16 ttl=64 time=0.972 ms\n8922 bytes from 10.235.10.179: icmp_seq=17 ttl=64 time=1.01 ms\n8922 bytes from 10.235.10.179: icmp_seq=18 ttl=64 time=1.04 ms\n8922 bytes from 10.235.10.179: icmp_seq=19 ttl=64 time=0.935 ms\n8922 bytes from 10.235.10.179: icmp_seq=20 ttl=64 time=1.02 ms\n\n--- 10.235.10.179 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 1925ms\nrtt min/avg/max/mdev = 0.881/1.305/7.159/1.349 ms\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "source": "rebbi.maas",
+      "target": "vlacq.maas",
+      "ip_size": 8942,
+      "passed": true,
+      "stdout": "PING 10.235.10.17 (10.235.10.17) 8914(8942) bytes of data.\n8922 bytes from 10.235.10.17: icmp_seq=1 ttl=64 time=3.85 ms\n8922 bytes from 10.235.10.17: icmp_seq=2 ttl=64 time=1.54 ms\n8922 bytes from 10.235.10.17: icmp_seq=3 ttl=64 time=0.837 ms\n8922 bytes from 10.235.10.17: icmp_seq=4 ttl=64 time=0.762 ms\n8922 bytes from 10.235.10.17: icmp_seq=5 ttl=64 time=0.886 ms\n8922 bytes from 10.235.10.17: icmp_seq=6 ttl=64 time=0.884 ms\n8922 bytes from 10.235.10.17: icmp_seq=7 ttl=64 time=0.804 ms\n8922 bytes from 10.235.10.17: icmp_seq=8 ttl=64 time=0.860 ms\n8922 bytes from 10.235.10.17: icmp_seq=9 ttl=64 time=0.981 ms\n8922 bytes from 10.235.10.17: icmp_seq=10 ttl=64 time=0.918 ms\n8922 bytes from 10.235.10.17: icmp_seq=11 ttl=64 time=0.780 ms\n8922 bytes from 10.235.10.17: icmp_seq=12 ttl=64 time=0.821 ms\n8922 bytes from 10.235.10.17: icmp_seq=13 ttl=64 time=0.928 ms\n8922 bytes from 10.235.10.17: icmp_seq=14 ttl=64 time=0.804 ms\n8922 bytes from 10.235.10.17: icmp_seq=15 ttl=64 time=0.882 ms\n8922 bytes from 10.235.10.17: icmp_seq=16 ttl=64 time=0.766 ms\n8922 bytes from 10.235.10.17: icmp_seq=17 ttl=64 time=0.767 ms\n8922 bytes from 10.235.10.17: icmp_seq=18 ttl=64 time=0.831 ms\n8922 bytes from 10.235.10.17: icmp_seq=19 ttl=64 time=0.814 ms\n8922 bytes from 10.235.10.17: icmp_seq=20 ttl=64 time=0.842 ms\n\n--- 10.235.10.17 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 1968ms\nrtt min/avg/max/mdev = 0.762/1.027/3.851/0.667 ms\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "source": "rebbi.maas",
+      "target": "parakarry.maas",
+      "ip_size": 8942,
+      "passed": true,
+      "stdout": "PING 10.235.10.179 (10.235.10.179) 8914(8942) bytes of data.\n8922 bytes from 10.235.10.179: icmp_seq=1 ttl=64 time=6.92 ms\n8922 bytes from 10.235.10.179: icmp_seq=2 ttl=64 time=2.48 ms\n8922 bytes from 10.235.10.179: icmp_seq=3 ttl=64 time=0.901 ms\n8922 bytes from 10.235.10.179: icmp_seq=4 ttl=64 time=0.880 ms\n8922 bytes from 10.235.10.179: icmp_seq=5 ttl=64 time=0.941 ms\n8922 bytes from 10.235.10.179: icmp_seq=6 ttl=64 time=1.12 ms\n8922 bytes from 10.235.10.179: icmp_seq=7 ttl=64 time=0.798 ms\n8922 bytes from 10.235.10.179: icmp_seq=8 ttl=64 time=0.752 ms\n8922 bytes from 10.235.10.179: icmp_seq=9 ttl=64 time=0.854 ms\n8922 bytes from 10.235.10.179: icmp_seq=10 ttl=64 time=0.979 ms\n8922 bytes from 10.235.10.179: icmp_seq=11 ttl=64 time=0.856 ms\n8922 bytes from 10.235.10.179: icmp_seq=12 ttl=64 time=0.857 ms\n8922 bytes from 10.235.10.179: icmp_seq=13 ttl=64 time=1.03 ms\n8922 bytes from 10.235.10.179: icmp_seq=14 ttl=64 time=0.830 ms\n8922 bytes from 10.235.10.179: icmp_seq=15 ttl=64 time=0.923 ms\n8922 bytes from 10.235.10.179: icmp_seq=16 ttl=64 time=0.982 ms\n8922 bytes from 10.235.10.179: icmp_seq=17 ttl=64 time=1.14 ms\n8922 bytes from 10.235.10.179: icmp_seq=18 ttl=64 time=0.871 ms\n8922 bytes from 10.235.10.179: icmp_seq=19 ttl=64 time=0.939 ms\n8922 bytes from 10.235.10.179: icmp_seq=20 ttl=64 time=0.860 ms\n\n--- 10.235.10.179 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 1966ms\nrtt min/avg/max/mdev = 0.752/1.295/6.923/1.338 ms\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "source": "parakarry.maas",
+      "target": "vlacq.maas",
+      "ip_size": 8942,
+      "passed": true,
+      "stdout": "PING 10.235.10.17 (10.235.10.17) 8914(8942) bytes of data.\n8922 bytes from 10.235.10.17: icmp_seq=1 ttl=64 time=4.15 ms\n8922 bytes from 10.235.10.17: icmp_seq=2 ttl=64 time=1.69 ms\n8922 bytes from 10.235.10.17: icmp_seq=3 ttl=64 time=1.02 ms\n8922 bytes from 10.235.10.17: icmp_seq=4 ttl=64 time=1.05 ms\n8922 bytes from 10.235.10.17: icmp_seq=5 ttl=64 time=1.09 ms\n8922 bytes from 10.235.10.17: icmp_seq=6 ttl=64 time=0.983 ms\n8922 bytes from 10.235.10.17: icmp_seq=7 ttl=64 time=0.977 ms\n8922 bytes from 10.235.10.17: icmp_seq=8 ttl=64 time=0.945 ms\n8922 bytes from 10.235.10.17: icmp_seq=9 ttl=64 time=1.02 ms\n8922 bytes from 10.235.10.17: icmp_seq=10 ttl=64 time=1.05 ms\n8922 bytes from 10.235.10.17: icmp_seq=11 ttl=64 time=1.23 ms\n8922 bytes from 10.235.10.17: icmp_seq=12 ttl=64 time=0.950 ms\n8922 bytes from 10.235.10.17: icmp_seq=13 ttl=64 time=1.25 ms\n8922 bytes from 10.235.10.17: icmp_seq=14 ttl=64 time=0.953 ms\n8922 bytes from 10.235.10.17: icmp_seq=15 ttl=64 time=0.926 ms\n8922 bytes from 10.235.10.17: icmp_seq=16 ttl=64 time=0.998 ms\n8922 bytes from 10.235.10.17: icmp_seq=17 ttl=64 time=0.973 ms\n8922 bytes from 10.235.10.17: icmp_seq=18 ttl=64 time=0.993 ms\n8922 bytes from 10.235.10.17: icmp_seq=19 ttl=64 time=0.953 ms\n8922 bytes from 10.235.10.17: icmp_seq=20 ttl=64 time=0.915 ms\n\n--- 10.235.10.17 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 1908ms\nrtt min/avg/max/mdev = 0.915/1.206/4.148/0.696 ms\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "source": "parakarry.maas",
+      "target": "rebbi.maas",
+      "ip_size": 8942,
+      "passed": true,
+      "stdout": "PING 10.235.10.43 (10.235.10.43) 8914(8942) bytes of data.\n8922 bytes from 10.235.10.43: icmp_seq=1 ttl=64 time=3.70 ms\n8922 bytes from 10.235.10.43: icmp_seq=2 ttl=64 time=1.87 ms\n8922 bytes from 10.235.10.43: icmp_seq=3 ttl=64 time=0.838 ms\n8922 bytes from 10.235.10.43: icmp_seq=4 ttl=64 time=0.787 ms\n8922 bytes from 10.235.10.43: icmp_seq=5 ttl=64 time=0.773 ms\n8922 bytes from 10.235.10.43: icmp_seq=6 ttl=64 time=0.916 ms\n8922 bytes from 10.235.10.43: icmp_seq=7 ttl=64 time=1.07 ms\n8922 bytes from 10.235.10.43: icmp_seq=8 ttl=64 time=0.865 ms\n8922 bytes from 10.235.10.43: icmp_seq=9 ttl=64 time=0.873 ms\n8922 bytes from 10.235.10.43: icmp_seq=10 ttl=64 time=1.05 ms\n8922 bytes from 10.235.10.43: icmp_seq=11 ttl=64 time=0.927 ms\n8922 bytes from 10.235.10.43: icmp_seq=12 ttl=64 time=0.851 ms\n8922 bytes from 10.235.10.43: icmp_seq=13 ttl=64 time=0.765 ms\n8922 bytes from 10.235.10.43: icmp_seq=14 ttl=64 time=0.826 ms\n8922 bytes from 10.235.10.43: icmp_seq=15 ttl=64 time=1.15 ms\n8922 bytes from 10.235.10.43: icmp_seq=16 ttl=64 time=0.961 ms\n8922 bytes from 10.235.10.43: icmp_seq=17 ttl=64 time=0.740 ms\n8922 bytes from 10.235.10.43: icmp_seq=18 ttl=64 time=0.862 ms\n8922 bytes from 10.235.10.43: icmp_seq=19 ttl=64 time=1.09 ms\n8922 bytes from 10.235.10.43: icmp_seq=20 ttl=64 time=1.30 ms\n\n--- 10.235.10.43 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 1933ms\nrtt min/avg/max/mdev = 0.740/1.110/3.702/0.644 ms\n",
+      "stderr": "",
+      "returncode": 0
+    }
+  ],
+  "volume": {
+    "id": "fd9bcefd-89f0-4e7a-9411-99149aaa50e3",
+    "size_gib": 1,
+    "write": {
+      "device": {
+        "path": "/dev/vdb",
+        "size": 1073741824,
+        "type": "disk",
+        "mountpoints": [
+          null
+        ],
+        "serial": "fd9bcefd-89f0-4e7a-9"
+      },
+      "sha256": "f05c72ef58af659554b3bd4a00a217bf8cffa8f299f307eb118c408d6a6cfc7d",
+      "mode": "write",
+      "host": "vlacq.maas",
+      "expected_sha256": "f05c72ef58af659554b3bd4a00a217bf8cffa8f299f307eb118c408d6a6cfc7d",
+      "passed": true
+    },
+    "read": {
+      "device": {
+        "path": "/dev/vdb",
+        "size": 1073741824,
+        "type": "disk",
+        "mountpoints": [
+          null
+        ],
+        "serial": "fd9bcefd-89f0-4e7a-9"
+      },
+      "sha256": "f05c72ef58af659554b3bd4a00a217bf8cffa8f299f307eb118c408d6a6cfc7d",
+      "mode": "read",
+      "host": "rebbi.maas",
+      "expected_sha256": "f05c72ef58af659554b3bd4a00a217bf8cffa8f299f307eb118c408d6a6cfc7d",
+      "passed": true
+    }
+  },
+  "passed": true
+}

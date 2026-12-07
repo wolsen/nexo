@@ -1,0 +1,7 @@
+{
+  "availability_monitor_returncode": 0,
+  "availability_samples": 65,
+  "quorum_observer_wait_timed_out": true,
+  "explanation": "The count-based quorum observer ran longer than the completed 12-minute availability monitor and its coordinator wait. Completed availability evidence was retrieved separately.",
+  "second_fault_started": false
+}

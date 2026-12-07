@@ -1,0 +1,9 @@
+{
+  "user_instruction": "Let\u2019s rerun the three-node manual Sunbeam deployment with the jumbo-frame defaults on amd64 machines with at least 64 cores. Wipe the MicroCeph disks and test HA again.",
+  "selected_disks": {
+    "vlacq": "/dev/disk/by-id/wwn-0x600508b1001cfb75d2123c400b210715",
+    "rebbi": "/dev/disk/by-id/wwn-0x600062b20c0cc9002f21eb1c2f7f78e8",
+    "parakarry": "/dev/disk/by-id/wwn-0x600508b1001c4e11a5e6f9afcd101dcb"
+  },
+  "scope": "Only selected unused OSD disks; all operating-system disks excluded."
+}

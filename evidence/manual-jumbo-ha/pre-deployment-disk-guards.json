@@ -1,0 +1,47 @@
+{
+  "vlacq": {
+    "passed": true,
+    "selected": {
+      "path": "/dev/sda",
+      "size": 12000105070592,
+      "type": "disk",
+      "mountpoints": [
+        null
+      ],
+      "serial": "PEYHB0DRHCU0FI",
+      "wwn": "0x600508b1001cfb75d2123c400b210715"
+    },
+    "by_id": "/dev/disk/by-id/wwn-0x600508b1001cfb75d2123c400b210715",
+    "root_source": "/dev/nvme0n1p2"
+  },
+  "rebbi": {
+    "passed": true,
+    "selected": {
+      "path": "/dev/sda",
+      "size": 959656755200,
+      "type": "disk",
+      "mountpoints": [
+        null
+      ],
+      "serial": "00e8787f2f1ceb212f00c90c0cb26200",
+      "wwn": "0x600062b20c0cc9002f21eb1c2f7f78e8"
+    },
+    "by_id": "/dev/disk/by-id/wwn-0x600062b20c0cc9002f21eb1c2f7f78e8",
+    "root_source": "/dev/nvme0n1p2"
+  },
+  "parakarry": {
+    "passed": true,
+    "selected": {
+      "path": "/dev/sda",
+      "size": 12000105070592,
+      "type": "disk",
+      "mountpoints": [
+        null
+      ],
+      "serial": "PEYHB0DRHD21G8",
+      "wwn": "0x600508b1001c4e11a5e6f9afcd101dcb"
+    },
+    "by_id": "/dev/disk/by-id/wwn-0x600508b1001c4e11a5e6f9afcd101dcb",
+    "root_source": "/dev/nvme0n1p2"
+  }
+}

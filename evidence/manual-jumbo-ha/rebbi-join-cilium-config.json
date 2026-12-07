@@ -1,0 +1,18 @@
+{
+  "apiVersion": "cilium.io/v2",
+  "kind": "CiliumNodeConfig",
+  "metadata": {
+    "name": "nexojumbo-rebbi-join",
+    "namespace": "kube-system"
+  },
+  "spec": {
+    "defaults": {
+      "devices": "lfb2f4069903"
+    },
+    "nodeSelector": {
+      "matchLabels": {
+        "kubernetes.io/hostname": "rebbi"
+      }
+    }
+  }
+}

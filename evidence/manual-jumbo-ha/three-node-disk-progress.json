@@ -1,0 +1,1 @@
+{"ConfiguredDisks":[{"osd":1,"path":"/dev/disk/by-id/wwn-0x600508b1001cfb75d2123c400b210715","location":"vlacq"},{"osd":2,"path":"/dev/disk/by-id/wwn-0x600508b1001c4e11a5e6f9afcd101dcb","location":"parakarry"},{"osd":3,"path":"/dev/disk/by-id/wwn-0x600062b20c0cc9002f21eb1c2f7f78e8","location":"rebbi"}],"AvailableDisks":[]}

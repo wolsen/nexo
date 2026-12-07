@@ -1,0 +1,7 @@
+{
+  "host": "rebbi",
+  "phase": "lxd-preseed",
+  "started_utc": "2026-12-07T19:58:27.384406+00:00",
+  "returncode": 0,
+  "finished_utc": "2026-12-07T19:58:49.112110+00:00"
+}

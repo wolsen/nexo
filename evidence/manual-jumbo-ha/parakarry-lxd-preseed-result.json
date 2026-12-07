@@ -1,0 +1,7 @@
+{
+  "host": "parakarry",
+  "phase": "lxd-preseed",
+  "started_utc": "2026-12-07T20:00:51.155088+00:00",
+  "returncode": 0,
+  "finished_utc": "2026-12-07T20:01:27.590873+00:00"
+}

@@ -1,0 +1,28 @@
+[{"dst":"default","gateway":"10.241.22.1","dev":"enp65s0f0","protocol":"static","flags":[]},{"dst":"10.1.0.0/24","gateway":"10.1.2.13","dev":"cilium_host","protocol":"kernel","prefsrc":"10.1.2.13","flags":[],"metrics":[{"mtu":8900}]},{"dst":"10.1.1.0/24","gateway":"10.1.2.13","dev":"cilium_host","protocol":"kernel","prefsrc":"10.1.2.13","flags":[],"metrics":[{"mtu":8900}]},{"dst":"10.1.2.0/24","gateway":"10.1.2.13","dev":"cilium_host","protocol":"kernel","prefsrc":"10.1.2.13","flags":[]},{"dst":"10.1.2.13","dev":"cilium_host","protocol":"kernel","scope":"link","flags":[]},{"dst":"10.233.110.0/24","dev":"lfb2f4069903","protocol":"kernel","scope":"link","prefsrc":"10.233.110.12","flags":[]},{"dst":"10.234.12.0/24","dev":"sunbeambr0","protocol":"kernel","scope":"link","prefsrc":"10.234.12.1","flags":["linkdown"]},{"dst":"10.241.22.0/24","dev":"enp65s0f0","protocol":"kernel","scope":"link","prefsrc":"10.241.22.12","flags":[]},{"dst":"10.241.56.0/21","dev":"enp37s0f0","protocol":"kernel","scope":"link","prefsrc":"10.241.56.11","flags":[]},{"dst":"10.241.56.0/21","dev":"enp37s0f1","protocol":"kernel","scope":"link","prefsrc":"10.241.56.12","flags":[]},{"dst":"10.241.168.0/21","dev":"enp65s0f1","protocol":"kernel","scope":"link","prefsrc":"10.241.168.11","flags":[]}]
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      4096   127.0.0.53%lo:53         0.0.0.0:*
+LISTEN 0      4096       127.0.0.1:46007      0.0.0.0:*
+LISTEN 0      4096         0.0.0.0:22         0.0.0.0:*
+LISTEN 0      4096   10.233.110.12:7472       0.0.0.0:*
+LISTEN 0      4096   10.233.110.12:7946       0.0.0.0:*
+LISTEN 0      4096   10.233.110.12:6400       0.0.0.0:*
+LISTEN 0      4096      127.0.0.54:53         0.0.0.0:*
+LISTEN 0      4096   10.233.110.12:7000       0.0.0.0:*
+LISTEN 0      4096       127.0.0.1:38209      0.0.0.0:*
+LISTEN 0      4096   10.233.110.12:4240       0.0.0.0:*
+LISTEN 0      4096   10.233.110.12:2380       0.0.0.0:*
+LISTEN 0      4096   10.233.110.12:2379       0.0.0.0:*
+LISTEN 0      32       10.234.12.1:53         0.0.0.0:*
+LISTEN 0      4096       127.0.0.1:10256      0.0.0.0:*
+LISTEN 0      4096       127.0.0.1:10248      0.0.0.0:*
+LISTEN 0      4096       127.0.0.1:10249      0.0.0.0:*
+LISTEN 0      4096       127.0.0.1:9890       0.0.0.0:*
+LISTEN 0      4096       127.0.0.1:9879       0.0.0.0:*
+LISTEN 0      4096       127.0.0.1:2379       0.0.0.0:*
+LISTEN 0      4096            [::]:22            [::]:*
+LISTEN 0      4096               *:6443             *:*
+LISTEN 0      4096               *:4244             *:*
+LISTEN 0      4096               *:10257            *:*
+LISTEN 0      4096               *:10259            *:*
+LISTEN 0      4096               *:10250            *:*
+LISTEN 0      4096               *:31879            *:*

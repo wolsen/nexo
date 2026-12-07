@@ -1,0 +1,119 @@
+{
+  "fsid": "640ad10c-0f8f-4ae3-9623-b9a73b270eac",
+  "health": {
+    "status": "HEALTH_WARN",
+    "checks": {
+      "POOL_NO_REDUNDANCY": {
+        "severity": "HEALTH_WARN",
+        "summary": {
+          "message": "6 pool(s) have no replicas configured",
+          "count": 6
+        },
+        "muted": false
+      }
+    },
+    "mutes": []
+  },
+  "election_epoch": 5,
+  "quorum": [
+    0
+  ],
+  "quorum_names": [
+    "vlacq"
+  ],
+  "quorum_age": 216,
+  "monmap": {
+    "epoch": 2,
+    "min_mon_release_name": "squid",
+    "num_mons": 1
+  },
+  "osdmap": {
+    "epoch": 50,
+    "num_osds": 1,
+    "num_up_osds": 1,
+    "osd_up_since": 1796676408,
+    "num_in_osds": 1,
+    "osd_in_since": 1796676396,
+    "num_remapped_pgs": 0
+  },
+  "pgmap": {
+    "pgs_by_state": [
+      {
+        "state_name": "active+clean",
+        "count": 161
+      }
+    ],
+    "num_pgs": 161,
+    "num_pools": 6,
+    "num_objects": 188,
+    "data_bytes": 595678,
+    "bytes_used": 32903168,
+    "bytes_avail": 12000072167424,
+    "bytes_total": 12000105070592
+  },
+  "fsmap": {
+    "epoch": 2,
+    "btime": "2026-12-07T20:44:15:804512+0000",
+    "by_rank": [],
+    "up:standby": 1
+  },
+  "mgrmap": {
+    "available": true,
+    "num_standbys": 0,
+    "modules": [
+      "iostat",
+      "nfs",
+      "prometheus",
+      "restful"
+    ],
+    "services": {
+      "prometheus": "http://10.241.5.38:9283/"
+    }
+  },
+  "servicemap": {
+    "epoch": 4,
+    "modified": "2026-12-07T20:47:50.173679+0000",
+    "services": {
+      "rgw": {
+        "daemons": {
+          "summary": "",
+          "14232": {
+            "start_epoch": 3,
+            "start_stamp": "2026-12-07T20:46:56.799511+0000",
+            "gid": 14232,
+            "addr": "10.241.5.38:0/25492581",
+            "metadata": {
+              "arch": "x86_64",
+              "ceph_release": "squid",
+              "ceph_version": "ceph version 19.2.3 (c92aebb279828e9c3c1f5d24613efca272649e62) squid (stable)",
+              "ceph_version_short": "19.2.3",
+              "cpu": "AMD EPYC 7502 32-Core Processor",
+              "distro": "ubuntu-core",
+              "distro_description": "Ubuntu Core 24",
+              "distro_version": "24",
+              "frontend_config#0": "beast port=80",
+              "frontend_type#0": "beast",
+              "hostname": "vlacq",
+              "id": "radosgw.gateway",
+              "kernel_description": "#155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026",
+              "kernel_version": "6.8.0-155-generic",
+              "mem_swap_kb": "8388604",
+              "mem_total_kb": "528145608",
+              "num_handles": "1",
+              "os": "Linux",
+              "pid": "86500",
+              "realm_id": "",
+              "realm_name": "",
+              "zone_id": "7355dd81-ac4d-43cb-a19f-b92f01654d12",
+              "zone_name": "default",
+              "zonegroup_id": "1d89b62e-e847-4322-abc2-8835b4e9c0f2",
+              "zonegroup_name": "default"
+            },
+            "task_status": {}
+          }
+        }
+      }
+    }
+  },
+  "progress_events": {}
+}

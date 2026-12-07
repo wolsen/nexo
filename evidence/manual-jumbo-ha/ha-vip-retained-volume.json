@@ -1,0 +1,12 @@
+{
+  "original_sha256": "f05c72ef58af659554b3bd4a00a217bf8cffa8f299f307eb118c408d6a6cfc7d",
+  "ha_sha256": "a28d6ebee7feefa16f67665573742508ab13d4bbad7c17e8d0c73bc3cb9a7584",
+  "volume_id": "fd9bcefd-89f0-4e7a-9411-99149aaa50e3",
+  "host": "parakarry.maas",
+  "phase": "ha-vip",
+  "last_successful_sequence": 64,
+  "original_matches": true,
+  "ha_matches": true,
+  "left_attached": true,
+  "passed": true
+}

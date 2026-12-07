@@ -1,0 +1,7 @@
+{
+  "host": "beldam",
+  "phase": "install-crush-analysis-tools",
+  "started_utc": "2026-12-07T22:57:36.771439+00:00",
+  "returncode": 1,
+  "finished_utc": "2026-12-07T22:57:51.694959+00:00"
+}

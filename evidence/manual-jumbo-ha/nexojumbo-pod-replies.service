@@ -1,0 +1,14 @@
+# Historical first attempt; superseded by 80-nexojumbo-policy.conf.
+[Unit]
+Description=Reservation-scoped Ceph replies to Nexo Kubernetes pods
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/python3 /usr/local/lib/nexojumbo-pod-reply-routing.py apply
+ExecStop=/usr/bin/python3 /usr/local/lib/nexojumbo-pod-reply-routing.py remove
+
+[Install]
+WantedBy=multi-user.target

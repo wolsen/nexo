@@ -1,0 +1,13 @@
+{
+  "observed_error": "TLS cert not configured or invalid (compute.cert)",
+  "service": "openstack-hypervisor.file-transfer",
+  "failed_snap_changes": [
+    65,
+    68
+  ],
+  "successful_snap_change": 69,
+  "recovery": "Automatic install-hook retries; no manual retry or source change",
+  "service_recovery_pending": false,
+  "raw_logs": "Retained privately; not included in public evidence",
+  "service_recovery": "file-transfer and every enabled hypervisor service active after stock relation configuration"
+}

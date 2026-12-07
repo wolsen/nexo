@@ -1,0 +1,70 @@
+version: 1
+name: nexojumbo
+hosts:
+  vlacq:
+    underlay_address: 10.241.5.38
+    ssh_address: 10.241.5.38
+    roles:
+    - control
+    - compute
+    - storage
+  rebbi:
+    underlay_address: 10.241.56.11
+    ssh_address: 10.241.22.12
+    roles:
+    - control
+    - compute
+    - storage
+  parakarry:
+    underlay_address: 10.241.5.30
+    ssh_address: 10.241.5.30
+    roles:
+    - control
+    - compute
+    - storage
+  beldam:
+    underlay_address: 10.241.6.12
+    ssh_address: 10.241.6.12
+    roles:
+    - test
+    - gateway
+networks:
+  management:
+    type: vxlan
+    vni: 4110110
+    cidr: 10.233.110.0/24
+    addresses:
+      vlacq: 10.233.110.11
+      rebbi: 10.233.110.12
+      parakarry: 10.233.110.13
+      beldam: 10.233.110.15
+    reserved:
+    - 10.233.110.100-10.233.110.199
+  external:
+    type: vxlan
+    vni: 4110116
+    cidr: 10.233.116.0/24
+    addresses:
+      vlacq: 10.233.116.11
+      rebbi: 10.233.116.12
+      parakarry: 10.233.116.13
+      beldam: 10.233.116.15
+    reserved:
+    - 10.233.116.100-10.233.116.199
+    presentation: direct
+    unnumbered: &id001
+    - vlacq
+    - rebbi
+    - parakarry
+sunbeam:
+  nodes: *id001
+  hostnames:
+    vlacq: vlacq.maas
+    rebbi: rebbi.maas
+    parakarry: parakarry.maas
+  gateway: beldam
+  vip_range: 10.233.110.100-10.233.110.199
+  floating_ip_range: 10.233.116.100-10.233.116.199
+  storage_underlay_cidrs:
+  - 10.241.5.0/24
+  - 10.241.56.0/21

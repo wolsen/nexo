@@ -1,0 +1,2 @@
+rule 2 (microceph_auto_host), x = 1..1048576, numrep = 3..3
+rule 2 (microceph_auto_host) num_rep 3 result size == 3:	1048576/1048576

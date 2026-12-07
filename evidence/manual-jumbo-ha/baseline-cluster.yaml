@@ -1,0 +1,22 @@
+openstack-machines:
+  '0':
+    hostname: vlacq
+    status:
+      compute: active
+      control: active
+      machine: running
+      storage: active
+  '1':
+    hostname: parakarry
+    status:
+      compute: active
+      control: active
+      machine: running
+      storage: active
+  '2':
+    hostname: rebbi
+    status:
+      compute: active
+      control: active
+      machine: running
+      storage: active

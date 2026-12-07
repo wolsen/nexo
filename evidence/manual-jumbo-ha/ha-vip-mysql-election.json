@@ -1,0 +1,14 @@
+[
+  {
+    "observed_by": "mysql-1",
+    "elected_utc": "2026-12-07T23:09:54.887039Z",
+    "primary_pod": "mysql-2",
+    "primary_host": "rebbi"
+  },
+  {
+    "observed_by": "mysql-2",
+    "elected_utc": "2026-12-07T23:09:54.886526Z",
+    "primary_pod": "mysql-2",
+    "primary_host": "rebbi"
+  }
+]

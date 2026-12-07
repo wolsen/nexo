@@ -1,0 +1,1 @@
+{"passed": true, "selected": {"path": "/dev/sda", "size": 959656755200, "type": "disk", "mountpoints": [null], "serial": "00e8787f2f1ceb212f00c90c0cb26200", "wwn": "0x600062b20c0cc9002f21eb1c2f7f78e8"}, "by_id": "/dev/disk/by-id/wwn-0x600062b20c0cc9002f21eb1c2f7f78e8", "root_source": "/dev/nvme0n1p2"}

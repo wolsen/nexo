@@ -1,0 +1,92 @@
+# begin crush map
+tunable choose_local_tries 0
+tunable choose_local_fallback_tries 0
+tunable choose_total_tries 500
+tunable chooseleaf_descend_once 1
+tunable chooseleaf_vary_r 1
+tunable chooseleaf_stable 1
+tunable straw_calc_version 1
+tunable allowed_bucket_algs 54
+
+# devices
+device 1 osd.1
+device 2 osd.2
+device 3 osd.3
+
+# types
+type 0 osd
+type 1 host
+type 2 chassis
+type 3 rack
+type 4 row
+type 5 pdu
+type 6 pod
+type 7 room
+type 8 datacenter
+type 9 zone
+type 10 region
+type 11 root
+
+# buckets
+host vlacq {
+	id -2		# do not change unnecessarily
+	# weight 10.91399
+	alg straw2
+	hash 0	# rjenkins1
+	item osd.1 weight 10.91399
+}
+host parakarry {
+	id -3		# do not change unnecessarily
+	# weight 10.91399
+	alg straw2
+	hash 0	# rjenkins1
+	item osd.2 weight 10.91399
+}
+host rebbi {
+	id -4		# do not change unnecessarily
+	# weight 0.87279
+	alg straw2
+	hash 0	# rjenkins1
+	item osd.3 weight 0.87279
+}
+root default {
+	id -1		# do not change unnecessarily
+	# weight 22.70076
+	alg straw2
+	hash 0	# rjenkins1
+	item vlacq weight 10.91399
+	item parakarry weight 10.91399
+	item rebbi weight 0.87279
+}
+
+# rules
+rule replicated_rule {
+	id 0
+	type replicated
+	step take default
+	step chooseleaf firstn 0 type host
+	step emit
+}
+rule microceph_auto_osd {
+	id 1
+	type replicated
+	step take default
+	step choose firstn 0 type osd
+	step emit
+}
+rule microceph_auto_host {
+	id 2
+	type replicated
+	step take default
+	step chooseleaf firstn 0 type host
+	step emit
+}
+rule microceph_auto_rack {
+	id 3
+	type replicated
+	step take default
+	step chooseleaf firstn 0 type rack
+	step emit
+}
+
+# end crush map

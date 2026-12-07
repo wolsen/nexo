@@ -1,0 +1,3527 @@
+{
+  "coverage": [
+    "numbered-network all-pairs unicast",
+    "interface MTU boundary",
+    "neighbor and FDB snapshots",
+    "owned configuration drift"
+  ],
+  "hosts": {
+    "vlacq": {
+      "checks": [
+        {
+          "network": "management",
+          "peer": "rebbi",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.11",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.110.12"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.110.12 (10.233.110.12) from 10.233.110.11 : 8922(8950) bytes of data.\n8930 bytes from 10.233.110.12: icmp_seq=1 ttl=64 time=0.920 ms\n8930 bytes from 10.233.110.12: icmp_seq=2 ttl=64 time=0.555 ms\n8930 bytes from 10.233.110.12: icmp_seq=3 ttl=64 time=0.523 ms\n\n--- 10.233.110.12 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 405ms\nrtt min/avg/max/mdev = 0.523/0.666/0.920/0.180 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "management",
+          "peer": "rebbi",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.11",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.110.12"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.110.12 (10.233.110.12) from 10.233.110.11 : 8923(8951) bytes of data.\n\n--- 10.233.110.12 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "management",
+          "peer": "parakarry",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.11",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.110.13"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.110.13 (10.233.110.13) from 10.233.110.11 : 8922(8950) bytes of data.\n8930 bytes from 10.233.110.13: icmp_seq=1 ttl=64 time=0.862 ms\n8930 bytes from 10.233.110.13: icmp_seq=2 ttl=64 time=0.647 ms\n8930 bytes from 10.233.110.13: icmp_seq=3 ttl=64 time=0.643 ms\n\n--- 10.233.110.13 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 404ms\nrtt min/avg/max/mdev = 0.643/0.717/0.862/0.102 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "management",
+          "peer": "parakarry",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.11",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.110.13"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.110.13 (10.233.110.13) from 10.233.110.11 : 8923(8951) bytes of data.\n\n--- 10.233.110.13 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "management",
+          "peer": "beldam",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.11",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.110.15"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.110.15 (10.233.110.15) from 10.233.110.11 : 8922(8950) bytes of data.\n8930 bytes from 10.233.110.15: icmp_seq=1 ttl=64 time=1.13 ms\n8930 bytes from 10.233.110.15: icmp_seq=2 ttl=64 time=0.822 ms\n8930 bytes from 10.233.110.15: icmp_seq=3 ttl=64 time=0.580 ms\n\n--- 10.233.110.15 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 404ms\nrtt min/avg/max/mdev = 0.580/0.843/1.128/0.224 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "management",
+          "peer": "beldam",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.11",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.110.15"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.110.15 (10.233.110.15) from 10.233.110.11 : 8923(8951) bytes of data.\n\n--- 10.233.110.15 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "external",
+          "peer": "rebbi",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.11",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.116.12"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.116.12 (10.233.116.12) from 10.233.116.11 : 8922(8950) bytes of data.\n8930 bytes from 10.233.116.12: icmp_seq=1 ttl=64 time=0.729 ms\n8930 bytes from 10.233.116.12: icmp_seq=2 ttl=64 time=0.490 ms\n8930 bytes from 10.233.116.12: icmp_seq=3 ttl=64 time=0.515 ms\n\n--- 10.233.116.12 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.490/0.578/0.729/0.107 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "external",
+          "peer": "rebbi",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.11",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.116.12"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.116.12 (10.233.116.12) from 10.233.116.11 : 8923(8951) bytes of data.\n\n--- 10.233.116.12 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "external",
+          "peer": "parakarry",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.11",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.116.13"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.116.13 (10.233.116.13) from 10.233.116.11 : 8922(8950) bytes of data.\n8930 bytes from 10.233.116.13: icmp_seq=1 ttl=64 time=0.965 ms\n8930 bytes from 10.233.116.13: icmp_seq=2 ttl=64 time=0.486 ms\n8930 bytes from 10.233.116.13: icmp_seq=3 ttl=64 time=0.480 ms\n\n--- 10.233.116.13 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 404ms\nrtt min/avg/max/mdev = 0.480/0.643/0.965/0.227 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "external",
+          "peer": "parakarry",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.11",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.116.13"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.116.13 (10.233.116.13) from 10.233.116.11 : 8923(8951) bytes of data.\n\n--- 10.233.116.13 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "external",
+          "peer": "beldam",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.11",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.116.15"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.116.15 (10.233.116.15) from 10.233.116.11 : 8922(8950) bytes of data.\n8930 bytes from 10.233.116.15: icmp_seq=1 ttl=64 time=0.808 ms\n8930 bytes from 10.233.116.15: icmp_seq=2 ttl=64 time=0.555 ms\n8930 bytes from 10.233.116.15: icmp_seq=3 ttl=64 time=0.610 ms\n\n--- 10.233.116.15 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.555/0.657/0.808/0.108 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "external",
+          "peer": "beldam",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.11",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.116.15"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.116.15 (10.233.116.15) from 10.233.116.11 : 8923(8951) bytes of data.\n\n--- 10.233.116.15 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        }
+      ],
+      "neighbors": [
+        {
+          "dst": "10.233.110.12",
+          "dev": "lfb2f4069903",
+          "lladdr": "2a:34:3c:7c:f5:c0",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.110.13",
+          "dev": "lfb2f4069903",
+          "lladdr": "72:38:cf:8f:37:0e",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.116.15",
+          "dev": "lfve26c62c4f",
+          "lladdr": "66:dc:88:60:bf:e9",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.116.12",
+          "dev": "lfve26c62c4f",
+          "lladdr": "7e:72:58:94:01:99",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.116.13",
+          "dev": "lfve26c62c4f",
+          "lladdr": "5e:bd:d4:17:4f:5e",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.241.5.30",
+          "dev": "eno5",
+          "lladdr": "48:df:37:c4:0c:a4",
+          "state": [
+            "DELAY"
+          ]
+        },
+        {
+          "dst": "10.241.5.1",
+          "dev": "eno5",
+          "lladdr": "20:88:10:58:97:85",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.110.15",
+          "dev": "lfb2f4069903",
+          "lladdr": "82:be:fb:9c:6e:2c",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee1:fd18",
+          "dev": "eno5",
+          "lladdr": "e8:b2:65:e1:fd:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee1:fd18",
+          "dev": "eno6",
+          "lladdr": "e8:b2:65:e1:fd:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee2:1418",
+          "dev": "eno6",
+          "lladdr": "e8:b2:65:e2:14:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::2288:10ff:fe58:9785",
+          "dev": "eno6",
+          "lladdr": "20:88:10:58:97:85",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        }
+      ],
+      "fdb": [
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "eno5",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "eno5",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:b0:a3:10",
+          "ifname": "eno5",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:00",
+          "ifname": "eno5",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:03",
+          "ifname": "eno5",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:0e",
+          "ifname": "eno5",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "eno6",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "eno6",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:b0:a3:11",
+          "ifname": "eno6",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:00",
+          "ifname": "eno6",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:03",
+          "ifname": "eno6",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:0e",
+          "ifname": "eno6",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "eno7",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "eno7",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "eno8",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "eno8",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "usb0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:6a",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:6a",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "1e:12:9e:ac:bb:a7",
+          "ifname": "lfb2f4069903",
+          "vlan": 1,
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "1e:12:9e:ac:bb:a7",
+          "ifname": "lfb2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "82:be:fb:9c:6e:2c",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": ""
+        },
+        {
+          "mac": "72:38:cf:8f:37:0e",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": ""
+        },
+        {
+          "mac": "2a:34:3c:7c:f5:c0",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": ""
+        },
+        {
+          "mac": "7e:19:1d:2f:a4:60",
+          "ifname": "lfv2f4069903",
+          "vlan": 1,
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "7e:19:1d:2f:a4:60",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.56.11",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.6.12",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.5.30",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "82:be:fb:9c:6e:2c",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.6.12",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "72:38:cf:8f:37:0e",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.5.30",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "2a:34:3c:7c:f5:c0",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.56.11",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.5.30",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.6.12",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.56.11",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "5e:bd:d4:17:4f:5e",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.5.30",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "7e:72:58:94:01:99",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.56.11",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "66:dc:88:60:bf:e9",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.6.12",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        }
+      ],
+      "drift": []
+    },
+    "rebbi": {
+      "checks": [
+        {
+          "network": "management",
+          "peer": "vlacq",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.12",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.110.11"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.110.11 (10.233.110.11) from 10.233.110.12 : 8922(8950) bytes of data.\n8930 bytes from 10.233.110.11: icmp_seq=1 ttl=64 time=0.488 ms\n8930 bytes from 10.233.110.11: icmp_seq=2 ttl=64 time=0.362 ms\n8930 bytes from 10.233.110.11: icmp_seq=3 ttl=64 time=0.359 ms\n\n--- 10.233.110.11 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 413ms\nrtt min/avg/max/mdev = 0.359/0.403/0.488/0.060 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "management",
+          "peer": "vlacq",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.12",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.110.11"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.110.11 (10.233.110.11) from 10.233.110.12 : 8923(8951) bytes of data.\n\n--- 10.233.110.11 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "management",
+          "peer": "parakarry",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.12",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.110.13"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.110.13 (10.233.110.13) from 10.233.110.12 : 8922(8950) bytes of data.\n8930 bytes from 10.233.110.13: icmp_seq=1 ttl=64 time=0.835 ms\n8930 bytes from 10.233.110.13: icmp_seq=2 ttl=64 time=0.387 ms\n8930 bytes from 10.233.110.13: icmp_seq=3 ttl=64 time=0.381 ms\n\n--- 10.233.110.13 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 413ms\nrtt min/avg/max/mdev = 0.381/0.534/0.835/0.212 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "management",
+          "peer": "parakarry",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.12",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.110.13"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.110.13 (10.233.110.13) from 10.233.110.12 : 8923(8951) bytes of data.\n\n--- 10.233.110.13 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "management",
+          "peer": "beldam",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.12",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.110.15"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.110.15 (10.233.110.15) from 10.233.110.12 : 8922(8950) bytes of data.\n8930 bytes from 10.233.110.15: icmp_seq=1 ttl=64 time=0.735 ms\n8930 bytes from 10.233.110.15: icmp_seq=2 ttl=64 time=0.436 ms\n8930 bytes from 10.233.110.15: icmp_seq=3 ttl=64 time=0.435 ms\n\n--- 10.233.110.15 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 414ms\nrtt min/avg/max/mdev = 0.435/0.535/0.735/0.141 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "management",
+          "peer": "beldam",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.12",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.110.15"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.110.15 (10.233.110.15) from 10.233.110.12 : 8923(8951) bytes of data.\n\n--- 10.233.110.15 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "external",
+          "peer": "vlacq",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.12",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.116.11"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.116.11 (10.233.116.11) from 10.233.116.12 : 8922(8950) bytes of data.\n8930 bytes from 10.233.116.11: icmp_seq=1 ttl=64 time=0.354 ms\n8930 bytes from 10.233.116.11: icmp_seq=2 ttl=64 time=0.505 ms\n8930 bytes from 10.233.116.11: icmp_seq=3 ttl=64 time=0.508 ms\n\n--- 10.233.116.11 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 414ms\nrtt min/avg/max/mdev = 0.354/0.455/0.508/0.071 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "external",
+          "peer": "vlacq",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.12",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.116.11"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.116.11 (10.233.116.11) from 10.233.116.12 : 8923(8951) bytes of data.\n\n--- 10.233.116.11 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "external",
+          "peer": "parakarry",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.12",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.116.13"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.116.13 (10.233.116.13) from 10.233.116.12 : 8922(8950) bytes of data.\n8930 bytes from 10.233.116.13: icmp_seq=1 ttl=64 time=0.666 ms\n8930 bytes from 10.233.116.13: icmp_seq=2 ttl=64 time=0.358 ms\n8930 bytes from 10.233.116.13: icmp_seq=3 ttl=64 time=0.346 ms\n\n--- 10.233.116.13 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 414ms\nrtt min/avg/max/mdev = 0.346/0.456/0.666/0.148 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "external",
+          "peer": "parakarry",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.12",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.116.13"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.116.13 (10.233.116.13) from 10.233.116.12 : 8923(8951) bytes of data.\n\n--- 10.233.116.13 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "external",
+          "peer": "beldam",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.12",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.116.15"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.116.15 (10.233.116.15) from 10.233.116.12 : 8922(8950) bytes of data.\n8930 bytes from 10.233.116.15: icmp_seq=1 ttl=64 time=0.720 ms\n8930 bytes from 10.233.116.15: icmp_seq=2 ttl=64 time=0.431 ms\n8930 bytes from 10.233.116.15: icmp_seq=3 ttl=64 time=0.423 ms\n\n--- 10.233.116.15 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 414ms\nrtt min/avg/max/mdev = 0.423/0.524/0.720/0.138 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "external",
+          "peer": "beldam",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.12",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.116.15"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.116.15 (10.233.116.15) from 10.233.116.12 : 8923(8951) bytes of data.\n\n--- 10.233.116.15 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        }
+      ],
+      "neighbors": [
+        {
+          "dst": "10.233.116.13",
+          "dev": "lfve26c62c4f",
+          "lladdr": "5e:bd:d4:17:4f:5e",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.116.11",
+          "dev": "lfve26c62c4f",
+          "lladdr": "4e:71:aa:7f:07:62",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.241.22.1",
+          "dev": "enp65s0f0",
+          "lladdr": "20:88:10:58:ee:85",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.241.168.1",
+          "dev": "enp65s0f1",
+          "lladdr": "20:88:10:58:ee:85",
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "10.241.56.1",
+          "dev": "enp37s0f1",
+          "lladdr": "20:88:10:58:d2:05",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.241.56.1",
+          "dev": "enp37s0f0",
+          "lladdr": "20:88:10:58:d2:05",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.110.15",
+          "dev": "lfb2f4069903",
+          "lladdr": "82:be:fb:9c:6e:2c",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.110.13",
+          "dev": "lfb2f4069903",
+          "lladdr": "72:38:cf:8f:37:0e",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.116.15",
+          "dev": "lfve26c62c4f",
+          "lladdr": "66:dc:88:60:bf:e9",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.110.11",
+          "dev": "lfb2f4069903",
+          "lladdr": "1e:12:9e:ac:bb:a7",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "fe80::2288:10ff:fe58:d205",
+          "dev": "enp37s0f1",
+          "lladdr": "20:88:10:58:d2:05",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::2288:10ff:fe58:ee85",
+          "dev": "enp65s0f1",
+          "lladdr": "20:88:10:58:ee:85",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee2:2e18",
+          "dev": "enp65s0f1",
+          "lladdr": "e8:b2:65:e2:2e:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::2288:10ff:fe58:d205",
+          "dev": "enp37s0f0",
+          "lladdr": "20:88:10:58:d2:05",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        }
+      ],
+      "fdb": [
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "enp65s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "enp65s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:ec:ff:0c",
+          "ifname": "enp65s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:00",
+          "ifname": "enp65s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:03",
+          "ifname": "enp65s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:0e",
+          "ifname": "enp65s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "enp65s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "enp65s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:ec:ff:0d",
+          "ifname": "enp65s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:00",
+          "ifname": "enp65s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:03",
+          "ifname": "enp65s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:0e",
+          "ifname": "enp65s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "enp161s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "enp161s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "enp161s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "enp161s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:9c:a9:31",
+          "ifname": "enp161s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "enp37s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "enp37s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:9c:b7:48",
+          "ifname": "enp37s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:00",
+          "ifname": "enp37s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:03",
+          "ifname": "enp37s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:0e",
+          "ifname": "enp37s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "enp37s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "enp37s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:9c:b7:49",
+          "ifname": "enp37s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:00",
+          "ifname": "enp37s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:03",
+          "ifname": "enp37s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:0e",
+          "ifname": "enp37s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "sunbeambr0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:6a",
+          "ifname": "sunbeambr0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:6a",
+          "ifname": "sunbeambr0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "sunbeambr0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:16:3e:3d:76:50",
+          "ifname": "sunbeambr0",
+          "vlan": 1,
+          "flags": [],
+          "master": "sunbeambr0",
+          "state": "permanent"
+        },
+        {
+          "mac": "00:16:3e:3d:76:50",
+          "ifname": "sunbeambr0",
+          "flags": [],
+          "master": "sunbeambr0",
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:6a",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:6a",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "2a:34:3c:7c:f5:c0",
+          "ifname": "lfb2f4069903",
+          "vlan": 1,
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "2a:34:3c:7c:f5:c0",
+          "ifname": "lfb2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "82:be:fb:9c:6e:2c",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": ""
+        },
+        {
+          "mac": "72:38:cf:8f:37:0e",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": ""
+        },
+        {
+          "mac": "1e:12:9e:ac:bb:a7",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": ""
+        },
+        {
+          "mac": "1e:44:de:9d:af:a9",
+          "ifname": "lfv2f4069903",
+          "vlan": 1,
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "1e:44:de:9d:af:a9",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.5.30",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.6.12",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.5.38",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "82:be:fb:9c:6e:2c",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.6.12",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "1e:12:9e:ac:bb:a7",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.5.38",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "72:38:cf:8f:37:0e",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.5.30",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.5.38",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.5.30",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.6.12",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "4e:71:aa:7f:07:62",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.5.38",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "5e:bd:d4:17:4f:5e",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.5.30",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "66:dc:88:60:bf:e9",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.6.12",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        }
+      ],
+      "drift": []
+    },
+    "parakarry": {
+      "checks": [
+        {
+          "network": "management",
+          "peer": "vlacq",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.13",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.110.11"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.110.11 (10.233.110.11) from 10.233.110.13 : 8922(8950) bytes of data.\n8930 bytes from 10.233.110.11: icmp_seq=1 ttl=64 time=0.538 ms\n8930 bytes from 10.233.110.11: icmp_seq=2 ttl=64 time=0.573 ms\n8930 bytes from 10.233.110.11: icmp_seq=3 ttl=64 time=0.480 ms\n\n--- 10.233.110.11 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.480/0.530/0.573/0.038 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "management",
+          "peer": "vlacq",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.13",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.110.11"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.110.11 (10.233.110.11) from 10.233.110.13 : 8923(8951) bytes of data.\n\n--- 10.233.110.11 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "management",
+          "peer": "rebbi",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.13",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.110.12"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.110.12 (10.233.110.12) from 10.233.110.13 : 8922(8950) bytes of data.\n8930 bytes from 10.233.110.12: icmp_seq=1 ttl=64 time=0.498 ms\n8930 bytes from 10.233.110.12: icmp_seq=2 ttl=64 time=0.388 ms\n8930 bytes from 10.233.110.12: icmp_seq=3 ttl=64 time=0.387 ms\n\n--- 10.233.110.12 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 411ms\nrtt min/avg/max/mdev = 0.387/0.424/0.498/0.052 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "management",
+          "peer": "rebbi",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.13",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.110.12"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.110.12 (10.233.110.12) from 10.233.110.13 : 8923(8951) bytes of data.\n\n--- 10.233.110.12 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "management",
+          "peer": "beldam",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.13",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.110.15"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.110.15 (10.233.110.15) from 10.233.110.13 : 8922(8950) bytes of data.\n8930 bytes from 10.233.110.15: icmp_seq=1 ttl=64 time=1.02 ms\n8930 bytes from 10.233.110.15: icmp_seq=2 ttl=64 time=0.612 ms\n8930 bytes from 10.233.110.15: icmp_seq=3 ttl=64 time=0.613 ms\n\n--- 10.233.110.15 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 403ms\nrtt min/avg/max/mdev = 0.612/0.749/1.023/0.193 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "management",
+          "peer": "beldam",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.13",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.110.15"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.110.15 (10.233.110.15) from 10.233.110.13 : 8923(8951) bytes of data.\n\n--- 10.233.110.15 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "external",
+          "peer": "vlacq",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.13",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.116.11"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.116.11 (10.233.116.11) from 10.233.116.13 : 8922(8950) bytes of data.\n8930 bytes from 10.233.116.11: icmp_seq=1 ttl=64 time=0.574 ms\n8930 bytes from 10.233.116.11: icmp_seq=2 ttl=64 time=0.463 ms\n8930 bytes from 10.233.116.11: icmp_seq=3 ttl=64 time=0.456 ms\n\n--- 10.233.116.11 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.456/0.497/0.574/0.054 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "external",
+          "peer": "vlacq",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.13",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.116.11"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.116.11 (10.233.116.11) from 10.233.116.13 : 8923(8951) bytes of data.\n\n--- 10.233.116.11 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "external",
+          "peer": "rebbi",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.13",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.116.12"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.116.12 (10.233.116.12) from 10.233.116.13 : 8922(8950) bytes of data.\n8930 bytes from 10.233.116.12: icmp_seq=1 ttl=64 time=0.453 ms\n8930 bytes from 10.233.116.12: icmp_seq=2 ttl=64 time=0.324 ms\n8930 bytes from 10.233.116.12: icmp_seq=3 ttl=64 time=0.323 ms\n\n--- 10.233.116.12 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.323/0.366/0.453/0.061 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "external",
+          "peer": "rebbi",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.13",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.116.12"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.116.12 (10.233.116.12) from 10.233.116.13 : 8923(8951) bytes of data.\n\n--- 10.233.116.12 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "external",
+          "peer": "beldam",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.13",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.116.15"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.116.15 (10.233.116.15) from 10.233.116.13 : 8922(8950) bytes of data.\n8930 bytes from 10.233.116.15: icmp_seq=1 ttl=64 time=1.12 ms\n8930 bytes from 10.233.116.15: icmp_seq=2 ttl=64 time=0.584 ms\n8930 bytes from 10.233.116.15: icmp_seq=3 ttl=64 time=0.576 ms\n\n--- 10.233.116.15 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 404ms\nrtt min/avg/max/mdev = 0.576/0.760/1.122/0.255 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "external",
+          "peer": "beldam",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.13",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.116.15"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.116.15 (10.233.116.15) from 10.233.116.13 : 8923(8951) bytes of data.\n\n--- 10.233.116.15 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        }
+      ],
+      "neighbors": [
+        {
+          "dst": "10.241.5.1",
+          "dev": "eno5",
+          "lladdr": "20:88:10:58:97:85",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.116.11",
+          "dev": "lfve26c62c4f",
+          "lladdr": "4e:71:aa:7f:07:62",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.110.11",
+          "dev": "lfb2f4069903",
+          "lladdr": "1e:12:9e:ac:bb:a7",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.116.12",
+          "dev": "lfve26c62c4f",
+          "lladdr": "7e:72:58:94:01:99",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.116.15",
+          "dev": "lfve26c62c4f",
+          "lladdr": "66:dc:88:60:bf:e9",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.110.12",
+          "dev": "lfb2f4069903",
+          "lladdr": "2a:34:3c:7c:f5:c0",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.110.15",
+          "dev": "lfb2f4069903",
+          "lladdr": "82:be:fb:9c:6e:2c",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.241.5.38",
+          "dev": "eno5",
+          "lladdr": "48:df:37:b0:a3:10",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "fe80::2288:10ff:fe58:9785",
+          "dev": "eno6",
+          "lladdr": "20:88:10:58:97:85",
+          "router": null,
+          "state": [
+            "DELAY"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee1:fd18",
+          "dev": "eno5",
+          "lladdr": "e8:b2:65:e1:fd:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee1:fd18",
+          "dev": "eno6",
+          "lladdr": "e8:b2:65:e1:fd:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee2:1418",
+          "dev": "eno6",
+          "lladdr": "e8:b2:65:e2:14:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::2288:10ff:fe58:9785",
+          "dev": "eno5",
+          "lladdr": "20:88:10:58:97:85",
+          "state": [
+            "DELAY"
+          ]
+        }
+      ],
+      "fdb": [
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "eno5",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "eno5",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:c4:0c:a4",
+          "ifname": "eno5",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:00",
+          "ifname": "eno5",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:03",
+          "ifname": "eno5",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:0e",
+          "ifname": "eno5",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "eno6",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "eno6",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:c4:0c:a5",
+          "ifname": "eno6",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:00",
+          "ifname": "eno6",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:03",
+          "ifname": "eno6",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:0e",
+          "ifname": "eno6",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "eno7",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "eno7",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "eno8",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "eno8",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "ens3f0np0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "ens3f0np0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "ens3f1np1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "ens3f1np1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "usb0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "sunbeambr0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:6a",
+          "ifname": "sunbeambr0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:6a",
+          "ifname": "sunbeambr0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "sunbeambr0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:16:3e:c9:33:e8",
+          "ifname": "sunbeambr0",
+          "vlan": 1,
+          "flags": [],
+          "master": "sunbeambr0",
+          "state": "permanent"
+        },
+        {
+          "mac": "00:16:3e:c9:33:e8",
+          "ifname": "sunbeambr0",
+          "flags": [],
+          "master": "sunbeambr0",
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:6a",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:6a",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "72:38:cf:8f:37:0e",
+          "ifname": "lfb2f4069903",
+          "vlan": 1,
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "72:38:cf:8f:37:0e",
+          "ifname": "lfb2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "82:be:fb:9c:6e:2c",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": ""
+        },
+        {
+          "mac": "2a:34:3c:7c:f5:c0",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": ""
+        },
+        {
+          "mac": "1e:12:9e:ac:bb:a7",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": ""
+        },
+        {
+          "mac": "4e:4f:07:21:c5:ea",
+          "ifname": "lfv2f4069903",
+          "vlan": 1,
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "4e:4f:07:21:c5:ea",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.56.11",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.5.38",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.6.12",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "82:be:fb:9c:6e:2c",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.6.12",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "1e:12:9e:ac:bb:a7",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.5.38",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "2a:34:3c:7c:f5:c0",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.56.11",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.56.11",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.5.38",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.6.12",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "4e:71:aa:7f:07:62",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.5.38",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "7e:72:58:94:01:99",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.56.11",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "66:dc:88:60:bf:e9",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.6.12",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        }
+      ],
+      "drift": []
+    },
+    "beldam": {
+      "checks": [
+        {
+          "network": "management",
+          "peer": "vlacq",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.15",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.110.11"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.110.11 (10.233.110.11) from 10.233.110.15 : 8922(8950) bytes of data.\n8930 bytes from 10.233.110.11: icmp_seq=1 ttl=64 time=0.683 ms\n8930 bytes from 10.233.110.11: icmp_seq=2 ttl=64 time=0.597 ms\n8930 bytes from 10.233.110.11: icmp_seq=3 ttl=64 time=0.599 ms\n\n--- 10.233.110.11 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 416ms\nrtt min/avg/max/mdev = 0.597/0.626/0.683/0.040 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "management",
+          "peer": "vlacq",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.15",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.110.11"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.110.11 (10.233.110.11) from 10.233.110.15 : 8923(8951) bytes of data.\n\n--- 10.233.110.11 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "management",
+          "peer": "rebbi",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.15",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.110.12"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.110.12 (10.233.110.12) from 10.233.110.15 : 8922(8950) bytes of data.\n8930 bytes from 10.233.110.12: icmp_seq=1 ttl=64 time=0.513 ms\n8930 bytes from 10.233.110.12: icmp_seq=2 ttl=64 time=0.440 ms\n8930 bytes from 10.233.110.12: icmp_seq=3 ttl=64 time=0.523 ms\n\n--- 10.233.110.12 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.440/0.492/0.523/0.037 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "management",
+          "peer": "rebbi",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.15",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.110.12"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.110.12 (10.233.110.12) from 10.233.110.15 : 8923(8951) bytes of data.\n\n--- 10.233.110.12 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "management",
+          "peer": "parakarry",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.15",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.110.13"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.110.13 (10.233.110.13) from 10.233.110.15 : 8922(8950) bytes of data.\n8930 bytes from 10.233.110.13: icmp_seq=1 ttl=64 time=0.627 ms\n8930 bytes from 10.233.110.13: icmp_seq=2 ttl=64 time=0.593 ms\n8930 bytes from 10.233.110.13: icmp_seq=3 ttl=64 time=0.681 ms\n\n--- 10.233.110.13 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.593/0.633/0.681/0.036 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "management",
+          "peer": "parakarry",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.110.15",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.110.13"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.110.13 (10.233.110.13) from 10.233.110.15 : 8923(8951) bytes of data.\n\n--- 10.233.110.13 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "external",
+          "peer": "vlacq",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.15",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.116.11"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.116.11 (10.233.116.11) from 10.233.116.15 : 8922(8950) bytes of data.\n8930 bytes from 10.233.116.11: icmp_seq=1 ttl=64 time=0.653 ms\n8930 bytes from 10.233.116.11: icmp_seq=2 ttl=64 time=0.570 ms\n8930 bytes from 10.233.116.11: icmp_seq=3 ttl=64 time=0.662 ms\n\n--- 10.233.116.11 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.570/0.628/0.662/0.041 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "external",
+          "peer": "vlacq",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.15",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.116.11"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.116.11 (10.233.116.11) from 10.233.116.15 : 8923(8951) bytes of data.\n\n--- 10.233.116.11 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "external",
+          "peer": "rebbi",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.15",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.116.12"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.116.12 (10.233.116.12) from 10.233.116.15 : 8922(8950) bytes of data.\n8930 bytes from 10.233.116.12: icmp_seq=1 ttl=64 time=0.503 ms\n8930 bytes from 10.233.116.12: icmp_seq=2 ttl=64 time=0.444 ms\n8930 bytes from 10.233.116.12: icmp_seq=3 ttl=64 time=0.530 ms\n\n--- 10.233.116.12 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.444/0.492/0.530/0.035 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "external",
+          "peer": "rebbi",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.15",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.116.12"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.116.12 (10.233.116.12) from 10.233.116.15 : 8923(8951) bytes of data.\n\n--- 10.233.116.12 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        },
+        {
+          "network": "external",
+          "peer": "parakarry",
+          "expect": "reply",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.15",
+            "-c",
+            "3",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "8",
+            "-M",
+            "do",
+            "-s",
+            "8922",
+            "10.233.116.13"
+          ],
+          "passed": true,
+          "returncode": 0,
+          "stdout": "PING 10.233.116.13 (10.233.116.13) from 10.233.116.15 : 8922(8950) bytes of data.\n8930 bytes from 10.233.116.13: icmp_seq=1 ttl=64 time=0.613 ms\n8930 bytes from 10.233.116.13: icmp_seq=2 ttl=64 time=0.587 ms\n8930 bytes from 10.233.116.13: icmp_seq=3 ttl=64 time=0.676 ms\n\n--- 10.233.116.13 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.587/0.625/0.676/0.037 ms\n",
+          "stderr": ""
+        },
+        {
+          "network": "external",
+          "peer": "parakarry",
+          "expect": "too-large",
+          "command": [
+            "ping",
+            "-4",
+            "-n",
+            "-I",
+            "10.233.116.15",
+            "-c",
+            "1",
+            "-i",
+            "0.2",
+            "-W",
+            "2",
+            "-w",
+            "2",
+            "-M",
+            "do",
+            "-s",
+            "8923",
+            "10.233.116.13"
+          ],
+          "passed": true,
+          "returncode": 1,
+          "stdout": "PING 10.233.116.13 (10.233.116.13) from 10.233.116.15 : 8923(8951) bytes of data.\n\n--- 10.233.116.13 ping statistics ---\n1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms\n\n",
+          "stderr": "ping: local error: message too long, mtu=8950\n"
+        }
+      ],
+      "neighbors": [
+        {
+          "dst": "10.233.110.13",
+          "dev": "lfb2f4069903",
+          "lladdr": "72:38:cf:8f:37:0e",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.116.13",
+          "dev": "lfve26c62c4f",
+          "lladdr": "5e:bd:d4:17:4f:5e",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.110.12",
+          "dev": "lfb2f4069903",
+          "lladdr": "2a:34:3c:7c:f5:c0",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.116.12",
+          "dev": "lfve26c62c4f",
+          "lladdr": "7e:72:58:94:01:99",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.110.11",
+          "dev": "lfb2f4069903",
+          "lladdr": "1e:12:9e:ac:bb:a7",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.241.6.1",
+          "dev": "eno1",
+          "lladdr": "20:88:10:58:7c:85",
+          "state": [
+            "REACHABLE"
+          ]
+        },
+        {
+          "dst": "10.233.116.11",
+          "dev": "lfve26c62c4f",
+          "lladdr": "4e:71:aa:7f:07:62",
+          "state": [
+            "DELAY"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee1:fa18",
+          "dev": "enp216s0f1",
+          "lladdr": "e8:b2:65:e1:fa:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::2288:10ff:fe58:7c85",
+          "dev": "enp216s0f0",
+          "lladdr": "20:88:10:58:7c:85",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee2:1118",
+          "dev": "enp216s0f0",
+          "lladdr": "e8:b2:65:e2:11:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::2288:10ff:fe58:7c85",
+          "dev": "enp216s0f1",
+          "lladdr": "20:88:10:58:7c:85",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee1:fa18",
+          "dev": "eno2",
+          "lladdr": "e8:b2:65:e1:fa:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee2:1118",
+          "dev": "enp216s0f1",
+          "lladdr": "e8:b2:65:e2:11:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::2288:10ff:fe58:7c85",
+          "dev": "eno2",
+          "lladdr": "20:88:10:58:7c:85",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee2:1118",
+          "dev": "eno2",
+          "lladdr": "e8:b2:65:e2:11:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee1:fa18",
+          "dev": "enp216s0f0",
+          "lladdr": "e8:b2:65:e1:fa:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        },
+        {
+          "dst": "fe80::eab2:65ff:fee2:1118",
+          "dev": "eno1",
+          "lladdr": "e8:b2:65:e2:11:18",
+          "router": null,
+          "state": [
+            "STALE"
+          ]
+        }
+      ],
+      "fdb": [
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "enp176s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "enp176s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "enp176s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "enp176s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "enp216s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "enp216s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:3e:e6:28",
+          "ifname": "enp216s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:00",
+          "ifname": "enp216s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:03",
+          "ifname": "enp216s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:0e",
+          "ifname": "enp216s0f0",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "enp216s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "enp216s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:3e:e6:29",
+          "ifname": "enp216s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:00",
+          "ifname": "enp216s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:03",
+          "ifname": "enp216s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:0e",
+          "ifname": "enp216s0f1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "eno1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "eno1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:d4:98:46",
+          "ifname": "eno1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:00",
+          "ifname": "eno1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:03",
+          "ifname": "eno1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:0e",
+          "ifname": "eno1",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "eno2",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "eno2",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:ff:d4:98:47",
+          "ifname": "eno2",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:00",
+          "ifname": "eno2",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:03",
+          "ifname": "eno2",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:80:c2:00:00:0e",
+          "ifname": "eno2",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:01",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:6a",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "33:33:00:00:00:6a",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "01:00:5e:00:00:01",
+          "ifname": "lfb2f4069903",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "82:be:fb:9c:6e:2c",
+          "ifname": "lfb2f4069903",
+          "vlan": 1,
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "82:be:fb:9c:6e:2c",
+          "ifname": "lfb2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "72:38:cf:8f:37:0e",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": ""
+        },
+        {
+          "mac": "2a:34:3c:7c:f5:c0",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": ""
+        },
+        {
+          "mac": "1e:12:9e:ac:bb:a7",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": ""
+        },
+        {
+          "mac": "6a:bf:28:84:ee:2f",
+          "ifname": "lfv2f4069903",
+          "vlan": 1,
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "6a:bf:28:84:ee:2f",
+          "ifname": "lfv2f4069903",
+          "flags": [],
+          "master": "lfb2f4069903",
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.56.11",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.5.30",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.5.38",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "1e:12:9e:ac:bb:a7",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.5.38",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "72:38:cf:8f:37:0e",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.5.30",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "2a:34:3c:7c:f5:c0",
+          "ifname": "lfv2f4069903",
+          "dst": "10.241.56.11",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.5.30",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.56.11",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "00:00:00:00:00:00",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.5.38",
+          "flags": [
+            "self"
+          ],
+          "state": "permanent"
+        },
+        {
+          "mac": "4e:71:aa:7f:07:62",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.5.38",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "5e:bd:d4:17:4f:5e",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.5.30",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        },
+        {
+          "mac": "7e:72:58:94:01:99",
+          "ifname": "lfve26c62c4f",
+          "dst": "10.241.56.11",
+          "flags": [
+            "self"
+          ],
+          "state": ""
+        }
+      ],
+      "drift": []
+    }
+  },
+  "passed": true
+}

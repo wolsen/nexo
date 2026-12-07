@@ -1,0 +1,47 @@
+core:
+  config:
+    bootstrap:
+      management_cidr: 10.233.110.0/24
+    k8s-addons:
+      loadbalancer: 10.233.110.100-10.233.110.199
+    user:
+      remote_access_location: remote
+      physnet: physnet1
+    external-networks:
+      physnet1:
+        nics:
+          vlacq.maas: lfve26c62c4f
+          rebbi.maas: lfve26c62c4f
+          parakarry.maas: lfve26c62c4f
+        cidr: 10.233.116.0/24
+        gateway: 10.233.116.15
+        range: 10.233.116.100-10.233.116.199
+        network_type: flat
+    database: single
+    microceph_config:
+      vlacq.maas:
+        osd_devices:
+        - /dev/disk/by-id/wwn-0x600508b1001cfb75d2123c400b210715
+        dangerous_i_acknowledge_i_will_lose_data_wipe_disks: true
+      rebbi.maas:
+        osd_devices:
+        - /dev/disk/by-id/wwn-0x600062b20c0cc9002f21eb1c2f7f78e8
+        dangerous_i_acknowledge_i_will_lose_data_wipe_disks: true
+      parakarry.maas:
+        osd_devices:
+        - /dev/disk/by-id/wwn-0x600508b1001c4e11a5e6f9afcd101dcb
+        dangerous_i_acknowledge_i_will_lose_data_wipe_disks: true
+  software:
+    charms:
+      microceph:
+        config:
+          ceph-public-network: 10.241.5.0/24,10.241.56.0/21
+          ceph-cluster-network: 10.241.5.0/24,10.241.56.0/21
+      openstack-hypervisor:
+        config:
+          use-data-binding: false
+      neutron-k8s:
+        config:
+          global-physnet-mtu: 9000
+          path-mtu: 9000
+          physical-network-mtus: physnet1:8950

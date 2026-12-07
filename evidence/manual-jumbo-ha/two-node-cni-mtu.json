@@ -1,0 +1,2032 @@
+[
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "coredns-6b66c9bfb5-kh99d",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "coredns-6b66c9bfb5",
+          "uid": "124530e7-b02b-4d93-b8b3-b7ed1aeb5ff7"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-78221bcf-3093-2088-d906-d8e63168934a",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.16"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "coredns-6b66c9bfb5-tltsq",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "coredns-6b66c9bfb5",
+          "uid": "124530e7-b02b-4d93-b8b3-b7ed1aeb5ff7"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-bca014e1-3a9b-e85f-82ee-e85a3fc6eec5",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.41"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "horizon-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "horizon",
+          "uid": "f2385294-b8e4-47ab-86b4-dfdb6b51f3ce"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-9065bd34-0498-280f-ca84-88cbff69f813",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.106"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "nova-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "nova",
+          "uid": "3961ecdf-2f66-4d70-928c-efb9c28f6b91"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-417915e5-732c-1887-e4c9-c1c451c83ab6",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.108"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "neutron-mysql-router-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "neutron-mysql-router",
+          "uid": "c375534c-0d2f-4b9a-82ed-5160da17d6d3"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-d41b3f4f-c825-ecf9-72c6-9dcb37f44de7",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.181"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "nova-cell-mysql-router-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "nova-cell-mysql-router",
+          "uid": "138e5b5d-1947-4a05-8fa7-d1f0c18ccb49"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-653c05ff-df6b-6800-4544-28fde416e126",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.227"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "horizon-mysql-router-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "horizon-mysql-router",
+          "uid": "eddc1e26-27f7-43e9-a29d-b58b358ed3d9"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-bf44db01-bdb0-4eba-dcc8-378025c5c188",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.45"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "glance-mysql-router-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "glance-mysql-router",
+          "uid": "a5f74db4-1082-4bb0-a0d5-5dab00aeed84"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-0bfc66d3-ee42-240b-b41f-0c3f0bf680fa",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.169"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "neutron-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "neutron",
+          "uid": "c7ef51b2-3938-4af5-9631-ba3bb02f7192"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-f338b6fc-696a-d5b5-2302-7c22cf30ea56",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.43"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "nova-mysql-router-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "nova-mysql-router",
+          "uid": "56026b56-f39b-467d-ba7f-6d719f1e87e5"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-1a5d9173-205d-5d48-655c-04d0c26a0de9",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.138"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "cinder-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "cinder",
+          "uid": "d3a2250c-877b-4017-83a1-26c59518a85e"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-b575eb41-2dd1-d3be-f287-02bff3f2c1d9",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.168"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "keystone-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "keystone",
+          "uid": "4c283983-503f-49f6-af87-38f029ab2bbb"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-6ac52557-9b3d-0c52-1949-990d5eac5c11",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.37"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "glance-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "glance",
+          "uid": "8148a238-1dbc-4a5d-99c5-fe19b5c88ec5"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-c26fee06-30fc-504c-7b9c-9416eba336e3",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.232"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "placement-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "placement",
+          "uid": "4bf23269-3ffd-4c3b-b115-0f74690bc79d"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-0f2532fc-a7f3-8b05-b7b6-cf39108dc417",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.88"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "nova-api-mysql-router-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "nova-api-mysql-router",
+          "uid": "066d5169-0b34-4780-b805-f5333d07c49b"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-ed3b5daa-d3e5-0ffb-185d-750f6b8beeb1",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.105"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "placement-mysql-router-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "placement-mysql-router",
+          "uid": "06e11047-d663-4a7f-ad19-49a550727937"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-c325a5ae-a3ca-273e-0bee-90c40ab7fd5e",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.118"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "keystone-mysql-router-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "keystone-mysql-router",
+          "uid": "2cd12068-41cc-43a7-9391-45c590f9f90b"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-342a6c04-f814-7e34-2da1-6b2c33523edd",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.246"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "cinder-mysql-router-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "cinder-mysql-router",
+          "uid": "7eec7ed0-e330-4fbc-bf9b-0ab6f339b337"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-7bb9cb27-5dce-7be0-9604-d675380980fb",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.40"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "mysql-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "mysql",
+          "uid": "5487f7a1-5e67-44d0-9129-3ce3be0e4458"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-da80253f-fabb-5e97-b9bb-23daba9f9c6b",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.233"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "traefik-public-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "traefik-public",
+          "uid": "6d2c3f02-b764-4c06-9f2d-237f00145702"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-789007ab-2579-e8be-7ed8-417cef97b39d",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.205"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "traefik-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "traefik",
+          "uid": "7a408bab-b015-4915-8f6e-cc9b7f97446d"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-5168e761-612c-3dbe-7f91-d036956bcd91",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.197"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "ovn-central-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "ovn-central",
+          "uid": "8f001420-5344-4356-8ffc-31d17e3ea6ca"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-ca2c6b7f-0d84-eacc-286b-597381b7114b",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.139"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "certificate-authority-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "certificate-authority",
+          "uid": "26e20437-9d4a-45bb-9345-4cc9426295dd"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-c3dcfb11-b8b1-ba12-96b6-c8e7a1ede697",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.58"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "traefik-rgw-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "traefik-rgw",
+          "uid": "78160467-fd5d-4571-a1ca-0f45770aa833"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-dd3058be-0929-4678-b264-8d23ad1123e3",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.44"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "cinder-volume-mysql-router-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "cinder-volume-mysql-router",
+          "uid": "df59ebdc-efd0-4aed-854c-c8057d54f1b0"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-141ade6c-fd7d-b65d-88e9-a5ae94df8901",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.31"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "ovn-relay-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "ovn-relay",
+          "uid": "45f20c5c-33c7-4d3e-8722-e983a3b69410"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-0a453e5b-9823-6e65-9404-4f727e2d5c68",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.142"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "rabbitmq-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "rabbitmq",
+          "uid": "d4d9858e-523e-4246-8ade-451fff6088e2"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-0ff1a2eb-2ea5-8e44-5a27-e2cc144d2ec5",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.2"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "openstack",
+      "name": "modeloperator-ff695b5d7-5964v",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "modeloperator-ff695b5d7",
+          "uid": "88e2f4c0-6559-4ada-af8d-7aa5588d2ba7"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-8243af21-3c14-5546-9c67-e2105e8e707d",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.209"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "metallb-system",
+      "name": "metallb-controller-6864fbf47d-vnm4r",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "metallb-controller-6864fbf47d",
+          "uid": "4dc5ea76-119d-4f94-94ea-8bccb344845d"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-b76ee706-6c04-784e-5158-7a1022d5edfb",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.212"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "ck-storage-rawfile-csi-node-bbtl2",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "DaemonSet",
+          "name": "ck-storage-rawfile-csi-node",
+          "uid": "ffadd4a6-68e0-4465-8b3a-25de1131e50b"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-7a41e392-2aed-3c18-dea4-6c83b4628252",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.249"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "ck-storage-rawfile-csi-controller-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "ck-storage-rawfile-csi-controller",
+          "uid": "1ac1822a-7a68-4f93-85e6-1f7a2b17a4b2"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-c4b87771-6dbc-ca3a-c14f-62c03c158a7a",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.253"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "metrics-server-cf744f59b-dcwzk",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "metrics-server-cf744f59b",
+          "uid": "371a305b-68ca-44f1-b995-21709da8c6fd"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-653b07f8-8283-191c-8ca9-ef2591b03a21",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.167"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "controller-sunbeam-controller",
+      "name": "modeloperator-7df65b6888-bhztk",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "modeloperator-7df65b6888",
+          "uid": "0622d9af-8188-491e-8b4b-60e488dda248"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-034a103a-dcdb-1963-2f14-d3bd98b46279",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.12"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "controller-sunbeam-controller",
+      "name": "controller-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "controller",
+          "uid": "fc7c7a61-0eec-4e6c-887a-db4d915cc4a1"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-51558220-4822-16ca-5d96-9225dd9e4e75",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.71"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "parakarry",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "ck-storage-rawfile-csi-node-gngrd",
+      "node": "parakarry",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "DaemonSet",
+          "name": "ck-storage-rawfile-csi-node",
+          "uid": "ffadd4a6-68e0-4465-8b3a-25de1131e50b"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-a88aa717-8c8c-0dc5-13ad-1c60c0c5a523",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.1.242"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.166",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.166",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  }
+]

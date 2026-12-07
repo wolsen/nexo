@@ -1,0 +1,62 @@
+{
+  "vlacq": {
+    "selected": {
+      "name": "sda",
+      "path": "/dev/sda",
+      "pkname": null,
+      "size": 12000105070592,
+      "type": "disk",
+      "fstype": null,
+      "mountpoints": [
+        null
+      ],
+      "model": "LOGICAL VOLUME",
+      "serial": "PEYHB0DRHCU0FI",
+      "wwn": "0x600508b1001cfb75d2123c400b210715"
+    },
+    "by_id": "/dev/disk/by-id/wwn-0x600508b1001cfb75d2123c400b210715",
+    "excluded_os_disk": "/dev/nvme0n1",
+    "wipe": true,
+    "evidence": "vlacq-disk-inspection.json"
+  },
+  "rebbi": {
+    "selected": {
+      "name": "sda",
+      "path": "/dev/sda",
+      "pkname": null,
+      "size": 959656755200,
+      "type": "disk",
+      "fstype": null,
+      "mountpoints": [
+        null
+      ],
+      "model": "MR9560-8i",
+      "serial": "00e8787f2f1ceb212f00c90c0cb26200",
+      "wwn": "0x600062b20c0cc9002f21eb1c2f7f78e8"
+    },
+    "by_id": "/dev/disk/by-id/wwn-0x600062b20c0cc9002f21eb1c2f7f78e8",
+    "excluded_os_disk": "/dev/nvme0n1",
+    "wipe": true,
+    "evidence": "rebbi-disk-inspection.json"
+  },
+  "parakarry": {
+    "selected": {
+      "name": "sda",
+      "path": "/dev/sda",
+      "pkname": null,
+      "size": 12000105070592,
+      "type": "disk",
+      "fstype": null,
+      "mountpoints": [
+        null
+      ],
+      "model": "LOGICAL VOLUME",
+      "serial": "PEYHB0DRHD21G8",
+      "wwn": "0x600508b1001c4e11a5e6f9afcd101dcb"
+    },
+    "by_id": "/dev/disk/by-id/wwn-0x600508b1001c4e11a5e6f9afcd101dcb",
+    "excluded_os_disk": "/dev/nvme0n1",
+    "wipe": true,
+    "evidence": "parakarry-disk-inspection.json"
+  }
+}

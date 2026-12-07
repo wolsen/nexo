@@ -1,0 +1,208 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "cilium.io/v2",
+            "kind": "CiliumNode",
+            "metadata": {
+                "creationTimestamp": "2026-12-07T21:28:01Z",
+                "generation": 3,
+                "labels": {
+                    "beta.kubernetes.io/arch": "amd64",
+                    "beta.kubernetes.io/os": "linux",
+                    "hostname": "parakarry",
+                    "juju-application": "k8s",
+                    "juju-charm": "k8s",
+                    "k8sd.io/role": "control-plane",
+                    "kubernetes.io/arch": "amd64",
+                    "kubernetes.io/hostname": "parakarry",
+                    "kubernetes.io/os": "linux",
+                    "node-role.kubernetes.io/control-plane": "",
+                    "node-role.kubernetes.io/worker": "",
+                    "sunbeam/deployment": "chief-grouse",
+                    "sunbeam/hostname": "parakarry.maas"
+                },
+                "name": "parakarry",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Node",
+                        "name": "parakarry",
+                        "uid": "eb8565e0-d786-495d-8844-21288672eadb"
+                    }
+                ],
+                "resourceVersion": "11077",
+                "uid": "f37eafc8-b951-4a03-a773-0abbf22d6d5d"
+            },
+            "spec": {
+                "addresses": [
+                    {
+                        "ip": "10.233.110.13",
+                        "type": "InternalIP"
+                    },
+                    {
+                        "ip": "10.1.1.166",
+                        "type": "CiliumInternalIP"
+                    }
+                ],
+                "alibaba-cloud": {},
+                "azure": {},
+                "bootid": "af10b0d9-8be6-4196-8149-3cbc54124809",
+                "encryption": {},
+                "eni": {},
+                "health": {
+                    "ipv4": "10.1.1.216"
+                },
+                "ingress": {},
+                "ipam": {
+                    "podCIDRs": [
+                        "10.1.1.0/24"
+                    ],
+                    "pools": {}
+                }
+            },
+            "status": {
+                "alibaba-cloud": {},
+                "azure": {},
+                "eni": {},
+                "ipam": {
+                    "operator-status": {}
+                }
+            }
+        },
+        {
+            "apiVersion": "cilium.io/v2",
+            "kind": "CiliumNode",
+            "metadata": {
+                "creationTimestamp": "2026-12-07T22:08:54Z",
+                "generation": 2,
+                "labels": {
+                    "beta.kubernetes.io/arch": "amd64",
+                    "beta.kubernetes.io/os": "linux",
+                    "juju-application": "k8s",
+                    "juju-charm": "k8s",
+                    "k8sd.io/role": "control-plane",
+                    "kubernetes.io/arch": "amd64",
+                    "kubernetes.io/hostname": "rebbi",
+                    "kubernetes.io/os": "linux",
+                    "node-role.kubernetes.io/control-plane": "",
+                    "node-role.kubernetes.io/worker": "",
+                    "sunbeam/deployment": "chief-grouse"
+                },
+                "name": "rebbi",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Node",
+                        "name": "rebbi",
+                        "uid": "11019775-5abb-4d70-bf78-241f52f76084"
+                    }
+                ],
+                "resourceVersion": "19317",
+                "uid": "4f03e28a-af0c-481d-9c37-aa4e34f9ddf6"
+            },
+            "spec": {
+                "addresses": [
+                    {
+                        "ip": "10.233.110.12",
+                        "type": "InternalIP"
+                    }
+                ],
+                "alibaba-cloud": {},
+                "azure": {},
+                "bootid": "24f15c43-1a1b-40d2-82ba-dd7ce85ac4e3",
+                "encryption": {},
+                "eni": {},
+                "health": {},
+                "ingress": {},
+                "ipam": {
+                    "podCIDRs": [
+                        "10.1.2.0/24"
+                    ],
+                    "pools": {}
+                }
+            },
+            "status": {
+                "alibaba-cloud": {},
+                "azure": {},
+                "eni": {},
+                "ipam": {
+                    "operator-status": {}
+                }
+            }
+        },
+        {
+            "apiVersion": "cilium.io/v2",
+            "kind": "CiliumNode",
+            "metadata": {
+                "creationTimestamp": "2026-12-07T20:39:08Z",
+                "generation": 3,
+                "labels": {
+                    "beta.kubernetes.io/arch": "amd64",
+                    "beta.kubernetes.io/os": "linux",
+                    "hostname": "vlacq",
+                    "juju-application": "k8s",
+                    "juju-charm": "k8s",
+                    "k8sd.io/role": "control-plane",
+                    "kubernetes.io/arch": "amd64",
+                    "kubernetes.io/hostname": "vlacq",
+                    "kubernetes.io/os": "linux",
+                    "node-role.kubernetes.io/control-plane": "",
+                    "node-role.kubernetes.io/worker": "",
+                    "sunbeam/deployment": "chief-grouse",
+                    "sunbeam/hostname": "vlacq.maas"
+                },
+                "name": "vlacq",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "v1",
+                        "kind": "Node",
+                        "name": "vlacq",
+                        "uid": "02cf9391-da6f-49b6-b700-5b34aa99b883"
+                    }
+                ],
+                "resourceVersion": "1293",
+                "uid": "2dcd8e55-ef3d-447b-a800-d4f29c6fcefd"
+            },
+            "spec": {
+                "addresses": [
+                    {
+                        "ip": "10.233.110.11",
+                        "type": "InternalIP"
+                    },
+                    {
+                        "ip": "10.1.0.247",
+                        "type": "CiliumInternalIP"
+                    }
+                ],
+                "alibaba-cloud": {},
+                "azure": {},
+                "bootid": "cbc1030d-1c3d-4f48-ab64-7f31303da74d",
+                "encryption": {},
+                "eni": {},
+                "health": {
+                    "ipv4": "10.1.0.9"
+                },
+                "ingress": {},
+                "ipam": {
+                    "podCIDRs": [
+                        "10.1.0.0/24"
+                    ],
+                    "pools": {}
+                }
+            },
+            "status": {
+                "alibaba-cloud": {},
+                "azure": {},
+                "eni": {},
+                "ipam": {
+                    "operator-status": {}
+                }
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

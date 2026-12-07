@@ -1,0 +1,182 @@
+{
+  "parakarry": {
+    "namespace": "cni-a88aa717-8c8c-0dc5-13ad-1c60c0c5a523",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "ck-storage-rawfile-csi-node-gngrd",
+      "node": "parakarry",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "DaemonSet",
+          "name": "ck-storage-rawfile-csi-node",
+          "uid": "ffadd4a6-68e0-4465-8b3a-25de1131e50b"
+        }
+      ]
+    },
+    "checks": [
+      {
+        "peer": "rebbi",
+        "target_ip": "10.1.2.36",
+        "ip_size": 8900,
+        "expect": "reply",
+        "returncode": 0,
+        "stdout": "PING 10.1.2.36 (10.1.2.36) 8872(8900) bytes of data.\n8880 bytes from 10.1.2.36: icmp_seq=1 ttl=63 time=0.632 ms\n8880 bytes from 10.1.2.36: icmp_seq=2 ttl=63 time=0.542 ms\n8880 bytes from 10.1.2.36: icmp_seq=3 ttl=63 time=0.577 ms\n8880 bytes from 10.1.2.36: icmp_seq=4 ttl=63 time=0.498 ms\n8880 bytes from 10.1.2.36: icmp_seq=5 ttl=63 time=0.596 ms\n\n--- 10.1.2.36 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 831ms\nrtt min/avg/max/mdev = 0.498/0.569/0.632/0.045 ms\n",
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "peer": "rebbi",
+        "target_ip": "10.1.2.36",
+        "ip_size": 8901,
+        "expect": "too-large",
+        "returncode": 1,
+        "stdout": "PING 10.1.2.36 (10.1.2.36) 8873(8901) bytes of data.\n\n--- 10.1.2.36 ping statistics ---\n5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 825ms\n\n",
+        "stderr": "ping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\n",
+        "passed": true
+      },
+      {
+        "peer": "vlacq",
+        "target_ip": "10.1.0.71",
+        "ip_size": 8900,
+        "expect": "reply",
+        "returncode": 0,
+        "stdout": "PING 10.1.0.71 (10.1.0.71) 8872(8900) bytes of data.\n8880 bytes from 10.1.0.71: icmp_seq=1 ttl=63 time=0.703 ms\n8880 bytes from 10.1.0.71: icmp_seq=2 ttl=63 time=0.715 ms\n8880 bytes from 10.1.0.71: icmp_seq=3 ttl=63 time=0.646 ms\n8880 bytes from 10.1.0.71: icmp_seq=4 ttl=63 time=0.615 ms\n8880 bytes from 10.1.0.71: icmp_seq=5 ttl=63 time=0.708 ms\n\n--- 10.1.0.71 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 833ms\nrtt min/avg/max/mdev = 0.615/0.677/0.715/0.039 ms\n",
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "peer": "vlacq",
+        "target_ip": "10.1.0.71",
+        "ip_size": 8901,
+        "expect": "too-large",
+        "returncode": 1,
+        "stdout": "PING 10.1.0.71 (10.1.0.71) 8873(8901) bytes of data.\n\n--- 10.1.0.71 ping statistics ---\n5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 825ms\n\n",
+        "stderr": "ping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\n",
+        "passed": true
+      }
+    ]
+  },
+  "rebbi": {
+    "namespace": "cni-92dd5af0-84b4-bda7-1d8f-36772afa981d",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "ck-storage-rawfile-csi-node-j4n7n",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "DaemonSet",
+          "name": "ck-storage-rawfile-csi-node",
+          "uid": "ffadd4a6-68e0-4465-8b3a-25de1131e50b"
+        }
+      ]
+    },
+    "checks": [
+      {
+        "peer": "parakarry",
+        "target_ip": "10.1.1.242",
+        "ip_size": 8900,
+        "expect": "reply",
+        "returncode": 0,
+        "stdout": "PING 10.1.1.242 (10.1.1.242) 8872(8900) bytes of data.\n8880 bytes from 10.1.1.242: icmp_seq=1 ttl=63 time=0.623 ms\n8880 bytes from 10.1.1.242: icmp_seq=2 ttl=63 time=0.529 ms\n8880 bytes from 10.1.1.242: icmp_seq=3 ttl=63 time=0.582 ms\n8880 bytes from 10.1.1.242: icmp_seq=4 ttl=63 time=0.545 ms\n8880 bytes from 10.1.1.242: icmp_seq=5 ttl=63 time=0.529 ms\n\n--- 10.1.1.242 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 825ms\nrtt min/avg/max/mdev = 0.529/0.561/0.623/0.036 ms\n",
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "peer": "parakarry",
+        "target_ip": "10.1.1.242",
+        "ip_size": 8901,
+        "expect": "too-large",
+        "returncode": 1,
+        "stdout": "PING 10.1.1.242 (10.1.1.242) 8873(8901) bytes of data.\n\n--- 10.1.1.242 ping statistics ---\n5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 830ms\n\n",
+        "stderr": "ping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\n",
+        "passed": true
+      },
+      {
+        "peer": "vlacq",
+        "target_ip": "10.1.0.71",
+        "ip_size": 8900,
+        "expect": "reply",
+        "returncode": 0,
+        "stdout": "PING 10.1.0.71 (10.1.0.71) 8872(8900) bytes of data.\n8880 bytes from 10.1.0.71: icmp_seq=1 ttl=63 time=1.05 ms\n8880 bytes from 10.1.0.71: icmp_seq=2 ttl=63 time=0.712 ms\n8880 bytes from 10.1.0.71: icmp_seq=3 ttl=63 time=0.491 ms\n8880 bytes from 10.1.0.71: icmp_seq=4 ttl=63 time=0.453 ms\n8880 bytes from 10.1.0.71: icmp_seq=5 ttl=63 time=0.449 ms\n\n--- 10.1.0.71 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 821ms\nrtt min/avg/max/mdev = 0.449/0.631/1.052/0.231 ms\n",
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "peer": "vlacq",
+        "target_ip": "10.1.0.71",
+        "ip_size": 8901,
+        "expect": "too-large",
+        "returncode": 1,
+        "stdout": "PING 10.1.0.71 (10.1.0.71) 8873(8901) bytes of data.\n\n--- 10.1.0.71 ping statistics ---\n5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 830ms\n\n",
+        "stderr": "ping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\n",
+        "passed": true
+      }
+    ]
+  },
+  "vlacq": {
+    "namespace": "cni-51558220-4822-16ca-5d96-9225dd9e4e75",
+    "pod": {
+      "namespace": "controller-sunbeam-controller",
+      "name": "controller-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "controller",
+          "uid": "fc7c7a61-0eec-4e6c-887a-db4d915cc4a1"
+        }
+      ]
+    },
+    "checks": [
+      {
+        "peer": "parakarry",
+        "target_ip": "10.1.1.242",
+        "ip_size": 8900,
+        "expect": "reply",
+        "returncode": 0,
+        "stdout": "PING 10.1.1.242 (10.1.1.242) 8872(8900) bytes of data.\n8880 bytes from 10.1.1.242: icmp_seq=1 ttl=63 time=0.846 ms\n8880 bytes from 10.1.1.242: icmp_seq=2 ttl=63 time=0.652 ms\n8880 bytes from 10.1.1.242: icmp_seq=3 ttl=63 time=0.604 ms\n8880 bytes from 10.1.1.242: icmp_seq=4 ttl=63 time=0.633 ms\n8880 bytes from 10.1.1.242: icmp_seq=5 ttl=63 time=0.744 ms\n\n--- 10.1.1.242 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 828ms\nrtt min/avg/max/mdev = 0.604/0.695/0.846/0.088 ms\n",
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "peer": "parakarry",
+        "target_ip": "10.1.1.242",
+        "ip_size": 8901,
+        "expect": "too-large",
+        "returncode": 1,
+        "stdout": "PING 10.1.1.242 (10.1.1.242) 8873(8901) bytes of data.\n\n--- 10.1.1.242 ping statistics ---\n5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 830ms\n\n",
+        "stderr": "ping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\n",
+        "passed": true
+      },
+      {
+        "peer": "rebbi",
+        "target_ip": "10.1.2.36",
+        "ip_size": 8900,
+        "expect": "reply",
+        "returncode": 0,
+        "stdout": "PING 10.1.2.36 (10.1.2.36) 8872(8900) bytes of data.\n8880 bytes from 10.1.2.36: icmp_seq=1 ttl=63 time=0.570 ms\n8880 bytes from 10.1.2.36: icmp_seq=2 ttl=63 time=0.583 ms\n8880 bytes from 10.1.2.36: icmp_seq=3 ttl=63 time=0.462 ms\n8880 bytes from 10.1.2.36: icmp_seq=4 ttl=63 time=0.553 ms\n8880 bytes from 10.1.2.36: icmp_seq=5 ttl=63 time=0.507 ms\n\n--- 10.1.2.36 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 832ms\nrtt min/avg/max/mdev = 0.462/0.535/0.583/0.044 ms\n",
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "peer": "rebbi",
+        "target_ip": "10.1.2.36",
+        "ip_size": 8901,
+        "expect": "too-large",
+        "returncode": 1,
+        "stdout": "PING 10.1.2.36 (10.1.2.36) 8873(8901) bytes of data.\n\n--- 10.1.2.36 ping statistics ---\n5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 825ms\n\n",
+        "stderr": "ping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\nping: local error: message too long, mtu=8900\n",
+        "passed": true
+      }
+    ]
+  }
+}

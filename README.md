@@ -45,6 +45,7 @@ Teardown refuses interfaces still attached to product bridges.
 Initial tests cover planning constraints and rollback file ownership. Netplan
 syntax generation passes locally. See [lab results](docs/lab-results.md) for the limited forwarding and restart
 evidence. A [three-node manual deployment and functional smoke test](evidence/manual-64core/README.md) passed on amd64 hosts with 64–128 physical cores, using documented operational workarounds and unmodified Sunbeam code. Follow-up [controlled HA tests](evidence/manual-64core/HA-RESULTS.md) found API interruptions and manual recovery requirements; full-stack HA acceptance remains incomplete.
+A [jumbo-frame rerun](evidence/manual-jumbo-ha/README.md) passed deployment and functional checks on three amd64 hosts with 64 physical cores each. It exposed policy-routing and unequal-disk CRUSH placement issues requiring documented configuration adjustments. The [first jumbo HA fault](evidence/manual-jumbo-ha/HA-RESULTS.md) demonstrated service failover with interruptions, but the rebooted host did not return during observation; the second fault remains blocked.
 [Preliminary performance results](docs/performance.md) include matched-host UDP
 trials and repeated TCP measurements on the faster path. Complete CPU, latency
 and nested-encapsulation characterization remains pending.

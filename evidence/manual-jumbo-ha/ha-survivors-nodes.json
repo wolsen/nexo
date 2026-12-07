@@ -1,0 +1,908 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "kind": "Node",
+            "metadata": {
+                "annotations": {
+                    "csi.volume.kubernetes.io/nodeid": "{\"rawfile.csi.openebs.io\":\"parakarry\"}",
+                    "k8sd.io/version": "{\"revision\":\"5279\",\"kubernetesVersion\":\"1.32.13\"}",
+                    "node.alpha.kubernetes.io/ttl": "0",
+                    "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+                },
+                "creationTimestamp": "2026-12-07T21:27:29Z",
+                "labels": {
+                    "beta.kubernetes.io/arch": "amd64",
+                    "beta.kubernetes.io/os": "linux",
+                    "hostname": "parakarry",
+                    "juju-application": "k8s",
+                    "juju-charm": "k8s",
+                    "k8sd.io/role": "control-plane",
+                    "kubernetes.io/arch": "amd64",
+                    "kubernetes.io/hostname": "parakarry",
+                    "kubernetes.io/os": "linux",
+                    "node-role.kubernetes.io/control-plane": "",
+                    "node-role.kubernetes.io/worker": "",
+                    "sunbeam/deployment": "chief-grouse",
+                    "sunbeam/hostname": "parakarry.maas"
+                },
+                "name": "parakarry",
+                "resourceVersion": "37168",
+                "uid": "eb8565e0-d786-495d-8844-21288672eadb"
+            },
+            "spec": {},
+            "status": {
+                "addresses": [
+                    {
+                        "address": "10.233.110.13",
+                        "type": "InternalIP"
+                    },
+                    {
+                        "address": "parakarry",
+                        "type": "Hostname"
+                    }
+                ],
+                "allocatable": {
+                    "cpu": "128",
+                    "ephemeral-storage": "1151023376Ki",
+                    "hugepages-1Gi": "0",
+                    "hugepages-2Mi": "0",
+                    "memory": "528035252Ki",
+                    "pods": "110"
+                },
+                "capacity": {
+                    "cpu": "128",
+                    "ephemeral-storage": "1152071952Ki",
+                    "hugepages-1Gi": "0",
+                    "hugepages-2Mi": "0",
+                    "memory": "528137652Ki",
+                    "pods": "110"
+                },
+                "conditions": [
+                    {
+                        "lastHeartbeatTime": "2026-12-07T21:28:04Z",
+                        "lastTransitionTime": "2026-12-07T21:28:04Z",
+                        "message": "Cilium is running on this node",
+                        "reason": "CiliumIsUp",
+                        "status": "False",
+                        "type": "NetworkUnavailable"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-07T23:23:59Z",
+                        "lastTransitionTime": "2026-12-07T21:27:29Z",
+                        "message": "kubelet has sufficient memory available",
+                        "reason": "KubeletHasSufficientMemory",
+                        "status": "False",
+                        "type": "MemoryPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-07T23:23:59Z",
+                        "lastTransitionTime": "2026-12-07T21:27:29Z",
+                        "message": "kubelet has no disk pressure",
+                        "reason": "KubeletHasNoDiskPressure",
+                        "status": "False",
+                        "type": "DiskPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-07T23:23:59Z",
+                        "lastTransitionTime": "2026-12-07T21:27:29Z",
+                        "message": "kubelet has sufficient PID available",
+                        "reason": "KubeletHasSufficientPID",
+                        "status": "False",
+                        "type": "PIDPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-07T23:23:59Z",
+                        "lastTransitionTime": "2026-12-07T21:27:59Z",
+                        "message": "kubelet is posting ready status",
+                        "reason": "KubeletReady",
+                        "status": "True",
+                        "type": "Ready"
+                    }
+                ],
+                "daemonEndpoints": {
+                    "kubeletEndpoint": {
+                        "Port": 10250
+                    }
+                },
+                "images": [
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/7bcl96bshrf84qkak5j60i932a8se43skz3l1/glance-api-image@sha256:e2302a3fcc1738da543daa9e2bfed34f79698ea55e90329d038b0342fff09986"
+                        ],
+                        "sizeBytes": 826918422
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/ebs3142hrttofbph7b3nwcdnxsnf9mj4cqefz/cinder-api-image@sha256:954dfd4e069ba642ed45bf7f1338027d848bea1f6dfb478dd34c905d5684b103",
+                            "registry.jujucharms.com/charm/ebs3142hrttofbph7b3nwcdnxsnf9mj4cqefz/cinder-scheduler-image@sha256:954dfd4e069ba642ed45bf7f1338027d848bea1f6dfb478dd34c905d5684b103"
+                        ],
+                        "sizeBytes": 780674326
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/ctws3sfxf7i2j12tvw9obbkcq9q0576tozepc/horizon-image@sha256:b3588fcf88c41c3ce2bde1dad037e6cc8e56a198f13e9fced5186213230f3c94"
+                        ],
+                        "sizeBytes": 648721833
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/hyn7tmdxrcl650kyzozombx0re0xtmqs378xi/neutron-server-image@sha256:8c2e03b04cce855c431130102ff9f6c2b271d4ac5b3dd6b8f7651b5599aba6cb"
+                        ],
+                        "sizeBytes": 521285286
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/68mxyvezznh1q7itiq4fg25lv5j5bod890rug/keystone-image@sha256:56d7eb3e7c74847eebd6299f67819aaff4b6845e92a9b86711b1afcef0ecabcd"
+                        ],
+                        "sizeBytes": 454847949
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/6ee1n7u7d1hsnllu86zrjwud33wbyqdrp8cg5/placement-api-image@sha256:927dac7f013e8a0a47a8c4cfcce7e0a92c5bf9d0593ab5283382e138404bd181"
+                        ],
+                        "sizeBytes": 409085570
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/cilium@sha256:d54aea85090d697a7420278c2290a588df4a0f964cd1feff0d35cc5c49969889",
+                            "ghcr.io/canonical/cilium:1.17.12-ck0-static"
+                        ],
+                        "sizeBytes": 289481662
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/kvq0v0ar36fu9jx5c3x2f22ov9o27i7r85p9a/rabbitmq-image@sha256:1d5a37e7494bf84d8018797fb19989998dc7298aaf1164acdd74bd96e61ca88a"
+                        ],
+                        "sizeBytes": 221519616
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/62ptdfbrjpw3n9tcnswjpart30jauc6wc5wbi/mysql-image@sha256:824b302484f83dbbd2cf4506f620a48e53f20053f6ff3c57aa6123e121705bfc",
+                            "registry.jujucharms.com/charm/g78qli3013qicvevb3oj4z8u0zhjod1agws2d/mysql-router-image@sha256:824b302484f83dbbd2cf4506f620a48e53f20053f6ff3c57aa6123e121705bfc"
+                        ],
+                        "sizeBytes": 218079866
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/cxpoxnvod1u9zuavqxnfmu8pseyhoa3d2np1q/nova-api-image@sha256:e32a41a9080c2cde9b3744eeb54aeac290f887016b7fa7876df46629fd4eb30d",
+                            "registry.jujucharms.com/charm/cxpoxnvod1u9zuavqxnfmu8pseyhoa3d2np1q/nova-conductor-image@sha256:e32a41a9080c2cde9b3744eeb54aeac290f887016b7fa7876df46629fd4eb30d",
+                            "registry.jujucharms.com/charm/cxpoxnvod1u9zuavqxnfmu8pseyhoa3d2np1q/nova-scheduler-image@sha256:e32a41a9080c2cde9b3744eeb54aeac290f887016b7fa7876df46629fd4eb30d",
+                            "registry.jujucharms.com/charm/cxpoxnvod1u9zuavqxnfmu8pseyhoa3d2np1q/nova-spiceproxy-image@sha256:e32a41a9080c2cde9b3744eeb54aeac290f887016b7fa7876df46629fd4eb30d"
+                        ],
+                        "sizeBytes": 210361726
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/jujud-operator@sha256:a825ac857ed7668098598b844e836feb4d2cbf38b3f41051fae798199c80c4c7",
+                            "ghcr.io/juju/jujud-operator:3.6.30"
+                        ],
+                        "sizeBytes": 187799820
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/6a0rnzywlucfo4rvn7y2aylcc19uaarnwsrge/ovn-nb-db-server-image@sha256:d64b9a680e9724556758e5fd323d04b1f154e3da5bbc97dbca9fbcfd6d6aea24",
+                            "registry.jujucharms.com/charm/6a0rnzywlucfo4rvn7y2aylcc19uaarnwsrge/ovn-northd-image@sha256:d64b9a680e9724556758e5fd323d04b1f154e3da5bbc97dbca9fbcfd6d6aea24",
+                            "registry.jujucharms.com/charm/6a0rnzywlucfo4rvn7y2aylcc19uaarnwsrge/ovn-sb-db-server-image@sha256:d64b9a680e9724556758e5fd323d04b1f154e3da5bbc97dbca9fbcfd6d6aea24",
+                            "registry.jujucharms.com/charm/l0cz4xi5v0335kaxbsyzeg48uiorm1qfybohq/ovn-sb-db-server-image@sha256:d64b9a680e9724556758e5fd323d04b1f154e3da5bbc97dbca9fbcfd6d6aea24"
+                        ],
+                        "sizeBytes": 159065275
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/3cs9bo6mym14ler2zuvzsnqcd8pvucf6cxvlw/traefik-image@sha256:d42fe019ab555a91ef937f5ae0342a134f494a819b8b28151f588d0e458abbb1"
+                        ],
+                        "sizeBytes": 94513426
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/rawfile-localpv@sha256:2b1e3d02cc8ac96059677ab1529c5db748cfac9ff1787a2ffa05a36923d55d67",
+                            "ghcr.io/canonical/rawfile-localpv:0.8.3-ck2"
+                        ],
+                        "sizeBytes": 83969855
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/metallb-speaker@sha256:887fefe4c6d5247ae4060338dc5240092b7402df50052e3c26069223803892b4",
+                            "ghcr.io/canonical/metallb-speaker:v0.14.9-ck8"
+                        ],
+                        "sizeBytes": 82513893
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/charm-base@sha256:0c174f152eb70a466ff02271119431e52d96ce5d85cf2251813fa17bfa658933",
+                            "ghcr.io/juju/charm-base:ubuntu-26.04"
+                        ],
+                        "sizeBytes": 78998818
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/charm-base@sha256:1dcd2bccfb5655397be8312d7683ae0ae1be66cd37215ce52b392d66a3c49f68",
+                            "ghcr.io/juju/charm-base:ubuntu-24.04"
+                        ],
+                        "sizeBytes": 59689544
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/charm-base@sha256:5bba3c122bd5509bbc44e1e517364192a0ab20715a4150ec29fc2376ef14205d",
+                            "ghcr.io/juju/charm-base:ubuntu-22.04"
+                        ],
+                        "sizeBytes": 54600713
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/coredns@sha256:5a55e984b31c6307b9706b2ef6197029eabab191b5d036e987b4832bd3b48953",
+                            "ghcr.io/canonical/coredns:1.12.4-ck0"
+                        ],
+                        "sizeBytes": 48517704
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-provisioner@sha256:7b9cdb5830d01bda96111b4f138dbddcc01eed2f95aa980a404c45a042d60a10",
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-provisioner:v5.0.2"
+                        ],
+                        "sizeBytes": 30330584
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-snapshotter@sha256:5f051159c95fd13b0b518436cb20808862d2f7f95f45e036da4242f3416befe4",
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-snapshotter:v8.0.2"
+                        ],
+                        "sizeBytes": 28513566
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-node-driver-registrar@sha256:f25af73ee708ff9c82595ae99493cdef9295bd96953366cddf36305f82555dac",
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-node-driver-registrar:v2.10.1"
+                        ],
+                        "sizeBytes": 10984895
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/pause@sha256:ee6521f290b2168b6e0935a181d4cff9be1ac3f505666ef0e3c98fae8199917a",
+                            "ghcr.io/canonical/k8s-snap/pause:3.10"
+                        ],
+                        "sizeBytes": 320368
+                    }
+                ],
+                "nodeInfo": {
+                    "architecture": "amd64",
+                    "bootID": "af10b0d9-8be6-4196-8149-3cbc54124809",
+                    "containerRuntimeVersion": "containerd://1.6.39",
+                    "kernelVersion": "6.8.0-155-generic",
+                    "kubeProxyVersion": "v1.32.13",
+                    "kubeletVersion": "v1.32.13",
+                    "machineID": "4be6b56f0b0b403ba65ab69b99d1d3d8",
+                    "operatingSystem": "linux",
+                    "osImage": "Ubuntu 24.04.5 LTS",
+                    "systemUUID": "36383738-3531-5a43-3230-313430355348"
+                }
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Node",
+            "metadata": {
+                "annotations": {
+                    "csi.volume.kubernetes.io/nodeid": "{\"rawfile.csi.openebs.io\":\"rebbi\"}",
+                    "k8sd.io/version": "{\"revision\":\"5279\",\"kubernetesVersion\":\"1.32.13\"}",
+                    "node.alpha.kubernetes.io/ttl": "0",
+                    "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+                },
+                "creationTimestamp": "2026-12-07T22:08:31Z",
+                "labels": {
+                    "beta.kubernetes.io/arch": "amd64",
+                    "beta.kubernetes.io/os": "linux",
+                    "hostname": "rebbi",
+                    "juju-application": "k8s",
+                    "juju-charm": "k8s",
+                    "k8sd.io/role": "control-plane",
+                    "kubernetes.io/arch": "amd64",
+                    "kubernetes.io/hostname": "rebbi",
+                    "kubernetes.io/os": "linux",
+                    "node-role.kubernetes.io/control-plane": "",
+                    "node-role.kubernetes.io/worker": "",
+                    "sunbeam/deployment": "chief-grouse",
+                    "sunbeam/hostname": "rebbi.maas"
+                },
+                "name": "rebbi",
+                "resourceVersion": "36588",
+                "uid": "11019775-5abb-4d70-bf78-241f52f76084"
+            },
+            "spec": {},
+            "status": {
+                "addresses": [
+                    {
+                        "address": "10.233.110.12",
+                        "type": "InternalIP"
+                    },
+                    {
+                        "address": "rebbi",
+                        "type": "Hostname"
+                    }
+                ],
+                "allocatable": {
+                    "cpu": "128",
+                    "ephemeral-storage": "920281152Ki",
+                    "hugepages-1Gi": "0",
+                    "hugepages-2Mi": "0",
+                    "memory": "528075856Ki",
+                    "pods": "110"
+                },
+                "capacity": {
+                    "cpu": "128",
+                    "ephemeral-storage": "921329728Ki",
+                    "hugepages-1Gi": "0",
+                    "hugepages-2Mi": "0",
+                    "memory": "528178256Ki",
+                    "pods": "110"
+                },
+                "conditions": [
+                    {
+                        "lastHeartbeatTime": "2026-12-07T22:15:09Z",
+                        "lastTransitionTime": "2026-12-07T22:15:09Z",
+                        "message": "Cilium is running on this node",
+                        "reason": "CiliumIsUp",
+                        "status": "False",
+                        "type": "NetworkUnavailable"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-07T23:19:38Z",
+                        "lastTransitionTime": "2026-12-07T22:08:31Z",
+                        "message": "kubelet has sufficient memory available",
+                        "reason": "KubeletHasSufficientMemory",
+                        "status": "False",
+                        "type": "MemoryPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-07T23:19:38Z",
+                        "lastTransitionTime": "2026-12-07T22:08:31Z",
+                        "message": "kubelet has no disk pressure",
+                        "reason": "KubeletHasNoDiskPressure",
+                        "status": "False",
+                        "type": "DiskPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-07T23:19:38Z",
+                        "lastTransitionTime": "2026-12-07T22:08:31Z",
+                        "message": "kubelet has sufficient PID available",
+                        "reason": "KubeletHasSufficientPID",
+                        "status": "False",
+                        "type": "PIDPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-07T23:19:38Z",
+                        "lastTransitionTime": "2026-12-07T22:08:54Z",
+                        "message": "kubelet is posting ready status",
+                        "reason": "KubeletReady",
+                        "status": "True",
+                        "type": "Ready"
+                    }
+                ],
+                "daemonEndpoints": {
+                    "kubeletEndpoint": {
+                        "Port": 10250
+                    }
+                },
+                "images": [
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/7bcl96bshrf84qkak5j60i932a8se43skz3l1/glance-api-image@sha256:e2302a3fcc1738da543daa9e2bfed34f79698ea55e90329d038b0342fff09986"
+                        ],
+                        "sizeBytes": 826918422
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/ebs3142hrttofbph7b3nwcdnxsnf9mj4cqefz/cinder-api-image@sha256:954dfd4e069ba642ed45bf7f1338027d848bea1f6dfb478dd34c905d5684b103",
+                            "registry.jujucharms.com/charm/ebs3142hrttofbph7b3nwcdnxsnf9mj4cqefz/cinder-scheduler-image@sha256:954dfd4e069ba642ed45bf7f1338027d848bea1f6dfb478dd34c905d5684b103"
+                        ],
+                        "sizeBytes": 780674326
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/ctws3sfxf7i2j12tvw9obbkcq9q0576tozepc/horizon-image@sha256:b3588fcf88c41c3ce2bde1dad037e6cc8e56a198f13e9fced5186213230f3c94"
+                        ],
+                        "sizeBytes": 648721833
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/hyn7tmdxrcl650kyzozombx0re0xtmqs378xi/neutron-server-image@sha256:8c2e03b04cce855c431130102ff9f6c2b271d4ac5b3dd6b8f7651b5599aba6cb"
+                        ],
+                        "sizeBytes": 521285286
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/68mxyvezznh1q7itiq4fg25lv5j5bod890rug/keystone-image@sha256:56d7eb3e7c74847eebd6299f67819aaff4b6845e92a9b86711b1afcef0ecabcd"
+                        ],
+                        "sizeBytes": 454847949
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/6ee1n7u7d1hsnllu86zrjwud33wbyqdrp8cg5/placement-api-image@sha256:927dac7f013e8a0a47a8c4cfcce7e0a92c5bf9d0593ab5283382e138404bd181"
+                        ],
+                        "sizeBytes": 409085570
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/cilium@sha256:d54aea85090d697a7420278c2290a588df4a0f964cd1feff0d35cc5c49969889",
+                            "ghcr.io/canonical/cilium:1.17.12-ck0-static"
+                        ],
+                        "sizeBytes": 289481662
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/kvq0v0ar36fu9jx5c3x2f22ov9o27i7r85p9a/rabbitmq-image@sha256:1d5a37e7494bf84d8018797fb19989998dc7298aaf1164acdd74bd96e61ca88a"
+                        ],
+                        "sizeBytes": 221519616
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/62ptdfbrjpw3n9tcnswjpart30jauc6wc5wbi/mysql-image@sha256:824b302484f83dbbd2cf4506f620a48e53f20053f6ff3c57aa6123e121705bfc",
+                            "registry.jujucharms.com/charm/g78qli3013qicvevb3oj4z8u0zhjod1agws2d/mysql-router-image@sha256:824b302484f83dbbd2cf4506f620a48e53f20053f6ff3c57aa6123e121705bfc"
+                        ],
+                        "sizeBytes": 218079866
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/cxpoxnvod1u9zuavqxnfmu8pseyhoa3d2np1q/nova-api-image@sha256:e32a41a9080c2cde9b3744eeb54aeac290f887016b7fa7876df46629fd4eb30d",
+                            "registry.jujucharms.com/charm/cxpoxnvod1u9zuavqxnfmu8pseyhoa3d2np1q/nova-conductor-image@sha256:e32a41a9080c2cde9b3744eeb54aeac290f887016b7fa7876df46629fd4eb30d",
+                            "registry.jujucharms.com/charm/cxpoxnvod1u9zuavqxnfmu8pseyhoa3d2np1q/nova-scheduler-image@sha256:e32a41a9080c2cde9b3744eeb54aeac290f887016b7fa7876df46629fd4eb30d",
+                            "registry.jujucharms.com/charm/cxpoxnvod1u9zuavqxnfmu8pseyhoa3d2np1q/nova-spiceproxy-image@sha256:e32a41a9080c2cde9b3744eeb54aeac290f887016b7fa7876df46629fd4eb30d"
+                        ],
+                        "sizeBytes": 210361726
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/jujud-operator@sha256:a825ac857ed7668098598b844e836feb4d2cbf38b3f41051fae798199c80c4c7",
+                            "ghcr.io/juju/jujud-operator:3.6.30"
+                        ],
+                        "sizeBytes": 187799820
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/6a0rnzywlucfo4rvn7y2aylcc19uaarnwsrge/ovn-nb-db-server-image@sha256:d64b9a680e9724556758e5fd323d04b1f154e3da5bbc97dbca9fbcfd6d6aea24",
+                            "registry.jujucharms.com/charm/6a0rnzywlucfo4rvn7y2aylcc19uaarnwsrge/ovn-northd-image@sha256:d64b9a680e9724556758e5fd323d04b1f154e3da5bbc97dbca9fbcfd6d6aea24",
+                            "registry.jujucharms.com/charm/6a0rnzywlucfo4rvn7y2aylcc19uaarnwsrge/ovn-sb-db-server-image@sha256:d64b9a680e9724556758e5fd323d04b1f154e3da5bbc97dbca9fbcfd6d6aea24",
+                            "registry.jujucharms.com/charm/l0cz4xi5v0335kaxbsyzeg48uiorm1qfybohq/ovn-sb-db-server-image@sha256:d64b9a680e9724556758e5fd323d04b1f154e3da5bbc97dbca9fbcfd6d6aea24"
+                        ],
+                        "sizeBytes": 159065275
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/3cs9bo6mym14ler2zuvzsnqcd8pvucf6cxvlw/traefik-image@sha256:d42fe019ab555a91ef937f5ae0342a134f494a819b8b28151f588d0e458abbb1"
+                        ],
+                        "sizeBytes": 94513426
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/rawfile-localpv@sha256:2b1e3d02cc8ac96059677ab1529c5db748cfac9ff1787a2ffa05a36923d55d67",
+                            "ghcr.io/canonical/rawfile-localpv:0.8.3-ck2"
+                        ],
+                        "sizeBytes": 83969855
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/metallb-speaker@sha256:887fefe4c6d5247ae4060338dc5240092b7402df50052e3c26069223803892b4",
+                            "ghcr.io/canonical/metallb-speaker:v0.14.9-ck8"
+                        ],
+                        "sizeBytes": 82513893
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/charm-base@sha256:0c174f152eb70a466ff02271119431e52d96ce5d85cf2251813fa17bfa658933",
+                            "ghcr.io/juju/charm-base:ubuntu-26.04"
+                        ],
+                        "sizeBytes": 78998818
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/charm-base@sha256:1dcd2bccfb5655397be8312d7683ae0ae1be66cd37215ce52b392d66a3c49f68",
+                            "ghcr.io/juju/charm-base:ubuntu-24.04"
+                        ],
+                        "sizeBytes": 59689544
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/metallb-controller@sha256:b2d7212af9e6a6b970038c2a1960db49bb25cdcbbfe11d75319853c987306cde",
+                            "ghcr.io/canonical/metallb-controller:v0.14.9-ck8"
+                        ],
+                        "sizeBytes": 54631004
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/charm-base@sha256:5bba3c122bd5509bbc44e1e517364192a0ab20715a4150ec29fc2376ef14205d",
+                            "ghcr.io/juju/charm-base:ubuntu-22.04"
+                        ],
+                        "sizeBytes": 54600713
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/coredns@sha256:5a55e984b31c6307b9706b2ef6197029eabab191b5d036e987b4832bd3b48953",
+                            "ghcr.io/canonical/coredns:1.12.4-ck0"
+                        ],
+                        "sizeBytes": 48517704
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/metrics-server@sha256:eb1f103c4ec4f6ea3e58f84948de9e72bcff9e27db5fa5b8f4c16ca12a58c102",
+                            "ghcr.io/canonical/metrics-server:0.7.2-ck7"
+                        ],
+                        "sizeBytes": 43217052
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-provisioner@sha256:7b9cdb5830d01bda96111b4f138dbddcc01eed2f95aa980a404c45a042d60a10",
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-provisioner:v5.0.2"
+                        ],
+                        "sizeBytes": 30330584
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-snapshotter@sha256:5f051159c95fd13b0b518436cb20808862d2f7f95f45e036da4242f3416befe4",
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-snapshotter:v8.0.2"
+                        ],
+                        "sizeBytes": 28513566
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-node-driver-registrar@sha256:f25af73ee708ff9c82595ae99493cdef9295bd96953366cddf36305f82555dac",
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-node-driver-registrar:v2.10.1"
+                        ],
+                        "sizeBytes": 10984895
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/pause@sha256:ee6521f290b2168b6e0935a181d4cff9be1ac3f505666ef0e3c98fae8199917a",
+                            "ghcr.io/canonical/k8s-snap/pause:3.10"
+                        ],
+                        "sizeBytes": 320368
+                    }
+                ],
+                "nodeInfo": {
+                    "architecture": "amd64",
+                    "bootID": "24f15c43-1a1b-40d2-82ba-dd7ce85ac4e3",
+                    "containerRuntimeVersion": "containerd://1.6.39",
+                    "kernelVersion": "6.8.0-155-generic",
+                    "kubeProxyVersion": "v1.32.13",
+                    "kubeletVersion": "v1.32.13",
+                    "machineID": "e9fe72bb9d054a7cbd993c4eb9c31df7",
+                    "operatingSystem": "linux",
+                    "osImage": "Ubuntu 24.04.5 LTS",
+                    "systemUUID": "36077102-fe51-11ee-8903-bceca0ecff0c"
+                }
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Node",
+            "metadata": {
+                "annotations": {
+                    "csi.volume.kubernetes.io/nodeid": "{\"rawfile.csi.openebs.io\":\"vlacq\"}",
+                    "k8sd.io/version": "{\"revision\":\"5279\",\"kubernetesVersion\":\"1.32.13\"}",
+                    "node.alpha.kubernetes.io/ttl": "0",
+                    "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+                },
+                "creationTimestamp": "2026-12-07T20:38:19Z",
+                "labels": {
+                    "beta.kubernetes.io/arch": "amd64",
+                    "beta.kubernetes.io/os": "linux",
+                    "hostname": "vlacq",
+                    "juju-application": "k8s",
+                    "juju-charm": "k8s",
+                    "k8sd.io/role": "control-plane",
+                    "kubernetes.io/arch": "amd64",
+                    "kubernetes.io/hostname": "vlacq",
+                    "kubernetes.io/os": "linux",
+                    "node-role.kubernetes.io/control-plane": "",
+                    "node-role.kubernetes.io/worker": "",
+                    "sunbeam/deployment": "chief-grouse",
+                    "sunbeam/hostname": "vlacq.maas"
+                },
+                "name": "vlacq",
+                "resourceVersion": "35347",
+                "uid": "02cf9391-da6f-49b6-b700-5b34aa99b883"
+            },
+            "spec": {
+                "taints": [
+                    {
+                        "effect": "NoSchedule",
+                        "key": "node.kubernetes.io/unreachable",
+                        "timeAdded": "2026-12-07T23:09:44Z"
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "timeAdded": "2026-12-07T23:13:20Z"
+                    }
+                ]
+            },
+            "status": {
+                "addresses": [
+                    {
+                        "address": "10.233.110.11",
+                        "type": "InternalIP"
+                    },
+                    {
+                        "address": "vlacq",
+                        "type": "Hostname"
+                    }
+                ],
+                "allocatable": {
+                    "cpu": "128",
+                    "ephemeral-storage": "920281152Ki",
+                    "hugepages-1Gi": "0",
+                    "hugepages-2Mi": "0",
+                    "memory": "528043208Ki",
+                    "pods": "110"
+                },
+                "capacity": {
+                    "cpu": "128",
+                    "ephemeral-storage": "921329728Ki",
+                    "hugepages-1Gi": "0",
+                    "hugepages-2Mi": "0",
+                    "memory": "528145608Ki",
+                    "pods": "110"
+                },
+                "conditions": [
+                    {
+                        "lastHeartbeatTime": "2026-12-07T20:39:12Z",
+                        "lastTransitionTime": "2026-12-07T20:39:12Z",
+                        "message": "Cilium is running on this node",
+                        "reason": "CiliumIsUp",
+                        "status": "False",
+                        "type": "NetworkUnavailable"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-07T23:07:04Z",
+                        "lastTransitionTime": "2026-12-07T23:09:44Z",
+                        "message": "Kubelet stopped posting node status.",
+                        "reason": "NodeStatusUnknown",
+                        "status": "Unknown",
+                        "type": "MemoryPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-07T23:07:04Z",
+                        "lastTransitionTime": "2026-12-07T23:09:44Z",
+                        "message": "Kubelet stopped posting node status.",
+                        "reason": "NodeStatusUnknown",
+                        "status": "Unknown",
+                        "type": "DiskPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-07T23:07:04Z",
+                        "lastTransitionTime": "2026-12-07T23:09:44Z",
+                        "message": "Kubelet stopped posting node status.",
+                        "reason": "NodeStatusUnknown",
+                        "status": "Unknown",
+                        "type": "PIDPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-12-07T23:07:04Z",
+                        "lastTransitionTime": "2026-12-07T23:09:44Z",
+                        "message": "Kubelet stopped posting node status.",
+                        "reason": "NodeStatusUnknown",
+                        "status": "Unknown",
+                        "type": "Ready"
+                    }
+                ],
+                "daemonEndpoints": {
+                    "kubeletEndpoint": {
+                        "Port": 10250
+                    }
+                },
+                "images": [
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/7bcl96bshrf84qkak5j60i932a8se43skz3l1/glance-api-image@sha256:e2302a3fcc1738da543daa9e2bfed34f79698ea55e90329d038b0342fff09986"
+                        ],
+                        "sizeBytes": 826918422
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/ebs3142hrttofbph7b3nwcdnxsnf9mj4cqefz/cinder-api-image@sha256:954dfd4e069ba642ed45bf7f1338027d848bea1f6dfb478dd34c905d5684b103",
+                            "registry.jujucharms.com/charm/ebs3142hrttofbph7b3nwcdnxsnf9mj4cqefz/cinder-scheduler-image@sha256:954dfd4e069ba642ed45bf7f1338027d848bea1f6dfb478dd34c905d5684b103"
+                        ],
+                        "sizeBytes": 780674326
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/ctws3sfxf7i2j12tvw9obbkcq9q0576tozepc/horizon-image@sha256:b3588fcf88c41c3ce2bde1dad037e6cc8e56a198f13e9fced5186213230f3c94"
+                        ],
+                        "sizeBytes": 648721833
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/hyn7tmdxrcl650kyzozombx0re0xtmqs378xi/neutron-server-image@sha256:8c2e03b04cce855c431130102ff9f6c2b271d4ac5b3dd6b8f7651b5599aba6cb"
+                        ],
+                        "sizeBytes": 521285286
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/68mxyvezznh1q7itiq4fg25lv5j5bod890rug/keystone-image@sha256:56d7eb3e7c74847eebd6299f67819aaff4b6845e92a9b86711b1afcef0ecabcd"
+                        ],
+                        "sizeBytes": 454847949
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/6ee1n7u7d1hsnllu86zrjwud33wbyqdrp8cg5/placement-api-image@sha256:927dac7f013e8a0a47a8c4cfcce7e0a92c5bf9d0593ab5283382e138404bd181"
+                        ],
+                        "sizeBytes": 409085570
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/cilium@sha256:d54aea85090d697a7420278c2290a588df4a0f964cd1feff0d35cc5c49969889",
+                            "ghcr.io/canonical/cilium:1.17.12-ck0-static"
+                        ],
+                        "sizeBytes": 289481662
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/kvq0v0ar36fu9jx5c3x2f22ov9o27i7r85p9a/rabbitmq-image@sha256:1d5a37e7494bf84d8018797fb19989998dc7298aaf1164acdd74bd96e61ca88a"
+                        ],
+                        "sizeBytes": 221519616
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/62ptdfbrjpw3n9tcnswjpart30jauc6wc5wbi/mysql-image@sha256:824b302484f83dbbd2cf4506f620a48e53f20053f6ff3c57aa6123e121705bfc",
+                            "registry.jujucharms.com/charm/g78qli3013qicvevb3oj4z8u0zhjod1agws2d/mysql-router-image@sha256:824b302484f83dbbd2cf4506f620a48e53f20053f6ff3c57aa6123e121705bfc"
+                        ],
+                        "sizeBytes": 218079866
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/cxpoxnvod1u9zuavqxnfmu8pseyhoa3d2np1q/nova-api-image@sha256:e32a41a9080c2cde9b3744eeb54aeac290f887016b7fa7876df46629fd4eb30d",
+                            "registry.jujucharms.com/charm/cxpoxnvod1u9zuavqxnfmu8pseyhoa3d2np1q/nova-conductor-image@sha256:e32a41a9080c2cde9b3744eeb54aeac290f887016b7fa7876df46629fd4eb30d",
+                            "registry.jujucharms.com/charm/cxpoxnvod1u9zuavqxnfmu8pseyhoa3d2np1q/nova-scheduler-image@sha256:e32a41a9080c2cde9b3744eeb54aeac290f887016b7fa7876df46629fd4eb30d",
+                            "registry.jujucharms.com/charm/cxpoxnvod1u9zuavqxnfmu8pseyhoa3d2np1q/nova-spiceproxy-image@sha256:e32a41a9080c2cde9b3744eeb54aeac290f887016b7fa7876df46629fd4eb30d"
+                        ],
+                        "sizeBytes": 210361726
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/jujud-operator@sha256:a825ac857ed7668098598b844e836feb4d2cbf38b3f41051fae798199c80c4c7",
+                            "ghcr.io/juju/jujud-operator:3.6.30"
+                        ],
+                        "sizeBytes": 187799820
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/juju-db@sha256:9acca8652a29cbbb87e3f7e2f71d95015a9fdb2b10de6838944029dedcef68b6",
+                            "ghcr.io/juju/juju-db:4.4.30"
+                        ],
+                        "sizeBytes": 177817841
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/6a0rnzywlucfo4rvn7y2aylcc19uaarnwsrge/ovn-nb-db-server-image@sha256:d64b9a680e9724556758e5fd323d04b1f154e3da5bbc97dbca9fbcfd6d6aea24",
+                            "registry.jujucharms.com/charm/6a0rnzywlucfo4rvn7y2aylcc19uaarnwsrge/ovn-northd-image@sha256:d64b9a680e9724556758e5fd323d04b1f154e3da5bbc97dbca9fbcfd6d6aea24",
+                            "registry.jujucharms.com/charm/6a0rnzywlucfo4rvn7y2aylcc19uaarnwsrge/ovn-sb-db-server-image@sha256:d64b9a680e9724556758e5fd323d04b1f154e3da5bbc97dbca9fbcfd6d6aea24",
+                            "registry.jujucharms.com/charm/l0cz4xi5v0335kaxbsyzeg48uiorm1qfybohq/ovn-sb-db-server-image@sha256:d64b9a680e9724556758e5fd323d04b1f154e3da5bbc97dbca9fbcfd6d6aea24"
+                        ],
+                        "sizeBytes": 159065275
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/cilium-operator-generic@sha256:985f1919378554752e10f86d60383e3df2caf69394ad584c16c3ab9456921b44",
+                            "ghcr.io/canonical/cilium-operator-generic:1.17.12-ck0-static"
+                        ],
+                        "sizeBytes": 102215907
+                    },
+                    {
+                        "names": [
+                            "registry.jujucharms.com/charm/3cs9bo6mym14ler2zuvzsnqcd8pvucf6cxvlw/traefik-image@sha256:d42fe019ab555a91ef937f5ae0342a134f494a819b8b28151f588d0e458abbb1"
+                        ],
+                        "sizeBytes": 94513426
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/rawfile-localpv@sha256:2b1e3d02cc8ac96059677ab1529c5db748cfac9ff1787a2ffa05a36923d55d67",
+                            "ghcr.io/canonical/rawfile-localpv:0.8.3-ck2"
+                        ],
+                        "sizeBytes": 83969855
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/metallb-speaker@sha256:887fefe4c6d5247ae4060338dc5240092b7402df50052e3c26069223803892b4",
+                            "ghcr.io/canonical/metallb-speaker:v0.14.9-ck8"
+                        ],
+                        "sizeBytes": 82513893
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/charm-base@sha256:0c174f152eb70a466ff02271119431e52d96ce5d85cf2251813fa17bfa658933",
+                            "ghcr.io/juju/charm-base:ubuntu-26.04"
+                        ],
+                        "sizeBytes": 78998818
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/charm-base@sha256:1dcd2bccfb5655397be8312d7683ae0ae1be66cd37215ce52b392d66a3c49f68",
+                            "ghcr.io/juju/charm-base:ubuntu-24.04"
+                        ],
+                        "sizeBytes": 59689544
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/metallb-controller@sha256:b2d7212af9e6a6b970038c2a1960db49bb25cdcbbfe11d75319853c987306cde",
+                            "ghcr.io/canonical/metallb-controller:v0.14.9-ck8"
+                        ],
+                        "sizeBytes": 54631004
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/juju/charm-base@sha256:5bba3c122bd5509bbc44e1e517364192a0ab20715a4150ec29fc2376ef14205d",
+                            "ghcr.io/juju/charm-base:ubuntu-22.04"
+                        ],
+                        "sizeBytes": 54600713
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/coredns@sha256:5a55e984b31c6307b9706b2ef6197029eabab191b5d036e987b4832bd3b48953",
+                            "ghcr.io/canonical/coredns:1.12.4-ck0"
+                        ],
+                        "sizeBytes": 48517704
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/metrics-server@sha256:eb1f103c4ec4f6ea3e58f84948de9e72bcff9e27db5fa5b8f4c16ca12a58c102",
+                            "ghcr.io/canonical/metrics-server:0.7.2-ck7"
+                        ],
+                        "sizeBytes": 43217052
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-provisioner@sha256:7b9cdb5830d01bda96111b4f138dbddcc01eed2f95aa980a404c45a042d60a10",
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-provisioner:v5.0.2"
+                        ],
+                        "sizeBytes": 30330584
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-resizer@sha256:be6a7de1d43dba90710b61bd3d0d8f568654a6adadaeea9188cf4cd3554cbb87",
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-resizer:v1.11.2"
+                        ],
+                        "sizeBytes": 29139670
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-snapshotter@sha256:5f051159c95fd13b0b518436cb20808862d2f7f95f45e036da4242f3416befe4",
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-snapshotter:v8.0.2"
+                        ],
+                        "sizeBytes": 28513566
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-node-driver-registrar@sha256:f25af73ee708ff9c82595ae99493cdef9295bd96953366cddf36305f82555dac",
+                            "ghcr.io/canonical/k8s-snap/sig-storage/csi-node-driver-registrar:v2.10.1"
+                        ],
+                        "sizeBytes": 10984895
+                    },
+                    {
+                        "names": [
+                            "ghcr.io/canonical/k8s-snap/pause@sha256:ee6521f290b2168b6e0935a181d4cff9be1ac3f505666ef0e3c98fae8199917a",
+                            "ghcr.io/canonical/k8s-snap/pause:3.10"
+                        ],
+                        "sizeBytes": 320368
+                    }
+                ],
+                "nodeInfo": {
+                    "architecture": "amd64",
+                    "bootID": "cbc1030d-1c3d-4f48-ab64-7f31303da74d",
+                    "containerRuntimeVersion": "containerd://1.6.39",
+                    "kernelVersion": "6.8.0-155-generic",
+                    "kubeProxyVersion": "v1.32.13",
+                    "kubeletVersion": "v1.32.13",
+                    "machineID": "4eea903f806c402a849409b3df247ef2",
+                    "operatingSystem": "linux",
+                    "osImage": "Ubuntu 24.04.5 LTS",
+                    "systemUUID": "36383738-3531-5a43-3239-343530485a44"
+                }
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

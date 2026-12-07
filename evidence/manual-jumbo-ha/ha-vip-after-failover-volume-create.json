@@ -1,0 +1,59 @@
+{
+  "phase": "ha-vip-after-failover",
+  "name": "nexojumbo-ha-vip-after-failover",
+  "started_utc": "2026-12-07T23:14:22.395704+00:00",
+  "recovered_api_checks": [
+    {
+      "started_utc": "2026-12-07T23:14:22.395965+00:00",
+      "finished_utc": "2026-12-07T23:14:23.895454+00:00",
+      "returncode": 0,
+      "stdout": "[\n  {\n    \"ID\": \"207753726d354c3eb9b9c845dbdbe4a6\",\n    \"Name\": \"glance\",\n    \"Type\": \"image\"\n  },\n  {\n    \"ID\": \"48b825732d9c413892c4dbd3a206e033\",\n    \"Name\": \"swift\",\n    \"Type\": \"object-store\"\n  },\n  {\n    \"ID\": \"59237af4fbec44d49d67bcc7a8fa9e08\",\n    \"Name\": \"placement\",\n    \"Type\": \"placement\"\n  },\n  {\n    \"ID\": \"a0ed2b3693324584a4586fc86a7addbc\",\n    \"Name\": \"cinder\",\n    \"Type\": \"block-storage\"\n  },\n  {\n    \"ID\": \"a9382d1298d04ad4ba845498b6ca9cbd\",\n    \"Name\": \"s3\",\n    \"Type\": \"s3\"\n  },\n  {\n    \"ID\": \"b64aed3c84ef4520ae352d6b21324629\",\n    \"Name\": \"cinderv3\",\n    \"Type\": \"volumev3\"\n  },\n  {\n    \"ID\": \"bfea30a92c1f4d5fb28daeb8017254b3\",\n    \"Name\": \"keystone\",\n    \"Type\": \"identity\"\n  },\n  {\n    \"ID\": \"d08dd73dbc16484c99089bc05c8975c3\",\n    \"Name\": \"nova\",\n    \"Type\": \"compute\"\n  },\n  {\n    \"ID\": \"d6ba24f3d0374470a4eaaca0fa58ade5\",\n    \"Name\": \"neutron\",\n    \"Type\": \"network\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "started_utc": "2026-12-07T23:14:23.896061+00:00",
+      "finished_utc": "2026-12-07T23:14:25.396056+00:00",
+      "returncode": 0,
+      "stdout": "[\n  {\n    \"ID\": \"207753726d354c3eb9b9c845dbdbe4a6\",\n    \"Name\": \"glance\",\n    \"Type\": \"image\"\n  },\n  {\n    \"ID\": \"48b825732d9c413892c4dbd3a206e033\",\n    \"Name\": \"swift\",\n    \"Type\": \"object-store\"\n  },\n  {\n    \"ID\": \"59237af4fbec44d49d67bcc7a8fa9e08\",\n    \"Name\": \"placement\",\n    \"Type\": \"placement\"\n  },\n  {\n    \"ID\": \"a0ed2b3693324584a4586fc86a7addbc\",\n    \"Name\": \"cinder\",\n    \"Type\": \"block-storage\"\n  },\n  {\n    \"ID\": \"a9382d1298d04ad4ba845498b6ca9cbd\",\n    \"Name\": \"s3\",\n    \"Type\": \"s3\"\n  },\n  {\n    \"ID\": \"b64aed3c84ef4520ae352d6b21324629\",\n    \"Name\": \"cinderv3\",\n    \"Type\": \"volumev3\"\n  },\n  {\n    \"ID\": \"bfea30a92c1f4d5fb28daeb8017254b3\",\n    \"Name\": \"keystone\",\n    \"Type\": \"identity\"\n  },\n  {\n    \"ID\": \"d08dd73dbc16484c99089bc05c8975c3\",\n    \"Name\": \"nova\",\n    \"Type\": \"compute\"\n  },\n  {\n    \"ID\": \"d6ba24f3d0374470a4eaaca0fa58ade5\",\n    \"Name\": \"neutron\",\n    \"Type\": \"network\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "started_utc": "2026-12-07T23:14:25.396749+00:00",
+      "finished_utc": "2026-12-07T23:14:27.164736+00:00",
+      "returncode": 0,
+      "stdout": "[\n  {\n    \"ID\": \"207753726d354c3eb9b9c845dbdbe4a6\",\n    \"Name\": \"glance\",\n    \"Type\": \"image\"\n  },\n  {\n    \"ID\": \"48b825732d9c413892c4dbd3a206e033\",\n    \"Name\": \"swift\",\n    \"Type\": \"object-store\"\n  },\n  {\n    \"ID\": \"59237af4fbec44d49d67bcc7a8fa9e08\",\n    \"Name\": \"placement\",\n    \"Type\": \"placement\"\n  },\n  {\n    \"ID\": \"a0ed2b3693324584a4586fc86a7addbc\",\n    \"Name\": \"cinder\",\n    \"Type\": \"block-storage\"\n  },\n  {\n    \"ID\": \"a9382d1298d04ad4ba845498b6ca9cbd\",\n    \"Name\": \"s3\",\n    \"Type\": \"s3\"\n  },\n  {\n    \"ID\": \"b64aed3c84ef4520ae352d6b21324629\",\n    \"Name\": \"cinderv3\",\n    \"Type\": \"volumev3\"\n  },\n  {\n    \"ID\": \"bfea30a92c1f4d5fb28daeb8017254b3\",\n    \"Name\": \"keystone\",\n    \"Type\": \"identity\"\n  },\n  {\n    \"ID\": \"d08dd73dbc16484c99089bc05c8975c3\",\n    \"Name\": \"nova\",\n    \"Type\": \"compute\"\n  },\n  {\n    \"ID\": \"d6ba24f3d0374470a4eaaca0fa58ade5\",\n    \"Name\": \"neutron\",\n    \"Type\": \"network\"\n  }\n]\n",
+      "stderr": ""
+    }
+  ],
+  "host_before_create": {
+    "started_utc": "2026-12-07T23:14:33.172644+00:00",
+    "finished_utc": "2026-12-07T23:14:35.176885+00:00",
+    "returncode": 1,
+    "stdout": "PING 10.241.5.38 (10.241.5.38) 56(84) bytes of data.\n\n--- 10.241.5.38 ping statistics ---\n1 packets transmitted, 0 received, 100% packet loss, time 0ms\n\n",
+    "stderr": ""
+  },
+  "create": {
+    "started_utc": "2026-12-07T23:14:35.176913+00:00",
+    "finished_utc": "2026-12-07T23:14:42.344915+00:00",
+    "returncode": 0,
+    "stdout": "{\n  \"attachments\": [],\n  \"availability_zone\": \"nova\",\n  \"bootable\": \"false\",\n  \"consistencygroup_id\": null,\n  \"created_at\": \"2026-12-07T23:14:37.123845\",\n  \"description\": null,\n  \"encrypted\": false,\n  \"id\": \"1f643afa-bd3a-41fc-ad0a-5399a28f5f6d\",\n  \"migration_status\": null,\n  \"multiattach\": false,\n  \"name\": \"nexojumbo-ha-vip-after-failover\",\n  \"properties\": {},\n  \"replication_status\": null,\n  \"size\": 1,\n  \"snapshot_id\": null,\n  \"source_volid\": null,\n  \"status\": \"creating\",\n  \"type\": \"__DEFAULT__\",\n  \"updated_at\": null,\n  \"user_id\": \"fbaa207e7bcb419d8c3c8436a228b693\"\n}\n",
+    "stderr": ""
+  },
+  "volume_id": "1f643afa-bd3a-41fc-ad0a-5399a28f5f6d",
+  "last_status": {
+    "started_utc": "2026-12-07T23:14:42.346475+00:00",
+    "finished_utc": "2026-12-07T23:14:44.027004+00:00",
+    "returncode": 0,
+    "stdout": "{\n  \"attachments\": [],\n  \"availability_zone\": \"nova\",\n  \"bootable\": \"false\",\n  \"consistencygroup_id\": null,\n  \"created_at\": \"2026-12-07T23:14:37.000000\",\n  \"description\": null,\n  \"encrypted\": false,\n  \"id\": \"1f643afa-bd3a-41fc-ad0a-5399a28f5f6d\",\n  \"migration_status\": null,\n  \"multiattach\": false,\n  \"name\": \"nexojumbo-ha-vip-after-failover\",\n  \"os-vol-host-attr:host\": \"rebbi@cinder-volume-ceph#cinder-volume-ceph\",\n  \"os-vol-mig-status-attr:migstat\": null,\n  \"os-vol-mig-status-attr:name_id\": null,\n  \"os-vol-tenant-attr:tenant_id\": \"d810f0538ee6470495d8fb64b1a80d77\",\n  \"properties\": {},\n  \"replication_status\": null,\n  \"size\": 1,\n  \"snapshot_id\": null,\n  \"source_volid\": null,\n  \"status\": \"available\",\n  \"type\": \"__DEFAULT__\",\n  \"updated_at\": \"2026-12-07T23:14:42.000000\",\n  \"user_id\": \"fbaa207e7bcb419d8c3c8436a228b693\"\n}\n",
+    "stderr": ""
+  },
+  "available_utc": "2026-12-07T23:14:44.027097+00:00",
+  "host_when_available": {
+    "started_utc": "2026-12-07T23:14:44.027109+00:00",
+    "finished_utc": "2026-12-07T23:14:46.031559+00:00",
+    "returncode": 1,
+    "stdout": "PING 10.241.5.38 (10.241.5.38) 56(84) bytes of data.\n\n--- 10.241.5.38 ping statistics ---\n1 packets transmitted, 0 received, 100% packet loss, time 0ms\n\n",
+    "stderr": ""
+  },
+  "available_while_host_unreachable": true
+}

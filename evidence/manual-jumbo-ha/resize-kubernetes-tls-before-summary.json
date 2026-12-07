@@ -1,0 +1,22 @@
+{
+  "source": "Summary of the first captured TLS-path probe output; unauthenticated requests expect HTTP 401 after a verified TLS handshake",
+  "vlacq_pod": {
+    "successful_tls": 12,
+    "attempts": 12
+  },
+  "parakarry_pod": {
+    "successful_tls": 12,
+    "attempts": 12
+  },
+  "rebbi_pod": {
+    "local_api_successful_tls": 3,
+    "local_api_attempts": 3,
+    "vlacq_api_handshake_timeouts": 3,
+    "vlacq_api_attempts": 3,
+    "parakarry_api_handshake_timeouts": 3,
+    "parakarry_api_attempts": 3,
+    "service_ip_successful_tls": 1,
+    "service_ip_handshake_timeouts": 2,
+    "service_ip_attempts": 3
+  }
+}

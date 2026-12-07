@@ -1,0 +1,20 @@
+{
+  "phase": "ha-vip",
+  "name": "nexojumbo-ha-vip",
+  "started_utc": "2026-12-07T23:07:41.105223+00:00",
+  "host_before_create": {
+    "started_utc": "2026-12-07T23:09:19.320001+00:00",
+    "finished_utc": "2026-12-07T23:09:21.324213+00:00",
+    "returncode": 1,
+    "stdout": "PING 10.241.5.38 (10.241.5.38) 56(84) bytes of data.\n\n--- 10.241.5.38 ping statistics ---\n1 packets transmitted, 0 received, 100% packet loss, time 0ms\n\n",
+    "stderr": ""
+  },
+  "create": {
+    "started_utc": "2026-12-07T23:09:21.324245+00:00",
+    "finished_utc": "2026-12-07T23:09:36.029580+00:00",
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "Internal Server Error (HTTP 500)\n"
+  },
+  "outcome": "Create failed or timed out; request was not repeated"
+}

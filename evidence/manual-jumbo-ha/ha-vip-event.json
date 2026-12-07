@@ -1,0 +1,24 @@
+{
+  "phase": "ha-vip",
+  "target": "vlacq",
+  "boot_id_before": "cbc1030d-1c3d-4f48-ab64-7f31303da74d",
+  "scheduled_utc": "2026-12-07T23:08:09.244827+00:00",
+  "graceful_reboot": true,
+  "baseline_sequences": [
+    0,
+    1,
+    2
+  ],
+  "schedule_returncode": 0,
+  "schedule_output": "Running timer as unit: nexojumbo-ha-vip-reboot.timer\nWill run service as unit: nexojumbo-ha-vip-reboot.service\n",
+  "recovery_checked_utc": "2026-12-07T23:29:58.732302+00:00",
+  "host_returncode": 255,
+  "boot_id_after": null,
+  "boot_id_changed": null,
+  "recovery_status": "unreachable",
+  "roles_before": [
+    "public ingress VIP owner",
+    "MySQL primary",
+    "single Juju-controller host"
+  ]
+}

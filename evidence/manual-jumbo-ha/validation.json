@@ -1,0 +1,21 @@
+{
+  "checked_utc": "2026-12-07T23:29:44.926316+00:00",
+  "project_tests": {
+    "command": "uv run --locked python -m unittest discover -s tests -v",
+    "passed": 49
+  },
+  "evidence_checks": [
+    "ruff",
+    "Black formatting",
+    "Python AST parsing",
+    "typed function signatures and docstrings",
+    "bash -n",
+    "JSON and JSONL parsing",
+    "YAML parsing",
+    "local report links",
+    "public literal-secret scan",
+    "12 directed physical paths verified at 9000 bytes"
+  ],
+  "nexo_source_changed": false,
+  "snap_rebuilt": false
+}

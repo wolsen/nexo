@@ -1,0 +1,466 @@
+[
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "controller-sunbeam-controller",
+      "name": "modeloperator-7df65b6888-bhztk",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "modeloperator-7df65b6888",
+          "uid": "0622d9af-8188-491e-8b4b-60e488dda248"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-034a103a-dcdb-1963-2f14-d3bd98b46279",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.12"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "controller-sunbeam-controller",
+      "name": "controller-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "controller",
+          "uid": "fc7c7a61-0eec-4e6c-887a-db4d915cc4a1"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-51558220-4822-16ca-5d96-9225dd9e4e75",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 8950,
+          "addresses": [
+            "10.1.0.71"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8900
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8900
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "metallb-system",
+      "name": "metallb-controller-676c8f595c-n6t2l",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "metallb-controller-676c8f595c",
+          "uid": "079bdbba-06ad-4e52-a359-d7d386928e6a"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-35c7e6d3-6f0f-d5b8-95f8-4e83013b44e5",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 9000,
+          "addresses": [
+            "10.1.0.37"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8950
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8950
+    ],
+    "stale_for_nested_path": true
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "coredns-646d668679-28p87",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "coredns-646d668679",
+          "uid": "89c9bc57-6fbf-4de2-ac5a-0fd0585f6296"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-8efe8c94-78b8-44e8-7a90-c22e30c0ff18",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 9000,
+          "addresses": [
+            "10.1.0.180"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8950
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8950
+    ],
+    "stale_for_nested_path": true
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "ck-storage-rawfile-csi-controller-0",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "ck-storage-rawfile-csi-controller",
+          "uid": "1ac1822a-7a68-4f93-85e6-1f7a2b17a4b2"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-958e8029-435b-8fb7-20aa-a97359dc3f12",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 9000,
+          "addresses": [
+            "10.1.0.98"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8950
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8950
+    ],
+    "stale_for_nested_path": true
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "metrics-server-55987d6764-l7qlg",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "metrics-server-55987d6764",
+          "uid": "ca4d64b7-93dc-4e42-883c-9012372cb8d6"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-cb805f72-9820-10e4-423c-a89b533850c7",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 9000,
+          "addresses": [
+            "10.1.0.239"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8950
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8950
+    ],
+    "stale_for_nested_path": true
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "coredns-646d668679-h2dh5",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "ReplicaSet",
+          "name": "coredns-646d668679",
+          "uid": "89c9bc57-6fbf-4de2-ac5a-0fd0585f6296"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-326bbecf-0f29-ba28-f666-4811ca58798f",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 9000,
+          "addresses": [
+            "10.1.0.159"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8950
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8950
+    ],
+    "stale_for_nested_path": true
+  },
+  {
+    "host": "vlacq",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "ck-storage-rawfile-csi-node-qxqk2",
+      "node": "vlacq",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "DaemonSet",
+          "name": "ck-storage-rawfile-csi-node",
+          "uid": "ffadd4a6-68e0-4465-8b3a-25de1131e50b"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-c30fcccc-be7e-6bc3-ef6b-0b894d23a5ba",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 9000,
+          "addresses": [
+            "10.1.0.205"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.0.247",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 8950
+            }
+          ]
+        },
+        {
+          "dst": "10.1.0.247",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      8950
+    ],
+    "stale_for_nested_path": true
+  }
+]

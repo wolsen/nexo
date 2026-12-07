@@ -1,0 +1,86 @@
+{
+  "19": {
+    "summary": "add-osd run on unit-microceph-2",
+    "status": "completed",
+    "action": {
+      "name": "add-osd",
+      "parameters": {
+        "device-id": "/dev/disk/by-id/wwn-0x600062b20c0cc9002f21eb1c2f7f78e8",
+        "encrypt": false,
+        "wipe": true
+      }
+    },
+    "timing": {
+      "enqueued": "2026-12-07 22:19:23 +0000 UTC",
+      "started": "2026-12-07 22:19:23 +0000 UTC",
+      "completed": "2026-12-07 22:19:37 +0000 UTC"
+    },
+    "tasks": {
+      "20": {
+        "host": "microceph/2",
+        "status": "completed",
+        "timing": {
+          "enqueued": "2026-12-07 22:19:23 +0000 UTC",
+          "started": "2026-12-07 22:19:23 +0000 UTC",
+          "completed": "2026-12-07 22:19:37 +0000 UTC"
+        }
+      }
+    }
+  },
+  "5": {
+    "summary": "add-osd run on unit-microceph-0",
+    "status": "completed",
+    "action": {
+      "name": "add-osd",
+      "parameters": {
+        "device-id": "/dev/disk/by-id/wwn-0x600508b1001cfb75d2123c400b210715",
+        "encrypt": false,
+        "wipe": true
+      }
+    },
+    "timing": {
+      "enqueued": "2026-12-07 20:46:08 +0000 UTC",
+      "started": "2026-12-07 20:46:13 +0000 UTC",
+      "completed": "2026-12-07 20:46:33 +0000 UTC"
+    },
+    "tasks": {
+      "6": {
+        "host": "microceph/0",
+        "status": "completed",
+        "timing": {
+          "enqueued": "2026-12-07 20:46:08 +0000 UTC",
+          "started": "2026-12-07 20:46:13 +0000 UTC",
+          "completed": "2026-12-07 20:46:33 +0000 UTC"
+        }
+      }
+    }
+  },
+  "9": {
+    "summary": "add-osd run on unit-microceph-1",
+    "status": "completed",
+    "action": {
+      "name": "add-osd",
+      "parameters": {
+        "device-id": "/dev/disk/by-id/wwn-0x600508b1001c4e11a5e6f9afcd101dcb",
+        "encrypt": false,
+        "wipe": true
+      }
+    },
+    "timing": {
+      "enqueued": "2026-12-07 21:35:07 +0000 UTC",
+      "started": "2026-12-07 21:35:12 +0000 UTC",
+      "completed": "2026-12-07 21:35:29 +0000 UTC"
+    },
+    "tasks": {
+      "10": {
+        "host": "microceph/1",
+        "status": "completed",
+        "timing": {
+          "enqueued": "2026-12-07 21:35:07 +0000 UTC",
+          "started": "2026-12-07 21:35:12 +0000 UTC",
+          "completed": "2026-12-07 21:35:29 +0000 UTC"
+        }
+      }
+    }
+  }
+}

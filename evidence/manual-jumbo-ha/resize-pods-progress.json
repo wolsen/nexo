@@ -1,0 +1,394 @@
+[
+  {
+    "namespace": "openstack",
+    "name": "cinder-mysql-router-2",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:45Z"
+          }
+        }
+      },
+      {
+        "name": "mysql-router",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:36:04Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "cinder-volume-mysql-router-2",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:36Z"
+          }
+        }
+      },
+      {
+        "name": "mysql-router",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:36:04Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "glance-mysql-router-1",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:36:10Z"
+          }
+        }
+      },
+      {
+        "name": "mysql-router",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:36:11Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "horizon-mysql-router-2",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:53Z"
+          }
+        }
+      },
+      {
+        "name": "mysql-router",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:36:04Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "keystone-2",
+    "node": "parakarry",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:50Z"
+          }
+        }
+      },
+      {
+        "name": "keystone",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:37:00Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "keystone-mysql-router-2",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:44Z"
+          }
+        }
+      },
+      {
+        "name": "mysql-router",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:36:04Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "neutron-mysql-router-1",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:44Z"
+          }
+        }
+      },
+      {
+        "name": "mysql-router",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:36:04Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "nova-api-mysql-router-2",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:52Z"
+          }
+        }
+      },
+      {
+        "name": "mysql-router",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:36:04Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "nova-cell-mysql-router-2",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:44Z"
+          }
+        }
+      },
+      {
+        "name": "mysql-router",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:36:04Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "nova-mysql-router-2",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:45Z"
+          }
+        }
+      },
+      {
+        "name": "mysql-router",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:36:04Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "placement-mysql-router-1",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:44Z"
+          }
+        }
+      },
+      {
+        "name": "mysql-router",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:36:04Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "traefik-2",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:37Z"
+          }
+        }
+      },
+      {
+        "name": "traefik",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:47Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "traefik-public-1",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:37Z"
+          }
+        }
+      },
+      {
+        "name": "traefik",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:47Z"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "namespace": "openstack",
+    "name": "traefik-rgw-1",
+    "node": "rebbi",
+    "phase": "Running",
+    "containers": [
+      {
+        "name": "charm",
+        "ready": false,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:37Z"
+          }
+        }
+      },
+      {
+        "name": "traefik",
+        "ready": true,
+        "restartCount": 0,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-07T22:35:47Z"
+          }
+        }
+      }
+    ]
+  }
+]

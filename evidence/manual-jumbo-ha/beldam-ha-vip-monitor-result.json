@@ -1,0 +1,7 @@
+{
+  "host": "beldam",
+  "phase": "ha-vip-monitor",
+  "started_utc": "2026-12-07T23:07:38.388752+00:00",
+  "returncode": 0,
+  "finished_utc": "2026-12-07T23:19:45.252935+00:00"
+}

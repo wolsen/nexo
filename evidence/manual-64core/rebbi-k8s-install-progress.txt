@@ -1,0 +1,96 @@
+ID   Status  Spawn               Ready               Summary
+1    Done    today at 15:52 UTC  today at 15:52 UTC  Initialize system state
+2    Done    today at 15:52 UTC  today at 15:52 UTC  Change configuration of "core" snap
+3    Done    today at 15:55 UTC  today at 15:55 UTC  Change configuration of "core" snap
+4    Done    today at 15:55 UTC  today at 15:56 UTC  Install "openstack" snap from "2024.1/stable" channel
+5    Done    today at 15:55 UTC  today at 15:55 UTC  Initialize device
+6    Done    today at 15:56 UTC  today at 15:56 UTC  Hold general refreshes for "openstack"
+7    Done    today at 16:04 UTC  today at 16:04 UTC  Connect openstack:ssh-keys to snapd:ssh-keys
+8    Done    today at 16:04 UTC  today at 16:04 UTC  Install "juju" snap from "3.6/stable" channel
+9    Done    today at 16:04 UTC  today at 16:04 UTC  Change configuration of "openstack" snap
+10   Done    today at 16:04 UTC  today at 16:04 UTC  Hold general refreshes for "openstack"
+11   Done    today at 19:34 UTC  today at 19:34 UTC  Change configuration of "core" snap
+12   Done    today at 19:34 UTC  today at 19:34 UTC  Install "epa-orchestrator" snap from "2024.1/stable" channel
+13   Done    today at 19:34 UTC  today at 19:34 UTC  Hold general refreshes for "epa-orchestrator"
+14   Done    today at 19:34 UTC  today at 19:34 UTC  Hold general refreshes for "epa-orchestrator"
+15   Done    today at 19:35 UTC  today at 19:36 UTC  Install "k8s" snap
+16   Done    today at 19:36 UTC  today at 19:36 UTC  Hold general refreshes for "k8s"
+17   Done    today at 19:36 UTC  today at 19:36 UTC  Running service command
+18   Done    today at 19:36 UTC  today at 19:36 UTC  Running service command
+19   Done    today at 19:36 UTC  today at 19:36 UTC  Running service command
+
+Name  Version   Rev   Tracking       Publisher    Notes
+k8s   v1.32.13  5279  latest/stable  canonical**  classic,held
+{
+  "ready": true,
+  "members": [
+    {
+      "name": "jasperoid",
+      "address": "10.233.100.11:6400",
+      "cluster-role": "control-plane",
+      "datastore-role": "voter"
+    },
+    {
+      "name": "rebbi",
+      "address": "10.233.100.12:6400",
+      "cluster-role": "control-plane",
+      "datastore-role": "spare"
+    }
+  ],
+  "config": {
+    "network": {},
+    "dns": {},
+    "ingress": {},
+    "load-balancer": {},
+    "local-storage": {},
+    "gateway": {},
+    "metrics-server": {}
+  },
+  "datastore": {
+    "type": "etcd"
+  },
+  "dns": {
+    "enabled": true,
+    "message": "enabled at 10.152.183.112",
+    "version": "1.12.4-ck0",
+    "updated-at": "2026-12-06T19:37:22Z"
+  },
+  "network": {
+    "enabled": true,
+    "message": "enabled",
+    "version": "1.17.12-ck0-static",
+    "updated-at": "2026-12-06T19:37:22Z"
+  },
+  "load-balancer": {
+    "enabled": true,
+    "message": "enabled, L2 mode",
+    "version": "v0.14.9-ck8",
+    "updated-at": "2026-12-06T19:37:23Z"
+  },
+  "ingress": {
+    "enabled": false,
+    "message": "disabled",
+    "version": "1.17.12-ck0-static",
+    "updated-at": "2026-12-06T19:37:22Z"
+  },
+  "gateway": {
+    "enabled": false,
+    "message": "disabled",
+    "version": "1.17.12-ck0-static",
+    "updated-at": "2026-12-06T19:37:22Z"
+  },
+  "metrics-server": {
+    "enabled": true,
+    "message": "enabled",
+    "version": "0.7.2-ck7",
+    "updated-at": "2026-12-06T19:37:22Z"
+  },
+  "local-storage": {
+    "enabled": true,
+    "message": "enabled at /var/snap/k8s/common/rawfile-storage",
+    "version": "0.8.3-ck2",
+    "updated-at": "2026-12-06T19:37:22Z"
+  }
+}
+WARNING: There is 1 new warning. See 'snap warnings'.
+WARNING: There is 1 new warning. See 'snap warnings'.

@@ -1,0 +1,14 @@
+Usage: sunbeam configure [OPTIONS] COMMAND [ARGS]...
+
+  Configure cloud with some sensible defaults.
+
+Options:
+  -a, --accept-defaults  Accept all defaults.
+  -m, --manifest FILE    Manifest file.
+  -o, --openrc FILE      Output file for cloud access details.
+  -h, --help             Show this message and exit.
+
+Commands:
+  deployment
+  dpdk        Configure DPDK.
+  sriov       Configure SR-IOV.

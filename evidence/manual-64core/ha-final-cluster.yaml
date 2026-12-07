@@ -1,0 +1,23 @@
+openstack-machines:
+  '0':
+    hostname: jasperoid
+    status:
+      compute: active
+      control: active
+      machine: running
+      storage: active
+  '1':
+    hostname: rebbi
+    status:
+      compute: active
+      control: active
+      machine: running
+      storage: active
+  '2':
+    hostname: oogtar
+    status:
+      compute: active
+      control: active
+      machine: running
+      storage: active
+

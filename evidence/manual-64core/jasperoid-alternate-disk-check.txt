@@ -1,0 +1,15 @@
+{
+   "signatures": [
+
+   ]
+}
+
+Available unpartitioned disks on this system:
++----------------+-----------+------+-------------------------------------------+
+|     MODEL      | CAPACITY  | TYPE |                   PATH                    |
++----------------+-----------+------+-------------------------------------------+
+| CT1000P310SSD8 | 931.51GiB | nvme | /dev/disk/by-id/nvme-eui.00a07501500e7b00 |
++----------------+-----------+------+-------------------------------------------+
+| CT1000P310SSD8 | 931.51GiB | nvme | /dev/disk/by-id/nvme-eui.00a07501500e79d3 |
++----------------+-----------+------+-------------------------------------------+
+{"models":[{"name":"admin/controller","short-name":"controller","model-uuid":"4d5c67e5-c0a6-48c7-830f-36e016b3d852","model-type":"caas","controller-uuid":"7d2095bf-c4bf-4fd1-8369-e6fad6a752b8","controller-name":"sunbeam-controller","is-controller":true,"owner":"admin","cloud":"busy-sloth-k8s","region":"localhost","credential":{"name":"busy-sloth-k8s","owner":"admin","cloud":"busy-sloth-k8s"},"type":"kubernetes","life":"alive","status":{"current":"available","since":"3 minutes ago"},"access":"admin","last-connection":"just now","sla-owner":"admin","agent-version":"3.6.29"},{"name":"admin/openstack-machines","short-name":"openstack-machines","model-uuid":"8b7df593-8789-47fe-8ee0-a5e22d734cf8","model-type":"iaas","controller-uuid":"7d2095bf-c4bf-4fd1-8369-e6fad6a752b8","controller-name":"sunbeam-controller","is-controller":false,"owner":"admin","cloud":"busy-sloth","region":"default","credential":{"name":"empty-creds","owner":"admin","cloud":"busy-sloth"},"type":"manual","life":"alive","status":{"current":"available","since":"3 minutes ago"},"access":"admin","last-connection":"51 seconds ago","sla":"unsupported","sla-owner":"admin","agent-version":"3.6.29"}]}

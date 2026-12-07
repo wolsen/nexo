@@ -109,7 +109,7 @@ and nearest-rank median/p95/p99/max. It shuffles the path/size/repetition trial
 order using a recorded seed and saves results after each trial:
 
 ```sh
-python3 -m lab_fabric latency examples/sunbeam-baseline.yaml \
+uv run --locked nexo latency examples/sunbeam-baseline.yaml \
   --source ziptoad --target rebbi --networks underlay management \
   --sizes 56 1200 --count 1000 --interval 0.02 --repeats 5 --seed 42 \
   --output evidence/latency.json

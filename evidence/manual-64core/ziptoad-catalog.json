@@ -1,0 +1,29 @@
+{
+  "label": "ziptoad",
+  "cpu_cores": 16,
+  "cpu_threads": 32,
+  "cpu_model": "AMD EPYC 7313P 16-Core Processor",
+  "arch_canonical": "amd64",
+  "memory_total_bytes": 101101391872,
+  "location_path": "TOR3-DH1",
+  "nics": [
+    "VIC Ethernet NIC"
+  ],
+  "disks": [
+    {
+      "category": "storage",
+      "model": "CISCO VD",
+      "media": "unknown",
+      "size_bytes": null
+    },
+    {
+      "category": "storage",
+      "model": "AL15SEB030N",
+      "media": "unknown",
+      "size_bytes": null
+    }
+  ],
+  "addresses": [
+    "10.241.6.26"
+  ]
+}

@@ -1,0 +1,21 @@
+#!/bin/sh
+# Build from the allowlisted sdist, never the live checkout containing lab secrets.
+# Usage: tools/build-snap [snapcraft pack options...]; requires uv and Snapcraft 9.2+.
+set -eu
+project_root=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+build_dir=$(mktemp -d "${TMPDIR:-/tmp}/nexo-snap.XXXXXXXX")
+trap 'rm -rf -- "$build_dir"' EXIT HUP INT TERM
+cd "$project_root"
+uv lock --check
+uv build --sdist --out-dir "$build_dir"
+# uv build produces one sdist in the fresh temporary directory.
+for archive in "$build_dir"/*.tar.gz; do
+    tar -xzf "$archive" -C "$build_dir"
+done
+for recipe in "$build_dir"/*/snap/snapcraft.yaml; do
+    cd "$(dirname -- "$(dirname -- "$recipe")")"
+done
+mkdir -p "$project_root/dist"
+mkdir -p delivery
+snapcraft pack --output delivery "$@"
+cp delivery/*.snap "$project_root/dist/"

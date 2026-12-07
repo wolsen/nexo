@@ -1,0 +1,10 @@
+Usage: sunbeam launch [OPTIONS] [IMAGE_NAME]
+
+  Launch an OpenStack instance on demo setup.
+
+Options:
+  -k, --key TEXT   The name of the SSH key in OpenStack to use for the
+                   instance. Creates a new key in ~/snap/openstack/current/ if
+                   the key does not exist in OpenStack.
+  -n, --name TEXT  The name for the instance.
+  -h, --help       Show this message and exit.

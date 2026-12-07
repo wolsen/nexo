@@ -3,7 +3,7 @@
 Run discovery before choosing VTEP addresses:
 
 ```sh
-python3 -m lab_fabric discover examples/reserved-five.yaml --output evidence/discovery.json
+uv run --locked nexo discover examples/reserved-five.yaml --output evidence/discovery.json
 ```
 
 Discovery inventories existing physical interfaces, carrier state, negotiated

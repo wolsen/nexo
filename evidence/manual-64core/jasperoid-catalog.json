@@ -1,0 +1,37 @@
+{
+  "label": "jasperoid",
+  "cpu_cores": 128,
+  "cpu_threads": 256,
+  "cpu_model": "Intel(R) Xeon(R) Gold 6448H",
+  "arch_canonical": "amd64",
+  "memory_total_bytes": 265408520192,
+  "location_path": "TOR3-DH1",
+  "nics": [
+    "BCM57416 NetXtreme-E Dual-Media 10G RDMA Ethernet Controller",
+    "BCM57608 25Gb/50Gb/100Gb/200Gb/400Gb Ethernet (BCM57608 1x400G QSFP-DD PCIe Ethernet NIC)",
+    "MT2894 Family [ConnectX-6 Lx]"
+  ],
+  "disks": [
+    {
+      "category": "storage",
+      "model": "nvme1c1n1",
+      "media": "nvme",
+      "size_bytes": null
+    },
+    {
+      "category": "storage",
+      "model": "nvme0n1",
+      "media": "nvme",
+      "size_bytes": null
+    },
+    {
+      "category": "storage",
+      "model": "nvme2n1",
+      "media": "nvme",
+      "size_bytes": null
+    }
+  ],
+  "addresses": [
+    "10.241.4.44"
+  ]
+}

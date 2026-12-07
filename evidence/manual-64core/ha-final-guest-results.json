@@ -1,0 +1,27 @@
+{
+  "guests": {
+    "jasperoid.maas": {
+      "returncode": 0,
+      "identity_matches": true,
+      "stderr": ""
+    },
+    "rebbi.maas": {
+      "returncode": 0,
+      "identity_matches": true,
+      "stderr": ""
+    },
+    "oogtar.maas": {
+      "returncode": 0,
+      "identity_matches": true,
+      "stderr": ""
+    }
+  },
+  "volume_readback": {
+    "original_sha256": "f13833beb1c0709b9f78f6ebf03ad95bdad8fe93286f6c4bf83c40f5a8ea6037",
+    "ha_sha256": "2b7eee170403ed3e8d930879c09b19e76b3d912569f05149f9255149b65b2fc1",
+    "original_matches": true,
+    "ha_matches": true
+  },
+  "volume_final_status": "available",
+  "passed": true
+}

@@ -1,0 +1,47 @@
+{
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+        "annotations": {
+            "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+            "juju.is/version": "3.6.29",
+            "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+        },
+        "creationTimestamp": "2026-12-06T19:13:55Z",
+        "labels": {
+            "app.kubernetes.io/managed-by": "juju",
+            "app.kubernetes.io/name": "traefik-public"
+        },
+        "name": "traefik-public",
+        "namespace": "openstack",
+        "resourceVersion": "27298",
+        "uid": "45a30b43-7c14-4d4c-9f94-a30fbb5ebfa3"
+    },
+    "spec": {
+        "clusterIP": "10.152.183.254",
+        "clusterIPs": [
+            "10.152.183.254"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+            "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+            {
+                "name": "placeholder",
+                "port": 65535,
+                "protocol": "TCP",
+                "targetPort": 65535
+            }
+        ],
+        "selector": {
+            "app.kubernetes.io/name": "traefik-public"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+    },
+    "status": {
+        "loadBalancer": {}
+    }
+}

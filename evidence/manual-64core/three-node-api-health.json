@@ -1,0 +1,246 @@
+{
+  "services": {
+    "returncode": 0,
+    "data": [
+      {
+        "ID": "0c30b4639fa3437da316979c97e6a55b",
+        "Name": "placement",
+        "Type": "placement"
+      },
+      {
+        "ID": "1d6383c429c64b2e9d9bd256777d8b6f",
+        "Name": "glance",
+        "Type": "image"
+      },
+      {
+        "ID": "2243e46631b44a998a34f55ae2c91bdd",
+        "Name": "cinderv3",
+        "Type": "volumev3"
+      },
+      {
+        "ID": "40de24935904494c9ee1702c8a5d82b7",
+        "Name": "keystone",
+        "Type": "identity"
+      },
+      {
+        "ID": "945a6118808046d999f9b1fbb5992f2a",
+        "Name": "nova",
+        "Type": "compute"
+      },
+      {
+        "ID": "acaeef8477c946ff8d1748d5334c8d79",
+        "Name": "swift",
+        "Type": "object-store"
+      },
+      {
+        "ID": "ae66bdfca0d54bb780a68d554323b63d",
+        "Name": "cinder",
+        "Type": "block-storage"
+      },
+      {
+        "ID": "b59aaf4cc2eb4a72b714813b76ca509f",
+        "Name": "neutron",
+        "Type": "network"
+      },
+      {
+        "ID": "f90c19b5d43f4e4b97e7d32df7efeba0",
+        "Name": "s3",
+        "Type": "s3"
+      }
+    ]
+  },
+  "compute_services": {
+    "returncode": 0,
+    "data": [
+      {
+        "ID": "3308d9b7-2962-43f8-89f9-50c0c524daa4",
+        "Binary": "nova-scheduler",
+        "Host": "nova-0",
+        "Zone": "internal",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:20.000000"
+      },
+      {
+        "ID": "85aedcd9-9ade-4d9d-a59a-6666e8298bdb",
+        "Binary": "nova-conductor",
+        "Host": "nova-0",
+        "Zone": "internal",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:21.000000"
+      },
+      {
+        "ID": "7df2ed3b-1270-4f8d-8f0c-231dfbf8e0ec",
+        "Binary": "nova-compute",
+        "Host": "jasperoid.maas",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:28.000000"
+      },
+      {
+        "ID": "71d9d233-1e76-4a23-81ec-6f1c1ed4074f",
+        "Binary": "nova-compute",
+        "Host": "rebbi.maas",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:28.000000"
+      },
+      {
+        "ID": "06e5e3f7-f207-440c-bed5-a42d14f003f6",
+        "Binary": "nova-compute",
+        "Host": "oogtar.maas",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:21.000000"
+      },
+      {
+        "ID": "3bd75f07-5e13-49f0-947f-6256ad010d0f",
+        "Binary": "nova-scheduler",
+        "Host": "nova-2",
+        "Zone": "internal",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:24.000000"
+      },
+      {
+        "ID": "0ef3055e-fe79-42ef-86c0-1e6d7761af3d",
+        "Binary": "nova-conductor",
+        "Host": "nova-2",
+        "Zone": "internal",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:25.000000"
+      },
+      {
+        "ID": "4d07eb87-b494-419f-a52a-0b567b81d831",
+        "Binary": "nova-scheduler",
+        "Host": "nova-1",
+        "Zone": "internal",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:27.000000"
+      },
+      {
+        "ID": "adaf7cb4-4bc5-4577-8796-b3e656505bbf",
+        "Binary": "nova-conductor",
+        "Host": "nova-1",
+        "Zone": "internal",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:28.000000"
+      }
+    ]
+  },
+  "hypervisors": {
+    "returncode": 0,
+    "data": [
+      {
+        "ID": "9563a994-65ed-49df-9235-78a4f2bd579b",
+        "Hypervisor Hostname": "jasperoid.maas",
+        "Hypervisor Type": "QEMU",
+        "Host IP": "10.241.4.44",
+        "State": "up"
+      },
+      {
+        "ID": "eb567d31-415b-4757-a12b-15a30f66f4cf",
+        "Hypervisor Hostname": "rebbi.maas",
+        "Hypervisor Type": "QEMU",
+        "Host IP": "10.241.22.12",
+        "State": "up"
+      },
+      {
+        "ID": "bb125718-49a7-4617-baa1-346c83d91fc1",
+        "Hypervisor Hostname": "oogtar.maas",
+        "Hypervisor Type": "QEMU",
+        "Host IP": "10.241.4.30",
+        "State": "up"
+      }
+    ]
+  },
+  "volume_services": {
+    "returncode": 0,
+    "data": [
+      {
+        "Binary": "cinder-scheduler",
+        "Host": "cinder-0",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:25.000000"
+      },
+      {
+        "Binary": "cinder-volume",
+        "Host": "jasperoid@cinder-volume-ceph",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:31.000000"
+      },
+      {
+        "Binary": "cinder-volume",
+        "Host": "rebbi@cinder-volume-ceph",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:31.000000"
+      },
+      {
+        "Binary": "cinder-volume",
+        "Host": "oogtar@cinder-volume-ceph",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:25.000000"
+      },
+      {
+        "Binary": "cinder-scheduler",
+        "Host": "cinder-2",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:31.000000"
+      },
+      {
+        "Binary": "cinder-scheduler",
+        "Host": "cinder-1",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:51:30.000000"
+      }
+    ]
+  },
+  "images": {
+    "returncode": 0,
+    "data": [
+      {
+        "ID": "c2890100-e9d8-4d7f-99c9-4e60ab334b5b",
+        "Name": "ubuntu",
+        "Status": "active"
+      }
+    ]
+  },
+  "networks": {
+    "returncode": 0,
+    "data": [
+      {
+        "ID": "3f19148a-4253-496c-bffb-043fa342ecda",
+        "Name": "demo-network",
+        "Subnets": [
+          "c61c3e06-6406-4ca1-8eff-3ade2cf59426"
+        ]
+      },
+      {
+        "ID": "e6e29bb2-c6cc-45b3-85cd-59efb406eea6",
+        "Name": "external-network",
+        "Subnets": [
+          "a31ed715-716a-4958-bd45-f3aaad878e09"
+        ]
+      }
+    ]
+  }
+}

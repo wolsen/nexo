@@ -1,0 +1,3523 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:13:46Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "certificate-authority"
+                },
+                "name": "certificate-authority",
+                "namespace": "openstack",
+                "resourceVersion": "27248",
+                "uid": "304790b9-305d-4236-9dc7-378e8ec53762"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.88",
+                "clusterIPs": [
+                    "10.152.183.88"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "placeholder",
+                        "port": 65535,
+                        "protocol": "TCP",
+                        "targetPort": 65535
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "certificate-authority"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:13:49Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "certificate-authority"
+                },
+                "name": "certificate-authority-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "27257",
+                "uid": "6de3d32a-c9e8-45fd-b9c8-2c4d39f2ef80"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "certificate-authority"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:31Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "cinder"
+                },
+                "name": "cinder",
+                "namespace": "openstack",
+                "resourceVersion": "30504",
+                "uid": "671304be-ab21-4a8d-91f2-de2fe5851c23"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.44",
+                "clusterIPs": [
+                    "10.152.183.44"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-8776-tcp",
+                        "port": 8776,
+                        "protocol": "TCP",
+                        "targetPort": 8776
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "cinder"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:40Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "cinder"
+                },
+                "name": "cinder-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28518",
+                "uid": "021b821d-3628-4b24-8e43-86790e117e70"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "cinder"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:29Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "cinder-mysql-router"
+                },
+                "name": "cinder-mysql-router",
+                "namespace": "openstack",
+                "resourceVersion": "28792",
+                "uid": "3ad58d57-0044-43d6-8d22-e55f28a05b91"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.243",
+                "clusterIPs": [
+                    "10.152.183.243"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-6446-tcp",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "juju-6447-tcp",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    },
+                    {
+                        "name": "juju-6448-tcp",
+                        "port": 6448,
+                        "protocol": "TCP",
+                        "targetPort": 6448
+                    },
+                    {
+                        "name": "juju-6449-tcp",
+                        "port": 6449,
+                        "protocol": "TCP",
+                        "targetPort": 6449
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "cinder-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:39Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "cinder-mysql-router"
+                },
+                "name": "cinder-mysql-router-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28500",
+                "uid": "565dfaf7-78c9-473a-8415-a02d68d8a9b0"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "cinder-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T19:18:17Z",
+                "labels": {
+                    "app.juju.is/created-by": "cinder-mysql-router",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "cinder-mysql-router",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "cinder-mysql-router-service",
+                "namespace": "openstack",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "StatefulSet",
+                        "name": "cinder-mysql-router",
+                        "uid": "5635ddb5-31f9-4e57-96b3-1a631f479f5d"
+                    }
+                ],
+                "resourceVersion": "29156",
+                "uid": "4877112e-1e7c-4f4b-ac76-2e61153ef201"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.154",
+                "clusterIPs": [
+                    "10.152.183.154"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "mysql-rw",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "mysql-ro",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "cinder-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:13:56Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "cinder-volume-mysql-router"
+                },
+                "name": "cinder-volume-mysql-router",
+                "namespace": "openstack",
+                "resourceVersion": "28160",
+                "uid": "013d0b3a-aca7-47b5-8cbd-1575e4298540"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.203",
+                "clusterIPs": [
+                    "10.152.183.203"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-6446-tcp",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "juju-6447-tcp",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    },
+                    {
+                        "name": "juju-6448-tcp",
+                        "port": 6448,
+                        "protocol": "TCP",
+                        "targetPort": 6448
+                    },
+                    {
+                        "name": "juju-6449-tcp",
+                        "port": 6449,
+                        "protocol": "TCP",
+                        "targetPort": 6449
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "cinder-volume-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:14:00Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "cinder-volume-mysql-router"
+                },
+                "name": "cinder-volume-mysql-router-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "27341",
+                "uid": "d0daf94a-2ea9-4987-9923-f74f64364ba3"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "cinder-volume-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "metallb.io/ip-allocated-from-pool": "metallb-loadbalancer-ck-loadbalancer"
+                },
+                "creationTimestamp": "2026-12-06T19:16:14Z",
+                "labels": {
+                    "app.juju.is/created-by": "cinder-volume-mysql-router",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "cinder-volume-mysql-router",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "cinder-volume-mysql-router-service",
+                "namespace": "openstack",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "StatefulSet",
+                        "name": "cinder-volume-mysql-router",
+                        "uid": "59c01909-1547-428e-b967-a1f960f9bd5e"
+                    }
+                ],
+                "resourceVersion": "28403",
+                "uid": "6fed6dc4-f878-4edf-9d21-3f1b8ba88fbc"
+            },
+            "spec": {
+                "allocateLoadBalancerNodePorts": true,
+                "clusterIP": "10.152.183.217",
+                "clusterIPs": [
+                    "10.152.183.217"
+                ],
+                "externalTrafficPolicy": "Cluster",
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "mysql-rw",
+                        "nodePort": 31995,
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "mysql-ro",
+                        "nodePort": 31443,
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "cinder-volume-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "LoadBalancer"
+            },
+            "status": {
+                "loadBalancer": {
+                    "ingress": [
+                        {
+                            "ip": "10.233.100.106",
+                            "ipMode": "VIP"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:41Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "glance"
+                },
+                "name": "glance",
+                "namespace": "openstack",
+                "resourceVersion": "30522",
+                "uid": "a9b0c129-9272-47f4-87be-c39c98f094fc"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.222",
+                "clusterIPs": [
+                    "10.152.183.222"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-9292-tcp",
+                        "port": 9292,
+                        "protocol": "TCP",
+                        "targetPort": 9292
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "glance"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:50Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "glance"
+                },
+                "name": "glance-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28588",
+                "uid": "2bc92251-70bd-4ea5-b5cb-7ebd29f74542"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "glance"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:35Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "glance-mysql-router"
+                },
+                "name": "glance-mysql-router",
+                "namespace": "openstack",
+                "resourceVersion": "29701",
+                "uid": "527472d8-c4de-4180-a4c0-b2aab8773b5d"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.150",
+                "clusterIPs": [
+                    "10.152.183.150"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-6446-tcp",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "juju-6447-tcp",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    },
+                    {
+                        "name": "juju-6448-tcp",
+                        "port": 6448,
+                        "protocol": "TCP",
+                        "targetPort": 6448
+                    },
+                    {
+                        "name": "juju-6449-tcp",
+                        "port": 6449,
+                        "protocol": "TCP",
+                        "targetPort": 6449
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "glance-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:44Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "glance-mysql-router"
+                },
+                "name": "glance-mysql-router-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28558",
+                "uid": "d193665e-fede-4467-a58d-94dbc8444e44"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "glance-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T19:19:51Z",
+                "labels": {
+                    "app.juju.is/created-by": "glance-mysql-router",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "glance-mysql-router",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "glance-mysql-router-service",
+                "namespace": "openstack",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "StatefulSet",
+                        "name": "glance-mysql-router",
+                        "uid": "1d7abcd2-8629-4ece-bf4c-50af271014e6"
+                    }
+                ],
+                "resourceVersion": "30043",
+                "uid": "8c1aced5-9805-4997-8883-c928da28a0e6"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.51",
+                "clusterIPs": [
+                    "10.152.183.51"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "mysql-rw",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "mysql-ro",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "glance-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:41Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "horizon"
+                },
+                "name": "horizon",
+                "namespace": "openstack",
+                "resourceVersion": "28529",
+                "uid": "b28a4792-a5cb-43e1-b3eb-ddaf704b039d"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.25",
+                "clusterIPs": [
+                    "10.152.183.25"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "placeholder",
+                        "port": 65535,
+                        "protocol": "TCP",
+                        "targetPort": 65535
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "horizon"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:50Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "horizon"
+                },
+                "name": "horizon-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28594",
+                "uid": "bfce8d38-a2b1-4dac-9b4f-ce6623e8619b"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "horizon"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:43Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "horizon-mysql-router"
+                },
+                "name": "horizon-mysql-router",
+                "namespace": "openstack",
+                "resourceVersion": "29869",
+                "uid": "37a13278-69a9-427a-8e8f-94bc20cc3f4c"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.244",
+                "clusterIPs": [
+                    "10.152.183.244"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-6446-tcp",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "juju-6447-tcp",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    },
+                    {
+                        "name": "juju-6448-tcp",
+                        "port": 6448,
+                        "protocol": "TCP",
+                        "targetPort": 6448
+                    },
+                    {
+                        "name": "juju-6449-tcp",
+                        "port": 6449,
+                        "protocol": "TCP",
+                        "targetPort": 6449
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "horizon-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:52Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "horizon-mysql-router"
+                },
+                "name": "horizon-mysql-router-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28605",
+                "uid": "82d7e101-b6a9-4783-914d-132eeeaced2b"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "horizon-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T19:20:17Z",
+                "labels": {
+                    "app.juju.is/created-by": "horizon-mysql-router",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "horizon-mysql-router",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "horizon-mysql-router-service",
+                "namespace": "openstack",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "StatefulSet",
+                        "name": "horizon-mysql-router",
+                        "uid": "64c92c54-d660-48ab-bb3a-3bbab2565558"
+                    }
+                ],
+                "resourceVersion": "30168",
+                "uid": "0bd0c954-9df6-4af4-8ada-25ef138f03ed"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.45",
+                "clusterIPs": [
+                    "10.152.183.45"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "mysql-rw",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "mysql-ro",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "horizon-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:33Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "keystone"
+                },
+                "name": "keystone",
+                "namespace": "openstack",
+                "resourceVersion": "30474",
+                "uid": "7f231ecf-8c2e-4162-91f3-18420272c039"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.175",
+                "clusterIPs": [
+                    "10.152.183.175"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-5000-tcp",
+                        "port": 5000,
+                        "protocol": "TCP",
+                        "targetPort": 5000
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "keystone"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:42Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "keystone"
+                },
+                "name": "keystone-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28533",
+                "uid": "2f82389b-c85c-426d-946c-8f2a33a1ddde"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "keystone"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:31Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "keystone-mysql-router"
+                },
+                "name": "keystone-mysql-router",
+                "namespace": "openstack",
+                "resourceVersion": "29948",
+                "uid": "13c63c82-9db4-464c-af08-fcbd47188189"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.119",
+                "clusterIPs": [
+                    "10.152.183.119"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-6446-tcp",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "juju-6447-tcp",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    },
+                    {
+                        "name": "juju-6448-tcp",
+                        "port": 6448,
+                        "protocol": "TCP",
+                        "targetPort": 6448
+                    },
+                    {
+                        "name": "juju-6449-tcp",
+                        "port": 6449,
+                        "protocol": "TCP",
+                        "targetPort": 6449
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "keystone-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:41Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "keystone-mysql-router"
+                },
+                "name": "keystone-mysql-router-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28521",
+                "uid": "a7a9339d-d812-4460-9363-c6cbfd95a84e"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "keystone-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T19:20:31Z",
+                "labels": {
+                    "app.juju.is/created-by": "keystone-mysql-router",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "keystone-mysql-router",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "keystone-mysql-router-service",
+                "namespace": "openstack",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "StatefulSet",
+                        "name": "keystone-mysql-router",
+                        "uid": "5012ab5c-467a-4fe5-a628-00f3d5548284"
+                    }
+                ],
+                "resourceVersion": "30222",
+                "uid": "e0c96325-3f38-484b-bb9a-57ed7067bacf"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.204",
+                "clusterIPs": [
+                    "10.152.183.204"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "mysql-rw",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "mysql-ro",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "keystone-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T19:13:34Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "operator.juju.is/name": "modeloperator",
+                    "operator.juju.is/target": "model"
+                },
+                "name": "modeloperator",
+                "namespace": "openstack",
+                "resourceVersion": "27192",
+                "uid": "6f90d8fe-8aec-43be-9429-3f9e5ea35648"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.35",
+                "clusterIPs": [
+                    "10.152.183.35"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "port": 17071,
+                        "protocol": "TCP",
+                        "targetPort": "api"
+                    }
+                ],
+                "selector": {
+                    "operator.juju.is/name": "modeloperator",
+                    "operator.juju.is/target": "model"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:13:54Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "mysql"
+                },
+                "name": "mysql",
+                "namespace": "openstack",
+                "resourceVersion": "28316",
+                "uid": "a1c1b782-a809-47ac-bd11-32b837f5399a"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.24",
+                "clusterIPs": [
+                    "10.152.183.24"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-3306-tcp",
+                        "port": 3306,
+                        "protocol": "TCP",
+                        "targetPort": 3306
+                    },
+                    {
+                        "name": "juju-33060-tcp",
+                        "port": 33060,
+                        "protocol": "TCP",
+                        "targetPort": 33060
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "mysql"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:13:57Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "mysql"
+                },
+                "name": "mysql-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "27318",
+                "uid": "c4cff0a4-c39e-4bdb-82b9-d5bf074223f9"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "mysql"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T19:15:00Z",
+                "labels": {
+                    "app.juju.is/created-by": "mysql",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "mysql-primary",
+                "namespace": "openstack",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "StatefulSet",
+                        "name": "mysql",
+                        "uid": "1aff5f1e-84d8-42ce-bcb3-cd6de6994d29"
+                    }
+                ],
+                "resourceVersion": "27950",
+                "uid": "2c86fd40-ccfb-484b-a004-9f4bfe8568f8"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.162",
+                "clusterIPs": [
+                    "10.152.183.162"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "port": 3306,
+                        "protocol": "TCP",
+                        "targetPort": 3306
+                    }
+                ],
+                "selector": {
+                    "application-name": "mysql",
+                    "cluster-name": "cluster-72111237d79df84a19ca2ebbd8411644",
+                    "role": "primary"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T19:15:00Z",
+                "labels": {
+                    "app.juju.is/created-by": "mysql",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "mysql-replicas",
+                "namespace": "openstack",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "StatefulSet",
+                        "name": "mysql",
+                        "uid": "1aff5f1e-84d8-42ce-bcb3-cd6de6994d29"
+                    }
+                ],
+                "resourceVersion": "27954",
+                "uid": "b62713e6-4af6-40a4-a1b9-131894d0c83e"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.22",
+                "clusterIPs": [
+                    "10.152.183.22"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "port": 3306,
+                        "protocol": "TCP",
+                        "targetPort": 3306
+                    }
+                ],
+                "selector": {
+                    "application-name": "mysql",
+                    "cluster-name": "cluster-72111237d79df84a19ca2ebbd8411644",
+                    "role": "replicas"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:42Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "neutron"
+                },
+                "name": "neutron",
+                "namespace": "openstack",
+                "resourceVersion": "30548",
+                "uid": "e2be50ec-4c2d-4587-9d19-2788fbd918dc"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.212",
+                "clusterIPs": [
+                    "10.152.183.212"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-9696-tcp",
+                        "port": 9696,
+                        "protocol": "TCP",
+                        "targetPort": 9696
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "neutron"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:51Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "neutron"
+                },
+                "name": "neutron-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28598",
+                "uid": "9c689ece-b219-432d-889d-dd4812e4f070"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "neutron"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:40Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "neutron-mysql-router"
+                },
+                "name": "neutron-mysql-router",
+                "namespace": "openstack",
+                "resourceVersion": "29392",
+                "uid": "8847f9fc-0afa-4d2d-b857-f1cf669f5008"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.83",
+                "clusterIPs": [
+                    "10.152.183.83"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-6446-tcp",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "juju-6447-tcp",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    },
+                    {
+                        "name": "juju-6448-tcp",
+                        "port": 6448,
+                        "protocol": "TCP",
+                        "targetPort": 6448
+                    },
+                    {
+                        "name": "juju-6449-tcp",
+                        "port": 6449,
+                        "protocol": "TCP",
+                        "targetPort": 6449
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "neutron-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:49Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "neutron-mysql-router"
+                },
+                "name": "neutron-mysql-router-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28584",
+                "uid": "df2a1513-1fd8-47da-9e86-4e0b28413b75"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "neutron-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T19:19:25Z",
+                "labels": {
+                    "app.juju.is/created-by": "neutron-mysql-router",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "neutron-mysql-router",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "neutron-mysql-router-service",
+                "namespace": "openstack",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "StatefulSet",
+                        "name": "neutron-mysql-router",
+                        "uid": "ae0a1f74-80f2-4fed-8edb-756a7d972243"
+                    }
+                ],
+                "resourceVersion": "29880",
+                "uid": "564143f7-f82a-4f7b-8dbb-915e2d62dcb5"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.227",
+                "clusterIPs": [
+                    "10.152.183.227"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "mysql-rw",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "mysql-ro",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "neutron-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:38Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "nova"
+                },
+                "name": "nova",
+                "namespace": "openstack",
+                "resourceVersion": "30584",
+                "uid": "bfd31142-c69c-4730-a93b-7be7416359ed"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.207",
+                "clusterIPs": [
+                    "10.152.183.207"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-8774-tcp",
+                        "port": 8774,
+                        "protocol": "TCP",
+                        "targetPort": 8774
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "nova"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:38Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "nova-api-mysql-router"
+                },
+                "name": "nova-api-mysql-router",
+                "namespace": "openstack",
+                "resourceVersion": "29500",
+                "uid": "92df232e-bc9c-4360-a2e4-ca772ba705ba"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.49",
+                "clusterIPs": [
+                    "10.152.183.49"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-6446-tcp",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "juju-6447-tcp",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    },
+                    {
+                        "name": "juju-6448-tcp",
+                        "port": 6448,
+                        "protocol": "TCP",
+                        "targetPort": 6448
+                    },
+                    {
+                        "name": "juju-6449-tcp",
+                        "port": 6449,
+                        "protocol": "TCP",
+                        "targetPort": 6449
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "nova-api-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:47Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "nova-api-mysql-router"
+                },
+                "name": "nova-api-mysql-router-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28569",
+                "uid": "448edf74-2814-49a8-8fe1-8912f368c702"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "nova-api-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T19:19:41Z",
+                "labels": {
+                    "app.juju.is/created-by": "nova-api-mysql-router",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "nova-api-mysql-router",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "nova-api-mysql-router-service",
+                "namespace": "openstack",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "StatefulSet",
+                        "name": "nova-api-mysql-router",
+                        "uid": "d3c977fe-3ec8-4110-876b-33e9e3d01fb5"
+                    }
+                ],
+                "resourceVersion": "29971",
+                "uid": "c040828a-7168-4f7c-8cb9-d275a55ff4db"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.58",
+                "clusterIPs": [
+                    "10.152.183.58"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "mysql-rw",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "mysql-ro",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "nova-api-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:39Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "nova-cell-mysql-router"
+                },
+                "name": "nova-cell-mysql-router",
+                "namespace": "openstack",
+                "resourceVersion": "29728",
+                "uid": "2cbc332c-c7b4-41ec-ad00-2c31105c093b"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.216",
+                "clusterIPs": [
+                    "10.152.183.216"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-6446-tcp",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "juju-6447-tcp",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    },
+                    {
+                        "name": "juju-6448-tcp",
+                        "port": 6448,
+                        "protocol": "TCP",
+                        "targetPort": 6448
+                    },
+                    {
+                        "name": "juju-6449-tcp",
+                        "port": 6449,
+                        "protocol": "TCP",
+                        "targetPort": 6449
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "nova-cell-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:48Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "nova-cell-mysql-router"
+                },
+                "name": "nova-cell-mysql-router-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28581",
+                "uid": "6abfeea0-03c6-48e0-9bd2-8c9fa4d2afbf"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "nova-cell-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T19:20:03Z",
+                "labels": {
+                    "app.juju.is/created-by": "nova-cell-mysql-router",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "nova-cell-mysql-router",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "nova-cell-mysql-router-service",
+                "namespace": "openstack",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "StatefulSet",
+                        "name": "nova-cell-mysql-router",
+                        "uid": "93df334e-ed19-4014-8c50-9e8713636c30"
+                    }
+                ],
+                "resourceVersion": "30105",
+                "uid": "02e2d0b4-ab7f-4775-bd4a-90f5c1e58ee4"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.245",
+                "clusterIPs": [
+                    "10.152.183.245"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "mysql-rw",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "mysql-ro",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "nova-cell-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:48Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "nova"
+                },
+                "name": "nova-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28574",
+                "uid": "d93fbfca-9482-4aaa-8c28-79507f6b1f92"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "nova"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:37Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "nova-mysql-router"
+                },
+                "name": "nova-mysql-router",
+                "namespace": "openstack",
+                "resourceVersion": "29745",
+                "uid": "24b963db-2804-4b89-8977-cb8f068c0998"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.168",
+                "clusterIPs": [
+                    "10.152.183.168"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-6446-tcp",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "juju-6447-tcp",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    },
+                    {
+                        "name": "juju-6448-tcp",
+                        "port": 6448,
+                        "protocol": "TCP",
+                        "targetPort": 6448
+                    },
+                    {
+                        "name": "juju-6449-tcp",
+                        "port": 6449,
+                        "protocol": "TCP",
+                        "targetPort": 6449
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "nova-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:46Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "nova-mysql-router"
+                },
+                "name": "nova-mysql-router-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28563",
+                "uid": "57593728-c9e0-4a64-be5f-1835a5c474c7"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "nova-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T19:20:11Z",
+                "labels": {
+                    "app.juju.is/created-by": "nova-mysql-router",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "nova-mysql-router",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "nova-mysql-router-service",
+                "namespace": "openstack",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "StatefulSet",
+                        "name": "nova-mysql-router",
+                        "uid": "3280ffff-bb02-4cf6-92cc-d3a53606de0a"
+                    }
+                ],
+                "resourceVersion": "30145",
+                "uid": "bbb98f7b-cd05-4c6a-89a6-1431da41c19c"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.247",
+                "clusterIPs": [
+                    "10.152.183.247"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "mysql-rw",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "mysql-ro",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "nova-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:13:54Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "ovn-central"
+                },
+                "name": "ovn-central",
+                "namespace": "openstack",
+                "resourceVersion": "28419",
+                "uid": "90f63125-303a-4f76-b555-fb5f7215a4f5"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.87",
+                "clusterIPs": [
+                    "10.152.183.87"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-6641-tcp",
+                        "port": 6641,
+                        "protocol": "TCP",
+                        "targetPort": 6641
+                    },
+                    {
+                        "name": "juju-6642-tcp",
+                        "port": 6642,
+                        "protocol": "TCP",
+                        "targetPort": 6642
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "ovn-central"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:13:58Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "ovn-central"
+                },
+                "name": "ovn-central-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "27324",
+                "uid": "4e906778-922d-469a-9765-53afd112becf"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "ovn-central"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:13:53Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "ovn-relay"
+                },
+                "name": "ovn-relay",
+                "namespace": "openstack",
+                "resourceVersion": "27527",
+                "uid": "86d68c5c-ff01-4b1f-ab47-24f36bd7659c"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.201",
+                "clusterIPs": [
+                    "10.152.183.201"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-6642-tcp",
+                        "port": 6642,
+                        "protocol": "TCP",
+                        "targetPort": 6642
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "ovn-relay"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:13:56Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "ovn-relay"
+                },
+                "name": "ovn-relay-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "27314",
+                "uid": "756d87be-1b04-482a-9e41-1eaf65cc3b24"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "ovn-relay"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "metallb.io/ip-allocated-from-pool": "metallb-loadbalancer-ck-loadbalancer",
+                    "metallb.io/loadBalancerIPs": "10.233.100.101"
+                },
+                "creationTimestamp": "2026-12-06T19:14:24Z",
+                "labels": {
+                    "app.juju.is/created-by": "ovn-relay",
+                    "app.kubernetes.io/instance": "ovn-relay-openstack",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "ovn-relay",
+                    "kubernetes-resource-handler-scope": "ovn-relay-lb",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "ovn-relay-lb",
+                "namespace": "openstack",
+                "resourceVersion": "31227",
+                "uid": "a2f8f2f3-965e-4969-98e8-89d871b2fc60"
+            },
+            "spec": {
+                "allocateLoadBalancerNodePorts": true,
+                "clusterIP": "10.152.183.250",
+                "clusterIPs": [
+                    "10.152.183.250"
+                ],
+                "externalTrafficPolicy": "Cluster",
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "southbound",
+                        "nodePort": 31198,
+                        "port": 6642,
+                        "protocol": "TCP",
+                        "targetPort": 6642
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "ovn-relay"
+                },
+                "sessionAffinity": "None",
+                "type": "LoadBalancer"
+            },
+            "status": {
+                "loadBalancer": {
+                    "ingress": [
+                        {
+                            "ip": "10.233.100.101",
+                            "ipMode": "VIP"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:34Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "placement"
+                },
+                "name": "placement",
+                "namespace": "openstack",
+                "resourceVersion": "30492",
+                "uid": "77f0e67c-c12d-4fbc-9016-ce18ce8e5b0f"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.122",
+                "clusterIPs": [
+                    "10.152.183.122"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-8778-tcp",
+                        "port": 8778,
+                        "protocol": "TCP",
+                        "targetPort": 8778
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "placement"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:43Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "placement"
+                },
+                "name": "placement-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28544",
+                "uid": "cb289c13-b54d-462b-a2ae-9858a9a15811"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "placement"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:16:31Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "placement-mysql-router"
+                },
+                "name": "placement-mysql-router",
+                "namespace": "openstack",
+                "resourceVersion": "29118",
+                "uid": "652c757e-851a-436d-8355-7630288af217"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.158",
+                "clusterIPs": [
+                    "10.152.183.158"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-6446-tcp",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "juju-6447-tcp",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    },
+                    {
+                        "name": "juju-6448-tcp",
+                        "port": 6448,
+                        "protocol": "TCP",
+                        "targetPort": 6448
+                    },
+                    {
+                        "name": "juju-6449-tcp",
+                        "port": 6449,
+                        "protocol": "TCP",
+                        "targetPort": 6449
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "placement-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:16:40Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "placement-mysql-router"
+                },
+                "name": "placement-mysql-router-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "28515",
+                "uid": "ee837e27-6c14-4a5b-a40b-a17978d3cea1"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "placement-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T19:18:53Z",
+                "labels": {
+                    "app.juju.is/created-by": "placement-mysql-router",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "placement-mysql-router",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "placement-mysql-router-service",
+                "namespace": "openstack",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "apps/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "StatefulSet",
+                        "name": "placement-mysql-router",
+                        "uid": "f6c9a2e9-3245-4c13-b8f7-ab2d6a2c2a0b"
+                    }
+                ],
+                "resourceVersion": "29540",
+                "uid": "83aa44d7-e526-4021-9a38-e89ee8c61ac0"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.50",
+                "clusterIPs": [
+                    "10.152.183.50"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "mysql-rw",
+                        "port": 6446,
+                        "protocol": "TCP",
+                        "targetPort": 6446
+                    },
+                    {
+                        "name": "mysql-ro",
+                        "port": 6447,
+                        "protocol": "TCP",
+                        "targetPort": 6447
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "placement-mysql-router"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:13:51Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "rabbitmq"
+                },
+                "name": "rabbitmq",
+                "namespace": "openstack",
+                "resourceVersion": "27967",
+                "uid": "74d8d1b9-ec3b-4a65-bb6e-06b188e2a594"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.223",
+                "clusterIPs": [
+                    "10.152.183.223"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "juju-5672-tcp",
+                        "port": 5672,
+                        "protocol": "TCP",
+                        "targetPort": 5672
+                    },
+                    {
+                        "name": "juju-15672-tcp",
+                        "port": 15672,
+                        "protocol": "TCP",
+                        "targetPort": 15672
+                    },
+                    {
+                        "name": "juju-15692-tcp",
+                        "port": 15692,
+                        "protocol": "TCP",
+                        "targetPort": 15692
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "rabbitmq"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:13:55Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "rabbitmq"
+                },
+                "name": "rabbitmq-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "27294",
+                "uid": "f980ddb8-a3d9-460a-937d-caa77fdf40ac"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "rabbitmq"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "metallb.io/ip-allocated-from-pool": "metallb-loadbalancer-ck-loadbalancer",
+                    "metallb.io/loadBalancerIPs": "10.233.100.102"
+                },
+                "creationTimestamp": "2026-12-06T19:14:54Z",
+                "labels": {
+                    "app.juju.is/created-by": "rabbitmq",
+                    "app.kubernetes.io/instance": "rabbitmq-openstack",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "rabbitmq",
+                    "kubernetes-resource-handler-scope": "rabbitmq-loadbalancer",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "rabbitmq-lb",
+                "namespace": "openstack",
+                "resourceVersion": "31225",
+                "uid": "4c48c9f3-30a2-42e8-a353-19bbdd02c88c"
+            },
+            "spec": {
+                "allocateLoadBalancerNodePorts": true,
+                "clusterIP": "10.152.183.38",
+                "clusterIPs": [
+                    "10.152.183.38"
+                ],
+                "externalTrafficPolicy": "Cluster",
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "amqp",
+                        "nodePort": 31776,
+                        "port": 5672,
+                        "protocol": "TCP",
+                        "targetPort": 5672
+                    },
+                    {
+                        "name": "management",
+                        "nodePort": 31690,
+                        "port": 15672,
+                        "protocol": "TCP",
+                        "targetPort": 15672
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "rabbitmq"
+                },
+                "sessionAffinity": "None",
+                "type": "LoadBalancer"
+            },
+            "status": {
+                "loadBalancer": {
+                    "ingress": [
+                        {
+                            "ip": "10.233.100.102",
+                            "ipMode": "VIP"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:13:56Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "traefik"
+                },
+                "name": "traefik",
+                "namespace": "openstack",
+                "resourceVersion": "27306",
+                "uid": "da8720fd-1c48-4a2f-a2d9-10c70793ee43"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.214",
+                "clusterIPs": [
+                    "10.152.183.214"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "placeholder",
+                        "port": 65535,
+                        "protocol": "TCP",
+                        "targetPort": 65535
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "traefik"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:13:59Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "traefik"
+                },
+                "name": "traefik-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "27335",
+                "uid": "a6b3366e-92c8-43f8-8ff5-732bda9491b6"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "traefik"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "metallb.io/ip-allocated-from-pool": "metallb-loadbalancer-ck-loadbalancer",
+                    "metallb.io/loadBalancerIPs": "10.233.100.105"
+                },
+                "creationTimestamp": "2026-12-06T19:15:11Z",
+                "labels": {
+                    "app.juju.is/created-by": "traefik",
+                    "app.kubernetes.io/instance": "openstack-traefik",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "traefik",
+                    "kubernetes-resource-handler-scope": "traefik-loadbalancer",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "traefik-lb",
+                "namespace": "openstack",
+                "resourceVersion": "31221",
+                "uid": "163f3a2a-3be4-45f6-916c-fa1f956cacfd"
+            },
+            "spec": {
+                "allocateLoadBalancerNodePorts": true,
+                "clusterIP": "10.152.183.170",
+                "clusterIPs": [
+                    "10.152.183.170"
+                ],
+                "externalTrafficPolicy": "Cluster",
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "traefik",
+                        "nodePort": 31262,
+                        "port": 80,
+                        "protocol": "TCP",
+                        "targetPort": 80
+                    },
+                    {
+                        "name": "traefik-tls",
+                        "nodePort": 30809,
+                        "port": 443,
+                        "protocol": "TCP",
+                        "targetPort": 443
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "traefik"
+                },
+                "sessionAffinity": "None",
+                "type": "LoadBalancer"
+            },
+            "status": {
+                "loadBalancer": {
+                    "ingress": [
+                        {
+                            "ip": "10.233.100.105",
+                            "ipMode": "VIP"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:13:55Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "traefik-public"
+                },
+                "name": "traefik-public",
+                "namespace": "openstack",
+                "resourceVersion": "27298",
+                "uid": "45a30b43-7c14-4d4c-9f94-a30fbb5ebfa3"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.254",
+                "clusterIPs": [
+                    "10.152.183.254"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "placeholder",
+                        "port": 65535,
+                        "protocol": "TCP",
+                        "targetPort": 65535
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "traefik-public"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:13:59Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "traefik-public"
+                },
+                "name": "traefik-public-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "27332",
+                "uid": "f79cfe6b-7b66-4736-8d3c-a26fda85b7a7"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "traefik-public"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "metallb.io/ip-allocated-from-pool": "metallb-loadbalancer-ck-loadbalancer",
+                    "metallb.io/loadBalancerIPs": "10.233.100.103"
+                },
+                "creationTimestamp": "2026-12-06T19:15:01Z",
+                "labels": {
+                    "app.juju.is/created-by": "traefik-public",
+                    "app.kubernetes.io/instance": "openstack-traefik-public",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "traefik-public",
+                    "kubernetes-resource-handler-scope": "traefik-loadbalancer",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "traefik-public-lb",
+                "namespace": "openstack",
+                "resourceVersion": "31223",
+                "uid": "e55a876c-a0bb-459e-bc69-ba8f2d1d0572"
+            },
+            "spec": {
+                "allocateLoadBalancerNodePorts": true,
+                "clusterIP": "10.152.183.40",
+                "clusterIPs": [
+                    "10.152.183.40"
+                ],
+                "externalTrafficPolicy": "Cluster",
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "traefik",
+                        "nodePort": 30157,
+                        "port": 80,
+                        "protocol": "TCP",
+                        "targetPort": 80
+                    },
+                    {
+                        "name": "traefik-tls",
+                        "nodePort": 32519,
+                        "port": 443,
+                        "protocol": "TCP",
+                        "targetPort": 443
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "traefik-public"
+                },
+                "sessionAffinity": "None",
+                "type": "LoadBalancer"
+            },
+            "status": {
+                "loadBalancer": {
+                    "ingress": [
+                        {
+                            "ip": "10.233.100.103",
+                            "ipMode": "VIP"
+                        }
+                    ]
+                }
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66"
+                },
+                "creationTimestamp": "2026-12-06T19:13:55Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "traefik-rgw"
+                },
+                "name": "traefik-rgw",
+                "namespace": "openstack",
+                "resourceVersion": "27291",
+                "uid": "bf8413f0-bc62-4f28-affa-77caf4d404db"
+            },
+            "spec": {
+                "clusterIP": "10.152.183.242",
+                "clusterIPs": [
+                    "10.152.183.242"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "placeholder",
+                        "port": 65535,
+                        "protocol": "TCP",
+                        "targetPort": 65535
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "traefik-rgw"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "controller.juju.is/id": "7d2095bf-c4bf-4fd1-8369-e6fad6a752b8",
+                    "juju.is/version": "3.6.29",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "service.alpha.kubernetes.io/tolerate-unready-endpoints": "true"
+                },
+                "creationTimestamp": "2026-12-06T19:13:58Z",
+                "labels": {
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "traefik-rgw"
+                },
+                "name": "traefik-rgw-endpoints",
+                "namespace": "openstack",
+                "resourceVersion": "27327",
+                "uid": "c571e505-b1d1-4dd7-9df3-359db94868b5"
+            },
+            "spec": {
+                "clusterIP": "None",
+                "clusterIPs": [
+                    "None"
+                ],
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "publishNotReadyAddresses": true,
+                "selector": {
+                    "app.kubernetes.io/name": "traefik-rgw"
+                },
+                "sessionAffinity": "None",
+                "type": "ClusterIP"
+            },
+            "status": {
+                "loadBalancer": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {
+                "annotations": {
+                    "metallb.io/ip-allocated-from-pool": "metallb-loadbalancer-ck-loadbalancer",
+                    "metallb.io/loadBalancerIPs": "10.233.100.104"
+                },
+                "creationTimestamp": "2026-12-06T19:15:03Z",
+                "labels": {
+                    "app.juju.is/created-by": "traefik-rgw",
+                    "app.kubernetes.io/instance": "openstack-traefik-rgw",
+                    "app.kubernetes.io/managed-by": "juju",
+                    "app.kubernetes.io/name": "traefik-rgw",
+                    "kubernetes-resource-handler-scope": "traefik-loadbalancer",
+                    "model.juju.is/id": "e4e6c46e-1b70-4cd0-8d24-c2f3792f3b66",
+                    "model.juju.is/name": "openstack"
+                },
+                "name": "traefik-rgw-lb",
+                "namespace": "openstack",
+                "resourceVersion": "31229",
+                "uid": "89e7f1c4-618d-4621-b919-65f100058dea"
+            },
+            "spec": {
+                "allocateLoadBalancerNodePorts": true,
+                "clusterIP": "10.152.183.39",
+                "clusterIPs": [
+                    "10.152.183.39"
+                ],
+                "externalTrafficPolicy": "Cluster",
+                "internalTrafficPolicy": "Cluster",
+                "ipFamilies": [
+                    "IPv4"
+                ],
+                "ipFamilyPolicy": "SingleStack",
+                "ports": [
+                    {
+                        "name": "traefik",
+                        "nodePort": 30401,
+                        "port": 80,
+                        "protocol": "TCP",
+                        "targetPort": 80
+                    },
+                    {
+                        "name": "traefik-tls",
+                        "nodePort": 31672,
+                        "port": 443,
+                        "protocol": "TCP",
+                        "targetPort": 443
+                    }
+                ],
+                "selector": {
+                    "app.kubernetes.io/name": "traefik-rgw"
+                },
+                "sessionAffinity": "None",
+                "type": "LoadBalancer"
+            },
+            "status": {
+                "loadBalancer": {
+                    "ingress": [
+                        {
+                            "ip": "10.233.100.104",
+                            "ipMode": "VIP"
+                        }
+                    ]
+                }
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

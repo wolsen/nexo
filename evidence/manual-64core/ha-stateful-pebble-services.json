@@ -1,0 +1,12 @@
+{
+  "mysql-2": {
+    "returncode": 0,
+    "stdout": "Service                      Startup   Current   Since\nmysql                        enabled   active    today at 21:10 UTC\nmysql-pitr-helper-collector  disabled  inactive  -\nmysqld                       enabled   active    today at 21:10 UTC\nmysqld_exporter              enabled   active    today at 21:10 UTC\n",
+    "stderr": ""
+  },
+  "rabbitmq-2": {
+    "returncode": 0,
+    "stdout": "Service   Startup   Current   Since\nepmd      disabled  inactive  -\nnotifier  enabled   active    today at 21:09 UTC\nrabbitmq  enabled   active    today at 21:09 UTC\n",
+    "stderr": ""
+  }
+}

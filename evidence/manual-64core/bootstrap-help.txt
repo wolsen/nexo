@@ -1,0 +1,27 @@
+Usage: sunbeam cluster bootstrap [OPTIONS]
+
+  Bootstrap the local node.
+
+  Initialize the sunbeam cluster.
+
+Options:
+  -a, --accept-defaults           Accept all defaults.
+  -m, --manifest FILE             Manifest file.
+  --role TEXT                     Specify additional roles for the bootstrap
+                                  node. Possible values: compute, storage,
+                                  network, region_controller. Defaults to the
+                                  compute role. Can be repeated and comma
+                                  separated.
+  --topology [auto|single|multi|large]
+                                  Allows definition of the intended cluster
+                                  configuration: 'auto' for automatic
+                                  determination, 'single' for a single-node
+                                  cluster, 'multi' for a multi-node cluster,
+                                  'large' for a large scale cluster
+  --database [auto|single|multi]  This option is deprecated and the value is
+                                  ignored. Instead user is prompted to select
+                                  the database topology. The database topology
+                                  can also be set via manifest.
+  -c, --controller TEXT           Juju controller name
+  --hints / --no-hints            Display question hints.
+  -h, --help                      Show this message and exit.

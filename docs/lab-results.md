@@ -1,7 +1,14 @@
 # Lab evidence ledger
 
-Target: Ubuntu 24.04, Sunbeam 2024.1/stable. No OpenStack deployment has yet been
-validated. Machine reservations and raw results are in `evidence/`.
+This is a historical experiment ledger. WireGuard was subsequently removed from
+Nexo; current workstation access uses [sshuttle](remote-access.md). Recorded
+WireGuard measurements below do not describe a supported Nexo feature.
+
+Target: Ubuntu 24.04, Sunbeam 2024.1/stable. The [6 December 2026 three-node manual test](../evidence/manual-64core/README.md) passed deployment, per-host VM creation, cross-host networking and volume persistence with three documented operational workarounds. Full HA/failover acceptance remains pending. Earlier entries below describe their historical state; machine reservations and raw results are in `evidence/`.
+
+## HA follow-up on 6 December 2026
+
+The [two-reboot HA test](../evidence/manual-64core/HA-RESULTS.md) demonstrated VIP failover, MySQL primary election, and continuous I/O on surviving VMs. It also exposed API interruptions, single-controller management downtime, and manual routing/VM recovery requirements. This is not a clean full-stack HA pass.
 
 ## Two-host routed baseline
 
@@ -47,7 +54,7 @@ were unchanged in the experiment. The apply implementation now preserves runtime
 file timestamps when contents are unchanged, to avoid that unnecessary work.
 This optimization still needs verification in a subsequent apply.
 
-## Still pending
+## Pending at this historical stage
 
 Reboot recovery; full four-host mesh; membership removal/re-addition; product handoff; WireGuard;
 three-node Sunbeam deployment; performance characterization; fault injection.

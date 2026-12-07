@@ -6,7 +6,7 @@ with candidate native underlay placement for Ceph and OVN. This is a partial
 network manifest, not a complete unattended deployment configuration.
 
 ```sh
-python3 -m lab_fabric sunbeam-inputs examples/sunbeam-baseline.yaml \
+uv run --locked nexo sunbeam-inputs examples/sunbeam-baseline.yaml \
   --output examples/sunbeam-network-inputs.yaml
 ```
 
@@ -32,9 +32,10 @@ Neutron must calculate the final tenant MTU; inspect it and verify data packets
 after deployment. Kubernetes/Cilium's nested MTU requires a separate runtime
 check and is not established by these Neutron settings.
 
-The current candidate uses ziptoad as the test/external gateway and rebbi's
-existing 100G address for its VTEP and Ceph CIDR. Gadomski remains a separate
-optional WireGuard access node during the transition. Native OVN still uses
+The recorded candidate used ziptoad as the test/external gateway and rebbi's
+existing 100G address for its VTEP and Ceph CIDR. These reservations have expired;
+use current hosts and sshuttle through the test node for workstation access.
+Native OVN still uses
 the default-route selection path; a faster VTEP does not establish faster OVN
 placement.
 

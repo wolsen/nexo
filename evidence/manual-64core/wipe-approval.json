@@ -1,0 +1,8 @@
+{
+  "user_instruction": "Rerun and forcibly wipe the disks for microceph.",
+  "approved_manifest": "sunbeam-deployment-wipe-proposed.yaml",
+  "scope": [
+    "jasperoid nvme-eui.00a07501500e79d3",
+    "oogtar wwn-0x31402ec013a1ebed"
+  ]
+}

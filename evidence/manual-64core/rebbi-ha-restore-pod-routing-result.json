@@ -1,0 +1,7 @@
+{
+  "host": "rebbi",
+  "phase": "ha-restore-pod-routing",
+  "started_utc": "2026-12-06T21:10:07.650451+00:00",
+  "returncode": 0,
+  "finished_utc": "2026-12-06T21:10:11.092049+00:00"
+}

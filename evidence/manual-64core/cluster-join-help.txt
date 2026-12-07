@@ -1,0 +1,13 @@
+Usage: sunbeam cluster join [OPTIONS] TOKEN
+
+  Join node to the cluster.
+
+  Join the node to the cluster. Use `-` as token to read from stdin.
+
+Options:
+  -a, --accept-defaults  Accept all defaults.
+  --role TEXT            Specify which roles (control, compute, storage,
+                         network) the node will be assigned in the cluster.
+                         Can be repeated and comma separated.
+  --hints / --no-hints   Display question hints.
+  -h, --help             Show this message and exit.

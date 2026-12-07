@@ -1,0 +1,57 @@
+{
+  "namespace": "cni-c2335d05-9273-0b39-58d3-40f641484179",
+  "pod": {
+    "namespace": "kube-system",
+    "name": "ck-storage-rawfile-csi-controller-0",
+    "node": "jasperoid",
+    "owners": [
+      {
+        "apiVersion": "apps/v1",
+        "blockOwnerDeletion": true,
+        "controller": true,
+        "kind": "StatefulSet",
+        "name": "ck-storage-rawfile-csi-controller",
+        "uid": "995ce365-8ff8-4457-9360-14ba1aadc936"
+      }
+    ]
+  },
+  "target": {
+    "namespace": "kube-system",
+    "name": "coredns-766b97d586-b29rz",
+    "node": "rebbi",
+    "owners": [
+      {
+        "apiVersion": "apps/v1",
+        "blockOwnerDeletion": true,
+        "controller": true,
+        "kind": "ReplicaSet",
+        "name": "coredns-766b97d586",
+        "uid": "2be0e4d6-71d3-4cbf-a34f-1817afbabcea"
+      }
+    ]
+  },
+  "target_ip": "10.1.1.28",
+  "probes": [
+    {
+      "ip_size": 1400,
+      "returncode": 0,
+      "stdout": "PING 10.1.1.28 (10.1.1.28) 1372(1400) bytes of data.\n1380 bytes from 10.1.1.28: icmp_seq=1 ttl=63 time=0.513 ms\n1380 bytes from 10.1.1.28: icmp_seq=2 ttl=63 time=0.280 ms\n1380 bytes from 10.1.1.28: icmp_seq=3 ttl=63 time=0.250 ms\n1380 bytes from 10.1.1.28: icmp_seq=4 ttl=63 time=0.248 ms\n1380 bytes from 10.1.1.28: icmp_seq=5 ttl=63 time=0.290 ms\n\n--- 10.1.1.28 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 825ms\nrtt min/avg/max/mdev = 0.248/0.316/0.513/0.099 ms\n",
+      "stderr": "",
+      "zero_loss": true
+    },
+    {
+      "ip_size": 1401,
+      "returncode": 1,
+      "stdout": "PING 10.1.1.28 (10.1.1.28) 1373(1401) bytes of data.\n\n--- 10.1.1.28 ping statistics ---\n5 packets transmitted, 0 received, 100% packet loss, time 826ms\n\n",
+      "stderr": "",
+      "zero_loss": false
+    },
+    {
+      "ip_size": 1450,
+      "returncode": 1,
+      "stdout": "PING 10.1.1.28 (10.1.1.28) 1422(1450) bytes of data.\nFrom 10.1.1.155: icmp_seq=2 Redirect Host(New nexthop: 10.1.1.28)\nFrom 10.1.1.155: icmp_seq=3 Redirect Host(New nexthop: 10.1.1.28)\nFrom 10.1.1.155: icmp_seq=4 Redirect Host(New nexthop: 10.1.1.28)\n\n--- 10.1.1.28 ping statistics ---\n5 packets transmitted, 0 received, 100% packet loss, time 824ms\n\n",
+      "stderr": "",
+      "zero_loss": false
+    }
+  ]
+}

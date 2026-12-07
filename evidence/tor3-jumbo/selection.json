@@ -1,0 +1,23 @@
+{
+  "selected_utc": "2026-12-07T05:03:41.721850+00:00",
+  "machines": [
+    {
+      "device_id": "belome",
+      "model": "ProLiant DL325 Gen10 Plus",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "19"
+    },
+    {
+      "device_id": "ziptoad",
+      "model": "C225 M6S",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "7"
+    }
+  ]
+}

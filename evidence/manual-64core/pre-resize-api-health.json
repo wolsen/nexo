@@ -1,0 +1,127 @@
+{
+  "services": {
+    "returncode": 1,
+    "error": "Failed to discover available identity versions when contacting http://10.233.100.103/openstack-keystone/v3. Attempting to parse version from URL.\nCould not find versioned identity endpoints when attempting to authenticate. Please check that your auth_url is correct. Unable to establish connection to http://10.233.100.103/openstack-keystone/v3: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))\n"
+  },
+  "compute_services": {
+    "returncode": 0,
+    "data": [
+      {
+        "ID": "3308d9b7-2962-43f8-89f9-50c0c524daa4",
+        "Binary": "nova-scheduler",
+        "Host": "nova-0",
+        "Zone": "internal",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:30:00.000000"
+      },
+      {
+        "ID": "85aedcd9-9ade-4d9d-a59a-6666e8298bdb",
+        "Binary": "nova-conductor",
+        "Host": "nova-0",
+        "Zone": "internal",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:30:00.000000"
+      },
+      {
+        "ID": "7df2ed3b-1270-4f8d-8f0c-231dfbf8e0ec",
+        "Binary": "nova-compute",
+        "Host": "jasperoid.maas",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:30:04.000000"
+      },
+      {
+        "ID": "71d9d233-1e76-4a23-81ec-6f1c1ed4074f",
+        "Binary": "nova-compute",
+        "Host": "rebbi.maas",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:30:02.000000"
+      },
+      {
+        "ID": "06e5e3f7-f207-440c-bed5-a42d14f003f6",
+        "Binary": "nova-compute",
+        "Host": "oogtar.maas",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:30:00.000000"
+      }
+    ]
+  },
+  "hypervisors": {
+    "returncode": 0,
+    "data": [
+      {
+        "ID": "9563a994-65ed-49df-9235-78a4f2bd579b",
+        "Hypervisor Hostname": "jasperoid.maas",
+        "Hypervisor Type": "QEMU",
+        "Host IP": "10.241.4.44",
+        "State": "up"
+      },
+      {
+        "ID": "eb567d31-415b-4757-a12b-15a30f66f4cf",
+        "Hypervisor Hostname": "rebbi.maas",
+        "Hypervisor Type": "QEMU",
+        "Host IP": "10.241.22.12",
+        "State": "up"
+      },
+      {
+        "ID": "bb125718-49a7-4617-baa1-346c83d91fc1",
+        "Hypervisor Hostname": "oogtar.maas",
+        "Hypervisor Type": "QEMU",
+        "Host IP": "10.241.4.30",
+        "State": "up"
+      }
+    ]
+  },
+  "volume_services": {
+    "returncode": 0,
+    "data": [
+      {
+        "Binary": "cinder-scheduler",
+        "Host": "cinder-0",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:30:05.000000"
+      },
+      {
+        "Binary": "cinder-volume",
+        "Host": "jasperoid@cinder-volume-ceph",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:30:01.000000"
+      },
+      {
+        "Binary": "cinder-volume",
+        "Host": "rebbi@cinder-volume-ceph",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:30:01.000000"
+      },
+      {
+        "Binary": "cinder-volume",
+        "Host": "oogtar@cinder-volume-ceph",
+        "Zone": "nova",
+        "Status": "enabled",
+        "State": "up",
+        "Updated At": "2026-12-06T20:30:05.000000"
+      }
+    ]
+  },
+  "images": {
+    "returncode": 0,
+    "data": []
+  },
+  "networks": {
+    "returncode": 0,
+    "data": []
+  }
+}

@@ -1,0 +1,8 @@
+Usage: sunbeam cluster list [OPTIONS]
+
+  List nodes in the cluster.
+
+Options:
+  -f, --format [table|yaml]  Output format.
+  --hints / --no-hints       Display question hints.
+  -h, --help                 Show this message and exit.

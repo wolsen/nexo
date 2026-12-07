@@ -1,0 +1,30 @@
+{
+  "label": "rebbi",
+  "cpu_cores": 64,
+  "cpu_threads": 128,
+  "cpu_model": "AMD EPYC 7513 32-Core Processor",
+  "arch_canonical": "amd64",
+  "memory_total_bytes": 540862685184,
+  "location_path": "TOR3-DH3",
+  "nics": [
+    "Ethernet Controller E810-C for QSFP (Ethernet Network Adapter E810-C-Q2)",
+    "I350 Gigabit Network Connection"
+  ],
+  "disks": [
+    {
+      "category": "storage",
+      "model": "MR9560-8i",
+      "media": "unknown",
+      "size_bytes": null
+    },
+    {
+      "category": "storage",
+      "model": "nvme0n1",
+      "media": "nvme",
+      "size_bytes": null
+    }
+  ],
+  "addresses": [
+    "10.241.22.12"
+  ]
+}

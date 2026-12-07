@@ -1,0 +1,96 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "cilium.io/v2",
+            "kind": "CiliumNodeConfig",
+            "metadata": {
+                "annotations": {
+                    "sunbeam/restart-pending": "false"
+                },
+                "creationTimestamp": "2026-12-06T16:12:30Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "busy-sloth",
+                    "sunbeam/hostname": "jasperoid.maas"
+                },
+                "name": "cilium-devices-jasperoid.maas",
+                "namespace": "kube-system",
+                "resourceVersion": "1249",
+                "uid": "fed1d505-8af5-443e-bc8e-d7a8f650c1e1"
+            },
+            "spec": {
+                "defaults": {
+                    "devices": "lfbf03f9d064"
+                },
+                "nodeSelector": {
+                    "matchLabels": {
+                        "sunbeam/hostname": "jasperoid.maas"
+                    }
+                }
+            }
+        },
+        {
+            "apiVersion": "cilium.io/v2",
+            "kind": "CiliumNodeConfig",
+            "metadata": {
+                "annotations": {
+                    "sunbeam/restart-pending": "false"
+                },
+                "creationTimestamp": "2026-12-06T20:07:13Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "busy-sloth",
+                    "sunbeam/hostname": "oogtar.maas"
+                },
+                "name": "cilium-devices-oogtar.maas",
+                "namespace": "kube-system",
+                "resourceVersion": "40124",
+                "uid": "165c8187-9209-4a4a-98ac-ce005c11f3d4"
+            },
+            "spec": {
+                "defaults": {
+                    "devices": "lfbf03f9d064"
+                },
+                "nodeSelector": {
+                    "matchLabels": {
+                        "sunbeam/hostname": "oogtar.maas"
+                    }
+                }
+            }
+        },
+        {
+            "apiVersion": "cilium.io/v2",
+            "kind": "CiliumNodeConfig",
+            "metadata": {
+                "annotations": {
+                    "sunbeam/restart-pending": "false"
+                },
+                "creationTimestamp": "2026-12-06T19:45:25Z",
+                "generation": 1,
+                "labels": {
+                    "app.kubernetes.io/managed-by": "busy-sloth",
+                    "sunbeam/hostname": "rebbi.maas"
+                },
+                "name": "cilium-devices-rebbi.maas",
+                "namespace": "kube-system",
+                "resourceVersion": "35041",
+                "uid": "6fa9729a-3979-42ee-bb63-e027968c9f0c"
+            },
+            "spec": {
+                "defaults": {
+                    "devices": "lfbf03f9d064"
+                },
+                "nodeSelector": {
+                    "matchLabels": {
+                        "sunbeam/hostname": "rebbi.maas"
+                    }
+                }
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

@@ -1,48 +1,130 @@
 """Directed, non-fragmenting ICMP payload probing with raw evidence."""
-import ipaddress
+
 import json
-from pathlib import Path
+
 from .remote import command
 
 # Runs on each source so workstation routing cannot masquerade as VTEP routing.
-PROBE = r'''
-import ipaddress,json,subprocess,sys
-request=json.load(sys.stdin)
-source=request['source']; results={}
-for peer in request['peers']:
- version=ipaddress.ip_address(peer).version
- header=28 if version==4 else 48
- route=subprocess.run(['ip','-j','route','get',peer,'from',source],capture_output=True,text=True)
- entry={'route':route.stdout,'route_error':route.stderr,'trials':[]}
- results[peer]=entry
- if route.returncode: entry['error']='no route'; continue
- dev=json.loads(route.stdout)[0]['dev']
- link=json.loads(subprocess.check_output(['ip','-j','link','show','dev',dev],text=True))[0]
- ceiling=link['mtu']; floor=576 if version==4 else 1280
- def probe(size):
-  p=subprocess.run(['ping','-'+str(version),'-n','-I',source,'-M','do','-c','3','-W','2','-s',str(size-header),peer],capture_output=True,text=True,timeout=12)
-  entry['trials'].append({'ip_size':size,'exit_code':p.returncode,'stdout':p.stdout,'stderr':p.stderr})
-  # Require zero loss. A loss/failure is not necessarily an MTU error.
-  return p.returncode==0 and ' 0% packet loss' in p.stdout
- if not probe(floor): entry['error']='minimum-size ICMP probe failed; PMTU unknown'; continue
- low,high=floor,ceiling
- if probe(high):
-  entry.update({'verified_ip_size':high,'ceiling':ceiling,'limited_by':'source-interface'})
-  continue
- while high-low>1:
-  middle=(low+high)//2
-  if probe(middle): low=middle
-  else: high=middle
- entry.update({'verified_ip_size':low,'first_unverified_size':high,'ceiling':ceiling,
-              'limited_by':'probe failure; inspect ICMP evidence to distinguish PMTU from loss/filtering'})
+PROBE = r'''import ipaddress, json, subprocess, sys
+
+request = json.load(sys.stdin)
+source = request["source"]
+results = {}
+for peer in request["peers"]:
+    version = ipaddress.ip_address(peer).version
+    header = 28 if version == 4 else 48
+    route = subprocess.run(
+        ["ip", "-j", "route", "get", peer, "from", source],
+        capture_output=True,
+        text=True,
+    )
+    entry = {"route": route.stdout, "route_error": route.stderr, "trials": []}
+    results[peer] = entry
+    if route.returncode:
+        entry["error"] = "no route"
+        continue
+    dev = json.loads(route.stdout)[0]["dev"]
+    link = json.loads(
+        subprocess.check_output(["ip", "-j", "link", "show", "dev", dev], text=True)
+    )[0]
+    ceiling = link["mtu"]
+    floor = 576 if version == 4 else 1280
+
+    def probe(size):
+        """Record a nonfragmenting ICMP size trial for the current source and peer.
+
+        Args:
+            size (int): Total IP packet size in bytes, including IP and ICMP headers.
+
+        Returns:
+            bool: True only when ping succeeds and reports zero packet loss.
+        """
+        p = subprocess.run(
+            [
+                "ping",
+                "-" + str(version),
+                "-n",
+                "-I",
+                source,
+                "-M",
+                "do",
+                "-c",
+                "3",
+                "-W",
+                "2",
+                "-s",
+                str(size - header),
+                peer,
+            ],
+            capture_output=True,
+            text=True,
+            timeout=12,
+        )
+        entry["trials"].append(
+            {
+                "ip_size": size,
+                "exit_code": p.returncode,
+                "stdout": p.stdout,
+                "stderr": p.stderr,
+            }
+        )
+        # Require zero loss. A loss/failure is not necessarily an MTU error.
+        return p.returncode == 0 and " 0% packet loss" in p.stdout
+
+    if not probe(floor):
+        entry["error"] = "minimum-size ICMP probe failed; PMTU unknown"
+        continue
+    low, high = floor, ceiling
+    if probe(high):
+        entry.update(
+            {
+                "verified_ip_size": high,
+                "ceiling": ceiling,
+                "limited_by": "source-interface",
+            }
+        )
+        continue
+    while high - low > 1:
+        middle = (low + high) // 2
+        if probe(middle):
+            low = middle
+        else:
+            high = middle
+    entry.update(
+        {
+            "verified_ip_size": low,
+            "first_unverified_size": high,
+            "ceiling": ceiling,
+            "limited_by": "probe failure; inspect ICMP evidence to distinguish PMTU from loss/filtering",
+        }
+    )
 print(json.dumps(results))
 '''
 
 
 def pmtu(topology):
+    """Probe directed underlay packet sizes from every configured host.
+
+    Results are bounded by the source interface MTU. Loss or filtering can imitate
+    a PMTU limit; inspect raw evidence before setting underlay_pmtu.
+
+    Args:
+        topology (dict[str, object]): Parsed version-1 topology; see docs/command-reference.md for fields.
+
+    Returns:
+        dict[str, dict]: Per-source/per-peer raw routes, ICMP trials and verified packet sizes.
+    """
     results = {}
-    for name, host in topology['hosts'].items():
-        peers = [h['underlay_address'] for n, h in topology['hosts'].items() if n != name]
-        results[name] = json.loads(command(host, ['python3','-c',PROBE],
-            data=json.dumps({'source':host['underlay_address'],'peers':peers}), timeout=max(60,len(peers)*180)))
+    for name, host in topology["hosts"].items():
+        peers = [
+            h["underlay_address"] for n, h in topology["hosts"].items() if n != name
+        ]
+        results[name] = json.loads(
+            command(
+                host,
+                ["python3", "-c", PROBE],
+                data=json.dumps({"source": host["underlay_address"], "peers": peers}),
+                timeout=max(60, len(peers) * 180),
+            )
+        )
     return results

@@ -1,0 +1,39 @@
+{
+  "authenticated_api_requests": [
+    {
+      "returncode": 0,
+      "service_count": 9,
+      "error": ""
+    },
+    {
+      "returncode": 0,
+      "service_count": 9,
+      "error": ""
+    },
+    {
+      "returncode": 0,
+      "service_count": 9,
+      "error": ""
+    },
+    {
+      "returncode": 0,
+      "service_count": 9,
+      "error": ""
+    },
+    {
+      "returncode": 0,
+      "service_count": 9,
+      "error": ""
+    }
+  ],
+  "horizon": {
+    "returncode": 0,
+    "http_status": "302",
+    "error": ""
+  },
+  "horizon_follow_redirects": {
+    "returncode": 0,
+    "http_status": "200",
+    "error": ""
+  }
+}

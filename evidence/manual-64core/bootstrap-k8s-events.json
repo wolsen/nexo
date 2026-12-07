@@ -1,0 +1,4057 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:47Z",
+            "involvedObject": {
+                "apiVersion": "coordination.k8s.io/v1",
+                "kind": "Lease",
+                "name": "kube-controller-manager",
+                "namespace": "kube-system",
+                "resourceVersion": "209",
+                "uid": "684234c0-e1ee-4325-a54d-a3ec68ddf95d"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:47Z",
+            "message": "jasperoid_51ae1631-a9e0-409f-8590-a226a650baf6 became leader",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:47Z",
+                "name": "kube-controller-manager.18eeb5fa3b870a25",
+                "namespace": "kube-system",
+                "resourceVersion": "210",
+                "uid": "951c0c2a-ca92-4d6c-95fe-590f69df4769"
+            },
+            "reason": "LeaderElection",
+            "reportingComponent": "kube-controller-manager",
+            "reportingInstance": "",
+            "source": {
+                "component": "kube-controller-manager"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:47Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:47Z",
+            "message": "invalid capacity 0 on image filesystem",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:47Z",
+                "name": "jasperoid.18eeb5fa2d91ec33",
+                "namespace": "default",
+                "resourceVersion": "205",
+                "uid": "584fb834-e760-4668-bd9c-e9c78fecb219"
+            },
+            "reason": "InvalidDiskCapacity",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 2,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:47Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:47Z",
+            "message": "Node jasperoid status is now: NodeHasSufficientMemory",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:47Z",
+                "name": "jasperoid.18eeb5fa2f7c8296",
+                "namespace": "default",
+                "resourceVersion": "240",
+                "uid": "4c4bdc8d-95fa-438a-8da9-6053476147de"
+            },
+            "reason": "NodeHasSufficientMemory",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 2,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:47Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:47Z",
+            "message": "Node jasperoid status is now: NodeHasNoDiskPressure",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:47Z",
+                "name": "jasperoid.18eeb5fa2f7caf3d",
+                "namespace": "default",
+                "resourceVersion": "243",
+                "uid": "ee8149b2-f242-47ad-b7a1-5978bcdad538"
+            },
+            "reason": "NodeHasNoDiskPressure",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 2,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:47Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:47Z",
+            "message": "Node jasperoid status is now: NodeHasSufficientPID",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:47Z",
+                "name": "jasperoid.18eeb5fa2f7cbe78",
+                "namespace": "default",
+                "resourceVersion": "246",
+                "uid": "10eb4aff-4ea6-4565-b5b7-2d053cc200d5"
+            },
+            "reason": "NodeHasSufficientPID",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:47Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:47Z",
+            "message": "Updated Node Allocatable limit across pods",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:47Z",
+                "name": "jasperoid.18eeb5fa3e0ccd1e",
+                "namespace": "default",
+                "resourceVersion": "215",
+                "uid": "d81173a8-fbde-43b5-9054-e944e20b1e69"
+            },
+            "reason": "NodeAllocatableEnforced",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:47Z",
+            "involvedObject": {
+                "apiVersion": "coordination.k8s.io/v1",
+                "kind": "Lease",
+                "name": "oy6981cu.controller-coordinator",
+                "namespace": "kube-system",
+                "resourceVersion": "200",
+                "uid": "5cda6a5e-d611-48b5-bc43-ac197cc46575"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:47Z",
+            "message": "jasperoid_518c4d21-61b4-4e29-84fd-1ff56cbefed9 became leader",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:47Z",
+                "name": "oy6981cu.controller-coordinator.18eeb5fa1ffd4e8e",
+                "namespace": "kube-system",
+                "resourceVersion": "203",
+                "uid": "a87a10dc-94c7-4a91-83b3-9390c9949073"
+            },
+            "reason": "LeaderElection",
+            "reportingComponent": "jasperoid_518c4d21-61b4-4e29-84fd-1ff56cbefed9",
+            "reportingInstance": "",
+            "source": {
+                "component": "jasperoid_518c4d21-61b4-4e29-84fd-1ff56cbefed9"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:47Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:47Z",
+            "message": "Starting kubelet.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:47Z",
+                "name": "jasperoid.18eeb5fa2d666938",
+                "namespace": "default",
+                "resourceVersion": "204",
+                "uid": "26e2182e-c0af-4cb7-958e-9e53688be1d4"
+            },
+            "reason": "Starting",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "StartKubeProxy",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:09:48.661139Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:48Z",
+                "name": "jasperoid.18eeb5fa74112a79",
+                "namespace": "default",
+                "resourceVersion": "343",
+                "uid": "7992a564-ca65-49d5-9071-f762df15a270"
+            },
+            "reason": "Starting",
+            "reportingComponent": "kube-proxy",
+            "reportingInstance": "kube-proxy-jasperoid",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:48Z",
+            "involvedObject": {
+                "apiVersion": "coordination.k8s.io/v1",
+                "kind": "Lease",
+                "name": "kube-scheduler",
+                "namespace": "kube-system",
+                "resourceVersion": "271",
+                "uid": "f6e48148-d2bf-4c08-8b10-32410841e33a"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:48Z",
+            "message": "jasperoid_57a56d20-4ab2-476c-9e59-357bebc69a64 became leader",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:48Z",
+                "name": "kube-scheduler.18eeb5fa4d34ae16",
+                "namespace": "kube-system",
+                "resourceVersion": "273",
+                "uid": "c7824478-3d6e-4bb3-8eb7-0aa9cb49fc40"
+            },
+            "reason": "LeaderElection",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:50Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:50Z",
+            "message": "invalid capacity 0 on image filesystem",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:50Z",
+                "name": "jasperoid.18eeb5faeb7525bc",
+                "namespace": "default",
+                "resourceVersion": "369",
+                "uid": "2d58a612-4d6b-45ff-9fdb-98e932705ab6"
+            },
+            "reason": "InvalidDiskCapacity",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:50Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:50Z",
+            "message": "Node jasperoid status is now: NodeHasNoDiskPressure",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:50Z",
+                "name": "jasperoid.18eeb5faf3575894",
+                "namespace": "default",
+                "resourceVersion": "374",
+                "uid": "7c9d7a67-f8b3-443e-8984-a62c5050c6f2"
+            },
+            "reason": "NodeHasNoDiskPressure",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:50Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:50Z",
+            "message": "Node jasperoid status is now: NodeHasSufficientPID",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:50Z",
+                "name": "jasperoid.18eeb5faf3576896",
+                "namespace": "default",
+                "resourceVersion": "375",
+                "uid": "9cfcb843-69a9-417e-b194-16f6b2b18803"
+            },
+            "reason": "NodeHasSufficientPID",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:50Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:50Z",
+            "message": "Node jasperoid status is now: NodeHasSufficientMemory",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:50Z",
+                "name": "jasperoid.18eeb5faf3573990",
+                "namespace": "default",
+                "resourceVersion": "373",
+                "uid": "f09430bc-d944-4785-bc2c-19049ef9d2e2"
+            },
+            "reason": "NodeHasSufficientMemory",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:50Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:50Z",
+            "message": "Updated Node Allocatable limit across pods",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:50Z",
+                "name": "jasperoid.18eeb5faeefcda3d",
+                "namespace": "default",
+                "resourceVersion": "372",
+                "uid": "dccd733c-ab6a-4adc-88b7-b3a1451f9cf1"
+            },
+            "reason": "NodeAllocatableEnforced",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:50Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:50Z",
+            "message": "Starting kubelet.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:50Z",
+                "name": "jasperoid.18eeb5faeb446d89",
+                "namespace": "default",
+                "resourceVersion": "368",
+                "uid": "90f5e50b-f816-458a-b6d5-139d774303e1"
+            },
+            "reason": "Starting",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 18,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:52Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:26Z",
+            "message": "network is not ready: container runtime network not ready: NetworkReady=false reason:NetworkPluginNotReady message:Network plugin returns error: cni plugin not initialized",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:52Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb5fb6ce15de5",
+                "namespace": "kube-system",
+                "resourceVersion": "681",
+                "uid": "127856fe-8599-4450-8adf-05b52376eb11"
+            },
+            "reason": "NetworkNotReady",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Warning"
+        },
+        {
+            "action": "Scheduling",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:09:52.531202Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-controller-0",
+                "namespace": "kube-system",
+                "resourceVersion": "411",
+                "uid": "6039adb2-f514-4316-a2b0-cff4e0df0c87"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "0/1 nodes are available: 1 node(s) had untolerated taint {node.kubernetes.io/not-ready: }. preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:52Z",
+                "name": "ck-storage-rawfile-csi-controller-0.18eeb5fb5abdb70b",
+                "namespace": "kube-system",
+                "resourceVersion": "414",
+                "uid": "8a8e25b1-1a23-44b0-856f-e7d90e876657"
+            },
+            "reason": "FailedScheduling",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:52Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "DaemonSet",
+                "name": "cilium",
+                "namespace": "kube-system",
+                "resourceVersion": "380",
+                "uid": "31f83497-980a-41bd-8202-39ab2b2d9985"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:52Z",
+            "message": "Created pod: cilium-n2jgc",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:52Z",
+                "name": "cilium.18eeb5fb6caf188c",
+                "namespace": "kube-system",
+                "resourceVersion": "442",
+                "uid": "a382ec9b-f33e-459a-a800-75ff5b7595c1"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "daemonset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "daemonset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:09:52.834400Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "436",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned kube-system/ck-storage-rawfile-csi-node-kvxnt to jasperoid",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:52Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb5fb6cd0363d",
+                "namespace": "kube-system",
+                "resourceVersion": "443",
+                "uid": "5299616a-724f-49a4-87fd-d8657b2f07ef"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 2,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:51Z",
+            "involvedObject": {
+                "apiVersion": "policy/v1",
+                "kind": "PodDisruptionBudget",
+                "name": "ck-dns-coredns",
+                "namespace": "kube-system",
+                "resourceVersion": "224",
+                "uid": "db370878-44d9-4643-8257-c0910aa050e5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:52Z",
+            "message": "No matching pods found",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:52Z",
+                "name": "ck-dns-coredns.18eeb5fb331bc054",
+                "namespace": "kube-system",
+                "resourceVersion": "426",
+                "uid": "e78091e9-df68-4708-8a8f-3380db742257"
+            },
+            "reason": "NoPods",
+            "reportingComponent": "controllermanager",
+            "reportingInstance": "",
+            "source": {
+                "component": "controllermanager"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:51Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "9962423e-6949-4a28-bfa5-630e8deea563"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:51Z",
+            "message": "Node jasperoid event: Registered Node jasperoid in Controller",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:52Z",
+                "name": "jasperoid.18eeb5fb3317e1d1",
+                "namespace": "default",
+                "resourceVersion": "423",
+                "uid": "93d21c29-5303-4488-b9f8-70f013d9907d"
+            },
+            "reason": "RegisteredNode",
+            "reportingComponent": "node-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "node-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:09:52.836369Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "437",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned kube-system/cilium-n2jgc to jasperoid",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:52Z",
+                "name": "cilium-n2jgc.18eeb5fb6cee3282",
+                "namespace": "kube-system",
+                "resourceVersion": "447",
+                "uid": "cf16d53d-e2de-4543-95bb-52d62e34dfe0"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:52Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "StatefulSet",
+                "name": "ck-storage-rawfile-csi-controller",
+                "namespace": "kube-system",
+                "resourceVersion": "268",
+                "uid": "995ce365-8ff8-4457-9360-14ba1aadc936"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:52Z",
+            "message": "create Pod ck-storage-rawfile-csi-controller-0 in StatefulSet ck-storage-rawfile-csi-controller successful",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:52Z",
+                "name": "ck-storage-rawfile-csi-controller.18eeb5fb5abb2758",
+                "namespace": "kube-system",
+                "resourceVersion": "413",
+                "uid": "fc1e2d32-f1aa-4a4e-b64a-c901157e08d8"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "statefulset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "statefulset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:09:52Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "DaemonSet",
+                "name": "ck-storage-rawfile-csi-node",
+                "namespace": "kube-system",
+                "resourceVersion": "267",
+                "uid": "322b21a5-e0f6-4021-ae6d-3c74ae9e123d"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:09:52Z",
+            "message": "Created pod: ck-storage-rawfile-csi-node-kvxnt",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:09:52Z",
+                "name": "ck-storage-rawfile-csi-node.18eeb5fb6c806451",
+                "namespace": "kube-system",
+                "resourceVersion": "438",
+                "uid": "c662ebae-c58e-48d9-bc90-3598cdd0193e"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "daemonset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "daemonset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:02Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "metallb-controller-676c8f595c",
+                "namespace": "metallb-system",
+                "resourceVersion": "465",
+                "uid": "d7f356d5-318c-489e-9eb8-94f2844f8e8a"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:02Z",
+            "message": "Created pod: metallb-controller-676c8f595c-88wl8",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:02Z",
+                "name": "metallb-controller-676c8f595c.18eeb5fdc6131cda",
+                "namespace": "metallb-system",
+                "resourceVersion": "499",
+                "uid": "732371e0-c0ce-4f82-8591-e6d01cc4f3eb"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Scheduling",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:10:02.924373Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "metrics-server-55987d6764-shnft",
+                "namespace": "kube-system",
+                "resourceVersion": "482",
+                "uid": "9f15323b-4d12-401d-b3ec-63c678e10a47"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "0/1 nodes are available: 1 node(s) had untolerated taint {node.kubernetes.io/not-ready: }. preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:02Z",
+                "name": "metrics-server-55987d6764-shnft.18eeb5fdc638f054",
+                "namespace": "kube-system",
+                "resourceVersion": "496",
+                "uid": "1d14b464-32b2-425f-9987-617cbfafd7fc"
+            },
+            "reason": "FailedScheduling",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:02Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "metrics-server-55987d6764",
+                "namespace": "kube-system",
+                "resourceVersion": "466",
+                "uid": "da716679-6c4f-4aeb-ab6f-1a6cc2fc3a1b"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:02Z",
+            "message": "Created pod: metrics-server-55987d6764-shnft",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:02Z",
+                "name": "metrics-server-55987d6764.18eeb5fdc5f80636",
+                "namespace": "kube-system",
+                "resourceVersion": "495",
+                "uid": "d95836e1-43ac-4176-acea-fc9f97c90cdb"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:02Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "metallb-controller",
+                "namespace": "metallb-system",
+                "resourceVersion": "314",
+                "uid": "5c680c7f-c79b-448c-a7cf-09b05ba8b83c"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:02Z",
+            "message": "Scaled up replica set metallb-controller-676c8f595c from 0 to 1",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:02Z",
+                "name": "metallb-controller.18eeb5fdc0a45bb7",
+                "namespace": "metallb-system",
+                "resourceVersion": "474",
+                "uid": "4143144d-bef9-4fa3-b6ff-55635e55763d"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:02Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "metrics-server",
+                "namespace": "kube-system",
+                "resourceVersion": "237",
+                "uid": "a3d1f11d-ad55-4d39-9521-385addfe5a91"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:02Z",
+            "message": "Scaled up replica set metrics-server-55987d6764 from 0 to 1",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:02Z",
+                "name": "metrics-server.18eeb5fdc0a43e74",
+                "namespace": "kube-system",
+                "resourceVersion": "469",
+                "uid": "ea3ae013-2230-4bb2-9022-336dc6a68925"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Scheduling",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:10:02.919552Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-646d668679-n7q7d",
+                "namespace": "kube-system",
+                "resourceVersion": "481",
+                "uid": "e5f11c1f-2a36-43eb-8468-99b551660207"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "0/1 nodes are available: 1 node(s) had untolerated taint {node.kubernetes.io/not-ready: }. preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:02Z",
+                "name": "coredns-646d668679-n7q7d.18eeb5fdc5ef595d",
+                "namespace": "kube-system",
+                "resourceVersion": "489",
+                "uid": "77f8781d-8168-4392-8759-f58e8f09323d"
+            },
+            "reason": "FailedScheduling",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Warning"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:10:02.922639Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "cilium-operator-7b4b4b6575-l6drw",
+                "namespace": "kube-system",
+                "resourceVersion": "480",
+                "uid": "9cd5d443-a5df-471e-95e4-7cc01b9c69e5"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned kube-system/cilium-operator-7b4b4b6575-l6drw to jasperoid",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:02Z",
+                "name": "cilium-operator-7b4b4b6575-l6drw.18eeb5fdc61e6f5d",
+                "namespace": "kube-system",
+                "resourceVersion": "493",
+                "uid": "9f03f3bd-4e27-42d3-96c7-1b73e238a98d"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:02Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "coredns",
+                "namespace": "kube-system",
+                "resourceVersion": "241",
+                "uid": "e16ce23f-f729-403e-b4e4-856cd02868e6"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:02Z",
+            "message": "Scaled up replica set coredns-646d668679 from 0 to 1",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:02Z",
+                "name": "coredns.18eeb5fdc0a45acb",
+                "namespace": "kube-system",
+                "resourceVersion": "472",
+                "uid": "fee3593c-e7b3-484c-b033-b7e47652e1e0"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:02Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "coredns-646d668679",
+                "namespace": "kube-system",
+                "resourceVersion": "467",
+                "uid": "71390ec8-c7c6-4f55-aa1a-1a1dd19fabc3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:02Z",
+            "message": "Created pod: coredns-646d668679-n7q7d",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:02Z",
+                "name": "coredns-646d668679.18eeb5fdc5e50ae6",
+                "namespace": "kube-system",
+                "resourceVersion": "492",
+                "uid": "c042f21e-bcd5-4288-a58f-dbcd989504a9"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Scheduling",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:10:02.929709Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "metallb-controller-676c8f595c-88wl8",
+                "namespace": "metallb-system",
+                "resourceVersion": "483",
+                "uid": "89b5771b-a71f-4ddd-8bb0-533f65b89a92"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "0/1 nodes are available: 1 node(s) had untolerated taint {node.kubernetes.io/not-ready: }. preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:02Z",
+                "name": "metallb-controller-676c8f595c-88wl8.18eeb5fdc68a4c10",
+                "namespace": "metallb-system",
+                "resourceVersion": "502",
+                "uid": "ba64bcb3-7b81-4186-bd87-672f0574718b"
+            },
+            "reason": "FailedScheduling",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:02Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "cilium-operator-7b4b4b6575",
+                "namespace": "kube-system",
+                "resourceVersion": "464",
+                "uid": "ad172e56-8edb-43d9-b550-0a6de348eb35"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:02Z",
+            "message": "Created pod: cilium-operator-7b4b4b6575-l6drw",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:02Z",
+                "name": "cilium-operator-7b4b4b6575.18eeb5fdc5d92ec7",
+                "namespace": "kube-system",
+                "resourceVersion": "484",
+                "uid": "2548f435-a9b3-4cbc-b6d2-17918a580b18"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:02Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "cilium-operator",
+                "namespace": "kube-system",
+                "resourceVersion": "361",
+                "uid": "902fb6b6-fb66-496f-81b2-bc79579953af"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:02Z",
+            "message": "Scaled up replica set cilium-operator-7b4b4b6575 from 0 to 1",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:02Z",
+                "name": "cilium-operator.18eeb5fdc0a4d23b",
+                "namespace": "kube-system",
+                "resourceVersion": "475",
+                "uid": "3c9fb4b8-d706-4430-809f-52c19a8780d8"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:05Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{config}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:05Z",
+            "message": "Pulling image \"ghcr.io/canonical/cilium:1.17.12-ck0-static\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:05Z",
+                "name": "cilium-n2jgc.18eeb5fe7a0af407",
+                "namespace": "kube-system",
+                "resourceVersion": "526",
+                "uid": "e3f4505c-d366-4122-89f4-d3cce0709809"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:05Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cilium-operator}",
+                "kind": "Pod",
+                "name": "cilium-operator-7b4b4b6575-l6drw",
+                "namespace": "kube-system",
+                "resourceVersion": "485",
+                "uid": "9cd5d443-a5df-471e-95e4-7cc01b9c69e5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:05Z",
+            "message": "Pulling image \"ghcr.io/canonical/cilium-operator-generic:1.17.12-ck0-static\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:05Z",
+                "name": "cilium-operator-7b4b4b6575-l6drw.18eeb5fe7ac09d80",
+                "namespace": "kube-system",
+                "resourceVersion": "527",
+                "uid": "b8e2444b-a78d-4539-b7c0-9643788b97e8"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:06Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "Deployment",
+                "name": "coredns",
+                "namespace": "kube-system",
+                "resourceVersion": "532",
+                "uid": "e16ce23f-f729-403e-b4e4-856cd02868e6"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:06Z",
+            "message": "Scaled up replica set coredns-646d668679 from 1 to 2",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:06Z",
+                "name": "coredns.18eeb5fead16ddc5",
+                "namespace": "kube-system",
+                "resourceVersion": "536",
+                "uid": "7a07b062-3bf8-437a-b31d-780658fcf531"
+            },
+            "reason": "ScalingReplicaSet",
+            "reportingComponent": "deployment-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "deployment-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:06Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "ck-dns-coredns",
+                "namespace": "kube-system",
+                "resourceVersion": "245",
+                "uid": "a649cb12-417d-41f4-977b-5caf6e8b5ec5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:06Z",
+            "message": "New size: 2; reason: Current number of replicas below Spec.MinReplicas",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:06Z",
+                "name": "ck-dns-coredns.18eeb5feacc96c40",
+                "namespace": "kube-system",
+                "resourceVersion": "534",
+                "uid": "eacca903-959a-4285-8e1f-e3c77c06040e"
+            },
+            "reason": "SuccessfulRescale",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Scheduling",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:10:06.803519Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-646d668679-htnjs",
+                "namespace": "kube-system",
+                "resourceVersion": "538",
+                "uid": "609505b2-3713-4abd-8275-fe270c5f53fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "0/1 nodes are available: 1 node(s) had untolerated taint {node.kubernetes.io/not-ready: }. preemption: 0/1 nodes are available: 1 Preemption is not helpful for scheduling.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:06Z",
+                "name": "coredns-646d668679-htnjs.18eeb5fead70028b",
+                "namespace": "kube-system",
+                "resourceVersion": "541",
+                "uid": "e58c8a22-6435-41e8-bfa7-262ebff5160d"
+            },
+            "reason": "FailedScheduling",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:06Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "ReplicaSet",
+                "name": "coredns-646d668679",
+                "namespace": "kube-system",
+                "resourceVersion": "535",
+                "uid": "71390ec8-c7c6-4f55-aa1a-1a1dd19fabc3"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:06Z",
+            "message": "Created pod: coredns-646d668679-htnjs",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:06Z",
+                "name": "coredns-646d668679.18eeb5fead63f30a",
+                "namespace": "kube-system",
+                "resourceVersion": "539",
+                "uid": "c64a7a83-f60f-4958-80a4-98282c9ccb13"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "replicaset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "replicaset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:11Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cilium-operator}",
+                "kind": "Pod",
+                "name": "cilium-operator-7b4b4b6575-l6drw",
+                "namespace": "kube-system",
+                "resourceVersion": "485",
+                "uid": "9cd5d443-a5df-471e-95e4-7cc01b9c69e5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:11Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/cilium-operator-generic:1.17.12-ck0-static\" in 5.564s (5.564s including waiting). Image size: 102215907 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:11Z",
+                "name": "cilium-operator-7b4b4b6575-l6drw.18eeb5ffc668e2f8",
+                "namespace": "kube-system",
+                "resourceVersion": "557",
+                "uid": "58e6b51c-1fe3-4143-9a45-f6ed6de969f2"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:11Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cilium-operator}",
+                "kind": "Pod",
+                "name": "cilium-operator-7b4b4b6575-l6drw",
+                "namespace": "kube-system",
+                "resourceVersion": "485",
+                "uid": "9cd5d443-a5df-471e-95e4-7cc01b9c69e5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:11Z",
+            "message": "Created container: cilium-operator",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:11Z",
+                "name": "cilium-operator-7b4b4b6575-l6drw.18eeb5ffc737e6fb",
+                "namespace": "kube-system",
+                "resourceVersion": "558",
+                "uid": "62bb5b73-b3d5-467b-90c9-93f8ac76ef90"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:11Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cilium-operator}",
+                "kind": "Pod",
+                "name": "cilium-operator-7b4b4b6575-l6drw",
+                "namespace": "kube-system",
+                "resourceVersion": "485",
+                "uid": "9cd5d443-a5df-471e-95e4-7cc01b9c69e5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:11Z",
+            "message": "Started container cilium-operator",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:11Z",
+                "name": "cilium-operator-7b4b4b6575-l6drw.18eeb5ffcc1b0ab5",
+                "namespace": "kube-system",
+                "resourceVersion": "559",
+                "uid": "a3fbdc53-a3ec-4f85-9bf6-12ac61d6eaa9"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:18Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{config}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:18Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/cilium:1.17.12-ck0-static\" in 12.107s (12.107s including waiting). Image size: 289481662 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:18Z",
+                "name": "cilium-n2jgc.18eeb6014bbc9e03",
+                "namespace": "kube-system",
+                "resourceVersion": "624",
+                "uid": "12f04d26-808d-4a72-970f-020a038118a5"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:18Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{config}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:18Z",
+            "message": "Created container: config",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:18Z",
+                "name": "cilium-n2jgc.18eeb6014c48e0e2",
+                "namespace": "kube-system",
+                "resourceVersion": "625",
+                "uid": "41b153de-d12c-4279-ba5a-ceb9f98b0d6f"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:18Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{config}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:18Z",
+            "message": "Started container config",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:18Z",
+                "name": "cilium-n2jgc.18eeb60150c1b76b",
+                "namespace": "kube-system",
+                "resourceVersion": "626",
+                "uid": "e01e5400-5613-416b-99fb-90f171409f10"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:21Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{mount-cgroup}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:21Z",
+            "message": "Created container: mount-cgroup",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:21Z",
+                "name": "cilium-n2jgc.18eeb6022f7ed3a2",
+                "namespace": "kube-system",
+                "resourceVersion": "646",
+                "uid": "21dc01e6-39d2-493d-adcb-a7038f239084"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:21Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{mount-cgroup}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:21Z",
+            "message": "Started container mount-cgroup",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:21Z",
+                "name": "cilium-n2jgc.18eeb602346aba8a",
+                "namespace": "kube-system",
+                "resourceVersion": "648",
+                "uid": "bf9599a0-2505-4f14-aa47-283447b5d148"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:21Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "ck-dns-coredns",
+                "namespace": "kube-system",
+                "resourceVersion": "533",
+                "uid": "a649cb12-417d-41f4-977b-5caf6e8b5ec5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:51Z",
+            "message": "failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:21Z",
+                "name": "ck-dns-coredns.18eeb6022bd6be97",
+                "namespace": "kube-system",
+                "resourceVersion": "874",
+                "uid": "4a15a8a8-05ea-4384-b91d-7ad0e25d9945"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:21Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "ck-dns-coredns",
+                "namespace": "kube-system",
+                "resourceVersion": "533",
+                "uid": "a649cb12-417d-41f4-977b-5caf6e8b5ec5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:51Z",
+            "message": "failed to get memory utilization: unable to get metrics for resource memory: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:21Z",
+                "name": "ck-dns-coredns.18eeb6022bf8f73d",
+                "namespace": "kube-system",
+                "resourceVersion": "875",
+                "uid": "23e72417-309a-4d1d-90b8-7dcfb1f0e75f"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 3,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:21Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "ck-dns-coredns",
+                "namespace": "kube-system",
+                "resourceVersion": "533",
+                "uid": "a649cb12-417d-41f4-977b-5caf6e8b5ec5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:51Z",
+            "message": "invalid metrics (2 invalid out of 2), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:21Z",
+                "name": "ck-dns-coredns.18eeb6022c4db5c3",
+                "namespace": "kube-system",
+                "resourceVersion": "876",
+                "uid": "aa962d46-9e8d-44bc-83f1-09c65d722c74"
+            },
+            "reason": "FailedComputeMetricsReplicas",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:21Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{mount-cgroup}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:21Z",
+            "message": "Container image \"ghcr.io/canonical/cilium:1.17.12-ck0-static\" already present on machine",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:21Z",
+                "name": "cilium-n2jgc.18eeb6022ee8f539",
+                "namespace": "kube-system",
+                "resourceVersion": "644",
+                "uid": "e3757745-1bd8-4107-946a-bf774293aa50"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:22Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{apply-sysctl-overwrites}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:22Z",
+            "message": "Started container apply-sysctl-overwrites",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:22Z",
+                "name": "cilium-n2jgc.18eeb6026fce21b8",
+                "namespace": "kube-system",
+                "resourceVersion": "657",
+                "uid": "86ee4ceb-75a5-4f9e-b891-85c62153701d"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:22Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{apply-sysctl-overwrites}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:22Z",
+            "message": "Container image \"ghcr.io/canonical/cilium:1.17.12-ck0-static\" already present on machine",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:22Z",
+                "name": "cilium-n2jgc.18eeb6026abd1f66",
+                "namespace": "kube-system",
+                "resourceVersion": "651",
+                "uid": "750b49df-e618-4944-8abf-d5b5774bb2b3"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:22Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{apply-sysctl-overwrites}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:22Z",
+            "message": "Created container: apply-sysctl-overwrites",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:22Z",
+                "name": "cilium-n2jgc.18eeb6026b2fe5af",
+                "namespace": "kube-system",
+                "resourceVersion": "652",
+                "uid": "77ac51fc-6672-4eb6-9629-a992a64c0e27"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:23Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{mount-bpf-fs}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:23Z",
+            "message": "Container image \"ghcr.io/canonical/cilium:1.17.12-ck0-static\" already present on machine",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:23Z",
+                "name": "cilium-n2jgc.18eeb602a6a3ee16",
+                "namespace": "kube-system",
+                "resourceVersion": "659",
+                "uid": "dfcafc14-c3e8-4fe4-94d0-70aa72906cbe"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:23Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{mount-bpf-fs}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:23Z",
+            "message": "Created container: mount-bpf-fs",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:23Z",
+                "name": "cilium-n2jgc.18eeb602a7c3f090",
+                "namespace": "kube-system",
+                "resourceVersion": "661",
+                "uid": "41414ae3-0b87-4a6f-95ac-89b7e7312b9c"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:23Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{mount-bpf-fs}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:23Z",
+            "message": "Started container mount-bpf-fs",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:23Z",
+                "name": "cilium-n2jgc.18eeb602adfe07ea",
+                "namespace": "kube-system",
+                "resourceVersion": "663",
+                "uid": "cb8f5442-1fa3-44d6-b929-4adce68eb62f"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{clean-cilium-state}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:24Z",
+            "message": "Created container: clean-cilium-state",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:24Z",
+                "name": "cilium-n2jgc.18eeb602e3623fcb",
+                "namespace": "kube-system",
+                "resourceVersion": "668",
+                "uid": "8c169acc-30e8-46b6-8f86-dafe5aae1838"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{clean-cilium-state}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:24Z",
+            "message": "Container image \"ghcr.io/canonical/cilium:1.17.12-ck0-static\" already present on machine",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:24Z",
+                "name": "cilium-n2jgc.18eeb602e2a62c87",
+                "namespace": "kube-system",
+                "resourceVersion": "666",
+                "uid": "20d08501-16c7-4a78-a2ff-ce2803799905"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{clean-cilium-state}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:24Z",
+            "message": "Started container clean-cilium-state",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:24Z",
+                "name": "cilium-n2jgc.18eeb602e7b0d3f9",
+                "namespace": "kube-system",
+                "resourceVersion": "671",
+                "uid": "0ee9cdfe-bf98-4564-bfe2-f52a375b077d"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{install-cni-binaries}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:25Z",
+            "message": "Started container install-cni-binaries",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:25Z",
+                "name": "cilium-n2jgc.18eeb603242f1eda",
+                "namespace": "kube-system",
+                "resourceVersion": "679",
+                "uid": "041434fc-e8d2-4b91-a021-0b1a6061a7d1"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{install-cni-binaries}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:25Z",
+            "message": "Container image \"ghcr.io/canonical/cilium:1.17.12-ck0-static\" already present on machine",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:25Z",
+                "name": "cilium-n2jgc.18eeb6031eaf8e1c",
+                "namespace": "kube-system",
+                "resourceVersion": "675",
+                "uid": "26344f72-1cce-4e4d-8568-ffee73ed47c2"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.initContainers{install-cni-binaries}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:25Z",
+            "message": "Created container: install-cni-binaries",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:25Z",
+                "name": "cilium-n2jgc.18eeb6031f6884d9",
+                "namespace": "kube-system",
+                "resourceVersion": "677",
+                "uid": "49a63538-6ac4-437f-9003-01cdb95e179e"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:26Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cilium-agent}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:26Z",
+            "message": "Created container: cilium-agent",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:26Z",
+                "name": "cilium-n2jgc.18eeb6035b96ac35",
+                "namespace": "kube-system",
+                "resourceVersion": "684",
+                "uid": "a1df08ee-dce7-40df-9fa4-151b8856d2d8"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:26Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cilium-agent}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:26Z",
+            "message": "Container image \"ghcr.io/canonical/cilium:1.17.12-ck0-static\" already present on machine",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:26Z",
+                "name": "cilium-n2jgc.18eeb6035ae1462d",
+                "namespace": "kube-system",
+                "resourceVersion": "682",
+                "uid": "bdbc45fe-1cdd-4274-ae5b-fc7ca52dd84c"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:26Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{cilium-agent}",
+                "kind": "Pod",
+                "name": "cilium-n2jgc",
+                "namespace": "kube-system",
+                "resourceVersion": "441",
+                "uid": "fc9c9abb-34eb-44d0-8db5-1401bebc2eb1"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:26Z",
+            "message": "Started container cilium-agent",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:26Z",
+                "name": "cilium-n2jgc.18eeb603601c6f9a",
+                "namespace": "kube-system",
+                "resourceVersion": "687",
+                "uid": "6608b6ec-3310-4ef4-bfa8-4942b1f48ec6"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:27Z",
+            "involvedObject": {
+                "kind": "Node",
+                "name": "jasperoid",
+                "uid": "jasperoid"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:27Z",
+            "message": "Node jasperoid status is now: NodeReady",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:27Z",
+                "name": "jasperoid.18eeb6038071f7cd",
+                "namespace": "default",
+                "resourceVersion": "688",
+                "uid": "61b33993-a2c3-4743-aed9-076805ff8a86"
+            },
+            "reason": "NodeReady",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:31Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{csi-driver}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:31Z",
+            "message": "Pulling image \"ghcr.io/canonical/rawfile-localpv:0.8.3-ck2\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:31Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb60487bd79fb",
+                "namespace": "kube-system",
+                "resourceVersion": "706",
+                "uid": "32f0a081-6930-492c-ae8d-d57972293292"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:10:32.817675Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-646d668679-htnjs",
+                "namespace": "kube-system",
+                "resourceVersion": "543",
+                "uid": "609505b2-3713-4abd-8275-fe270c5f53fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned kube-system/coredns-646d668679-htnjs to jasperoid",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:32Z",
+                "name": "coredns-646d668679-htnjs.18eeb604bc0086d5",
+                "namespace": "kube-system",
+                "resourceVersion": "723",
+                "uid": "f52d45d7-4ced-499b-b79c-5912ce96fc19"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:32Z",
+            "involvedObject": {
+                "apiVersion": "apps/v1",
+                "kind": "DaemonSet",
+                "name": "metallb-speaker",
+                "namespace": "metallb-system",
+                "resourceVersion": "448",
+                "uid": "a2a3c274-82ee-46dd-93a4-296810ac3806"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:32Z",
+            "message": "Created pod: metallb-speaker-hm8fp",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:32Z",
+                "name": "metallb-speaker.18eeb604bca99ac3",
+                "namespace": "metallb-system",
+                "resourceVersion": "726",
+                "uid": "2926822d-9734-47c4-81b3-166c8e9355ce"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "daemonset-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "daemonset-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:10:32.819050Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "coredns-646d668679-n7q7d",
+                "namespace": "kube-system",
+                "resourceVersion": "490",
+                "uid": "e5f11c1f-2a36-43eb-8468-99b551660207"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned kube-system/coredns-646d668679-n7q7d to jasperoid",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:32Z",
+                "name": "coredns-646d668679-n7q7d.18eeb604bc159194",
+                "namespace": "kube-system",
+                "resourceVersion": "724",
+                "uid": "096f1786-81cf-4eb3-b2c8-8b4341742563"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:10:32.818263Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "metallb-controller-676c8f595c-88wl8",
+                "namespace": "metallb-system",
+                "resourceVersion": "503",
+                "uid": "89b5771b-a71f-4ddd-8bb0-533f65b89a92"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned metallb-system/metallb-controller-676c8f595c-88wl8 to jasperoid",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:32Z",
+                "name": "metallb-controller-676c8f595c-88wl8.18eeb604bc09776d",
+                "namespace": "metallb-system",
+                "resourceVersion": "722",
+                "uid": "54e6dc90-e751-4eb0-8435-ab420d026255"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:10:32.838052Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "metallb-speaker-hm8fp",
+                "namespace": "metallb-system",
+                "resourceVersion": "719",
+                "uid": "ae36a13d-c714-4107-9b4b-da6c5235a1c0"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned metallb-system/metallb-speaker-hm8fp to jasperoid",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:32Z",
+                "name": "metallb-speaker-hm8fp.18eeb604bd3770e2",
+                "namespace": "metallb-system",
+                "resourceVersion": "730",
+                "uid": "da5d0d9f-42e7-4094-8ca2-d25794db655d"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:10:32.829064Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-controller-0",
+                "namespace": "kube-system",
+                "resourceVersion": "415",
+                "uid": "6039adb2-f514-4316-a2b0-cff4e0df0c87"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned kube-system/ck-storage-rawfile-csi-controller-0 to jasperoid",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:32Z",
+                "name": "ck-storage-rawfile-csi-controller-0.18eeb604bcae4a57",
+                "namespace": "kube-system",
+                "resourceVersion": "727",
+                "uid": "4fe3047e-6d84-4001-8f64-1b469d9f6ef3"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "action": "Binding",
+            "apiVersion": "v1",
+            "eventTime": "2026-12-06T16:10:32.818913Z",
+            "firstTimestamp": null,
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "metrics-server-55987d6764-shnft",
+                "namespace": "kube-system",
+                "resourceVersion": "498",
+                "uid": "9f15323b-4d12-401d-b3ec-63c678e10a47"
+            },
+            "kind": "Event",
+            "lastTimestamp": null,
+            "message": "Successfully assigned kube-system/metrics-server-55987d6764-shnft to jasperoid",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:32Z",
+                "name": "metrics-server-55987d6764-shnft.18eeb604bc138905",
+                "namespace": "kube-system",
+                "resourceVersion": "725",
+                "uid": "10d9a8d4-4f93-4826-810f-e4cf53bbe52e"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "default-scheduler-jasperoid",
+            "source": {},
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 5,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:33Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "metallb-speaker-hm8fp",
+                "namespace": "metallb-system",
+                "resourceVersion": "728",
+                "uid": "ae36a13d-c714-4107-9b4b-da6c5235a1c0"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:40Z",
+            "message": "MountVolume.SetUp failed for volume \"memberlist\" : secret \"metallb-memberlist\" not found",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:33Z",
+                "name": "metallb-speaker-hm8fp.18eeb604c9d28206",
+                "namespace": "metallb-system",
+                "resourceVersion": "790",
+                "uid": "5e05561c-ba7f-4fd8-b33f-45f75c79f9d1"
+            },
+            "reason": "FailedMount",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:36Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{controller}",
+                "kind": "Pod",
+                "name": "metallb-controller-676c8f595c-88wl8",
+                "namespace": "metallb-system",
+                "resourceVersion": "716",
+                "uid": "89b5771b-a71f-4ddd-8bb0-533f65b89a92"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:36Z",
+            "message": "Pulling image \"ghcr.io/canonical/metallb-controller:v0.14.9-ck8\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:36Z",
+                "name": "metallb-controller-676c8f595c-88wl8.18eeb60585864dd5",
+                "namespace": "metallb-system",
+                "resourceVersion": "762",
+                "uid": "16596c90-5d69-4126-8b3b-e3490d162143"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:36Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{csi-driver}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-controller-0",
+                "namespace": "kube-system",
+                "resourceVersion": "718",
+                "uid": "6039adb2-f514-4316-a2b0-cff4e0df0c87"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:36Z",
+            "message": "Pulling image \"ghcr.io/canonical/rawfile-localpv:0.8.3-ck2\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:36Z",
+                "name": "ck-storage-rawfile-csi-controller-0.18eeb60585c7e0fa",
+                "namespace": "kube-system",
+                "resourceVersion": "764",
+                "uid": "fe4eafa7-5fb6-4e5c-8d45-bf67538ab69d"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:36Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{coredns}",
+                "kind": "Pod",
+                "name": "coredns-646d668679-n7q7d",
+                "namespace": "kube-system",
+                "resourceVersion": "720",
+                "uid": "e5f11c1f-2a36-43eb-8468-99b551660207"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:36Z",
+            "message": "Pulling image \"ghcr.io/canonical/coredns:1.12.4-ck0\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:36Z",
+                "name": "coredns-646d668679-n7q7d.18eeb60593c4ced0",
+                "namespace": "kube-system",
+                "resourceVersion": "766",
+                "uid": "2d2d866b-50c2-4687-bcce-c6fb177248a8"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:36Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{coredns}",
+                "kind": "Pod",
+                "name": "coredns-646d668679-htnjs",
+                "namespace": "kube-system",
+                "resourceVersion": "715",
+                "uid": "609505b2-3713-4abd-8275-fe270c5f53fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:36Z",
+            "message": "Pulling image \"ghcr.io/canonical/coredns:1.12.4-ck0\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:36Z",
+                "name": "coredns-646d668679-htnjs.18eeb60592301bfb",
+                "namespace": "kube-system",
+                "resourceVersion": "765",
+                "uid": "90193755-ac58-4e5a-ac9e-6f3fada7cf40"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:36Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{metrics-server}",
+                "kind": "Pod",
+                "name": "metrics-server-55987d6764-shnft",
+                "namespace": "kube-system",
+                "resourceVersion": "717",
+                "uid": "9f15323b-4d12-401d-b3ec-63c678e10a47"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:36Z",
+            "message": "Pulling image \"ghcr.io/canonical/metrics-server:0.7.2-ck7\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:36Z",
+                "name": "metrics-server-55987d6764-shnft.18eeb60585bba5a6",
+                "namespace": "kube-system",
+                "resourceVersion": "763",
+                "uid": "ac870935-6b3e-4718-9e5f-c3437d45e0a1"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{csi-driver}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-controller-0",
+                "namespace": "kube-system",
+                "resourceVersion": "718",
+                "uid": "6039adb2-f514-4316-a2b0-cff4e0df0c87"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:37Z",
+            "message": "Started container csi-driver",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:37Z",
+                "name": "ck-storage-rawfile-csi-controller-0.18eeb605c4afd9cf",
+                "namespace": "kube-system",
+                "resourceVersion": "778",
+                "uid": "7bd37530-b7e4-4878-9209-a152633dd451"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{node-driver-registrar}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:37Z",
+            "message": "Pulling image \"ghcr.io/canonical/k8s-snap/sig-storage/csi-node-driver-registrar:v2.10.1\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:37Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb605c5f5e76f",
+                "namespace": "kube-system",
+                "resourceVersion": "781",
+                "uid": "cfe9622d-7401-47e4-92b0-89fb437d6898"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{csi-driver}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-controller-0",
+                "namespace": "kube-system",
+                "resourceVersion": "718",
+                "uid": "6039adb2-f514-4316-a2b0-cff4e0df0c87"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:37Z",
+            "message": "Created container: csi-driver",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:37Z",
+                "name": "ck-storage-rawfile-csi-controller-0.18eeb605bf81ba30",
+                "namespace": "kube-system",
+                "resourceVersion": "776",
+                "uid": "e066f5d7-d09d-48bd-be4b-c81cabc30fe1"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{csi-driver}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:37Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/rawfile-localpv:0.8.3-ck2\" in 5.219s (5.219s including waiting). Image size: 83969855 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:37Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb605bedc86b6",
+                "namespace": "kube-system",
+                "resourceVersion": "774",
+                "uid": "9af24e4b-8cc0-4a29-aa63-fd46e6e5977b"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{csi-driver}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-controller-0",
+                "namespace": "kube-system",
+                "resourceVersion": "718",
+                "uid": "6039adb2-f514-4316-a2b0-cff4e0df0c87"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:37Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/rawfile-localpv:0.8.3-ck2\" in 957ms (957ms including waiting). Image size: 83969855 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:37Z",
+                "name": "ck-storage-rawfile-csi-controller-0.18eeb605bee03bea",
+                "namespace": "kube-system",
+                "resourceVersion": "775",
+                "uid": "5ef873f6-7d8d-492b-8009-71c2385f5c70"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{external-resizer}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-controller-0",
+                "namespace": "kube-system",
+                "resourceVersion": "718",
+                "uid": "6039adb2-f514-4316-a2b0-cff4e0df0c87"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:37Z",
+            "message": "Pulling image \"ghcr.io/canonical/k8s-snap/sig-storage/csi-resizer:v1.11.2\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:37Z",
+                "name": "ck-storage-rawfile-csi-controller-0.18eeb605c4be9736",
+                "namespace": "kube-system",
+                "resourceVersion": "779",
+                "uid": "4c3d20a0-fcfa-489f-bfc6-ad822c60e32c"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{csi-driver}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:37Z",
+            "message": "Created container: csi-driver",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:37Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb605bfd46cf6",
+                "namespace": "kube-system",
+                "resourceVersion": "777",
+                "uid": "4d7caa52-3ef7-4f95-aacd-1f453b162e69"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:37Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{csi-driver}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:37Z",
+            "message": "Started container csi-driver",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:37Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb605c5eb7188",
+                "namespace": "kube-system",
+                "resourceVersion": "780",
+                "uid": "d8cad171-bc40-425c-ab66-499f13793daa"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:40Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{metrics-server}",
+                "kind": "Pod",
+                "name": "metrics-server-55987d6764-shnft",
+                "namespace": "kube-system",
+                "resourceVersion": "717",
+                "uid": "9f15323b-4d12-401d-b3ec-63c678e10a47"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:40Z",
+            "message": "Started container metrics-server",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:40Z",
+                "name": "metrics-server-55987d6764-shnft.18eeb6068232f720",
+                "namespace": "kube-system",
+                "resourceVersion": "789",
+                "uid": "8526765e-923b-4e56-b0c3-0767fa2826e5"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:40Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{metrics-server}",
+                "kind": "Pod",
+                "name": "metrics-server-55987d6764-shnft",
+                "namespace": "kube-system",
+                "resourceVersion": "717",
+                "uid": "9f15323b-4d12-401d-b3ec-63c678e10a47"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:40Z",
+            "message": "Created container: metrics-server",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:40Z",
+                "name": "metrics-server-55987d6764-shnft.18eeb6067c62842b",
+                "namespace": "kube-system",
+                "resourceVersion": "788",
+                "uid": "ae216960-5a95-4324-a808-b7449745f709"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:40Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{controller}",
+                "kind": "Pod",
+                "name": "metallb-controller-676c8f595c-88wl8",
+                "namespace": "metallb-system",
+                "resourceVersion": "716",
+                "uid": "89b5771b-a71f-4ddd-8bb0-533f65b89a92"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:40Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/metallb-controller:v0.14.9-ck8\" in 4.526s (4.526s including waiting). Image size: 54631004 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:40Z",
+                "name": "metallb-controller-676c8f595c-88wl8.18eeb60693557c1c",
+                "namespace": "metallb-system",
+                "resourceVersion": "792",
+                "uid": "14d476be-ec1f-4847-9cfa-26300fbc95e7"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:40Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{controller}",
+                "kind": "Pod",
+                "name": "metallb-controller-676c8f595c-88wl8",
+                "namespace": "metallb-system",
+                "resourceVersion": "716",
+                "uid": "89b5771b-a71f-4ddd-8bb0-533f65b89a92"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:40Z",
+            "message": "Created container: controller",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:40Z",
+                "name": "metallb-controller-676c8f595c-88wl8.18eeb60693e4dbe8",
+                "namespace": "metallb-system",
+                "resourceVersion": "793",
+                "uid": "7d7d101f-c195-4bff-951c-a700460f1b06"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:40Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{controller}",
+                "kind": "Pod",
+                "name": "metallb-controller-676c8f595c-88wl8",
+                "namespace": "metallb-system",
+                "resourceVersion": "716",
+                "uid": "89b5771b-a71f-4ddd-8bb0-533f65b89a92"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:40Z",
+            "message": "Started container controller",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:40Z",
+                "name": "metallb-controller-676c8f595c-88wl8.18eeb60698a7d422",
+                "namespace": "metallb-system",
+                "resourceVersion": "794",
+                "uid": "9fe26517-d036-4b85-8b4e-62efc0b8ede5"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:40Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{metrics-server}",
+                "kind": "Pod",
+                "name": "metrics-server-55987d6764-shnft",
+                "namespace": "kube-system",
+                "resourceVersion": "717",
+                "uid": "9f15323b-4d12-401d-b3ec-63c678e10a47"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:40Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/metrics-server:0.7.2-ck7\" in 4.127s (4.127s including waiting). Image size: 43217052 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:40Z",
+                "name": "metrics-server-55987d6764-shnft.18eeb6067bbbfa48",
+                "namespace": "kube-system",
+                "resourceVersion": "787",
+                "uid": "95e0e277-59f8-43e0-a689-3cd92e3e1784"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{external-resizer}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-controller-0",
+                "namespace": "kube-system",
+                "resourceVersion": "718",
+                "uid": "6039adb2-f514-4316-a2b0-cff4e0df0c87"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Created container: external-resizer",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "ck-storage-rawfile-csi-controller-0.18eeb606caeaa376",
+                "namespace": "kube-system",
+                "resourceVersion": "818",
+                "uid": "a3c9059e-f54c-4db8-b89f-c07026dcf56a"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{external-resizer}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-controller-0",
+                "namespace": "kube-system",
+                "resourceVersion": "718",
+                "uid": "6039adb2-f514-4316-a2b0-cff4e0df0c87"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Started container external-resizer",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "ck-storage-rawfile-csi-controller-0.18eeb606d1c1c106",
+                "namespace": "kube-system",
+                "resourceVersion": "820",
+                "uid": "d4484c4b-e3da-49ee-bf83-38934a825c2e"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{coredns}",
+                "kind": "Pod",
+                "name": "coredns-646d668679-n7q7d",
+                "namespace": "kube-system",
+                "resourceVersion": "720",
+                "uid": "e5f11c1f-2a36-43eb-8468-99b551660207"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Created container: coredns",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "coredns-646d668679-n7q7d.18eeb606a52b3ed3",
+                "namespace": "kube-system",
+                "resourceVersion": "806",
+                "uid": "8f0a1d08-6c35-41a7-8a0a-1ef5bb8b925b"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{coredns}",
+                "kind": "Pod",
+                "name": "coredns-646d668679-n7q7d",
+                "namespace": "kube-system",
+                "resourceVersion": "720",
+                "uid": "e5f11c1f-2a36-43eb-8468-99b551660207"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/coredns:1.12.4-ck0\" in 4.577s (4.577s including waiting). Image size: 48517704 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "coredns-646d668679-n7q7d.18eeb606a49db1e1",
+                "namespace": "kube-system",
+                "resourceVersion": "804",
+                "uid": "f3e22b29-5b47-486a-b8b0-439e76fc7406"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{coredns}",
+                "kind": "Pod",
+                "name": "coredns-646d668679-htnjs",
+                "namespace": "kube-system",
+                "resourceVersion": "715",
+                "uid": "609505b2-3713-4abd-8275-fe270c5f53fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Started container coredns",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "coredns-646d668679-htnjs.18eeb606c060474c",
+                "namespace": "kube-system",
+                "resourceVersion": "816",
+                "uid": "8d68b78e-b97d-4ccb-848c-f176b5517ab3"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{coredns}",
+                "kind": "Pod",
+                "name": "coredns-646d668679-htnjs",
+                "namespace": "kube-system",
+                "resourceVersion": "715",
+                "uid": "609505b2-3713-4abd-8275-fe270c5f53fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Created container: coredns",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "coredns-646d668679-htnjs.18eeb606a562517b",
+                "namespace": "kube-system",
+                "resourceVersion": "807",
+                "uid": "457c3866-c403-4c36-8141-c639013bb918"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{coredns}",
+                "kind": "Pod",
+                "name": "coredns-646d668679-htnjs",
+                "namespace": "kube-system",
+                "resourceVersion": "715",
+                "uid": "609505b2-3713-4abd-8275-fe270c5f53fd"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/coredns:1.12.4-ck0\" in 4.605s (4.605s including waiting). Image size: 48517704 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "coredns-646d668679-htnjs.18eeb606a4ae7a7e",
+                "namespace": "kube-system",
+                "resourceVersion": "805",
+                "uid": "5ae7b9b6-8a99-4886-b65f-073db8be75bd"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{external-resizer}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-controller-0",
+                "namespace": "kube-system",
+                "resourceVersion": "718",
+                "uid": "6039adb2-f514-4316-a2b0-cff4e0df0c87"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/k8s-snap/sig-storage/csi-resizer:v1.11.2\" in 4.387s (4.387s including waiting). Image size: 29139670 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "ck-storage-rawfile-csi-controller-0.18eeb606ca3e61d6",
+                "namespace": "kube-system",
+                "resourceVersion": "817",
+                "uid": "daeba6a6-443c-4ffd-af68-95ed9e9742dd"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{coredns}",
+                "kind": "Pod",
+                "name": "coredns-646d668679-n7q7d",
+                "namespace": "kube-system",
+                "resourceVersion": "720",
+                "uid": "e5f11c1f-2a36-43eb-8468-99b551660207"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Started container coredns",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "coredns-646d668679-n7q7d.18eeb606bef9d8a6",
+                "namespace": "kube-system",
+                "resourceVersion": "815",
+                "uid": "bb647f58-3ab5-45ef-874b-6537e995ef16"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{node-driver-registrar}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/k8s-snap/sig-storage/csi-node-driver-registrar:v2.10.1\" in 3.766s (3.766s including waiting). Image size: 10984895 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb606a67c7717",
+                "namespace": "kube-system",
+                "resourceVersion": "808",
+                "uid": "b12c98fd-5e19-425c-ad0a-2bbd6055951c"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{node-driver-registrar}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Created container: node-driver-registrar",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb606a715fb37",
+                "namespace": "kube-system",
+                "resourceVersion": "809",
+                "uid": "ee26655d-f839-4782-b169-e14dc9b2638e"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{node-driver-registrar}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Started container node-driver-registrar",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb606b08f4cf5",
+                "namespace": "kube-system",
+                "resourceVersion": "811",
+                "uid": "56e6b89d-ba18-4e27-a7dd-d99772653148"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:41Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{external-provisioner}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:41Z",
+            "message": "Pulling image \"ghcr.io/canonical/k8s-snap/sig-storage/csi-provisioner:v5.0.2\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:41Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb606b09ecc20",
+                "namespace": "kube-system",
+                "resourceVersion": "812",
+                "uid": "55cfda33-0477-4e5a-95a8-9daa339f4846"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:44Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{external-provisioner}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:44Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/k8s-snap/sig-storage/csi-provisioner:v5.0.2\" in 3.09s (3.09s including waiting). Image size: 30330584 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:44Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb60768d5b785",
+                "namespace": "kube-system",
+                "resourceVersion": "844",
+                "uid": "7cdd1642-4280-4f27-aa39-13082619dd62"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:44Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{external-provisioner}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:44Z",
+            "message": "Created container: external-provisioner",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:44Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb607699f4a16",
+                "namespace": "kube-system",
+                "resourceVersion": "845",
+                "uid": "4357a474-3a9f-4eaa-b0a2-b7387a3100a3"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:44Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{external-provisioner}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:44Z",
+            "message": "Started container external-provisioner",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:44Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb6076ee4cac2",
+                "namespace": "kube-system",
+                "resourceVersion": "846",
+                "uid": "34fc67c1-b713-4317-89dc-228115fba366"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:44Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{external-snapshotter}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:44Z",
+            "message": "Pulling image \"ghcr.io/canonical/k8s-snap/sig-storage/csi-snapshotter:v8.0.2\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:44Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb6076eef5e5c",
+                "namespace": "kube-system",
+                "resourceVersion": "847",
+                "uid": "85520049-fc94-46a7-acd6-debba0b63679"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{external-snapshotter}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:47Z",
+            "message": "Created container: external-snapshotter",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:47Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb6083fa8f0b9",
+                "namespace": "kube-system",
+                "resourceVersion": "858",
+                "uid": "12602624-d008-46ab-90fc-3ea807d23dd6"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:47Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{external-snapshotter}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:47Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/k8s-snap/sig-storage/csi-snapshotter:v8.0.2\" in 3.49s (3.49s including waiting). Image size: 28513566 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:47Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb6083f00b2f0",
+                "namespace": "kube-system",
+                "resourceVersion": "857",
+                "uid": "38e430a8-6dc8-4921-b2eb-d83e4eca5b2b"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:48Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{external-snapshotter}",
+                "kind": "Pod",
+                "name": "ck-storage-rawfile-csi-node-kvxnt",
+                "namespace": "kube-system",
+                "resourceVersion": "439",
+                "uid": "c83c5829-c63b-4884-a8f0-6f957dd3ed79"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:48Z",
+            "message": "Started container external-snapshotter",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:48Z",
+                "name": "ck-storage-rawfile-csi-node-kvxnt.18eeb608454b8b1f",
+                "namespace": "kube-system",
+                "resourceVersion": "859",
+                "uid": "83d7b068-b64f-4ddd-b5ac-6adb70658cb8"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:48Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{speaker}",
+                "kind": "Pod",
+                "name": "metallb-speaker-hm8fp",
+                "namespace": "metallb-system",
+                "resourceVersion": "728",
+                "uid": "ae36a13d-c714-4107-9b4b-da6c5235a1c0"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:48Z",
+            "message": "Pulling image \"ghcr.io/canonical/metallb-speaker:v0.14.9-ck8\"",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:48Z",
+                "name": "metallb-speaker-hm8fp.18eeb6087818b4f7",
+                "namespace": "metallb-system",
+                "resourceVersion": "862",
+                "uid": "a8d56f83-33fd-4a4f-b209-f6fb7cc38492"
+            },
+            "reason": "Pulling",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{speaker}",
+                "kind": "Pod",
+                "name": "metallb-speaker-hm8fp",
+                "namespace": "metallb-system",
+                "resourceVersion": "728",
+                "uid": "ae36a13d-c714-4107-9b4b-da6c5235a1c0"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:53Z",
+            "message": "Successfully pulled image \"ghcr.io/canonical/metallb-speaker:v0.14.9-ck8\" in 4.798s (4.798s including waiting). Image size: 82513893 bytes.",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:53Z",
+                "name": "metallb-speaker-hm8fp.18eeb60996209515",
+                "namespace": "metallb-system",
+                "resourceVersion": "888",
+                "uid": "3976159f-bc9e-4d46-89a0-a5ad62133eb6"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{speaker}",
+                "kind": "Pod",
+                "name": "metallb-speaker-hm8fp",
+                "namespace": "metallb-system",
+                "resourceVersion": "728",
+                "uid": "ae36a13d-c714-4107-9b4b-da6c5235a1c0"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:53Z",
+            "message": "Created container: speaker",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:53Z",
+                "name": "metallb-speaker-hm8fp.18eeb60996a044f8",
+                "namespace": "metallb-system",
+                "resourceVersion": "889",
+                "uid": "a335cd2b-91c8-43a8-a535-4760f7e9ba8b"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:10:53Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{speaker}",
+                "kind": "Pod",
+                "name": "metallb-speaker-hm8fp",
+                "namespace": "metallb-system",
+                "resourceVersion": "728",
+                "uid": "ae36a13d-c714-4107-9b4b-da6c5235a1c0"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:10:53Z",
+            "message": "Started container speaker",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:10:53Z",
+                "name": "metallb-speaker-hm8fp.18eeb6099bd84ee4",
+                "namespace": "metallb-system",
+                "resourceVersion": "890",
+                "uid": "2bdeb2d0-4f9a-470e-8410-7ebca9ca7773"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "jasperoid",
+            "source": {
+                "component": "kubelet",
+                "host": "jasperoid"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:11:06Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "ck-dns-coredns",
+                "namespace": "kube-system",
+                "resourceVersion": "642",
+                "uid": "a649cb12-417d-41f4-977b-5caf6e8b5ec5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:11:06Z",
+            "message": "invalid metrics (2 invalid out of 2), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:11:06Z",
+                "name": "ck-dns-coredns.18eeb60ca9b994a5",
+                "namespace": "kube-system",
+                "resourceVersion": "934",
+                "uid": "74f4ca3d-46b4-452d-9862-7be3dd61be2e"
+            },
+            "reason": "FailedComputeMetricsReplicas",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:11:06Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "ck-dns-coredns",
+                "namespace": "kube-system",
+                "resourceVersion": "642",
+                "uid": "a649cb12-417d-41f4-977b-5caf6e8b5ec5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:11:06Z",
+            "message": "failed to get memory utilization: unable to get metrics for resource memory: no metrics returned from resource metrics API",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:11:06Z",
+                "name": "ck-dns-coredns.18eeb60ca994f02c",
+                "namespace": "kube-system",
+                "resourceVersion": "933",
+                "uid": "8a8610b6-e950-4bfb-9b4b-e8a6d3006db4"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:11:06Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "ck-dns-coredns",
+                "namespace": "kube-system",
+                "resourceVersion": "642",
+                "uid": "a649cb12-417d-41f4-977b-5caf6e8b5ec5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:11:06Z",
+            "message": "failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:11:06Z",
+                "name": "ck-dns-coredns.18eeb60ca95b3310",
+                "namespace": "kube-system",
+                "resourceVersion": "931",
+                "uid": "4d6aba50-73a9-4e10-a8aa-78915e253cf8"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 2,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:11:21Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "ck-dns-coredns",
+                "namespace": "kube-system",
+                "resourceVersion": "932",
+                "uid": "a649cb12-417d-41f4-977b-5caf6e8b5ec5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:11:36Z",
+            "message": "invalid metrics (1 invalid out of 2), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:11:21Z",
+                "name": "ck-dns-coredns.18eeb610298aebb9",
+                "namespace": "kube-system",
+                "resourceVersion": "1022",
+                "uid": "5f82af30-d0cc-4b45-a68b-ee8d8b8a6d95"
+            },
+            "reason": "FailedComputeMetricsReplicas",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 2,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-06T16:11:21Z",
+            "involvedObject": {
+                "apiVersion": "autoscaling/v2",
+                "kind": "HorizontalPodAutoscaler",
+                "name": "ck-dns-coredns",
+                "namespace": "kube-system",
+                "resourceVersion": "932",
+                "uid": "a649cb12-417d-41f4-977b-5caf6e8b5ec5"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-06T16:11:36Z",
+            "message": "failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T16:11:21Z",
+                "name": "ck-dns-coredns.18eeb610290b30fd",
+                "namespace": "kube-system",
+                "resourceVersion": "1020",
+                "uid": "22125f8e-4618-42a3-8262-3d18e9772a7f"
+            },
+            "reason": "FailedGetResourceMetric",
+            "reportingComponent": "horizontal-pod-autoscaler",
+            "reportingInstance": "",
+            "source": {
+                "component": "horizontal-pod-autoscaler"
+            },
+            "type": "Warning"
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

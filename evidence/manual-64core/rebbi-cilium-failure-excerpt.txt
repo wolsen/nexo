@@ -1,0 +1,5 @@
+time=2026-12-06T19:39:48Z level=info msg="Devices changed" module=agent.datapath.devices-controller devices="[enp65s0f0 enp65s0f1 enp37s0f0 enp37s0f1]"
+time=2026-12-06T19:39:48Z level=error msg="Start hook failed" function="cmd.newDaemonPromise.func1 (cmd/daemon_main.go:1647) (agent.controlplane.daemon)" error="daemon creation failed: unable to determine direct routing device. Use --direct-routing-device to specify it"
+time=2026-12-06T19:39:48Z level=error msg="Failed to start hive" error="daemon creation failed: unable to determine direct routing device. Use --direct-routing-device to specify it" duration=167.688871ms
+time=2026-12-06T19:39:48Z level=error msg="one-shot job errored" module=jobs name=reinitialize func=orchestrator.(*orchestrator).reconciler error="failed to get agent config: daemon creation failed: unable to determine direct routing device. Use --direct-routing-device to specify it"
+time="2026-12-06T19:40:48.739699649Z" level=fatal msg="failed to start: daemon creation failed: unable to determine direct routing device. Use --direct-routing-device to specify it\nfailed to stop: context deadline exceeded" subsys=daemon

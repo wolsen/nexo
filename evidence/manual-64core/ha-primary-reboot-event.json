@@ -1,0 +1,12 @@
+{
+  "target": "jasperoid",
+  "action": "scheduled graceful host reboot",
+  "requested_utc": "2026-12-06T21:17:31.266575+00:00",
+  "baseline_monitor_sequences": [
+    2,
+    3
+  ],
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "Reboot scheduled for Sun 2026-12-06 21:18:34 UTC, use 'shutdown -c' to cancel.\n"
+}

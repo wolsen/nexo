@@ -1,0 +1,7 @@
+{
+  "host": "jasperoid",
+  "phase": "lxd-preseed",
+  "started_utc": "2026-12-06T16:03:32.052951+00:00",
+  "returncode": 0,
+  "finished_utc": "2026-12-06T16:03:35.338483+00:00"
+}

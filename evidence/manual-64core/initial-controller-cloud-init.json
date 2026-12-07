@@ -1,0 +1,36 @@
+[('juju-151e2d-0', 'Running')]
+{
+  "boot_status_code": "enabled-by-generator",
+  "datasource": "lxd",
+  "detail": "DataSourceLXD",
+  "errors": [],
+  "extended_status": "done",
+  "init": {
+    "errors": [],
+    "finished": 1.54,
+    "recoverable_errors": {},
+    "start": 1.43
+  },
+  "init-local": {
+    "errors": [],
+    "finished": 0.87,
+    "recoverable_errors": {},
+    "start": 0.53
+  },
+  "last_update": "Thu, 01 Jan 1970 00:00:03 +0000",
+  "modules-config": {
+    "errors": [],
+    "finished": 1.89,
+    "recoverable_errors": {},
+    "start": 1.76
+  },
+  "modules-final": {
+    "errors": [],
+    "finished": 3.12,
+    "recoverable_errors": {},
+    "start": 3.05
+  },
+  "recoverable_errors": {},
+  "stage": null,
+  "status": "done"
+}

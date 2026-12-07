@@ -1,0 +1,1 @@
+Applied temporary devices-only CiliumNodeConfig for rebbi and deleted its crash-looping cilium-grx7x pod for recreation. No Sunbeam source or physical NIC configuration changed.

@@ -1,0 +1,62 @@
+{
+  "glance-0": {
+    "host": "jasperoid",
+    "result": [
+      {
+        "ip": "10.241.4.44",
+        "returncode": 0,
+        "stdout": "PING 10.241.4.44 (10.241.4.44) 56(84) bytes of data.\n64 bytes from 10.241.4.44: icmp_seq=1 ttl=63 time=0.052 ms\n64 bytes from 10.241.4.44: icmp_seq=2 ttl=63 time=0.063 ms\n\n--- 10.241.4.44 ping statistics ---\n2 packets transmitted, 2 received, 0% packet loss, time 1028ms\nrtt min/avg/max/mdev = 0.052/0.057/0.063/0.005 ms\n"
+      },
+      {
+        "ip": "10.241.56.11",
+        "returncode": 0,
+        "stdout": "PING 10.241.56.11 (10.241.56.11) 56(84) bytes of data.\n64 bytes from 10.241.56.11: icmp_seq=1 ttl=57 time=0.245 ms\n64 bytes from 10.241.56.11: icmp_seq=2 ttl=57 time=0.330 ms\n\n--- 10.241.56.11 ping statistics ---\n2 packets transmitted, 2 received, 0% packet loss, time 1009ms\nrtt min/avg/max/mdev = 0.245/0.287/0.330/0.042 ms\n"
+      },
+      {
+        "ip": "10.241.4.30",
+        "returncode": 0,
+        "stdout": "PING 10.241.4.30 (10.241.4.30) 56(84) bytes of data.\n64 bytes from 10.241.4.30: icmp_seq=1 ttl=62 time=0.277 ms\n64 bytes from 10.241.4.30: icmp_seq=2 ttl=62 time=0.314 ms\n\n--- 10.241.4.30 ping statistics ---\n2 packets transmitted, 2 received, 0% packet loss, time 1009ms\nrtt min/avg/max/mdev = 0.277/0.295/0.314/0.018 ms\n"
+      }
+    ]
+  },
+  "glance-1": {
+    "host": "rebbi",
+    "result": [
+      {
+        "ip": "10.241.4.44",
+        "returncode": 0,
+        "stdout": "PING 10.241.4.44 (10.241.4.44) 56(84) bytes of data.\n64 bytes from 10.241.4.44: icmp_seq=1 ttl=57 time=0.367 ms\n64 bytes from 10.241.4.44: icmp_seq=2 ttl=57 time=0.299 ms\n\n--- 10.241.4.44 ping statistics ---\n2 packets transmitted, 2 received, 0% packet loss, time 1052ms\nrtt min/avg/max/mdev = 0.299/0.333/0.367/0.034 ms\n"
+      },
+      {
+        "ip": "10.241.56.11",
+        "returncode": 1,
+        "stdout": "PING 10.241.56.11 (10.241.56.11) 56(84) bytes of data.\n\n--- 10.241.56.11 ping statistics ---\n2 packets transmitted, 0 received, 100% packet loss, time 1014ms\n\n"
+      },
+      {
+        "ip": "10.241.4.30",
+        "returncode": 0,
+        "stdout": "PING 10.241.4.30 (10.241.4.30) 56(84) bytes of data.\n64 bytes from 10.241.4.30: icmp_seq=1 ttl=57 time=0.172 ms\n64 bytes from 10.241.4.30: icmp_seq=2 ttl=57 time=0.164 ms\n\n--- 10.241.4.30 ping statistics ---\n2 packets transmitted, 2 received, 0% packet loss, time 1062ms\nrtt min/avg/max/mdev = 0.164/0.168/0.172/0.004 ms\n"
+      }
+    ]
+  },
+  "glance-2": {
+    "host": "oogtar",
+    "result": [
+      {
+        "ip": "10.241.4.44",
+        "returncode": 0,
+        "stdout": "PING 10.241.4.44 (10.241.4.44) 56(84) bytes of data.\n64 bytes from 10.241.4.44: icmp_seq=1 ttl=62 time=0.290 ms\n64 bytes from 10.241.4.44: icmp_seq=2 ttl=62 time=0.244 ms\n\n--- 10.241.4.44 ping statistics ---\n2 packets transmitted, 2 received, 0% packet loss, time 1008ms\nrtt min/avg/max/mdev = 0.244/0.267/0.290/0.023 ms\n"
+      },
+      {
+        "ip": "10.241.56.11",
+        "returncode": 0,
+        "stdout": "PING 10.241.56.11 (10.241.56.11) 56(84) bytes of data.\n64 bytes from 10.241.56.11: icmp_seq=1 ttl=57 time=0.165 ms\n64 bytes from 10.241.56.11: icmp_seq=2 ttl=57 time=0.149 ms\n\n--- 10.241.56.11 ping statistics ---\n2 packets transmitted, 2 received, 0% packet loss, time 1007ms\nrtt min/avg/max/mdev = 0.149/0.157/0.165/0.008 ms\n"
+      },
+      {
+        "ip": "10.241.4.30",
+        "returncode": 0,
+        "stdout": "PING 10.241.4.30 (10.241.4.30) 56(84) bytes of data.\n64 bytes from 10.241.4.30: icmp_seq=1 ttl=63 time=0.094 ms\n64 bytes from 10.241.4.30: icmp_seq=2 ttl=63 time=0.071 ms\n\n--- 10.241.4.30 ping statistics ---\n2 packets transmitted, 2 received, 0% packet loss, time 1010ms\nrtt min/avg/max/mdev = 0.071/0.082/0.094/0.011 ms\n"
+      }
+    ]
+  }
+}

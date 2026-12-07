@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Workstation-specific snap launcher; forwards every argument unchanged.
+# Use the normal installed testflinger executable on other workstations.
 set -euo pipefail
 export PYTHONPATH=/snap/testflinger-cli/current/lib/python3.10/site-packages
 export XDG_CONFIG_HOME=/home/wolsen/snap/testflinger-cli/current/.config

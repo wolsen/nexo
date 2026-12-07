@@ -1,0 +1,1162 @@
+[
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "keystone-1",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "keystone",
+          "uid": "d62a1c16-0d29-4a56-8ed0-2181ff2f8db4"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-90d7955f-0823-2d5b-fb99-377116b8c00f",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.245"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "traefik-rgw-1",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "traefik-rgw",
+          "uid": "cdfbc436-1ea8-4b7c-88a6-8bca417bd2c0"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-bc10224a-3c6e-37b3-2985-71d5526928ab",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.104"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "traefik-2",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "traefik",
+          "uid": "9a1cc0a1-c10e-4a38-957d-e51600a6ee00"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-a6ddd811-7e50-b009-9571-0d8faf3ae03c",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.62"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "glance-1",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "glance",
+          "uid": "285e6d47-fcc4-43de-b1fe-da5b939da9ed"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-23dfe554-30c2-7869-ac7f-06d8981b26b2",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.71"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "mysql-2",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "mysql",
+          "uid": "1aff5f1e-84d8-42ce-bcb3-cd6de6994d29"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-b0725a89-218c-3a08-a8ab-1219c49d7731",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.67"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "ovn-central-1",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "ovn-central",
+          "uid": "605692a8-2e24-4c26-a2b4-2da2ca240c9c"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-a1c1ccdf-5233-5f28-bc90-b719ce34fd82",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.137"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "traefik-public-1",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "traefik-public",
+          "uid": "ed4c2acf-0f7f-448b-be9c-9e0778385b58"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-bfaea287-13bd-b8f1-c156-159547bd699a",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.128"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "rabbitmq-2",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "rabbitmq",
+          "uid": "8645fdf4-71db-41a3-8520-6dd85bd53383"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-f22497fa-b11e-e597-d1ab-97a8d3405b92",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.103"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "keystone-mysql-router-1",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "keystone-mysql-router",
+          "uid": "5012ab5c-467a-4fe5-a628-00f3d5548284"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-bd1b3791-17e5-02d5-f933-7514122eaa61",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.48"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "cinder-2",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "cinder",
+          "uid": "2f6fc544-bad9-45c4-9d13-631c866f2e70"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-6ac62692-1e93-bd4d-d5eb-758aa4f4da08",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.127"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "cinder-volume-mysql-router-1",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "cinder-volume-mysql-router",
+          "uid": "59c01909-1547-428e-b967-a1f960f9bd5e"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-819c7aba-0c4f-c3df-ba3c-82f4bb940483",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.88"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "horizon-2",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "horizon",
+          "uid": "03b81430-8d76-4773-81a9-2ac366275fa8"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-dc9332ef-5c9a-884d-91e8-51f0d2f859a1",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.76"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "neutron-2",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "neutron",
+          "uid": "b313fa00-33d7-4029-8c8e-90121199d708"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-1c5ccfc2-870a-d189-6acf-9f9a3ef88b3d",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.24"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "glance-mysql-router-1",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "glance-mysql-router",
+          "uid": "1d7abcd2-8629-4ece-bf4c-50af271014e6"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-faa2afa5-344a-c068-7825-2421ece59c9d",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.232"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "nova-cell-mysql-router-1",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "nova-cell-mysql-router",
+          "uid": "93df334e-ed19-4014-8c50-9e8713636c30"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-e1965c3c-67f7-73f4-1589-d1132095980a",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.101"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "nova-mysql-router-1",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "nova-mysql-router",
+          "uid": "3280ffff-bb02-4cf6-92cc-d3a53606de0a"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-df943e38-95a6-0bd7-d57e-26eebfe27da2",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.233"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "nova-2",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "nova",
+          "uid": "13dd2997-1381-499a-abc3-e1bb981bd78f"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-85562541-dac7-7b26-a294-a629cd421683",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.23"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "cinder-mysql-router-2",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "cinder-mysql-router",
+          "uid": "5635ddb5-31f9-4e57-96b3-1a631f479f5d"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-d2860f71-566f-1fcc-b127-d0c87db42033",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.55"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "openstack",
+      "name": "placement-1",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "placement",
+          "uid": "5137155b-c3a8-4c36-8751-7695bdd9fd03"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-5cde1cb7-1ebf-ad22-65c5-8aabd58a7de7",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.102"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  },
+  {
+    "host": "rebbi",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "ck-storage-rawfile-csi-node-nc2x6",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "DaemonSet",
+          "name": "ck-storage-rawfile-csi-node",
+          "uid": "322b21a5-e0f6-4021-ae6d-3c74ae9e123d"
+        }
+      ]
+    },
+    "network": {
+      "namespace": "cni-bdaf61ef-4806-4d4c-5f7d-a330a237d31e",
+      "links": [
+        {
+          "interface": "lo",
+          "mtu": 65536,
+          "addresses": []
+        },
+        {
+          "interface": "eth0",
+          "mtu": 1450,
+          "addresses": [
+            "10.1.1.131"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "dst": "default",
+          "gateway": "10.1.1.155",
+          "dev": "eth0",
+          "flags": [],
+          "metrics": [
+            {
+              "mtu": 1400
+            }
+          ]
+        },
+        {
+          "dst": "10.1.1.155",
+          "dev": "eth0",
+          "scope": "link",
+          "flags": []
+        }
+      ]
+    },
+    "default_route_mtus": [
+      1400
+    ],
+    "stale_for_nested_path": false
+  }
+]

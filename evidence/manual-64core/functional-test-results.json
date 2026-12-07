@@ -1,0 +1,472 @@
+{
+  "guests": {
+    "jasperoid.maas": {
+      "server_id": "d5fa4191-97e3-4c15-b1a1-0af81af8cce2",
+      "floating_ip": "10.233.106.155",
+      "private_ip": "10.235.0.98",
+      "ssh_passed": true,
+      "cloud_init": {
+        "boot_status_code": "enabled-by-generator",
+        "datasource": "openstacklocal",
+        "detail": "DataSourceOpenStackLocal [net,ver=2]",
+        "errors": [],
+        "extended_status": "done",
+        "init": {
+          "errors": [],
+          "finished": 18.45,
+          "recoverable_errors": {},
+          "start": 17.33
+        },
+        "init-local": {
+          "errors": [],
+          "finished": 13.68,
+          "recoverable_errors": {},
+          "start": 3.89
+        },
+        "last_update": "Thu, 01 Jan 1970 00:00:20 +0000",
+        "modules-config": {
+          "errors": [],
+          "finished": 19.54,
+          "recoverable_errors": {},
+          "start": 19.06
+        },
+        "modules-final": {
+          "errors": [],
+          "finished": 20.5,
+          "recoverable_errors": {},
+          "start": 20.39
+        },
+        "recoverable_errors": {},
+        "stage": null,
+        "status": "done"
+      },
+      "addresses": [
+        {
+          "ifindex": 1,
+          "ifname": "lo",
+          "flags": [
+            "LOOPBACK",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 65536,
+          "qdisc": "noqueue",
+          "operstate": "UNKNOWN",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "loopback",
+          "address": "00:00:00:00:00:00",
+          "broadcast": "00:00:00:00:00:00",
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "127.0.0.1",
+              "prefixlen": 8,
+              "scope": "host",
+              "label": "lo",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            },
+            {
+              "family": "inet6",
+              "local": "::1",
+              "prefixlen": 128,
+              "scope": "host",
+              "noprefixroute": true,
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        },
+        {
+          "ifindex": 2,
+          "ifname": "ens3",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 1442,
+          "qdisc": "fq_codel",
+          "operstate": "UP",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "ether",
+          "address": "fa:16:3e:a0:fb:27",
+          "broadcast": "ff:ff:ff:ff:ff:ff",
+          "altnames": [
+            "enp0s3"
+          ],
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "10.235.0.98",
+              "prefixlen": 24,
+              "metric": 100,
+              "broadcast": "10.235.0.255",
+              "scope": "global",
+              "dynamic": true,
+              "label": "ens3",
+              "valid_life_time": 43112,
+              "preferred_life_time": 43112
+            },
+            {
+              "family": "inet6",
+              "local": "fe80::f816:3eff:fea0:fb27",
+              "prefixlen": 64,
+              "scope": "link",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        }
+      ],
+      "internet_https_status": "200",
+      "internet_https_passed": true
+    },
+    "rebbi.maas": {
+      "server_id": "8af4959b-7c20-4ce7-94f2-f0568a7faa38",
+      "floating_ip": "10.233.106.185",
+      "private_ip": "10.235.0.169",
+      "ssh_passed": true,
+      "cloud_init": {
+        "boot_status_code": "enabled-by-generator",
+        "datasource": "openstacklocal",
+        "detail": "DataSourceOpenStackLocal [net,ver=2]",
+        "errors": [],
+        "extended_status": "done",
+        "init": {
+          "errors": [],
+          "finished": 17.25,
+          "recoverable_errors": {},
+          "start": 16.28
+        },
+        "init-local": {
+          "errors": [],
+          "finished": 14.06,
+          "recoverable_errors": {},
+          "start": 4.53
+        },
+        "last_update": "Thu, 01 Jan 1970 00:00:19 +0000",
+        "modules-config": {
+          "errors": [],
+          "finished": 18.43,
+          "recoverable_errors": {},
+          "start": 18.03
+        },
+        "modules-final": {
+          "errors": [],
+          "finished": 19.05,
+          "recoverable_errors": {},
+          "start": 18.92
+        },
+        "recoverable_errors": {},
+        "stage": null,
+        "status": "done"
+      },
+      "addresses": [
+        {
+          "ifindex": 1,
+          "ifname": "lo",
+          "flags": [
+            "LOOPBACK",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 65536,
+          "qdisc": "noqueue",
+          "operstate": "UNKNOWN",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "loopback",
+          "address": "00:00:00:00:00:00",
+          "broadcast": "00:00:00:00:00:00",
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "127.0.0.1",
+              "prefixlen": 8,
+              "scope": "host",
+              "label": "lo",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            },
+            {
+              "family": "inet6",
+              "local": "::1",
+              "prefixlen": 128,
+              "scope": "host",
+              "noprefixroute": true,
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        },
+        {
+          "ifindex": 2,
+          "ifname": "ens3",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 1442,
+          "qdisc": "fq_codel",
+          "operstate": "UP",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "ether",
+          "address": "fa:16:3e:a8:0d:c7",
+          "broadcast": "ff:ff:ff:ff:ff:ff",
+          "altnames": [
+            "enp0s3"
+          ],
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "10.235.0.169",
+              "prefixlen": 24,
+              "metric": 100,
+              "broadcast": "10.235.0.255",
+              "scope": "global",
+              "dynamic": true,
+              "label": "ens3",
+              "valid_life_time": 43143,
+              "preferred_life_time": 43143
+            },
+            {
+              "family": "inet6",
+              "local": "fe80::f816:3eff:fea8:dc7",
+              "prefixlen": 64,
+              "scope": "link",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        }
+      ],
+      "internet_https_status": "200",
+      "internet_https_passed": true
+    },
+    "oogtar.maas": {
+      "server_id": "601b468e-a208-4a90-a660-8095925209d4",
+      "floating_ip": "10.233.106.117",
+      "private_ip": "10.235.0.106",
+      "ssh_passed": true,
+      "cloud_init": {
+        "boot_status_code": "enabled-by-generator",
+        "datasource": "openstacklocal",
+        "detail": "DataSourceOpenStackLocal [net,ver=2]",
+        "errors": [],
+        "extended_status": "done",
+        "init": {
+          "errors": [],
+          "finished": 18.62,
+          "recoverable_errors": {},
+          "start": 16.86
+        },
+        "init-local": {
+          "errors": [],
+          "finished": 15.33,
+          "recoverable_errors": {},
+          "start": 5.41
+        },
+        "last_update": "Thu, 01 Jan 1970 00:00:21 +0000",
+        "modules-config": {
+          "errors": [],
+          "finished": 19.97,
+          "recoverable_errors": {},
+          "start": 19.46
+        },
+        "modules-final": {
+          "errors": [],
+          "finished": 21.12,
+          "recoverable_errors": {},
+          "start": 20.94
+        },
+        "recoverable_errors": {},
+        "stage": null,
+        "status": "done"
+      },
+      "addresses": [
+        {
+          "ifindex": 1,
+          "ifname": "lo",
+          "flags": [
+            "LOOPBACK",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 65536,
+          "qdisc": "noqueue",
+          "operstate": "UNKNOWN",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "loopback",
+          "address": "00:00:00:00:00:00",
+          "broadcast": "00:00:00:00:00:00",
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "127.0.0.1",
+              "prefixlen": 8,
+              "scope": "host",
+              "label": "lo",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            },
+            {
+              "family": "inet6",
+              "local": "::1",
+              "prefixlen": 128,
+              "scope": "host",
+              "noprefixroute": true,
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        },
+        {
+          "ifindex": 2,
+          "ifname": "ens3",
+          "flags": [
+            "BROADCAST",
+            "MULTICAST",
+            "UP",
+            "LOWER_UP"
+          ],
+          "mtu": 1442,
+          "qdisc": "fq_codel",
+          "operstate": "UP",
+          "group": "default",
+          "txqlen": 1000,
+          "link_type": "ether",
+          "address": "fa:16:3e:49:72:d7",
+          "broadcast": "ff:ff:ff:ff:ff:ff",
+          "altnames": [
+            "enp0s3"
+          ],
+          "addr_info": [
+            {
+              "family": "inet",
+              "local": "10.235.0.106",
+              "prefixlen": 24,
+              "metric": 100,
+              "broadcast": "10.235.0.255",
+              "scope": "global",
+              "dynamic": true,
+              "label": "ens3",
+              "valid_life_time": 43188,
+              "preferred_life_time": 43188
+            },
+            {
+              "family": "inet6",
+              "local": "fe80::f816:3eff:fe49:72d7",
+              "prefixlen": 64,
+              "scope": "link",
+              "valid_life_time": 4294967295,
+              "preferred_life_time": 4294967295
+            }
+          ]
+        }
+      ],
+      "internet_https_status": "200",
+      "internet_https_passed": true
+    }
+  },
+  "packet_checks": [
+    {
+      "source": "jasperoid.maas",
+      "target": "rebbi.maas",
+      "ip_size": 1442,
+      "passed": true,
+      "stdout": "PING 10.235.0.169 (10.235.0.169) 1414(1442) bytes of data.\n1422 bytes from 10.235.0.169: icmp_seq=1 ttl=64 time=7.15 ms\n1422 bytes from 10.235.0.169: icmp_seq=2 ttl=64 time=2.05 ms\n1422 bytes from 10.235.0.169: icmp_seq=3 ttl=64 time=0.773 ms\n1422 bytes from 10.235.0.169: icmp_seq=4 ttl=64 time=0.819 ms\n1422 bytes from 10.235.0.169: icmp_seq=5 ttl=64 time=0.857 ms\n1422 bytes from 10.235.0.169: icmp_seq=6 ttl=64 time=0.791 ms\n1422 bytes from 10.235.0.169: icmp_seq=7 ttl=64 time=1.24 ms\n1422 bytes from 10.235.0.169: icmp_seq=8 ttl=64 time=0.974 ms\n1422 bytes from 10.235.0.169: icmp_seq=9 ttl=64 time=0.873 ms\n1422 bytes from 10.235.0.169: icmp_seq=10 ttl=64 time=0.898 ms\n1422 bytes from 10.235.0.169: icmp_seq=11 ttl=64 time=0.896 ms\n1422 bytes from 10.235.0.169: icmp_seq=12 ttl=64 time=0.821 ms\n1422 bytes from 10.235.0.169: icmp_seq=13 ttl=64 time=0.635 ms\n1422 bytes from 10.235.0.169: icmp_seq=14 ttl=64 time=0.787 ms\n1422 bytes from 10.235.0.169: icmp_seq=15 ttl=64 time=0.782 ms\n1422 bytes from 10.235.0.169: icmp_seq=16 ttl=64 time=0.805 ms\n1422 bytes from 10.235.0.169: icmp_seq=17 ttl=64 time=0.777 ms\n1422 bytes from 10.235.0.169: icmp_seq=18 ttl=64 time=0.746 ms\n1422 bytes from 10.235.0.169: icmp_seq=19 ttl=64 time=1.39 ms\n1422 bytes from 10.235.0.169: icmp_seq=20 ttl=64 time=0.776 ms\n\n--- 10.235.0.169 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 1957ms\nrtt min/avg/max/mdev = 0.635/1.241/7.151/1.389 ms\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "source": "jasperoid.maas",
+      "target": "oogtar.maas",
+      "ip_size": 1442,
+      "passed": true,
+      "stdout": "PING 10.235.0.106 (10.235.0.106) 1414(1442) bytes of data.\n1422 bytes from 10.235.0.106: icmp_seq=1 ttl=64 time=6.00 ms\n1422 bytes from 10.235.0.106: icmp_seq=2 ttl=64 time=1.94 ms\n1422 bytes from 10.235.0.106: icmp_seq=3 ttl=64 time=0.888 ms\n1422 bytes from 10.235.0.106: icmp_seq=4 ttl=64 time=0.517 ms\n1422 bytes from 10.235.0.106: icmp_seq=5 ttl=64 time=0.653 ms\n1422 bytes from 10.235.0.106: icmp_seq=6 ttl=64 time=0.527 ms\n1422 bytes from 10.235.0.106: icmp_seq=7 ttl=64 time=1.06 ms\n1422 bytes from 10.235.0.106: icmp_seq=8 ttl=64 time=0.842 ms\n1422 bytes from 10.235.0.106: icmp_seq=9 ttl=64 time=0.671 ms\n1422 bytes from 10.235.0.106: icmp_seq=10 ttl=64 time=0.623 ms\n1422 bytes from 10.235.0.106: icmp_seq=11 ttl=64 time=0.559 ms\n1422 bytes from 10.235.0.106: icmp_seq=12 ttl=64 time=0.684 ms\n1422 bytes from 10.235.0.106: icmp_seq=13 ttl=64 time=0.778 ms\n1422 bytes from 10.235.0.106: icmp_seq=14 ttl=64 time=0.731 ms\n1422 bytes from 10.235.0.106: icmp_seq=15 ttl=64 time=0.605 ms\n1422 bytes from 10.235.0.106: icmp_seq=16 ttl=64 time=0.556 ms\n1422 bytes from 10.235.0.106: icmp_seq=17 ttl=64 time=0.568 ms\n1422 bytes from 10.235.0.106: icmp_seq=18 ttl=64 time=0.720 ms\n1422 bytes from 10.235.0.106: icmp_seq=19 ttl=64 time=0.817 ms\n1422 bytes from 10.235.0.106: icmp_seq=20 ttl=64 time=0.432 ms\n\n--- 10.235.0.106 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 1974ms\nrtt min/avg/max/mdev = 0.432/1.008/6.000/1.186 ms\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "source": "rebbi.maas",
+      "target": "jasperoid.maas",
+      "ip_size": 1442,
+      "passed": true,
+      "stdout": "PING 10.235.0.98 (10.235.0.98) 1414(1442) bytes of data.\n1422 bytes from 10.235.0.98: icmp_seq=1 ttl=64 time=2.02 ms\n1422 bytes from 10.235.0.98: icmp_seq=2 ttl=64 time=2.03 ms\n1422 bytes from 10.235.0.98: icmp_seq=3 ttl=64 time=0.863 ms\n1422 bytes from 10.235.0.98: icmp_seq=4 ttl=64 time=0.371 ms\n1422 bytes from 10.235.0.98: icmp_seq=5 ttl=64 time=0.466 ms\n1422 bytes from 10.235.0.98: icmp_seq=6 ttl=64 time=0.768 ms\n1422 bytes from 10.235.0.98: icmp_seq=7 ttl=64 time=0.578 ms\n1422 bytes from 10.235.0.98: icmp_seq=8 ttl=64 time=1.24 ms\n1422 bytes from 10.235.0.98: icmp_seq=9 ttl=64 time=0.755 ms\n1422 bytes from 10.235.0.98: icmp_seq=10 ttl=64 time=0.767 ms\n1422 bytes from 10.235.0.98: icmp_seq=11 ttl=64 time=0.444 ms\n1422 bytes from 10.235.0.98: icmp_seq=12 ttl=64 time=0.717 ms\n1422 bytes from 10.235.0.98: icmp_seq=13 ttl=64 time=1.05 ms\n1422 bytes from 10.235.0.98: icmp_seq=14 ttl=64 time=0.901 ms\n1422 bytes from 10.235.0.98: icmp_seq=15 ttl=64 time=0.462 ms\n1422 bytes from 10.235.0.98: icmp_seq=16 ttl=64 time=0.711 ms\n1422 bytes from 10.235.0.98: icmp_seq=17 ttl=64 time=0.760 ms\n1422 bytes from 10.235.0.98: icmp_seq=18 ttl=64 time=0.486 ms\n1422 bytes from 10.235.0.98: icmp_seq=19 ttl=64 time=0.399 ms\n1422 bytes from 10.235.0.98: icmp_seq=20 ttl=64 time=0.410 ms\n\n--- 10.235.0.98 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 1969ms\nrtt min/avg/max/mdev = 0.371/0.809/2.030/0.462 ms\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "source": "rebbi.maas",
+      "target": "oogtar.maas",
+      "ip_size": 1442,
+      "passed": true,
+      "stdout": "PING 10.235.0.106 (10.235.0.106) 1414(1442) bytes of data.\n1422 bytes from 10.235.0.106: icmp_seq=1 ttl=64 time=8.87 ms\n1422 bytes from 10.235.0.106: icmp_seq=2 ttl=64 time=0.972 ms\n1422 bytes from 10.235.0.106: icmp_seq=3 ttl=64 time=0.598 ms\n1422 bytes from 10.235.0.106: icmp_seq=4 ttl=64 time=0.571 ms\n1422 bytes from 10.235.0.106: icmp_seq=5 ttl=64 time=0.529 ms\n1422 bytes from 10.235.0.106: icmp_seq=6 ttl=64 time=0.494 ms\n1422 bytes from 10.235.0.106: icmp_seq=7 ttl=64 time=0.480 ms\n1422 bytes from 10.235.0.106: icmp_seq=8 ttl=64 time=0.473 ms\n1422 bytes from 10.235.0.106: icmp_seq=9 ttl=64 time=0.512 ms\n1422 bytes from 10.235.0.106: icmp_seq=10 ttl=64 time=0.524 ms\n1422 bytes from 10.235.0.106: icmp_seq=11 ttl=64 time=0.536 ms\n1422 bytes from 10.235.0.106: icmp_seq=12 ttl=64 time=0.420 ms\n1422 bytes from 10.235.0.106: icmp_seq=13 ttl=64 time=0.439 ms\n1422 bytes from 10.235.0.106: icmp_seq=14 ttl=64 time=0.461 ms\n1422 bytes from 10.235.0.106: icmp_seq=15 ttl=64 time=0.415 ms\n1422 bytes from 10.235.0.106: icmp_seq=16 ttl=64 time=0.598 ms\n1422 bytes from 10.235.0.106: icmp_seq=17 ttl=64 time=0.381 ms\n1422 bytes from 10.235.0.106: icmp_seq=18 ttl=64 time=0.413 ms\n1422 bytes from 10.235.0.106: icmp_seq=19 ttl=64 time=0.357 ms\n1422 bytes from 10.235.0.106: icmp_seq=20 ttl=64 time=0.413 ms\n\n--- 10.235.0.106 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 1966ms\nrtt min/avg/max/mdev = 0.357/0.922/8.865/1.826 ms\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "source": "oogtar.maas",
+      "target": "jasperoid.maas",
+      "ip_size": 1442,
+      "passed": true,
+      "stdout": "PING 10.235.0.98 (10.235.0.98) 1414(1442) bytes of data.\n1422 bytes from 10.235.0.98: icmp_seq=1 ttl=64 time=2.90 ms\n1422 bytes from 10.235.0.98: icmp_seq=2 ttl=64 time=2.43 ms\n1422 bytes from 10.235.0.98: icmp_seq=3 ttl=64 time=0.996 ms\n1422 bytes from 10.235.0.98: icmp_seq=4 ttl=64 time=0.745 ms\n1422 bytes from 10.235.0.98: icmp_seq=5 ttl=64 time=0.823 ms\n1422 bytes from 10.235.0.98: icmp_seq=6 ttl=64 time=1.03 ms\n1422 bytes from 10.235.0.98: icmp_seq=7 ttl=64 time=0.789 ms\n1422 bytes from 10.235.0.98: icmp_seq=8 ttl=64 time=0.907 ms\n1422 bytes from 10.235.0.98: icmp_seq=9 ttl=64 time=0.811 ms\n1422 bytes from 10.235.0.98: icmp_seq=10 ttl=64 time=0.900 ms\n1422 bytes from 10.235.0.98: icmp_seq=11 ttl=64 time=0.388 ms\n1422 bytes from 10.235.0.98: icmp_seq=12 ttl=64 time=0.674 ms\n1422 bytes from 10.235.0.98: icmp_seq=13 ttl=64 time=0.913 ms\n1422 bytes from 10.235.0.98: icmp_seq=14 ttl=64 time=0.701 ms\n1422 bytes from 10.235.0.98: icmp_seq=15 ttl=64 time=0.800 ms\n1422 bytes from 10.235.0.98: icmp_seq=16 ttl=64 time=0.839 ms\n1422 bytes from 10.235.0.98: icmp_seq=17 ttl=64 time=0.695 ms\n1422 bytes from 10.235.0.98: icmp_seq=18 ttl=64 time=0.561 ms\n1422 bytes from 10.235.0.98: icmp_seq=19 ttl=64 time=1.02 ms\n1422 bytes from 10.235.0.98: icmp_seq=20 ttl=64 time=0.904 ms\n\n--- 10.235.0.98 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 1958ms\nrtt min/avg/max/mdev = 0.388/0.991/2.904/0.582 ms\n",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "source": "oogtar.maas",
+      "target": "rebbi.maas",
+      "ip_size": 1442,
+      "passed": true,
+      "stdout": "PING 10.235.0.169 (10.235.0.169) 1414(1442) bytes of data.\n1422 bytes from 10.235.0.169: icmp_seq=1 ttl=64 time=3.03 ms\n1422 bytes from 10.235.0.169: icmp_seq=2 ttl=64 time=1.12 ms\n1422 bytes from 10.235.0.169: icmp_seq=3 ttl=64 time=0.572 ms\n1422 bytes from 10.235.0.169: icmp_seq=4 ttl=64 time=0.526 ms\n1422 bytes from 10.235.0.169: icmp_seq=5 ttl=64 time=0.447 ms\n1422 bytes from 10.235.0.169: icmp_seq=6 ttl=64 time=0.606 ms\n1422 bytes from 10.235.0.169: icmp_seq=7 ttl=64 time=0.541 ms\n1422 bytes from 10.235.0.169: icmp_seq=8 ttl=64 time=0.471 ms\n1422 bytes from 10.235.0.169: icmp_seq=9 ttl=64 time=0.525 ms\n1422 bytes from 10.235.0.169: icmp_seq=10 ttl=64 time=0.772 ms\n1422 bytes from 10.235.0.169: icmp_seq=11 ttl=64 time=0.456 ms\n1422 bytes from 10.235.0.169: icmp_seq=12 ttl=64 time=0.471 ms\n1422 bytes from 10.235.0.169: icmp_seq=13 ttl=64 time=0.524 ms\n1422 bytes from 10.235.0.169: icmp_seq=14 ttl=64 time=0.483 ms\n1422 bytes from 10.235.0.169: icmp_seq=15 ttl=64 time=0.425 ms\n1422 bytes from 10.235.0.169: icmp_seq=16 ttl=64 time=0.483 ms\n1422 bytes from 10.235.0.169: icmp_seq=17 ttl=64 time=0.402 ms\n1422 bytes from 10.235.0.169: icmp_seq=18 ttl=64 time=0.432 ms\n1422 bytes from 10.235.0.169: icmp_seq=19 ttl=64 time=0.375 ms\n1422 bytes from 10.235.0.169: icmp_seq=20 ttl=64 time=0.386 ms\n\n--- 10.235.0.169 ping statistics ---\n20 packets transmitted, 20 received, 0% packet loss, time 1967ms\nrtt min/avg/max/mdev = 0.375/0.652/3.027/0.568 ms\n",
+      "stderr": "",
+      "returncode": 0
+    }
+  ],
+  "volume": {
+    "id": "53eadf40-40f2-471f-9b8f-f7f7eb127311",
+    "size_gib": 1,
+    "write": {
+      "device": {
+        "path": "/dev/vdb",
+        "size": 1073741824,
+        "type": "disk",
+        "mountpoints": [
+          null
+        ],
+        "serial": "53eadf40-40f2-471f-9"
+      },
+      "sha256": "f13833beb1c0709b9f78f6ebf03ad95bdad8fe93286f6c4bf83c40f5a8ea6037",
+      "mode": "write",
+      "host": "jasperoid.maas",
+      "expected_sha256": "f13833beb1c0709b9f78f6ebf03ad95bdad8fe93286f6c4bf83c40f5a8ea6037",
+      "passed": true
+    },
+    "read": {
+      "device": {
+        "path": "/dev/vdb",
+        "size": 1073741824,
+        "type": "disk",
+        "mountpoints": [
+          null
+        ],
+        "serial": "53eadf40-40f2-471f-9"
+      },
+      "sha256": "f13833beb1c0709b9f78f6ebf03ad95bdad8fe93286f6c4bf83c40f5a8ea6037",
+      "mode": "read",
+      "host": "rebbi.maas",
+      "expected_sha256": "f13833beb1c0709b9f78f6ebf03ad95bdad8fe93286f6c4bf83c40f5a8ea6037",
+      "passed": true
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,61 @@
+{
+    "apiVersion": "v1",
+    "kind": "Endpoints",
+    "metadata": {
+        "annotations": {
+            "endpoints.kubernetes.io/last-change-trigger-time": "2026-12-06T21:09:44Z"
+        },
+        "creationTimestamp": "2026-12-06T19:13:55Z",
+        "labels": {
+            "app.kubernetes.io/managed-by": "juju",
+            "app.kubernetes.io/name": "traefik-public"
+        },
+        "name": "traefik-public",
+        "namespace": "openstack",
+        "resourceVersion": "56184",
+        "uid": "b29f1ee5-8e50-46d7-8ac3-232e69dd8a80"
+    },
+    "subsets": [
+        {
+            "addresses": [
+                {
+                    "ip": "10.1.0.110",
+                    "nodeName": "jasperoid",
+                    "targetRef": {
+                        "kind": "Pod",
+                        "name": "traefik-public-0",
+                        "namespace": "openstack",
+                        "uid": "f23d3e74-1537-479e-a567-279983f0e4fa"
+                    }
+                },
+                {
+                    "ip": "10.1.1.128",
+                    "nodeName": "rebbi",
+                    "targetRef": {
+                        "kind": "Pod",
+                        "name": "traefik-public-1",
+                        "namespace": "openstack",
+                        "uid": "217a6d3d-c64e-4d15-a253-f6143a499faf"
+                    }
+                },
+                {
+                    "ip": "10.1.2.63",
+                    "nodeName": "oogtar",
+                    "targetRef": {
+                        "kind": "Pod",
+                        "name": "traefik-public-2",
+                        "namespace": "openstack",
+                        "uid": "bcbd3a33-443f-4a25-a373-ab2582dbf80a"
+                    }
+                }
+            ],
+            "ports": [
+                {
+                    "name": "placeholder",
+                    "port": 65535,
+                    "protocol": "TCP"
+                }
+            ]
+        }
+    ]
+}

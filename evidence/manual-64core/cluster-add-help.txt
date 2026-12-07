@@ -1,0 +1,12 @@
+Usage: sunbeam cluster add [OPTIONS] NAME
+
+  Generate a token for a new node to join the cluster.
+
+  NAME must be a fully qualified domain name.
+
+Options:
+  -f, --format [default|value|yaml]
+                                  Output format.
+  -o, --output FILE               Output file for join token.
+  --hints / --no-hints            Display question hints.
+  -h, --help                      Show this message and exit.

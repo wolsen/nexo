@@ -1,19 +1,27 @@
-# Sunbeam virtual lab fabric
+# Nexo
+
+Connect existing lab machines with a virtual network fabric.
 
 Target: Sunbeam `2024.1/stable` on Ubuntu 24.04 amd64.
 This repository is an in-progress implementation, not an accepted lab result.
+
+Start with the [usage report](docs/usage.md) and [command reference](docs/command-reference.md).
+For maintenance, see the [developer reference](docs/development.md).
 
 Read [source findings](docs/investigation.md), [provisional design](docs/design.md),
 and [decisions](docs/adr/). Original requirements are in [OBJECTIVE.md](OBJECTIVE.md).
 Published versions and lab reservation IDs are recorded under `evidence/`.
 
-Requires Python 3.10+, PyYAML, SSH and Ubuntu hosts with Netplan/networkd/iproute2.
+Use uv for source development and the [snap package](docs/packaging.md) for
+delivery. The project pins Python 3.12 for development and supports Python 3.10+
+at runtime. Managed Ubuntu hosts need SSH, Netplan/networkd and iproute2.
 From this directory:
 
 ```sh
-python3 -m lab_fabric plan examples/topology.yaml
-python3 -m lab_fabric apply examples/topology.yaml --dry-run
-python3 -m unittest discover -s tests -v
+uv sync --locked
+uv run --locked nexo plan examples/topology.yaml
+uv run --locked nexo apply examples/topology.yaml --dry-run
+uv run --locked python -m unittest discover -s tests -v
 ```
 
 The example uses documentation addresses and illustrative PMTU values. Do not
@@ -30,12 +38,12 @@ Teardown refuses interfaces still attached to product bridges.
 
 Initial tests cover planning constraints and rollback file ownership. Netplan
 syntax generation passes locally. See [lab results](docs/lab-results.md) for the limited forwarding and restart
-evidence. Sunbeam bootstrap is in progress; HA cloud acceptance remains pending.
+evidence. A [three-node manual deployment and functional smoke test](evidence/manual-64core/README.md) passed on amd64 hosts with 64–128 physical cores, using documented operational workarounds and unmodified Sunbeam code. Follow-up [controlled HA tests](evidence/manual-64core/HA-RESULTS.md) found API interruptions and manual recovery requirements; full-stack HA acceptance remains incomplete.
 [Preliminary performance results](docs/performance.md) include matched-host UDP
 trials and repeated TCP measurements on the faster path. Complete CPU, latency
 and nested-encapsulation characterization remains pending.
-WireGuard is optional and requires `remote_access.enabled: true` plus explicit
-WireGuard commands. Logging into the test node is sufficient for CLI tests.
+Log into the test node for CLI tests. For workstation browser/API access, run
+sshuttle separately through that node for the selected lab subnets.
 See [remote access](docs/remote-access.md) for browser-access options and its
 current validation limits. `validate` currently covers numbered-network unicast, MTU boundary and drift only.
 `benchmark` runs sequential iperf trials and records raw host CPU/network counters;
@@ -54,7 +62,7 @@ should use the standard `testflinger` command. Reservations use `lp:billy-olsen`
 A low-rate diagnostic comparison (requires iperf3 on both hosts):
 
 ```sh
-python3 -m lab_fabric benchmark examples/reserved-three.yaml \
+uv run --locked nexo benchmark examples/reserved-three.yaml \
   --source gadomski --target blades --networks underlay management external \
   --protocol udp --rates 1000000 --sizes 1200 --streams 1 \
   --duration 10 --repeats 3 --output evidence/diagnostic.json

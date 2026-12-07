@@ -37,7 +37,7 @@ For untagged IPv4 VXLAN, subtract 50 bytes from IP PMTU; IPv6 needs 70 bytes.
 An inner VLAN costs another four bytes. Outer physical VLAN tags do not normally
 subtract from an already measured IP PMTU. OVN Geneve options and CNI tunnels
 require their own measured/configured budget. Configure Neutron path and physical
-network MTUs separately. WireGuard MTU is a separate workstation path budget.
+network MTUs separately.
 The configured NIC MTU alone is not evidence of path MTU.
 
 The baseline should preserve native OVN through its default-route endpoint and
@@ -46,14 +46,9 @@ Both behaviors require runtime confirmation. A management-overlay fallback must
 be recorded if a component cannot use the underlay. Sharing one physical NIC does
 not provide independent bandwidth or failure domains.
 
-Workstation WireGuard access is optional and requires explicit opt-in. SSH to
-the test node is the default CLI testing workflow; direct browser/GUI testing
-is a principal reason to enable the tunnel. Terminate it on the test node, route only selected
-CIDRs, and permit forwarding only between that tunnel and selected fabric
-interfaces. Prefer explicit return routes. A scoped SNAT rule to the test node's
-fabric address is an alternative when changing every node's route is undesirable;
-it hides the workstation source and must be documented. Floating-IP return traffic
-must use the test node as the external subnet gateway. Never put workstation
-reachability in the inter-node forwarding path. Private keys belong in root-only
-files excluded from Git and output. VXLAN-over-WireGuard is a separate optional
-experiment, with its own MTU and broadcast membership.
+Users SSH to the test node for CLI testing. Workstation browser/API access uses
+sshuttle outside Nexo, scoped to explicit lab CIDRs reachable from that node.
+The test node originates proxied connections, so remote services see its address.
+No workstation access service, keys, forwarding rules or tunnel MTU are managed
+by Nexo. Inter-node VXLAN traffic remains independent of the workstation.
+See [access decision](adr/006-remote-access.md) and [access guide](remote-access.md).

@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "name": "nexo64",
+  "hosts": {
+    "jasperoid": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-nexo64-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfvf03f9d064:\n      mode: vxlan\n      id: 4110100\n      local: 10.241.4.44\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfbf03f9d064:\n      renderer: networkd\n      interfaces:\n      - lfvf03f9d064\n      addresses:\n      - 10.233.100.11/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfvf03f9d064.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.30\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.56.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-nexo64-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfvb4be7c89e:\n      mode: vxlan\n      id: 4110106\n      local: 10.241.4.44\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.233.106.11/24\n",
+        "/etc/systemd/network/10-netplan-lfvb4be7c89e.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.30\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.56.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-nexo64.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/nexo64/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/nexo64/agent.py recover /var/lib/lab-fabric/nexo64\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfvf03f9d064",
+        "lfbf03f9d064",
+        "lfvb4be7c89e"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4110100,
+          "vxlan": "lfvf03f9d064",
+          "interface": "lfbf03f9d064",
+          "address": "10.233.100.11",
+          "cidr": "10.233.100.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.4.30",
+            "10.241.56.11",
+            "10.241.6.26"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4110106,
+          "vxlan": "lfvb4be7c89e",
+          "interface": "lfvb4be7c89e",
+          "address": "10.233.106.11",
+          "cidr": "10.233.106.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.4.30",
+            "10.241.56.11",
+            "10.241.6.26"
+          ]
+        }
+      },
+      "underlay_address": "10.241.4.44"
+    },
+    "rebbi": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-nexo64-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfvf03f9d064:\n      mode: vxlan\n      id: 4110100\n      local: 10.241.56.11\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfbf03f9d064:\n      renderer: networkd\n      interfaces:\n      - lfvf03f9d064\n      addresses:\n      - 10.233.100.12/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfvf03f9d064.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.30\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-nexo64-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfvb4be7c89e:\n      mode: vxlan\n      id: 4110106\n      local: 10.241.56.11\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.233.106.12/24\n",
+        "/etc/systemd/network/10-netplan-lfvb4be7c89e.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.30\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-nexo64.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/nexo64/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/nexo64/agent.py recover /var/lib/lab-fabric/nexo64\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfvf03f9d064",
+        "lfbf03f9d064",
+        "lfvb4be7c89e"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4110100,
+          "vxlan": "lfvf03f9d064",
+          "interface": "lfbf03f9d064",
+          "address": "10.233.100.12",
+          "cidr": "10.233.100.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.4.44",
+            "10.241.4.30",
+            "10.241.6.26"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4110106,
+          "vxlan": "lfvb4be7c89e",
+          "interface": "lfvb4be7c89e",
+          "address": "10.233.106.12",
+          "cidr": "10.233.106.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.4.44",
+            "10.241.4.30",
+            "10.241.6.26"
+          ]
+        }
+      },
+      "underlay_address": "10.241.56.11"
+    },
+    "oogtar": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-nexo64-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfvf03f9d064:\n      mode: vxlan\n      id: 4110100\n      local: 10.241.4.30\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfbf03f9d064:\n      renderer: networkd\n      interfaces:\n      - lfvf03f9d064\n      addresses:\n      - 10.233.100.13/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfvf03f9d064.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.56.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-nexo64-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfvb4be7c89e:\n      mode: vxlan\n      id: 4110106\n      local: 10.241.4.30\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.233.106.13/24\n",
+        "/etc/systemd/network/10-netplan-lfvb4be7c89e.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.56.11\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.6.26\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-nexo64.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/nexo64/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/nexo64/agent.py recover /var/lib/lab-fabric/nexo64\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfvf03f9d064",
+        "lfbf03f9d064",
+        "lfvb4be7c89e"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4110100,
+          "vxlan": "lfvf03f9d064",
+          "interface": "lfbf03f9d064",
+          "address": "10.233.100.13",
+          "cidr": "10.233.100.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.4.44",
+            "10.241.56.11",
+            "10.241.6.26"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4110106,
+          "vxlan": "lfvb4be7c89e",
+          "interface": "lfvb4be7c89e",
+          "address": "10.233.106.13",
+          "cidr": "10.233.106.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.4.44",
+            "10.241.56.11",
+            "10.241.6.26"
+          ]
+        }
+      },
+      "underlay_address": "10.241.4.30"
+    },
+    "ziptoad": {
+      "files": {
+        "/etc/netplan/80-lab-fabric-nexo64-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfvf03f9d064:\n      mode: vxlan\n      id: 4110100\n      local: 10.241.6.26\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfbf03f9d064:\n      renderer: networkd\n      interfaces:\n      - lfvf03f9d064\n      addresses:\n      - 10.233.100.15/24\n      mtu: 1450\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+        "/etc/systemd/network/10-netplan-lfvf03f9d064.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.30\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.56.11\nAssociatedWith=self\n",
+        "/etc/netplan/80-lab-fabric-nexo64-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfvb4be7c89e:\n      mode: vxlan\n      id: 4110106\n      local: 10.241.6.26\n      port: 4789\n      mtu: 1450\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.233.106.15/24\n",
+        "/etc/systemd/network/10-netplan-lfvb4be7c89e.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.44\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.4.30\nAssociatedWith=self\n\n[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.56.11\nAssociatedWith=self\n",
+        "/etc/systemd/system/lab-fabric-recover-nexo64.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/nexo64/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/nexo64/agent.py recover /var/lib/lab-fabric/nexo64\n\n[Install]\nWantedBy=multi-user.target\n"
+      },
+      "interfaces": [
+        "lfvf03f9d064",
+        "lfbf03f9d064",
+        "lfvb4be7c89e"
+      ],
+      "networks": {
+        "management": {
+          "type": "vxlan",
+          "vni": 4110100,
+          "vxlan": "lfvf03f9d064",
+          "interface": "lfbf03f9d064",
+          "address": "10.233.100.15",
+          "cidr": "10.233.100.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.4.44",
+            "10.241.4.30",
+            "10.241.56.11"
+          ]
+        },
+        "external": {
+          "type": "vxlan",
+          "vni": 4110106,
+          "vxlan": "lfvb4be7c89e",
+          "interface": "lfvb4be7c89e",
+          "address": "10.233.106.15",
+          "cidr": "10.233.106.0/24",
+          "mtu": 1450,
+          "peers": [
+            "10.241.4.44",
+            "10.241.4.30",
+            "10.241.56.11"
+          ]
+        }
+      },
+      "underlay_address": "10.241.6.26"
+    }
+  },
+  "digest": "cd99464d824cce6ede5499e8b19661012fa070f05d748d0910cdd49493ccc808"
+}

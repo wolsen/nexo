@@ -1,0 +1,7 @@
+{
+  "host": "ziptoad",
+  "phase": "ha-primary-monitor",
+  "started_utc": "2026-12-06T21:16:47.647436+00:00",
+  "returncode": 0,
+  "finished_utc": "2026-12-06T21:28:50.563587+00:00"
+}

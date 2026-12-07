@@ -1,0 +1,26 @@
+{
+  "label": "oogtar",
+  "cpu_cores": 128,
+  "cpu_threads": 256,
+  "cpu_model": "AMD EPYC 7713 64-Core Processor",
+  "arch_canonical": "amd64",
+  "memory_total_bytes": 134792294400,
+  "location_path": "TOR3-DH1",
+  "nics": [
+    "BCM57414 NetXtreme-E 10Gb/25Gb RDMA Ethernet Controller",
+    "I350 Gigabit Network Connection (Ethernet Network Adapter I350-T4 for OCP NIC 3.0)",
+    "MT27800 Family [ConnectX-5]",
+    "MT28800 Family [ConnectX-5 Ex]"
+  ],
+  "disks": [
+    {
+      "category": "storage",
+      "model": "MO000800PXDBP",
+      "media": "unknown",
+      "size_bytes": null
+    }
+  ],
+  "addresses": [
+    "10.241.4.30"
+  ]
+}

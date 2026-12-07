@@ -1,0 +1,16 @@
+Usage: sunbeam cluster resize [OPTIONS]
+
+  Expand the control plane to fit available nodes.
+
+Options:
+  --topology [auto|single|multi|large]
+                                  Allows definition of the intended cluster
+                                  configuration: 'auto' for automatic
+                                  determination, 'single' for a single-node
+                                  cluster, 'multi' for a multi-node cluster,
+                                  'large' for a large scale cluster
+  -f, --force                     Force resizing to incompatible topology.
+                                  This option is deprecated and the value is
+                                  ignored.
+  --hints / --no-hints            Display question hints.
+  -h, --help                      Show this message and exit.

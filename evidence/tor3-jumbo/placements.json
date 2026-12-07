@@ -1,0 +1,1322 @@
+{
+  "as_of": "2026-12-05T07:16:17+00:00",
+  "catalog_built_at": "2026-12-05T07:16:17+00:00",
+  "age_days": 1.91,
+  "count": 146,
+  "rows": [
+    {
+      "device_id": "amontons",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H1",
+      "switch_ip": "10.240.1.1",
+      "switch_port": "14"
+    },
+    {
+      "device_id": "bunsen",
+      "model": "AS-2024US-TRT",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H1",
+      "switch_ip": "10.240.1.1",
+      "switch_port": "13"
+    },
+    {
+      "device_id": "cuvier",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H1",
+      "switch_ip": "10.240.1.1",
+      "switch_port": "8"
+    },
+    {
+      "device_id": "fechner",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H1",
+      "switch_ip": "10.240.1.1",
+      "switch_port": "9"
+    },
+    {
+      "device_id": "geiger",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H1",
+      "switch_ip": "10.240.1.1",
+      "switch_port": "10"
+    },
+    {
+      "device_id": "harhall",
+      "model": "AS-2024US-TRT",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H1",
+      "switch_ip": "10.240.1.2",
+      "switch_port": "19"
+    },
+    {
+      "device_id": "koch",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H1",
+      "switch_ip": "10.240.1.1",
+      "switch_port": "15"
+    },
+    {
+      "device_id": "mamar",
+      "model": "AS-2024US-TRT",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H1",
+      "switch_ip": "10.240.1.1",
+      "switch_port": "12"
+    },
+    {
+      "device_id": "gadomski",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H3",
+      "switch_ip": "10.240.3.1",
+      "switch_port": "11"
+    },
+    {
+      "device_id": "hagecius",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H3",
+      "switch_ip": "10.240.3.1",
+      "switch_port": "12"
+    },
+    {
+      "device_id": "hipalus",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H3",
+      "switch_ip": "10.240.3.1",
+      "switch_port": "13"
+    },
+    {
+      "device_id": "husband",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H3",
+      "switch_ip": "10.240.3.1",
+      "switch_port": "14"
+    },
+    {
+      "device_id": "icarus",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H3",
+      "switch_ip": "10.240.3.1",
+      "switch_port": "15"
+    },
+    {
+      "device_id": "laveran",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H3",
+      "switch_ip": "10.240.3.1",
+      "switch_port": "16"
+    },
+    {
+      "device_id": "lepaute",
+      "model": "PowerEdge R630",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "H3",
+      "switch_ip": "10.240.3.1",
+      "switch_port": "17"
+    },
+    {
+      "device_id": "mees",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H3",
+      "switch_ip": "10.240.3.1",
+      "switch_port": "19"
+    },
+    {
+      "device_id": "belome",
+      "model": "ProLiant DL325 Gen10 Plus",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "19"
+    },
+    {
+      "device_id": "blappy",
+      "model": "Precision 7920 Rack Data Scien",
+      "cpu_cores": 40,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "15"
+    },
+    {
+      "device_id": "bronzor",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 14,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "22"
+    },
+    {
+      "device_id": "chespin",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 8,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "23"
+    },
+    {
+      "device_id": "claydol",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 14,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "24"
+    },
+    {
+      "device_id": "gardener",
+      "model": "PowerEdge R730xd",
+      "cpu_cores": 20,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "12"
+    },
+    {
+      "device_id": "pytheas",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "7"
+    },
+    {
+      "device_id": "sarabhai",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "8"
+    },
+    {
+      "device_id": "shadoo",
+      "model": "DL325 Gen10 Plus",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "17"
+    },
+    {
+      "device_id": "sparky",
+      "model": "PowerEdge R7425",
+      "cpu_cores": 32,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "13"
+    },
+    {
+      "device_id": "tiling",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "9"
+    },
+    {
+      "device_id": "urey",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "10"
+    },
+    {
+      "device_id": "watt",
+      "model": "PowerEdge R7425",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "14"
+    },
+    {
+      "device_id": "weyl",
+      "model": "PowerEdge R630",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H6",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "11"
+    },
+    {
+      "device_id": "crustle",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 8,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "27"
+    },
+    {
+      "device_id": "doble",
+      "model": "Proliant DL360 Gen9",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "28"
+    },
+    {
+      "device_id": "duduo",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 14,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "31"
+    },
+    {
+      "device_id": "geminus",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "30"
+    },
+    {
+      "device_id": "heatmor",
+      "model": "Proliant DL360 Gen9",
+      "cpu_cores": 14,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "29"
+    },
+    {
+      "device_id": "kearns",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "32"
+    },
+    {
+      "device_id": "ledian",
+      "model": "Proliant DL360 Gen9",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "34"
+    },
+    {
+      "device_id": "lyot",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "35"
+    },
+    {
+      "device_id": "peirce",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "36"
+    },
+    {
+      "device_id": "petilil",
+      "model": "Proliant DL360 Gen9",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "37"
+    },
+    {
+      "device_id": "racah",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "38"
+    },
+    {
+      "device_id": "saha",
+      "model": "Proliant DL360 Gen9",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "39"
+    },
+    {
+      "device_id": "shuckle",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 8,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "40"
+    },
+    {
+      "device_id": "slaking",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 12,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "41"
+    },
+    {
+      "device_id": "snorlax",
+      "model": "Proliant DL360 Gen9",
+      "cpu_cores": 14,
+      "datacenter": "TOR3-DH1",
+      "frame": "H7",
+      "switch_ip": "10.240.6.1",
+      "switch_port": "42"
+    },
+    {
+      "device_id": "apianus",
+      "model": "ProLiant DL380 Gen10",
+      "cpu_cores": 10,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "4"
+    },
+    {
+      "device_id": "avery",
+      "model": "ProLiant DL380 Gen10",
+      "cpu_cores": 12,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "5"
+    },
+    {
+      "device_id": "behaim",
+      "model": "Proliant DL380 Gen10",
+      "cpu_cores": 12,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "6"
+    },
+    {
+      "device_id": "bohr",
+      "model": "ProLiant DL380 Gen10 (Skylake)",
+      "cpu_cores": 12,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "7"
+    },
+    {
+      "device_id": "ditto",
+      "model": "ProLiant DL380 Gen9",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "1"
+    },
+    {
+      "device_id": "eevee",
+      "model": "ProLiant DL380 Gen9",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "2"
+    },
+    {
+      "device_id": "elvey",
+      "model": "DL380 Gen10",
+      "cpu_cores": 12,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "10"
+    },
+    {
+      "device_id": "evans",
+      "model": "ProLiant DL380 Gen10 (Skylake)",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "11"
+    },
+    {
+      "device_id": "ginzel",
+      "model": "ProLiant DL380 Gen10 (Skylake)",
+      "cpu_cores": 32,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "12"
+    },
+    {
+      "device_id": "hutton",
+      "model": "ProLiant DL380 Gen10",
+      "cpu_cores": 12,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "14"
+    },
+    {
+      "device_id": "kulik",
+      "model": "DL380 Gen10",
+      "cpu_cores": 10,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "15"
+    },
+    {
+      "device_id": "lumalee",
+      "model": "SYS-1019P-WTR",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "18"
+    },
+    {
+      "device_id": "voltorb",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 14,
+      "datacenter": "TOR3-DH1",
+      "frame": "H8",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "3"
+    },
+    {
+      "device_id": "blobule-boddle",
+      "model": "CSU0201",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "H9",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "28"
+    },
+    {
+      "device_id": "blubi",
+      "model": "CRU 0201",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "H9",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "29"
+    },
+    {
+      "device_id": "buzzar",
+      "model": "Proliant DL380 Gen10",
+      "cpu_cores": 52,
+      "datacenter": "TOR3-DH1",
+      "frame": "H9",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "35"
+    },
+    {
+      "device_id": "jehan",
+      "model": "QuantaGrid D52B-1U",
+      "cpu_cores": 28,
+      "datacenter": "TOR3-DH1",
+      "frame": "H9",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "41"
+    },
+    {
+      "device_id": "megaman-oldred",
+      "model": "ThinkSystem SN550 V2",
+      "cpu_cores": 12,
+      "datacenter": "TOR3-DH1",
+      "frame": "H9",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "21"
+    },
+    {
+      "device_id": "megaman-orbulon",
+      "model": "ThinkSystem SN550",
+      "cpu_cores": 12,
+      "datacenter": "TOR3-DH1",
+      "frame": "H9",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "22"
+    },
+    {
+      "device_id": "pianta",
+      "model": "PowerEdge R640",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "H9",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "26"
+    },
+    {
+      "device_id": "tabuu",
+      "model": "ProLiant DL325 Gen10 Plus v2 (Milan)",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "H9",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "34"
+    },
+    {
+      "device_id": "trumpler-lalande",
+      "model": "PowerEdge C6320p",
+      "cpu_cores": 64,
+      "datacenter": "TOR3-DH1",
+      "frame": "H9",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "24"
+    },
+    {
+      "device_id": "ukiki-yakkey",
+      "model": "ThinkSystem SD550 V3",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "H9",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "37"
+    },
+    {
+      "device_id": "wringer-wingo",
+      "model": "SYS-220BT-DNTR",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "H9",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "42"
+    },
+    {
+      "device_id": "wringer-wooster",
+      "model": "SYS-220BT-DNTR",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "H9",
+      "switch_ip": "10.240.8.1",
+      "switch_port": "43"
+    },
+    {
+      "device_id": "barbos",
+      "model": "ProLiant DL345 Gen10 Plus",
+      "cpu_cores": 64,
+      "datacenter": "TOR3-DH1",
+      "frame": "I1",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "12"
+    },
+    {
+      "device_id": "bomberto",
+      "model": "PowerEdge R7515",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "I1",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "9"
+    },
+    {
+      "device_id": "elroy",
+      "model": "PowerEdge R6525 (Milan)",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "I1",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "6"
+    },
+    {
+      "device_id": "fleep",
+      "model": "DL325 Gen10 Plus",
+      "cpu_cores": 8,
+      "datacenter": "TOR3-DH1",
+      "frame": "I1",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "11"
+    },
+    {
+      "device_id": "hoodin",
+      "model": "ProLiant DL385 Gen11 (AMD Bergamo CPU)",
+      "cpu_cores": 192,
+      "datacenter": "TOR3-DH1",
+      "frame": "I1",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "14"
+    },
+    {
+      "device_id": "jamiet",
+      "model": "PowerEdge R740xd",
+      "cpu_cores": 40,
+      "datacenter": "TOR3-DH1",
+      "frame": "I1",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "7"
+    },
+    {
+      "device_id": "jasperoid",
+      "model": "ProLiant DL560 Gen11",
+      "cpu_cores": 128,
+      "datacenter": "TOR3-DH1",
+      "frame": "I1",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "15"
+    },
+    {
+      "device_id": "kongfu",
+      "model": "ProLiant DL385 Gen10 Plus v2 (Milan)",
+      "cpu_cores": 48,
+      "datacenter": "TOR3-DH1",
+      "frame": "I1",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "13"
+    },
+    {
+      "device_id": "mokura",
+      "model": "PowerEdge R650",
+      "cpu_cores": 56,
+      "datacenter": "TOR3-DH1",
+      "frame": "I1",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "4"
+    },
+    {
+      "device_id": "rozary",
+      "model": "PowerEdge  R750",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "I1",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "8"
+    },
+    {
+      "device_id": "salout",
+      "model": "PowerEdge R6515",
+      "cpu_cores": 64,
+      "datacenter": "TOR3-DH1",
+      "frame": "I1",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "5"
+    },
+    {
+      "device_id": "tadrock",
+      "model": "PowerEdge R340",
+      "cpu_cores": 8,
+      "datacenter": "TOR3-DH1",
+      "frame": "I1",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "3"
+    },
+    {
+      "device_id": "asclepi",
+      "model": "ProLiant DL380 Gen10",
+      "cpu_cores": 12,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "32"
+    },
+    {
+      "device_id": "bergman",
+      "model": "ProLiant DL385 Gen10",
+      "cpu_cores": 32,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "38"
+    },
+    {
+      "device_id": "cajal",
+      "model": "ProLiant DL385 Gen10",
+      "cpu_cores": 64,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "39"
+    },
+    {
+      "device_id": "euler",
+      "model": "ProLiant DL385 Gen10",
+      "cpu_cores": 32,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "40"
+    },
+    {
+      "device_id": "fairouz",
+      "model": "ProLiant DL385 Gen10",
+      "cpu_cores": 32,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "41"
+    },
+    {
+      "device_id": "fava",
+      "model": "ProLiant DL360 Gen10 Plus",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "30"
+    },
+    {
+      "device_id": "fizeau",
+      "model": "ProLiant DL380 Gen10",
+      "cpu_cores": 12,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "33"
+    },
+    {
+      "device_id": "fleetroc",
+      "model": "DL380 Gen10 Plus",
+      "cpu_cores": 80,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "34"
+    },
+    {
+      "device_id": "gravetusk",
+      "model": "ProLiant DL345 Gen11",
+      "cpu_cores": 96,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "29"
+    },
+    {
+      "device_id": "kaiser",
+      "model": "ProLiant DL385 Gen10",
+      "cpu_cores": 32,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "42"
+    },
+    {
+      "device_id": "mcmath",
+      "model": "ProLiant DL385 Gen10",
+      "cpu_cores": 32,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "43"
+    },
+    {
+      "device_id": "oogtar",
+      "model": "ProLiant DL365 Gen10 Plus (Milan)",
+      "cpu_cores": 128,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "31"
+    },
+    {
+      "device_id": "smilax",
+      "model": "ProLiant DL380 Gen11 (Intel Sapphire Rapids CPU)",
+      "cpu_cores": 112,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "35"
+    },
+    {
+      "device_id": "surskit",
+      "model": "ProLiant DL380 Gen9",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "36"
+    },
+    {
+      "device_id": "umbreon",
+      "model": "ProLiant DL380 Gen9",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "I2",
+      "switch_ip": "10.240.11.1",
+      "switch_port": "37"
+    },
+    {
+      "device_id": "alarmmonkey",
+      "model": "ProLiant DL385 Gen10 Plus",
+      "cpu_cores": 64,
+      "datacenter": "TOR3-DH1",
+      "frame": "I3",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "4"
+    },
+    {
+      "device_id": "alienbunny",
+      "model": "ProLiant DL385 Gen10 Plus",
+      "cpu_cores": 64,
+      "datacenter": "TOR3-DH1",
+      "frame": "I3",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "5"
+    },
+    {
+      "device_id": "blizzarus",
+      "model": "ProLiant DL385 Gen10 Plus",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "I3",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "6"
+    },
+    {
+      "device_id": "chakron",
+      "model": "ProLiant DL385 Gen10 Plus",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "I3",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "7"
+    },
+    {
+      "device_id": "ganondorf",
+      "model": "ProLiant DL385 Gen10 Plus",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "I3",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "8"
+    },
+    {
+      "device_id": "kroop",
+      "model": "ProLiant DL385 Gen10 Plus",
+      "cpu_cores": 64,
+      "datacenter": "TOR3-DH1",
+      "frame": "I3",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "9"
+    },
+    {
+      "device_id": "parakarry",
+      "model": "ProLiant DL385 Gen10 Plus",
+      "cpu_cores": 64,
+      "datacenter": "TOR3-DH1",
+      "frame": "I3",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "10"
+    },
+    {
+      "device_id": "rheita",
+      "model": "ProLiant DL385 Gen10",
+      "cpu_cores": 32,
+      "datacenter": "TOR3-DH1",
+      "frame": "I3",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "1"
+    },
+    {
+      "device_id": "vlacq",
+      "model": "ProLiant DL385 Gen10",
+      "cpu_cores": 64,
+      "datacenter": "TOR3-DH1",
+      "frame": "I3",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "2"
+    },
+    {
+      "device_id": "zwicky",
+      "model": "ProLiant DL385 Gen10",
+      "cpu_cores": 32,
+      "datacenter": "TOR3-DH1",
+      "frame": "I3",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "3"
+    },
+    {
+      "device_id": "doopliss",
+      "model": "ThinkSystem SR630 V2",
+      "cpu_cores": 32,
+      "datacenter": "TOR3-DH1",
+      "frame": "I4",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "28"
+    },
+    {
+      "device_id": "drapion",
+      "model": "System x3650 M5",
+      "cpu_cores": 20,
+      "datacenter": "TOR3-DH1",
+      "frame": "I4",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "25"
+    },
+    {
+      "device_id": "ficet",
+      "model": "ThinkSystem SR630 V2",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I4",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "29"
+    },
+    {
+      "device_id": "hardhat",
+      "model": "ThinkSystem SR630",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I4",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "27"
+    },
+    {
+      "device_id": "kies",
+      "model": "SYS-6018U-TR4+",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "I4",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "43"
+    },
+    {
+      "device_id": "koover",
+      "model": "ProLiant Compute DL380 Gen12 (Granite Rapids - SP)",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I4",
+      "switch_ip": "10.240.13.4",
+      "switch_port": "46"
+    },
+    {
+      "device_id": "ostwald",
+      "model": "SYS-6018R-WTR",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "I4",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "42"
+    },
+    {
+      "device_id": "polari",
+      "model": "RX2540 M5",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I4",
+      "switch_ip": "10.240.13.1",
+      "switch_port": "38"
+    },
+    {
+      "device_id": "aitken",
+      "model": "ThinkSystem SR650",
+      "cpu_cores": 48,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "14"
+    },
+    {
+      "device_id": "beldam",
+      "model": "C240-M5L",
+      "cpu_cores": 56,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "10"
+    },
+    {
+      "device_id": "cractus",
+      "model": "C480 M5",
+      "cpu_cores": 32,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "1"
+    },
+    {
+      "device_id": "garamond",
+      "model": "ThinkSystem SR650 V2 MB",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "16"
+    },
+    {
+      "device_id": "hildy",
+      "model": "C220-M5SX",
+      "cpu_cores": 40,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "8"
+    },
+    {
+      "device_id": "hinopio",
+      "model": "ThinkSystem SR650",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "15"
+    },
+    {
+      "device_id": "krunch",
+      "model": "C220-M6S",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "9"
+    },
+    {
+      "device_id": "megatron",
+      "model": "ProLiant DL145 Gen11",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.2",
+      "switch_port": "41"
+    },
+    {
+      "device_id": "optimusprime",
+      "model": "ProLiant DL360 Gen11 (Intel Emerald Rapids CPU)",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.2",
+      "switch_port": "40"
+    },
+    {
+      "device_id": "smorg-birdo",
+      "model": "UCSC-C125",
+      "cpu_cores": 64,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "5"
+    },
+    {
+      "device_id": "smorg-cappy",
+      "model": "C125",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "6"
+    },
+    {
+      "device_id": "thudley",
+      "model": "C245 M6",
+      "cpu_cores": 48,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "4"
+    },
+    {
+      "device_id": "whomp",
+      "model": "C240-M6",
+      "cpu_cores": 32,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "3"
+    },
+    {
+      "device_id": "ziptoad",
+      "model": "C225 M6S",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "I6",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "7"
+    },
+    {
+      "device_id": "gloomer",
+      "model": "ThinkSystem SR850P",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "I7",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "35"
+    },
+    {
+      "device_id": "juppi",
+      "model": "ThinkSystem SR670 V2",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "I7",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "31"
+    },
+    {
+      "device_id": "venonat",
+      "model": "Proliant DL360 Gen9",
+      "cpu_cores": 12,
+      "datacenter": "TOR3-DH1",
+      "frame": "I7",
+      "switch_ip": "10.240.16.1",
+      "switch_port": "42"
+    },
+    {
+      "device_id": "doubletusk",
+      "model": "ProLiant DL380 Gen10",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I9",
+      "switch_ip": "10.240.18.1",
+      "switch_port": "33"
+    },
+    {
+      "device_id": "luma",
+      "model": "ThinkSystem SE350",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I9",
+      "switch_ip": "10.240.18.1",
+      "switch_port": "43"
+    },
+    {
+      "device_id": "rockman",
+      "model": "PowerEdge R760",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I9",
+      "switch_ip": "10.240.18.4",
+      "switch_port": "19"
+    },
+    {
+      "device_id": "romano",
+      "model": "ThinkSystem SR665 V3 (EPYC 9005)",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I9",
+      "switch_ip": "10.240.18.4",
+      "switch_port": "30"
+    },
+    {
+      "device_id": "torchtusk",
+      "model": "PowerEdge R7525",
+      "cpu_cores": null,
+      "datacenter": "TOR3-DH1",
+      "frame": "I9",
+      "switch_ip": "10.240.18.4",
+      "switch_port": "17"
+    },
+    {
+      "device_id": "downing",
+      "model": "Proliant DL360 Gen9",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "J2",
+      "switch_ip": "10.240.21.1",
+      "switch_port": "36"
+    },
+    {
+      "device_id": "krueger",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "J2",
+      "switch_ip": "10.240.21.1",
+      "switch_port": "37"
+    },
+    {
+      "device_id": "moyer",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "J2",
+      "switch_ip": "10.240.21.4",
+      "switch_port": "25"
+    },
+    {
+      "device_id": "reeves",
+      "model": "Proliant DL360 Gen9",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "J2",
+      "switch_ip": "10.240.21.1",
+      "switch_port": "39"
+    },
+    {
+      "device_id": "riolu",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 12,
+      "datacenter": "TOR3-DH1",
+      "frame": "J3",
+      "switch_ip": "10.240.23.1",
+      "switch_port": "16"
+    },
+    {
+      "device_id": "secchi",
+      "model": "Purley 2S",
+      "cpu_cores": 48,
+      "datacenter": "TOR3-DH1",
+      "frame": "J3",
+      "switch_ip": "10.240.23.1",
+      "switch_port": "4"
+    },
+    {
+      "device_id": "ivysaur",
+      "model": "ProLiant DL360 Gen9",
+      "cpu_cores": 24,
+      "datacenter": "TOR3-DH1",
+      "frame": "J4",
+      "switch_ip": "10.240.23.1",
+      "switch_port": "40"
+    },
+    {
+      "device_id": "kleever",
+      "model": "H13SAE-MF",
+      "cpu_cores": 16,
+      "datacenter": "TOR3-DH1",
+      "frame": "J4",
+      "switch_ip": "10.240.23.1",
+      "switch_port": "42"
+    },
+    {
+      "device_id": "riccioli",
+      "model": "Daytona Rome 2U",
+      "cpu_cores": 128,
+      "datacenter": "TOR3-DH1",
+      "frame": "J4",
+      "switch_ip": "10.240.23.1",
+      "switch_port": "30"
+    }
+  ]
+}

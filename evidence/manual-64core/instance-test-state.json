@@ -1,0 +1,701 @@
+{
+  "started_utc": "2026-12-06T20:51:38.538039+00:00",
+  "resources": {
+    "network": {
+      "admin_state_up": true,
+      "availability_zone_hints": [],
+      "availability_zones": [],
+      "created_at": "2026-12-06T20:51:45Z",
+      "description": "",
+      "dns_domain": "",
+      "id": "baad5ff7-87a5-4bae-b2c6-da8d8ee1ba6e",
+      "ipv4_address_scope": null,
+      "ipv6_address_scope": null,
+      "is_default": false,
+      "is_l2_adjacent": true,
+      "is_vlan_qinq": null,
+      "is_vlan_transparent": null,
+      "mtu": 1442,
+      "name": "nexo64-test",
+      "port_security_enabled": true,
+      "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "provider:network_type": "geneve",
+      "provider:physical_network": null,
+      "provider:segmentation_id": 2,
+      "pvlan": null,
+      "qos_policy_id": null,
+      "revision_number": 1,
+      "router:external": false,
+      "segments": null,
+      "shared": false,
+      "status": "ACTIVE",
+      "subnets": [],
+      "tags": [],
+      "tenant_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "updated_at": "2026-12-06T20:51:45Z"
+    },
+    "subnet": {
+      "allocation_pools": [
+        {
+          "start": "10.235.0.2",
+          "end": "10.235.0.254"
+        }
+      ],
+      "cidr": "10.235.0.0/24",
+      "created_at": "2026-12-06T20:51:47Z",
+      "description": "",
+      "dns_nameservers": [
+        "10.239.8.11",
+        "10.239.8.12"
+      ],
+      "dns_publish_fixed_ip": null,
+      "enable_dhcp": true,
+      "gateway_ip": "10.235.0.1",
+      "host_routes": [],
+      "id": "fc440e2d-6c28-4022-91b7-1fc97ae87300",
+      "ip_version": 4,
+      "ipv6_address_mode": null,
+      "ipv6_ra_mode": null,
+      "name": "nexo64-test",
+      "network_id": "baad5ff7-87a5-4bae-b2c6-da8d8ee1ba6e",
+      "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "revision_number": 0,
+      "segment_id": null,
+      "service_types": [],
+      "subnetpool_id": null,
+      "tags": [],
+      "updated_at": "2026-12-06T20:51:47Z"
+    },
+    "router": {
+      "admin_state_up": true,
+      "availability_zone_hints": [],
+      "availability_zones": [],
+      "created_at": "2026-12-06T20:51:49Z",
+      "description": "",
+      "enable_default_route_bfd": false,
+      "enable_default_route_ecmp": false,
+      "enable_ndp_proxy": null,
+      "evpn_vni": null,
+      "external_gateway_info": null,
+      "external_gateways": [],
+      "flavor_id": null,
+      "ha": true,
+      "id": "d45b42c7-6bd7-4196-be61-3392d0c45d70",
+      "name": "nexo64-test",
+      "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "revision_number": 1,
+      "routes": [],
+      "status": "ACTIVE",
+      "tags": [],
+      "tenant_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "updated_at": "2026-12-06T20:51:49Z"
+    },
+    "security_group": {
+      "created_at": "2026-12-06T20:51:58Z",
+      "description": "nexo64-test",
+      "id": "cfda98c1-799f-439b-a69c-adbe9eb3053c",
+      "is_shared": false,
+      "name": "nexo64-test",
+      "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "revision_number": 1,
+      "rules": [
+        {
+          "id": "8556e090-1dd6-4007-b04a-677e77b47a14",
+          "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+          "tenant_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+          "security_group_id": "cfda98c1-799f-439b-a69c-adbe9eb3053c",
+          "ethertype": "IPv4",
+          "direction": "egress",
+          "protocol": null,
+          "port_range_min": null,
+          "port_range_max": null,
+          "remote_ip_prefix": null,
+          "remote_address_group_id": null,
+          "normalized_cidr": null,
+          "remote_group_id": null,
+          "standard_attr_id": 121,
+          "belongs_to_default_sg": false,
+          "description": null,
+          "tags": [],
+          "created_at": "2026-12-06T20:51:58Z",
+          "updated_at": "2026-12-06T20:51:58Z",
+          "revision_number": 0
+        },
+        {
+          "id": "b8b99130-181d-4abd-9c7b-4c6170938080",
+          "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+          "tenant_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+          "security_group_id": "cfda98c1-799f-439b-a69c-adbe9eb3053c",
+          "ethertype": "IPv6",
+          "direction": "egress",
+          "protocol": null,
+          "port_range_min": null,
+          "port_range_max": null,
+          "remote_ip_prefix": null,
+          "remote_address_group_id": null,
+          "normalized_cidr": null,
+          "remote_group_id": null,
+          "standard_attr_id": 122,
+          "belongs_to_default_sg": false,
+          "description": null,
+          "tags": [],
+          "created_at": "2026-12-06T20:51:58Z",
+          "updated_at": "2026-12-06T20:51:58Z",
+          "revision_number": 0
+        }
+      ],
+      "stateful": true,
+      "tags": [],
+      "updated_at": "2026-12-06T20:51:58Z"
+    },
+    "ssh_rule": {
+      "belongs_to_default_sg": false,
+      "created_at": "2026-12-06T20:52:00Z",
+      "description": "",
+      "direction": "ingress",
+      "ether_type": "IPv4",
+      "id": "3a5a2c10-c9eb-421e-8784-592abd9290e8",
+      "name": null,
+      "normalized_cidr": "10.233.106.0/24",
+      "port_range_max": 22,
+      "port_range_min": 22,
+      "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "protocol": "tcp",
+      "remote_address_group_id": null,
+      "remote_group_id": null,
+      "remote_ip_prefix": "10.233.106.0/24",
+      "revision_number": 0,
+      "security_group_id": "cfda98c1-799f-439b-a69c-adbe9eb3053c",
+      "tags": [],
+      "updated_at": "2026-12-06T20:52:00Z"
+    },
+    "icmp_rule": {
+      "belongs_to_default_sg": false,
+      "created_at": "2026-12-06T20:52:01Z",
+      "description": "",
+      "direction": "ingress",
+      "ether_type": "IPv4",
+      "id": "5a9007c0-8bab-4038-aec7-32212dc5a703",
+      "name": null,
+      "normalized_cidr": "10.235.0.0/24",
+      "port_range_max": null,
+      "port_range_min": null,
+      "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "protocol": "icmp",
+      "remote_address_group_id": null,
+      "remote_group_id": null,
+      "remote_ip_prefix": "10.235.0.0/24",
+      "revision_number": 0,
+      "security_group_id": "cfda98c1-799f-439b-a69c-adbe9eb3053c",
+      "tags": [],
+      "updated_at": "2026-12-06T20:52:01Z"
+    },
+    "flavor": {
+      "OS-FLV-DISABLED:disabled": false,
+      "OS-FLV-EXT-DATA:ephemeral": 0,
+      "description": null,
+      "disk": 20,
+      "id": "b817cbd8-476e-44c6-a85a-f4e10ec93504",
+      "name": "nexo64-test",
+      "os-flavor-access:is_public": true,
+      "properties": {},
+      "ram": 2048,
+      "rxtx_factor": 1.0,
+      "swap": 0,
+      "vcpus": 2
+    },
+    "server_jasperoid": {
+      "OS-DCF:diskConfig": "MANUAL",
+      "OS-EXT-AZ:availability_zone": "nova",
+      "OS-EXT-SRV-ATTR:host": null,
+      "OS-EXT-SRV-ATTR:hypervisor_hostname": null,
+      "OS-EXT-SRV-ATTR:instance_name": "",
+      "OS-EXT-STS:power_state": 0,
+      "OS-EXT-STS:task_state": "scheduling",
+      "OS-EXT-STS:vm_state": "building",
+      "OS-SRV-USG:launched_at": null,
+      "OS-SRV-USG:terminated_at": null,
+      "accessIPv4": "",
+      "accessIPv6": "",
+      "addresses": {},
+      "adminPass": "uMRcL48jdRFA",
+      "config_drive": "",
+      "created": "2026-12-06T20:52:12Z",
+      "flavor": "nexo64-test (b817cbd8-476e-44c6-a85a-f4e10ec93504)",
+      "hostId": "",
+      "id": "d5fa4191-97e3-4c15-b1a1-0af81af8cce2",
+      "image": "ubuntu (c2890100-e9d8-4d7f-99c9-4e60ab334b5b)",
+      "key_name": "nexo64-test",
+      "name": "nexo64-jasperoid",
+      "os-extended-volumes:volumes_attached": [],
+      "progress": 0,
+      "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "properties": {
+        "nexo-test": "manual-64core"
+      },
+      "security_groups": [
+        {
+          "name": "cfda98c1-799f-439b-a69c-adbe9eb3053c"
+        }
+      ],
+      "status": "BUILD",
+      "updated": "2026-12-06T20:52:12Z",
+      "user_id": "4b5a6f2335b6469fa8ed5d2a5337d38b"
+    },
+    "floating_jasperoid": {
+      "created_at": "2026-12-06T20:52:42Z",
+      "description": "",
+      "dns_domain": "",
+      "dns_name": "",
+      "fixed_ip_address": null,
+      "floating_ip_address": "10.233.106.155",
+      "floating_network_id": "e6e29bb2-c6cc-45b3-85cd-59efb406eea6",
+      "id": "70d17840-308d-4b43-91d3-3bef76484dd7",
+      "name": "10.233.106.155",
+      "port_details": null,
+      "port_forwardings": [],
+      "port_id": null,
+      "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "qos_policy_id": null,
+      "revision_number": 0,
+      "router_id": null,
+      "status": "DOWN",
+      "subnet_id": null,
+      "tags": [],
+      "updated_at": "2026-12-06T20:52:42Z"
+    },
+    "server_rebbi": {
+      "OS-DCF:diskConfig": "MANUAL",
+      "OS-EXT-AZ:availability_zone": "nova",
+      "OS-EXT-SRV-ATTR:host": null,
+      "OS-EXT-SRV-ATTR:hypervisor_hostname": null,
+      "OS-EXT-SRV-ATTR:instance_name": "",
+      "OS-EXT-STS:power_state": 0,
+      "OS-EXT-STS:task_state": "scheduling",
+      "OS-EXT-STS:vm_state": "building",
+      "OS-SRV-USG:launched_at": null,
+      "OS-SRV-USG:terminated_at": null,
+      "accessIPv4": "",
+      "accessIPv6": "",
+      "addresses": {},
+      "adminPass": "jMeVkLVoni6r",
+      "config_drive": "",
+      "created": "2026-12-06T20:52:54Z",
+      "flavor": "nexo64-test (b817cbd8-476e-44c6-a85a-f4e10ec93504)",
+      "hostId": "",
+      "id": "8af4959b-7c20-4ce7-94f2-f0568a7faa38",
+      "image": "ubuntu (c2890100-e9d8-4d7f-99c9-4e60ab334b5b)",
+      "key_name": "nexo64-test",
+      "name": "nexo64-rebbi",
+      "os-extended-volumes:volumes_attached": [],
+      "progress": 0,
+      "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "properties": {
+        "nexo-test": "manual-64core"
+      },
+      "security_groups": [
+        {
+          "name": "cfda98c1-799f-439b-a69c-adbe9eb3053c"
+        }
+      ],
+      "status": "BUILD",
+      "updated": "2026-12-06T20:52:54Z",
+      "user_id": "4b5a6f2335b6469fa8ed5d2a5337d38b"
+    },
+    "floating_rebbi": {
+      "created_at": "2026-12-06T20:53:20Z",
+      "description": "",
+      "dns_domain": "",
+      "dns_name": "",
+      "fixed_ip_address": null,
+      "floating_ip_address": "10.233.106.185",
+      "floating_network_id": "e6e29bb2-c6cc-45b3-85cd-59efb406eea6",
+      "id": "eed956a5-e22a-4d65-8609-e73604c0898b",
+      "name": "10.233.106.185",
+      "port_details": null,
+      "port_forwardings": [],
+      "port_id": null,
+      "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "qos_policy_id": null,
+      "revision_number": 0,
+      "router_id": null,
+      "status": "DOWN",
+      "subnet_id": null,
+      "tags": [],
+      "updated_at": "2026-12-06T20:53:20Z"
+    },
+    "server_oogtar": {
+      "OS-DCF:diskConfig": "MANUAL",
+      "OS-EXT-AZ:availability_zone": "nova",
+      "OS-EXT-SRV-ATTR:host": null,
+      "OS-EXT-SRV-ATTR:hypervisor_hostname": null,
+      "OS-EXT-SRV-ATTR:instance_name": "",
+      "OS-EXT-STS:power_state": 0,
+      "OS-EXT-STS:task_state": "scheduling",
+      "OS-EXT-STS:vm_state": "building",
+      "OS-SRV-USG:launched_at": null,
+      "OS-SRV-USG:terminated_at": null,
+      "accessIPv4": "",
+      "accessIPv6": "",
+      "addresses": {},
+      "adminPass": "PspfTTkDe79N",
+      "config_drive": "",
+      "created": "2026-12-06T20:53:31Z",
+      "flavor": "nexo64-test (b817cbd8-476e-44c6-a85a-f4e10ec93504)",
+      "hostId": "",
+      "id": "601b468e-a208-4a90-a660-8095925209d4",
+      "image": "ubuntu (c2890100-e9d8-4d7f-99c9-4e60ab334b5b)",
+      "key_name": "nexo64-test",
+      "name": "nexo64-oogtar",
+      "os-extended-volumes:volumes_attached": [],
+      "progress": 0,
+      "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "properties": {
+        "nexo-test": "manual-64core"
+      },
+      "security_groups": [
+        {
+          "name": "cfda98c1-799f-439b-a69c-adbe9eb3053c"
+        }
+      ],
+      "status": "BUILD",
+      "updated": "2026-12-06T20:53:31Z",
+      "user_id": "4b5a6f2335b6469fa8ed5d2a5337d38b"
+    },
+    "floating_oogtar": {
+      "created_at": "2026-12-06T20:54:06Z",
+      "description": "",
+      "dns_domain": "",
+      "dns_name": "",
+      "fixed_ip_address": null,
+      "floating_ip_address": "10.233.106.117",
+      "floating_network_id": "e6e29bb2-c6cc-45b3-85cd-59efb406eea6",
+      "id": "5cf74971-fd94-4f4d-a868-d9b4cbe67bae",
+      "name": "10.233.106.117",
+      "port_details": null,
+      "port_forwardings": [],
+      "port_id": null,
+      "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+      "qos_policy_id": null,
+      "revision_number": 0,
+      "router_id": null,
+      "status": "DOWN",
+      "subnet_id": null,
+      "tags": [],
+      "updated_at": "2026-12-06T20:54:06Z"
+    }
+  },
+  "servers": {
+    "jasperoid.maas": {
+      "id": "d5fa4191-97e3-4c15-b1a1-0af81af8cce2",
+      "detail": {
+        "OS-DCF:diskConfig": "MANUAL",
+        "OS-EXT-AZ:availability_zone": "nova",
+        "OS-EXT-SRV-ATTR:host": "jasperoid.maas",
+        "OS-EXT-SRV-ATTR:hostname": "nexo64-jasperoid",
+        "OS-EXT-SRV-ATTR:hypervisor_hostname": "jasperoid.maas",
+        "OS-EXT-SRV-ATTR:instance_name": "instance-00000001",
+        "OS-EXT-SRV-ATTR:kernel_id": "",
+        "OS-EXT-SRV-ATTR:launch_index": 0,
+        "OS-EXT-SRV-ATTR:ramdisk_id": "",
+        "OS-EXT-SRV-ATTR:reservation_id": "r-awy2hj0i",
+        "OS-EXT-SRV-ATTR:root_device_name": "/dev/vda",
+        "OS-EXT-SRV-ATTR:user_data": null,
+        "OS-EXT-STS:power_state": 1,
+        "OS-EXT-STS:task_state": null,
+        "OS-EXT-STS:vm_state": "active",
+        "OS-SRV-USG:launched_at": "2026-12-06T20:52:37.000000",
+        "OS-SRV-USG:terminated_at": null,
+        "accessIPv4": "",
+        "accessIPv6": "",
+        "addresses": {
+          "nexo64-test": [
+            "10.235.0.98"
+          ]
+        },
+        "config_drive": "",
+        "created": "2026-12-06T20:52:12Z",
+        "description": "nexo64-jasperoid",
+        "flavor": {
+          "name": "nexo64-test",
+          "original_name": "nexo64-test",
+          "description": null,
+          "disk": 20,
+          "is_public": true,
+          "ram": 2048,
+          "vcpus": 2,
+          "swap": 0,
+          "ephemeral": 0,
+          "is_disabled": null,
+          "rxtx_factor": null,
+          "extra_specs": {},
+          "id": "nexo64-test",
+          "location": null
+        },
+        "host": null,
+        "hostId": "7a2490c6663de317e30c01d83ee2f405042f79970760630288f30013",
+        "host_status": "UP",
+        "id": "d5fa4191-97e3-4c15-b1a1-0af81af8cce2",
+        "image": "ubuntu (c2890100-e9d8-4d7f-99c9-4e60ab334b5b)",
+        "key_name": "nexo64-test",
+        "locked": false,
+        "locked_reason": null,
+        "name": "nexo64-jasperoid",
+        "personality": null,
+        "pinned_availability_zone": "nova",
+        "progress": 0,
+        "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+        "properties": {
+          "nexo-test": "manual-64core"
+        },
+        "security_groups": [
+          {
+            "name": "nexo64-test"
+          }
+        ],
+        "server_groups": [],
+        "status": "ACTIVE",
+        "tags": [],
+        "trusted_image_certificates": null,
+        "updated": "2026-12-06T20:52:37Z",
+        "user_id": "4b5a6f2335b6469fa8ed5d2a5337d38b",
+        "volumes_attached": []
+      },
+      "floating_ip": "10.233.106.155",
+      "ports": [
+        {
+          "ID": "4d63b61f-5941-4c09-b116-543dd120ad1d",
+          "Name": "",
+          "MAC Address": "fa:16:3e:a0:fb:27",
+          "Fixed IP Addresses": [
+            {
+              "subnet_id": "fc440e2d-6c28-4022-91b7-1fc97ae87300",
+              "ip_address": "10.235.0.98"
+            }
+          ],
+          "Status": "ACTIVE"
+        }
+      ]
+    },
+    "rebbi.maas": {
+      "id": "8af4959b-7c20-4ce7-94f2-f0568a7faa38",
+      "detail": {
+        "OS-DCF:diskConfig": "MANUAL",
+        "OS-EXT-AZ:availability_zone": "nova",
+        "OS-EXT-SRV-ATTR:host": "rebbi.maas",
+        "OS-EXT-SRV-ATTR:hostname": "nexo64-rebbi",
+        "OS-EXT-SRV-ATTR:hypervisor_hostname": "rebbi.maas",
+        "OS-EXT-SRV-ATTR:instance_name": "instance-00000002",
+        "OS-EXT-SRV-ATTR:kernel_id": "",
+        "OS-EXT-SRV-ATTR:launch_index": 0,
+        "OS-EXT-SRV-ATTR:ramdisk_id": "",
+        "OS-EXT-SRV-ATTR:reservation_id": "r-9bo5rnpi",
+        "OS-EXT-SRV-ATTR:root_device_name": "/dev/vda",
+        "OS-EXT-SRV-ATTR:user_data": null,
+        "OS-EXT-STS:power_state": 1,
+        "OS-EXT-STS:task_state": null,
+        "OS-EXT-STS:vm_state": "active",
+        "OS-SRV-USG:launched_at": "2026-12-06T20:53:11.000000",
+        "OS-SRV-USG:terminated_at": null,
+        "accessIPv4": "",
+        "accessIPv6": "",
+        "addresses": {
+          "nexo64-test": [
+            "10.235.0.169"
+          ]
+        },
+        "config_drive": "",
+        "created": "2026-12-06T20:52:53Z",
+        "description": "nexo64-rebbi",
+        "flavor": {
+          "name": "nexo64-test",
+          "original_name": "nexo64-test",
+          "description": null,
+          "disk": 20,
+          "is_public": true,
+          "ram": 2048,
+          "vcpus": 2,
+          "swap": 0,
+          "ephemeral": 0,
+          "is_disabled": null,
+          "rxtx_factor": null,
+          "extra_specs": {},
+          "id": "nexo64-test",
+          "location": null
+        },
+        "host": null,
+        "hostId": "de4d8d65ec5bf7bbdbc0e4fba1e273ed1a2e7f869c315172ab8b6ef7",
+        "host_status": "UP",
+        "id": "8af4959b-7c20-4ce7-94f2-f0568a7faa38",
+        "image": "ubuntu (c2890100-e9d8-4d7f-99c9-4e60ab334b5b)",
+        "key_name": "nexo64-test",
+        "locked": false,
+        "locked_reason": null,
+        "name": "nexo64-rebbi",
+        "personality": null,
+        "pinned_availability_zone": "nova",
+        "progress": 0,
+        "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+        "properties": {
+          "nexo-test": "manual-64core"
+        },
+        "security_groups": [
+          {
+            "name": "nexo64-test"
+          }
+        ],
+        "server_groups": [],
+        "status": "ACTIVE",
+        "tags": [],
+        "trusted_image_certificates": null,
+        "updated": "2026-12-06T20:53:12Z",
+        "user_id": "4b5a6f2335b6469fa8ed5d2a5337d38b",
+        "volumes_attached": []
+      },
+      "floating_ip": "10.233.106.185",
+      "ports": [
+        {
+          "ID": "5874ce34-48d3-487e-a24a-4381c871b57f",
+          "Name": "",
+          "MAC Address": "fa:16:3e:a8:0d:c7",
+          "Fixed IP Addresses": [
+            {
+              "subnet_id": "fc440e2d-6c28-4022-91b7-1fc97ae87300",
+              "ip_address": "10.235.0.169"
+            }
+          ],
+          "Status": "ACTIVE"
+        }
+      ]
+    },
+    "oogtar.maas": {
+      "id": "601b468e-a208-4a90-a660-8095925209d4",
+      "detail": {
+        "OS-DCF:diskConfig": "MANUAL",
+        "OS-EXT-AZ:availability_zone": "nova",
+        "OS-EXT-SRV-ATTR:host": "oogtar.maas",
+        "OS-EXT-SRV-ATTR:hostname": "nexo64-oogtar",
+        "OS-EXT-SRV-ATTR:hypervisor_hostname": "oogtar.maas",
+        "OS-EXT-SRV-ATTR:instance_name": "instance-00000003",
+        "OS-EXT-SRV-ATTR:kernel_id": "",
+        "OS-EXT-SRV-ATTR:launch_index": 0,
+        "OS-EXT-SRV-ATTR:ramdisk_id": "",
+        "OS-EXT-SRV-ATTR:reservation_id": "r-dorrlgz7",
+        "OS-EXT-SRV-ATTR:root_device_name": "/dev/vda",
+        "OS-EXT-SRV-ATTR:user_data": null,
+        "OS-EXT-STS:power_state": 1,
+        "OS-EXT-STS:task_state": null,
+        "OS-EXT-STS:vm_state": "active",
+        "OS-SRV-USG:launched_at": "2026-12-06T20:53:56.000000",
+        "OS-SRV-USG:terminated_at": null,
+        "accessIPv4": "",
+        "accessIPv6": "",
+        "addresses": {
+          "nexo64-test": [
+            "10.235.0.106"
+          ]
+        },
+        "config_drive": "",
+        "created": "2026-12-06T20:53:30Z",
+        "description": "nexo64-oogtar",
+        "flavor": {
+          "name": "nexo64-test",
+          "original_name": "nexo64-test",
+          "description": null,
+          "disk": 20,
+          "is_public": true,
+          "ram": 2048,
+          "vcpus": 2,
+          "swap": 0,
+          "ephemeral": 0,
+          "is_disabled": null,
+          "rxtx_factor": null,
+          "extra_specs": {},
+          "id": "nexo64-test",
+          "location": null
+        },
+        "host": null,
+        "hostId": "70ba823b257ec34d2a8bcd1627b5bc21a299e1ba71e8d45f55cc0121",
+        "host_status": "UP",
+        "id": "601b468e-a208-4a90-a660-8095925209d4",
+        "image": "ubuntu (c2890100-e9d8-4d7f-99c9-4e60ab334b5b)",
+        "key_name": "nexo64-test",
+        "locked": false,
+        "locked_reason": null,
+        "name": "nexo64-oogtar",
+        "personality": null,
+        "pinned_availability_zone": "nova",
+        "progress": 0,
+        "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+        "properties": {
+          "nexo-test": "manual-64core"
+        },
+        "security_groups": [
+          {
+            "name": "nexo64-test"
+          }
+        ],
+        "server_groups": [],
+        "status": "ACTIVE",
+        "tags": [],
+        "trusted_image_certificates": null,
+        "updated": "2026-12-06T20:53:57Z",
+        "user_id": "4b5a6f2335b6469fa8ed5d2a5337d38b",
+        "volumes_attached": []
+      },
+      "floating_ip": "10.233.106.117",
+      "ports": [
+        {
+          "ID": "5e8e0647-ba4a-4c73-8f00-fc39d7fc37c5",
+          "Name": "",
+          "MAC Address": "fa:16:3e:49:72:d7",
+          "Fixed IP Addresses": [
+            {
+              "subnet_id": "fc440e2d-6c28-4022-91b7-1fc97ae87300",
+              "ip_address": "10.235.0.106"
+            }
+          ],
+          "Status": "ACTIVE"
+        }
+      ]
+    }
+  },
+  "router_connected": true,
+  "key_created": true,
+  "network": {
+    "admin_state_up": true,
+    "availability_zone_hints": [],
+    "availability_zones": [],
+    "created_at": "2026-12-06T20:51:45Z",
+    "description": "",
+    "dns_domain": "",
+    "id": "baad5ff7-87a5-4bae-b2c6-da8d8ee1ba6e",
+    "ipv4_address_scope": null,
+    "ipv6_address_scope": null,
+    "is_default": null,
+    "is_l2_adjacent": true,
+    "is_vlan_qinq": null,
+    "is_vlan_transparent": null,
+    "mtu": 1442,
+    "name": "nexo64-test",
+    "port_security_enabled": true,
+    "project_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+    "provider:network_type": "geneve",
+    "provider:physical_network": null,
+    "provider:segmentation_id": 2,
+    "pvlan": null,
+    "qos_policy_id": null,
+    "revision_number": 2,
+    "router:external": false,
+    "segments": null,
+    "shared": false,
+    "status": "ACTIVE",
+    "subnets": [
+      "fc440e2d-6c28-4022-91b7-1fc97ae87300"
+    ],
+    "tags": [],
+    "tenant_id": "1628f2ae91ae43f0a14fe4be869bff3b",
+    "updated_at": "2026-12-06T20:51:47Z"
+  },
+  "instances_created": true
+}

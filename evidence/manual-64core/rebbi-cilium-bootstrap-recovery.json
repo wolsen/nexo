@@ -1,0 +1,13 @@
+{
+  "apiVersion": "cilium.io/v2",
+  "kind": "CiliumNodeConfig",
+  "metadata": {
+    "name": "nexo64-rebbi-bootstrap",
+    "namespace": "kube-system",
+    "labels": {"app.kubernetes.io/managed-by": "nexo64-test"}
+  },
+  "spec": {
+    "nodeSelector": {"matchLabels": {"kubernetes.io/hostname": "rebbi"}},
+    "defaults": {"devices": "lfbf03f9d064"}
+  }
+}

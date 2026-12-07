@@ -1,0 +1,41 @@
+name: nexo
+base: core24
+version: '0.1.0'
+summary: Build and measure virtual networks between lab machines
+description: |
+  Connect existing Ubuntu lab machines with an independent kernel VXLAN fabric.
+  Plan virtual interfaces, prefer fast existing underlay links, measure PMTU,
+  apply changes with host-local rollback, and collect forwarding and performance
+  evidence. Use SSH or workstation sshuttle through the test node for access.
+  Machines and their physical networking must already be provisioned.
+grade: devel
+confinement: strict
+platforms:
+  amd64:
+
+apps:
+  nexo:
+    command: bin/nexo
+    plugs: [home, network, ssh-keys]
+    environment:
+      PYTHONNOUSERSITE: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+
+parts:
+  client-tools:
+    plugin: nil
+    stage-packages:
+      - openssh-client
+  nexo:
+    plugin: uv
+    source: .
+    after: [client-tools]
+    build-snaps: [astral-uv]
+    override-build: |
+      uv lock --check
+      craftctl default
+      install -d "$CRAFT_PART_INSTALL/usr/share/nexo/docs"
+      install -m 644 README.md "$CRAFT_PART_INSTALL/usr/share/nexo/"
+      cp -R docs/. "$CRAFT_PART_INSTALL/usr/share/nexo/docs/"
+      install -d "$CRAFT_PART_INSTALL/usr/share/nexo/examples"
+      install -m 644 examples/topology.yaml "$CRAFT_PART_INSTALL/usr/share/nexo/examples/"

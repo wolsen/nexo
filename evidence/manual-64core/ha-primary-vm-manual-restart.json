@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-06T21:33:27.521746+00:00",
+  "server_id": "d5fa4191-97e3-4c15-b1a1-0af81af8cce2",
+  "action": "OpenStack hard reboot from ERROR/powered-off state",
+  "returncode": 0,
+  "stdout": "",
+  "stderr": ""
+}

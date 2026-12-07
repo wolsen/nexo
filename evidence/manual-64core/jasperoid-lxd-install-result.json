@@ -1,0 +1,7 @@
+{
+  "host": "jasperoid",
+  "phase": "lxd-install",
+  "started_utc": "2026-12-06T16:02:02.245770+00:00",
+  "returncode": 0,
+  "finished_utc": "2026-12-06T16:02:28.257566+00:00"
+}

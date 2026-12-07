@@ -3,3 +3,14 @@ sources/
 __pycache__/
 .pytest_cache/
 *.pyc
+
+.venv/
+.ruff_cache/
+*.egg-info/
+
+dist/
+build/
+parts/
+prime/
+stage/
+*.snap

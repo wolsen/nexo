@@ -1,0 +1,5 @@
+{
+  "recorded_utc": "2026-12-06T21:24:37.748594+00:00",
+  "executed": false,
+  "reason": "Jasperoid responded to the precondition ping before volume creation; guard aborted the test without creating a resource."
+}

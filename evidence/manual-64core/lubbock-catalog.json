@@ -1,0 +1,55 @@
+{
+  "label": "lubbock",
+  "cpu_cores": 64,
+  "cpu_threads": 128,
+  "cpu_model": "AMD EPYC 7501 32-Core Processor",
+  "arch_canonical": "amd64",
+  "memory_total_bytes": 1082056499200,
+  "location_path": "TOR3-DH3",
+  "nics": [
+    "I350 Gigabit Network Connection",
+    "MT27800 Family [ConnectX-5] (Mellanox ConnectX-5 MCX516A-CCAT)",
+    "MT2892 Family [ConnectX-6 Dx]"
+  ],
+  "disks": [
+    {
+      "category": "storage",
+      "model": "HUH721008AL5200",
+      "media": "unknown",
+      "size_bytes": null
+    },
+    {
+      "category": "storage",
+      "model": "nvme0n1",
+      "media": "nvme",
+      "size_bytes": null
+    },
+    {
+      "category": "storage",
+      "model": "nvme1n1",
+      "media": "nvme",
+      "size_bytes": null
+    },
+    {
+      "category": "storage",
+      "model": "nvme2n1",
+      "media": "nvme",
+      "size_bytes": null
+    },
+    {
+      "category": "storage",
+      "model": "nvme3n1",
+      "media": "nvme",
+      "size_bytes": null
+    },
+    {
+      "category": "storage",
+      "model": "nvme4n1",
+      "media": "nvme",
+      "size_bytes": null
+    }
+  ],
+  "addresses": [
+    "10.241.21.43"
+  ]
+}

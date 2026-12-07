@@ -1,0 +1,22 @@
+{
+  "jasperoid": {
+    "physical_addresses_unchanged": true,
+    "physical_ipv4_routes_unchanged": true,
+    "policy_rules_unchanged": true
+  },
+  "rebbi": {
+    "physical_addresses_unchanged": true,
+    "physical_ipv4_routes_unchanged": true,
+    "policy_rules_unchanged": true
+  },
+  "oogtar": {
+    "physical_addresses_unchanged": true,
+    "physical_ipv4_routes_unchanged": true,
+    "policy_rules_unchanged": true
+  },
+  "ziptoad": {
+    "physical_addresses_unchanged": true,
+    "physical_ipv4_routes_unchanged": true,
+    "policy_rules_unchanged": true
+  }
+}

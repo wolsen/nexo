@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-12-06T20:58:25.529058+00:00",
+  "result": "passed_with_operational_workarounds",
+  "channel": "2024.1/stable",
+  "snap_revision": 1169,
+  "cloud_nodes": {
+    "jasperoid": 128,
+    "rebbi": 64,
+    "oogtar": 128
+  },
+  "core_measurement": "physical cores",
+  "architecture": "amd64",
+  "sunbeam_product_code_modified": false,
+  "ceph_health": "HEALTH_OK",
+  "pods_ready_or_completed": 91,
+  "guest_count": 3,
+  "directed_guest_paths": 6,
+  "guest_packets_sent": 120,
+  "guest_packets_received": 120,
+  "guest_ip_mtu": 1442,
+  "cross_host_volume_persistence": true,
+  "workarounds": [
+    "Temporary per-node Cilium device selection on Rebbi; removed after stock configuration",
+    "Restart early pod namespaces with stale route MTUs",
+    "Scoped source/destination policy rules for native Ceph replies to pods on Rebbi"
+  ],
+  "not_established": [
+    "full-stack HA/failover",
+    "live migration",
+    "node reboot and workaround persistence",
+    "workstation sshuttle",
+    "sustained performance"
+  ],
+  "ha_followup": {
+    "report": "HA-RESULTS.md",
+    "summary": "ha-summary.json",
+    "outcome": "fault tolerance demonstrated, with interruptions and manual recovery"
+  }
+}

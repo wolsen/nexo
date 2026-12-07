@@ -1,0 +1,82 @@
+{
+  "jasperoid": {
+    "namespace": "cni-fe9c1e00-f788-6068-65a2-2da3199c19ac",
+    "pod": {
+      "namespace": "controller-sunbeam-controller",
+      "name": "controller-0",
+      "node": "jasperoid",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "StatefulSet",
+          "name": "controller",
+          "uid": "0b8e8071-73bc-4cd7-aec6-6b72a0489bd2"
+        }
+      ]
+    },
+    "checks": [
+      {
+        "peer": "rebbi",
+        "target_ip": "10.1.1.238",
+        "ip_size": 1400,
+        "expect": "reply",
+        "returncode": 0,
+        "stdout": "PING 10.1.1.238 (10.1.1.238) 1372(1400) bytes of data.\n1380 bytes from 10.1.1.238: icmp_seq=1 ttl=63 time=0.247 ms\n1380 bytes from 10.1.1.238: icmp_seq=2 ttl=63 time=0.289 ms\n1380 bytes from 10.1.1.238: icmp_seq=3 ttl=63 time=0.224 ms\n1380 bytes from 10.1.1.238: icmp_seq=4 ttl=63 time=0.366 ms\n1380 bytes from 10.1.1.238: icmp_seq=5 ttl=63 time=0.251 ms\n\n--- 10.1.1.238 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 825ms\nrtt min/avg/max/mdev = 0.224/0.275/0.366/0.049 ms\n",
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "peer": "rebbi",
+        "target_ip": "10.1.1.238",
+        "ip_size": 1401,
+        "expect": "too-large",
+        "returncode": 1,
+        "stdout": "PING 10.1.1.238 (10.1.1.238) 1373(1401) bytes of data.\n\n--- 10.1.1.238 ping statistics ---\n5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 825ms\n\n",
+        "stderr": "ping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\n",
+        "passed": true
+      }
+    ]
+  },
+  "rebbi": {
+    "namespace": "cni-3989dbda-e920-843f-0cf4-df9680ed3bb9",
+    "pod": {
+      "namespace": "kube-system",
+      "name": "ck-storage-rawfile-csi-node-nc2x6",
+      "node": "rebbi",
+      "owners": [
+        {
+          "apiVersion": "apps/v1",
+          "blockOwnerDeletion": true,
+          "controller": true,
+          "kind": "DaemonSet",
+          "name": "ck-storage-rawfile-csi-node",
+          "uid": "322b21a5-e0f6-4021-ae6d-3c74ae9e123d"
+        }
+      ]
+    },
+    "checks": [
+      {
+        "peer": "jasperoid",
+        "target_ip": "10.1.0.138",
+        "ip_size": 1400,
+        "expect": "reply",
+        "returncode": 0,
+        "stdout": "PING 10.1.0.138 (10.1.0.138) 1372(1400) bytes of data.\n1380 bytes from 10.1.0.138: icmp_seq=1 ttl=63 time=0.353 ms\n1380 bytes from 10.1.0.138: icmp_seq=2 ttl=63 time=0.356 ms\n1380 bytes from 10.1.0.138: icmp_seq=3 ttl=63 time=0.389 ms\n1380 bytes from 10.1.0.138: icmp_seq=4 ttl=63 time=0.327 ms\n1380 bytes from 10.1.0.138: icmp_seq=5 ttl=63 time=0.337 ms\n\n--- 10.1.0.138 ping statistics ---\n5 packets transmitted, 5 received, 0% packet loss, time 832ms\nrtt min/avg/max/mdev = 0.327/0.352/0.389/0.021 ms\n",
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "peer": "jasperoid",
+        "target_ip": "10.1.0.138",
+        "ip_size": 1401,
+        "expect": "too-large",
+        "returncode": 1,
+        "stdout": "PING 10.1.0.138 (10.1.0.138) 1373(1401) bytes of data.\n\n--- 10.1.0.138 ping statistics ---\n5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 827ms\n\n",
+        "stderr": "ping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\nping: local error: message too long, mtu=1400\n",
+        "passed": true
+      }
+    ]
+  }
+}

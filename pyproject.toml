@@ -3,14 +3,25 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "sunbeam-lab-fabric"
+name = "nexo"
 version = "0.1.0"
 description = "Independent experimental kernel VXLAN lab fabric"
+readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["PyYAML>=6"]
 
+[project.optional-dependencies]
+reports = ["matplotlib>=3.8"]
+
+[dependency-groups]
+dev = ["black>=25.1.0", "ruff>=0.17.6"]
+
 [project.scripts]
+nexo = "lab_fabric.__main__:main"
 lab-fabric = "lab_fabric.__main__:main"
 
 [tool.setuptools.packages.find]
 include = ["lab_fabric*"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

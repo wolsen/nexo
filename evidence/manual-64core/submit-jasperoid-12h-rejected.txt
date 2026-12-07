@@ -1,0 +1,2 @@
+Received 403 error from server with reason: Not enough permissions to push to jasperoid with reservation timeout 43200
+The specified client credentials do not have sufficient permissions for the resource(s) you are trying to access.

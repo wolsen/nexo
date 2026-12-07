@@ -1,0 +1,7 @@
+{
+  "host": "jasperoid",
+  "phase": "configure-retry",
+  "started_utc": "2026-12-06T20:46:05.923436+00:00",
+  "returncode": 0,
+  "finished_utc": "2026-12-06T20:51:03.499956+00:00"
+}

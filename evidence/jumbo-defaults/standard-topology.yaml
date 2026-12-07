@@ -1,0 +1,20 @@
+version: 1
+name: jumbo-check
+hosts:
+  ziptoad:
+    underlay_address: 10.241.6.26
+  belome:
+    underlay_address: 10.241.2.15
+networks:
+  management:
+    type: vxlan
+    vni: 5300100
+    cidr: 10.233.234.0/24
+  external:
+    type: vxlan
+    vni: 5300106
+    cidr: 10.233.235.0/24
+    presentation: direct
+  storage:
+    type: underlay
+underlay_mtu: 1500

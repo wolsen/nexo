@@ -3,7 +3,9 @@
 This guide builds an independent VXLAN network between already provisioned lab
 machines. It covers the fabric tool, measurements and optional workstation access.
 Sunbeam deployment is a separate step; this tool does not reserve machines,
-install OpenStack, configure physical NICs or provide VM Internet egress.
+install OpenStack or provide VM Internet egress. It manages the MTU of the
+selected physical underlay NIC; existing addresses and routes remain configured
+by their original network manager.
 
 Use [command and topology reference](command-reference.md) for fields, defaults,
 outputs and exit codes. Review [current limitations](limitations.md) and
@@ -82,20 +84,37 @@ If you choose a recommendation, edit `underlay_address` explicitly and rerun
 discovery for the complete peer set. Check that SSH still reaches every host.
 See [underlay selection](underlay-selection.md) for scope and migration limits.
 
-## 3. Measure PMTU and review the plan
+## 3. Choose the fabric MTU and review the plan
+
+The default is a 9000-byte physical underlay and the largest untagged VXLAN MTU
+that fits: 8950 bytes over IPv4 or 8930 over IPv6. This setting applies to the
+whole topology, including native storage/data interfaces:
+
+```yaml
+underlay_mtu: 9000
+```
+
+Omit per-network `mtu` and `underlay_pmtu` to inherit that budget. If the lab only
+supports standard frames, set `underlay_mtu: 1500`; overlays then default to
+1450/1430. Explicit per-network values remain supported for smaller budgets.
+The separate `sunbeam.data_path_mtu` also defaults to the fabric underlay value.
+
+The selected source address must belong to an unenslaved physical NIC managed
+by networkd with a dedicated Name or MAC match. Bonds, VLAN devices and shared
+wildcard networkd matches are rejected before changes. Apply checks driver limits,
+persists only the MTU through an owned drop-in, and probes every directed peer
+path at the requested size before committing. A failed probe aborts apply rather
+than silently reducing MTU: loss or filtering can resemble an MTU limit.
+
+For a read-only view of current packet-size reachability:
 
 ```sh
 uv run --locked nexo pmtu lab.yaml --output evidence/pmtu.json
 ```
 
-Inspect every directed peer result. Use a verified working minimum for each
-network's `underlay_pmtu`, and set `mtu` at least 50 bytes lower for IPv4 underlay
-or 70 bytes lower for IPv6 underlay. For example, a verified 1500-byte IPv4 path
-permits a 1450-byte VXLAN interface MTU. A failed ping can mean loss or filtering;
-do not interpret every failure as a measured MTU boundary.
-
-Discovery and PMTU commands still validate the topology file first. The example's
-MTU values are preliminary inputs; replace them with measurements before apply.
+This command does not raise NIC MTUs. A result capped by a source NIC currently
+set to 1500 does not establish a 1500-byte network limit. Apply's privileged DF
+probes run after raising endpoint MTUs and bypass cached PMTU values.
 
 ```sh
 uv run --locked nexo plan lab.yaml --output evidence/plan.json
@@ -115,11 +134,22 @@ uv run --locked nexo status lab.yaml --output evidence/status.json
 uv run --locked nexo validate lab.yaml --output evidence/validation.json
 ```
 
-Apply visits hosts sequentially. On each host it arms a 120-second local rollback,
-installs owned virtual configuration, then reconnects over SSH and commits only
-if routes and checked runtime state converge. A failure can leave earlier hosts
-committed and the current host pending rollback. Inspect status on every host
-before retrying. Do not remove recovery records to bypass a pending transaction.
+Apply preflights selected hosts before making changes, then prepares them in
+parallel with independent host-local rollback timers. The rollback window is
+scaled to the peer count (at least 300 seconds, at most one hour). Directed
+underlay probes run while every changed host remains pending. Only after all
+probes pass does the tool reconnect and commit the hosts in parallel. Prepare/probe failure
+rolls back new transactions; an SSH failure during commit can leave earlier
+hosts committed. Errors identify those hosts and any rollback failures; local
+timers recover unreachable pending hosts. Inspect status before retrying.
+An MTU change can briefly flap a NIC. The route guard allows up to 20 samples
+at half-second intervals for the exact original defaults to return; persistent
+changes still abort. Do not remove recovery records to bypass a pending transaction.
+
+An initial MTU increase should target the complete topology. With `--host`,
+only selected hosts are changed/contacted over SSH and used as probe sources;
+they still probe every configured peer, which must already support the target MTU.
+Destroy removes the owned drop-in and restores the original physical MTU.
 
 Confirm `installed: true`, `pending: false` and an empty `drift` list in each status
 record. Validation tests numbered overlay peers and MTU boundaries; it skips

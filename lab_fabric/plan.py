@@ -1,4 +1,4 @@
-"""Pure topology validation and virtual-only configuration rendering."""
+"""Pure topology validation and fabric configuration rendering."""
 
 import hashlib
 import ipaddress as ip
@@ -129,12 +129,22 @@ def compile_topology(topology):
         len({a.version for a in underlays.values()}) == 1,
         "one underlay address family per fabric is currently supported",
     )
+    underlay_mtu = topology.get("underlay_mtu", 9000)
+    require(
+        type(underlay_mtu) is int and 1280 <= underlay_mtu <= 65535,
+        "underlay_mtu must be an integer between 1280 and 65535",
+    )
+    overhead = 50 if next(iter(underlays.values())).version == 4 else 70
     plans = {
         host: {
             "files": {},
             "interfaces": [],
             "networks": {},
             "underlay_address": str(address),
+            "underlay_mtu": underlay_mtu,
+            "underlay_peers": [
+                str(underlays[peer]) for peer in sorted(underlays) if peer != host
+            ],
         }
         for host, address in underlays.items()
     }
@@ -181,15 +191,18 @@ def compile_topology(topology):
             f"{network_name}: overlaps an underlay address",
         )
         prefixes.append(subnet)
-        mtu = network.get("mtu")
+        pmtu = network.get("underlay_pmtu", underlay_mtu)
+        require(
+            type(pmtu) is int and 1280 <= pmtu <= underlay_mtu,
+            f"{network_name}: underlay_pmtu must be between 1280 and underlay_mtu",
+        )
+        mtu = network.get("mtu", pmtu - overhead)
         require(
             type(mtu) is int and (1280 if subnet.version == 6 else 576) <= mtu <= 65535,
-            f"{network_name}: explicit usable MTU required; measure PMTU first",
+            f"{network_name}: usable integer MTU required",
         )
-        pmtu = network.get("underlay_pmtu")
-        overhead = 50 if next(iter(underlays.values())).version == 4 else 70
         require(
-            type(pmtu) is int and mtu <= pmtu - overhead,
+            mtu <= pmtu - overhead,
             f"{network_name}: underlay_pmtu must accommodate VXLAN MTU + {overhead}",
         )
         vx, bridge = interfaces(fabric, network_name)

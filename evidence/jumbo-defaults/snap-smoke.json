@@ -1,0 +1,9 @@
+{
+  "snap_sha256": "2d86c50c38ccdfcced8d545e6d26259df6bfd51265db4e2b66e1aae41354a6bf",
+  "strict_snap_install": true,
+  "help": true,
+  "plan_and_dry_run_match": true,
+  "default_underlay_mtu": 9000,
+  "default_ipv4_vxlan_mtu": 8950,
+  "remote_lifecycle_through_confined_snap": "not tested; live lifecycle uses the uv source CLI"
+}

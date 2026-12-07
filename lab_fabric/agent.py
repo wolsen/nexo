@@ -133,6 +133,12 @@ def network_drift(plan, current, addresses, fdb):
         list[str]: Human-readable mismatches; empty when checked state matches.
     """
     drift = []
+    underlay = plan.get("underlay")
+    if (
+        underlay
+        and current.get(underlay["interface"], {}).get("mtu") != underlay["mtu"]
+    ):
+        drift.append("underlay MTU " + underlay["interface"])
     for network in plan["networks"].values():
         if network["type"] != "vxlan":
             continue
@@ -205,6 +211,30 @@ def default_routes():
     }
 
 
+def wait_for_default_routes(expected: dict, attempts: int = 20) -> list[dict]:
+    """Wait briefly for the original routes after an MTU-induced link flap.
+
+    Args:
+        expected (dict): Exact IPv4/IPv6 default-route snapshot before changes.
+        attempts (int): Maximum samples, separated by half a second.
+
+    Returns:
+        list[dict]: Transient differing snapshots; persistent differences raise RuntimeError.
+    """
+    observations = []
+    for attempt in range(attempts):
+        current = default_routes()
+        if current == expected:
+            return observations
+        observations.append(current)
+        if attempt + 1 < attempts:
+            time.sleep(0.5)
+    raise RuntimeError(
+        "default routes did not recover; rollback remains armed: "
+        + json.dumps({"expected": expected, "observed": observations[-1]})
+    )
+
+
 def generate():
     """Generate Netplan files while preserving unchanged networkd file identities.
 
@@ -239,6 +269,112 @@ def generate():
                     os.replace(backup, path)
 
 
+def prepare_underlay(plan: dict, previous: dict | None, fabric: str) -> dict:
+    """Resolve one physical VTEP NIC and add an owned networkd MTU drop-in.
+
+    Args:
+        plan (dict): Proposed host plan containing the requested underlay MTU.
+        previous (dict | None): Installed host plan, preserving the original MTU.
+        fabric (str): Validated owner name used in the drop-in filename.
+
+    Returns:
+        dict: Independent plan with resolved NIC, original MTU and persistent file.
+    """
+    plan = json.loads(json.dumps(plan))
+    mtu = plan.get("underlay_mtu")
+    if mtu is None:
+        return plan
+    if type(mtu) is not int or not 1280 <= mtu <= 65535:
+        raise RuntimeError("invalid underlay MTU")
+    current = links()
+    addresses = json.loads(run("ip", "-j", "address").stdout)
+    owners = [
+        link["ifname"]
+        for link in addresses
+        if any(
+            address.get("local") == plan["underlay_address"]
+            for address in link.get("addr_info", [])
+        )
+    ]
+    if len(owners) != 1:
+        raise RuntimeError("underlay address must identify exactly one local interface")
+    interface = owners[0]
+    link = current[interface]
+    if not (Path("/sys/class/net") / interface / "device").exists() or link.get(
+        "master"
+    ):
+        raise RuntimeError(
+            "MTU management requires an unenslaved physical underlay NIC"
+        )
+    if not link.get("min_mtu", 68) <= mtu <= link.get("max_mtu", 65535):
+        raise RuntimeError(f"{interface}: driver cannot support underlay_mtu={mtu}")
+    for peer in plan.get("underlay_peers", []):
+        route = json.loads(
+            run(
+                "ip", "-j", "route", "get", peer, "from", plan["underlay_address"]
+            ).stdout
+        )
+        if not route or route[0].get("dev") != interface:
+            raise RuntimeError(f"underlay route to {peer} does not use {interface}")
+    status = json.loads(run("networkctl", "--json=short", "status", interface).stdout)
+    network_file = Path(status.get("NetworkFile", ""))
+    if not network_file.is_absolute() or network_file.suffix != ".network":
+        raise RuntimeError(
+            f"{interface}: an active systemd-networkd .network file is required"
+        )
+    # A drop-in affects every link matching its parent; require a dedicated match.
+    import configparser
+
+    config = configparser.ConfigParser(interpolation=None, strict=False)
+    config.read_string(network_file.read_text())
+    match = config["Match"] if config.has_section("Match") else {}
+    if not (
+        match.get("Name") == interface
+        or match.get("MACAddress", "").lower() == link.get("address", "missing").lower()
+        or match.get("PermanentMACAddress", "").lower()
+        == link.get("permaddr", link.get("address", "missing")).lower()
+    ):
+        raise RuntimeError(
+            f"{interface}: MTU drop-in requires a dedicated Name or MAC match"
+        )
+    directory = Path("/etc/systemd/network") / (network_file.name + ".d")
+    path = directory / f"80-lab-fabric-{fabric}-mtu.conf"
+    for other in directory.glob("80-lab-fabric-*-mtu.conf"):
+        if other != path:
+            raise RuntimeError(
+                "underlay MTU already managed by another fabric: " + str(other)
+            )
+    old = (previous or {}).get("underlay", {})
+    if old and (old["interface"] != interface or old["path"] != str(path)):
+        raise RuntimeError(
+            "underlay interface/networkd file changed; destroy/recreate required"
+        )
+    plan["underlay"] = {
+        "interface": interface,
+        "mtu": mtu,
+        "original_mtu": old.get("original_mtu", link["mtu"]),
+        "path": str(path),
+    }
+    plan["files"][str(path)] = f"[Link]\nMTUBytes={mtu}\n"
+    return plan
+
+
+def set_underlay_mtu(underlay: dict, mtu: int) -> None:
+    """Set only the recorded physical interface MTU and check convergence.
+
+    Args:
+        underlay (dict): Resolved record containing the physical interface name.
+        mtu (int): Desired IP MTU in bytes, either planned or recorded for restore.
+
+    Returns:
+        None: Raises RuntimeError if the NIC fails to reach the requested MTU.
+    """
+    interface = underlay["interface"]
+    run("ip", "link", "set", "dev", interface, "mtu", str(mtu))
+    if links().get(interface, {}).get("mtu") != mtu:
+        raise RuntimeError(f"{interface}: MTU did not converge to {mtu}")
+
+
 def rollback(root, token):
     """Restore files and links recorded by one pending transaction.
 
@@ -269,21 +405,27 @@ def rollback(root, token):
             Path(path).unlink(missing_ok=True)
         else:
             write(path, old)
-    generate()
-    run("networkctl", "reload")
-    for interface in reversed(state["created"]):
-        run("ip", "link", "del", "dev", interface, check=False)
-    for interface in state.get("existing", []):
-        run("networkctl", "reconfigure", interface, check=False)
-    if state.get("previous_plan"):
-        remove_obsolete_fdb(state["plan"], state["previous_plan"])
+    try:
+        generate()
+        run("networkctl", "reload")
+        for interface in reversed(state["created"]):
+            run("ip", "link", "del", "dev", interface, check=False)
+        for interface in state.get("existing", []):
+            run("networkctl", "reconfigure", interface, check=False)
+        if state.get("previous_plan"):
+            remove_obsolete_fdb(state["plan"], state["previous_plan"])
+    finally:
+        if state.get("underlay_before"):
+            set_underlay_mtu(state["plan"]["underlay"], state["underlay_before"])
+    if state.get("unit"):
+        run("systemctl", "stop", state["unit"] + ".timer", check=False)
     pending.unlink()
 
 
 def execute(request):
     """Dispatch an owner-scoped fabric lifecycle request.
 
-    Apply arms a 120-second local rollback. Commit verifies default routes and
+    Apply arms a bounded local rollback timer. Commit verifies default routes and
     runtime convergence. Destroy refuses drift and product-owned attachments.
 
     Raises:
@@ -305,6 +447,15 @@ def execute(request):
     pending = root / "pending.json"
     operation = request["operation"]
     state = json.loads(state_file.read_text()) if state_file.exists() else None
+    if operation == "rollback":
+        if (
+            not pending.exists()
+            and state
+            and state.get("transaction_token") == request["token"]
+        ):
+            return {"already_committed": True}
+        rollback(root, request["token"])
+        return {"rolled_back": True}
     if operation == "status":
         inspected_plan = request.get("plan") or (state["plan"] if state else None)
         current = links()
@@ -334,6 +485,14 @@ def execute(request):
         if not state:
             return {"unchanged": True}
         current = links()
+        underlay = state["plan"].get("underlay")
+        if (
+            underlay
+            and current.get(underlay["interface"], {}).get("mtu") != underlay["mtu"]
+        ):
+            raise RuntimeError(
+                "underlay MTU drift; refusing to overwrite before destroy"
+            )
         owned = set(state["plan"]["interfaces"])
         for interface in owned:
             master = current.get(interface, {}).get("master")
@@ -357,14 +516,15 @@ def execute(request):
         for interface in reversed(state["plan"]["interfaces"]):
             if interface in current:
                 run("ip", "link", "del", "dev", interface)
+        if underlay:
+            set_underlay_mtu(underlay, underlay["original_mtu"])
         state_file.unlink()
         return {"destroyed": True}
     if operation == "commit":
         transaction = json.loads(pending.read_text())
         if transaction["token"] != request["token"]:
             raise RuntimeError("transaction token mismatch")
-        if default_routes() != transaction["default_routes"]:
-            raise RuntimeError("default routes changed; rollback remains armed")
+        wait_for_default_routes(transaction["default_routes"])
         for attempt in range(20):
             report = execute(
                 {"name": fabric, "operation": "status", "plan": transaction["plan"]}
@@ -377,15 +537,24 @@ def execute(request):
                 "configuration did not converge; rollback remains armed: "
                 + str(report["drift"])
             )
-        write(state_file, json.dumps({"plan": transaction["plan"]}, indent=2))
+        write(
+            state_file,
+            json.dumps(
+                {
+                    "plan": transaction["plan"],
+                    "transaction_token": transaction["token"],
+                },
+                indent=2,
+            ),
+        )
         run("systemctl", "stop", transaction["unit"] + ".timer", check=False)
         pending.unlink()
         return {"committed": True}
-    if operation != "apply":
+    if operation not in ("apply", "preflight"):
         raise RuntimeError("unsupported operation")
     if pending.exists():
         raise RuntimeError("unfinished transaction; wait for rollback before retrying")
-    plan = request["plan"]
+    plan = prepare_underlay(request["plan"], state["plan"] if state else None, fabric)
     if state and state["plan"] == plan:
         report = execute({"name": fabric, "operation": "status"})
         if not report["drift"]:
@@ -432,6 +601,7 @@ def execute(request):
                 path.startswith("/etc/systemd/network/10-netplan-lfv")
                 and path.endswith(".network.d/80-lab-fabric.conf")
             )
+            or (path == plan.get("underlay", {}).get("path"))
             or (path == f"/etc/systemd/system/lab-fabric-recover-{fabric}.service")
         )
         if not allowed or ".." in path or Path(path).is_symlink():
@@ -464,7 +634,12 @@ def execute(request):
                     raise RuntimeError(
                         "overlay overlaps existing interface: " + link["ifname"]
                     )
-    token = uuid.uuid4().hex
+    if operation == "preflight":
+        return {"ready": True, "underlay": plan.get("underlay")}
+    token = uuid.UUID(request["token"]).hex if "token" in request else uuid.uuid4().hex
+    rollback_seconds = request.get("rollback_seconds", 120)
+    if type(rollback_seconds) is not int or not 120 <= rollback_seconds <= 3600:
+        raise RuntimeError("rollback_seconds must be between 120 and 3600")
     unit = f"lab-fabric-rollback-{token}"
     root.mkdir(parents=True, exist_ok=True)
     root.chmod(0o700)
@@ -476,6 +651,11 @@ def execute(request):
         "plan": plan,
         "previous_plan": state["plan"] if state else None,
         "default_routes": default_routes(),
+        "underlay_before": (
+            current[plan["underlay"]["interface"]]["mtu"]
+            if plan.get("underlay")
+            else None
+        ),
         "created": [i for i in plan["interfaces"] if i not in current],
         "existing": [i for i in plan["interfaces"] if i in current],
         "backup": {
@@ -487,7 +667,7 @@ def execute(request):
         run(
             "systemd-run",
             "--unit=" + unit,
-            "--on-active=120s",
+            f"--on-active={rollback_seconds}s",
             "--timer-property=AccuracySec=1s",
             "/usr/bin/python3",
             str(root / "agent.py"),
@@ -502,6 +682,8 @@ def execute(request):
         )
         generate()
         run("networkctl", "reload")
+        if plan.get("underlay"):
+            set_underlay_mtu(plan["underlay"], plan["underlay_mtu"])
         for interface in plan["interfaces"]:
             for _ in range(20):
                 if interface in links():
@@ -510,12 +692,15 @@ def execute(request):
             run("networkctl", "reconfigure", interface)
         if state:
             remove_obsolete_fdb(state["plan"], plan)
-        if default_routes() != transaction["default_routes"]:
-            raise RuntimeError("default routes changed during apply")
+        route_observations = wait_for_default_routes(transaction["default_routes"])
     except Exception:
         rollback(root, token)
         raise
-    return {"token": token, "rollback_seconds": 120}
+    return {
+        "token": token,
+        "rollback_seconds": rollback_seconds,
+        "route_observations": route_observations,
+    }
 
 
 if __name__ == "__main__":

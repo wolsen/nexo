@@ -22,17 +22,20 @@ networkd restart. Committed configuration survived a host reboot; a separate
 unconfirmed scratch transaction rolled back successfully during boot.
 Netplan supports VXLAN learning and explicit destination port; see the
 [Netplan reference](https://netplan.readthedocs.io/en/stable/netplan-yaml/).
-No physical interface is enslaved, renumbered, reconfigured or given a new route.
+Nexo now manages the selected physical NIC MTU through an owned `[Link]`
+`MTUBytes=` drop-in attached to its existing dedicated networkd configuration.
+Physical interfaces are not enslaved, renumbered or given new routes.
 
 Use a timed rollback before installing virtual-network configuration. Apply only
-owned files and reconfigure only owned virtual devices. Confirm physical SSH
+owned files, configure the selected physical MTU and reconfigure owned virtual devices. Confirm physical SSH
 connectivity through a new connection before disarming rollback. Record hashes
 of all managed files; refuse to overwrite conflicting or manually modified files.
 Destroy deletes only recorded files and interfaces, never a wildcard namespace.
 Product OVS bridges remain owned by Sunbeam and must be detached through its
 configuration before fabric teardown.
 
-Measure directed PMTU for every underlay pair before assigning overlay MTU.
+Default to a 9000-byte underlay and verify every directed peer path before commit.
+Set the top-level `underlay_mtu` to choose a different fabric-wide budget.
 For untagged IPv4 VXLAN, subtract 50 bytes from IP PMTU; IPv6 needs 70 bytes.
 An inner VLAN costs another four bytes. Outer physical VLAN tags do not normally
 subtract from an already measured IP PMTU. OVN Geneve options and CNI tunnels

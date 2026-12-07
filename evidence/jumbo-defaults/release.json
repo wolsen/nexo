@@ -1,0 +1,16 @@
+[
+  {
+    "host": "ziptoad",
+    "job_id": "ac0a0e3a-fc17-4371-8926-59dff7b44545",
+    "cancel_requested_utc": "2026-12-07T06:06:03.522663+00:00",
+    "returncode": 0,
+    "state_after_cancel": "cancelled"
+  },
+  {
+    "host": "belome",
+    "job_id": "289a4912-08f5-4680-b12e-ab796a34e89c",
+    "cancel_requested_utc": "2026-12-07T06:06:07.610489+00:00",
+    "returncode": 0,
+    "state_after_cancel": "cancelled"
+  }
+]

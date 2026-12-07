@@ -131,9 +131,13 @@ def render(topology, plan):
     ]
     if any(c.overlaps(n) for c in cidrs for n in overlays):
         raise ValueError("storage underlay CIDRs must not overlap overlay networks")
-    data_mtu = cfg.get("data_path_mtu")
-    if type(data_mtu) is not int or not 576 <= data_mtu <= 65535:
-        raise ValueError("explicit measured data_path_mtu required")
+    data_mtu = cfg.get("data_path_mtu", topology.get("underlay_mtu", 9000))
+    if type(data_mtu) is not int or not 576 <= data_mtu <= topology.get(
+        "underlay_mtu", 9000
+    ):
+        raise ValueError(
+            "data_path_mtu must be an integer within the configured underlay_mtu"
+        )
     physnet = cfg.get("physnet", "physnet1")
     if not re.fullmatch("[a-zA-Z][a-zA-Z0-9_-]*", physnet):
         raise ValueError("invalid physnet")

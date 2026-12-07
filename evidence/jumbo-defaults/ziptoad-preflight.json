@@ -1,0 +1,9 @@
+{
+  "ready": true,
+  "underlay": {
+    "interface": "eno5",
+    "mtu": 9000,
+    "original_mtu": 1500,
+    "path": "/etc/systemd/network/10-netplan-eno5.network.d/80-lab-fabric-jumbo-check-mtu.conf"
+  }
+}

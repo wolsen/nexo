@@ -1,0 +1,48 @@
+{
+  "ziptoad": {
+    "10.241.2.15": {
+      "route": "[{\"dst\":\"10.241.2.15\",\"from\":\"10.241.6.26\",\"gateway\":\"10.241.6.1\",\"dev\":\"eno5\",\"flags\":[],\"uid\":1000,\"cache\":[]}]\n",
+      "route_error": "",
+      "trials": [
+        {
+          "ip_size": 576,
+          "exit_code": 0,
+          "stdout": "PING 10.241.2.15 (10.241.2.15) from 10.241.6.26 : 548(576) bytes of data.\n556 bytes from 10.241.2.15: icmp_seq=1 ttl=61 time=0.114 ms\n556 bytes from 10.241.2.15: icmp_seq=2 ttl=61 time=0.347 ms\n556 bytes from 10.241.2.15: icmp_seq=3 ttl=61 time=0.123 ms\n\n--- 10.241.2.15 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 413ms\nrtt min/avg/max/mdev = 0.114/0.194/0.347/0.107 ms\n",
+          "stderr": ""
+        },
+        {
+          "ip_size": 1500,
+          "exit_code": 0,
+          "stdout": "PING 10.241.2.15 (10.241.2.15) from 10.241.6.26 : 1472(1500) bytes of data.\n1480 bytes from 10.241.2.15: icmp_seq=1 ttl=61 time=0.239 ms\n1480 bytes from 10.241.2.15: icmp_seq=2 ttl=61 time=0.373 ms\n1480 bytes from 10.241.2.15: icmp_seq=3 ttl=61 time=0.240 ms\n\n--- 10.241.2.15 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.239/0.284/0.373/0.062 ms\n",
+          "stderr": ""
+        }
+      ],
+      "verified_ip_size": 1500,
+      "ceiling": 1500,
+      "limited_by": "source-interface"
+    }
+  },
+  "belome": {
+    "10.241.6.26": {
+      "route": "[{\"dst\":\"10.241.6.26\",\"from\":\"10.241.2.15\",\"gateway\":\"10.241.2.1\",\"dev\":\"ens10f0\",\"flags\":[],\"uid\":1000,\"cache\":[]}]\n",
+      "route_error": "",
+      "trials": [
+        {
+          "ip_size": 576,
+          "exit_code": 0,
+          "stdout": "PING 10.241.6.26 (10.241.6.26) from 10.241.2.15 : 548(576) bytes of data.\n556 bytes from 10.241.6.26: icmp_seq=1 ttl=61 time=0.092 ms\n556 bytes from 10.241.6.26: icmp_seq=2 ttl=61 time=0.355 ms\n556 bytes from 10.241.6.26: icmp_seq=3 ttl=61 time=0.355 ms\n\n--- 10.241.6.26 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 409ms\nrtt min/avg/max/mdev = 0.092/0.267/0.355/0.123 ms\n",
+          "stderr": ""
+        },
+        {
+          "ip_size": 1500,
+          "exit_code": 0,
+          "stdout": "PING 10.241.6.26 (10.241.6.26) from 10.241.2.15 : 1472(1500) bytes of data.\n1480 bytes from 10.241.6.26: icmp_seq=1 ttl=61 time=0.160 ms\n1480 bytes from 10.241.6.26: icmp_seq=2 ttl=61 time=0.378 ms\n1480 bytes from 10.241.6.26: icmp_seq=3 ttl=61 time=0.376 ms\n\n--- 10.241.6.26 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 412ms\nrtt min/avg/max/mdev = 0.160/0.304/0.378/0.102 ms\n",
+          "stderr": ""
+        }
+      ],
+      "verified_ip_size": 1500,
+      "ceiling": 1500,
+      "limited_by": "source-interface"
+    }
+  }
+}

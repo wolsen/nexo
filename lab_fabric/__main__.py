@@ -7,7 +7,7 @@ from pathlib import Path
 
 import yaml
 
-from . import benchmark, latency, probe, remote, sunbeam, validate
+from . import benchmark, latency, lifecycle, probe, remote, sunbeam, validate
 from .plan import compile_topology
 
 
@@ -22,7 +22,7 @@ def main():
     parser = argparse.ArgumentParser(prog="nexo")
     sub = parser.add_subparsers(dest="operation", required=True)
     plan = sub.add_parser(
-        "plan", help="validate topology and render virtual-only configuration"
+        "plan", help="validate topology and render fabric configuration"
     )
     plan.add_argument("topology", type=Path)
     plan.add_argument("--output", type=Path)
@@ -161,28 +161,7 @@ def main():
                 for name, host in targets.items()
             }
         elif args.operation == "apply" and not args.dry_run:
-            plan = result
-            result = {}
-            for name, host in targets.items():
-                response = remote.agent(
-                    host,
-                    {
-                        "name": topology["name"],
-                        "operation": "apply",
-                        "plan": plan["hosts"][name],
-                    },
-                )
-                if "token" in response:
-                    # A fresh SSH connection proves the physical access path is still usable.
-                    response = remote.agent(
-                        host,
-                        {
-                            "name": topology["name"],
-                            "operation": "commit",
-                            "token": response["token"],
-                        },
-                    )
-                result[name] = response
+            result = lifecycle.apply(topology, result, targets)
     except (ValueError, RuntimeError, OSError, yaml.YAMLError) as error:
         parser.exit(2, f"nexo: {error}\n")
     content = (

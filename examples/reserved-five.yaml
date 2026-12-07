@@ -1,4 +1,6 @@
 version: 1
+# Preserve the original experiment's standard-frame configuration.
+underlay_mtu: 1500
 name: sunbeam
 hosts:
   blades:

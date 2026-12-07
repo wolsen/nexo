@@ -1,0 +1,18 @@
+{
+  "project": "Nexo",
+  "version": "0.1.0",
+  "change": "Configurable default jumbo MTU with guarded physical-interface ownership",
+  "checks": {
+    "unit_documentation_import_tests": 49,
+    "ruff": "passed",
+    "formatting": "passed",
+    "live_lifecycle": "apply, injected failure rollback, idempotency, reboot, watchdog, lower/raise MTU, destroy and restoration passed",
+    "strict_snap": "installed help, plan and dry-run passed; confined remote lifecycle not rerun"
+  },
+  "runtime_source_bytes_match_all_artifacts": true,
+  "artifacts": {
+    "nexo-0.1.0-py3-none-any.whl": "037cf42d95a48d2ec8566d3fbc3d30cdc4f216755e8af31a77aa029e6c003f44",
+    "nexo_0.1.0_amd64.snap": "2d86c50c38ccdfcced8d545e6d26259df6bfd51265db4e2b66e1aae41354a6bf",
+    "nexo-0.1.0.tar.gz": "f71c37108b711d79f8e431fc9aedec9dd10128c0d67f9ee6ee87d297f9ca8577"
+  }
+}

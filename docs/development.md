@@ -11,6 +11,7 @@
 | `probe.py`, `validate.py` | Directed PMTU probes and limited live fabric validation. |
 | `benchmark.py`, `latency.py` | Raw performance/RTT evidence, bounded trials and incremental output. |
 | `sunbeam.py` | Pure network-only manifest rendering. |
+| `lifecycle.py` | Parallel preflight/prepare, exact-size underlay probes, commit and token-scoped failure recovery. |
 | `__main__.py` | CLI parsing, dispatch, serialization and exit codes. |
 
 Every maintained function, including nested helpers and remote-program functions,
@@ -20,10 +21,11 @@ existing JSON/YAML boundary representation; no new runtime modeling dependency
 is required. Document observable contracts rather than every temporary local.
 
 A compiled plan has `version`, `name`, `hosts` and `digest`. Each host record has
-`underlay_address`, `files` (absolute path to complete text), `interfaces` (creation
+`underlay_address`, `underlay_mtu`, `underlay_peers`, `files` (absolute path to complete text), `interfaces` (creation
 order) and `networks`. VXLAN network records contain `type`, `vni`, `vxlan`,
 `interface`, `address` (or None), `cidr`, `mtu` and `peers`. Underlay records contain
-only `type` and `address`. Input fields are in [command reference](command-reference.md).
+only `type` and `address`. The agent resolves an additional `underlay` record
+with physical interface, target/original MTU and owned networkd drop-in path. Input fields are in [command reference](command-reference.md).
 
 ## Remote execution and recovery
 
@@ -34,7 +36,9 @@ as a complete standalone module; keep it free of package-relative imports.
 
 The fabric agent saves its exact source before mutation so a rollback requires
 neither the workstation nor working SSH. `pending.json` records token, backups,
-created/existing links, previous/desired plans and default routes. Successful
+created/existing links, previous/desired plans, immediate prior physical MTU and
+default routes. Original pre-install physical MTU remains in the committed plan
+across updates for eventual teardown. Successful
 commit writes `state.json` after convergence and removes the pending transaction.
 The timer and boot recovery handle unconfirmed changes. Keep ownership checks,
 rollback ordering and the separate-SSH commit path intact when refactoring.

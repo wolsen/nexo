@@ -1,6 +1,7 @@
 """Directed, non-fragmenting ICMP payload probing with raw evidence."""
 
 import json
+from concurrent.futures import ThreadPoolExecutor
 
 from .remote import command
 
@@ -27,7 +28,11 @@ for peer in request["peers"]:
     link = json.loads(
         subprocess.check_output(["ip", "-j", "link", "show", "dev", dev], text=True)
     )[0]
-    ceiling = link["mtu"]
+    requested = request.get("size")
+    ceiling = requested if requested is not None else link["mtu"]
+    if requested is not None and link["mtu"] < requested:
+        entry["error"] = "source interface MTU is below requested size"
+        continue
     floor = 576 if version == 4 else 1280
 
     def probe(size):
@@ -47,9 +52,13 @@ for peer in request["peers"]:
                 "-I",
                 source,
                 "-M",
-                "do",
+                "probe" if requested is not None else "do",
                 "-c",
                 "3",
+                "-i",
+                "0.2",
+                "-w",
+                "6",
                 "-W",
                 "2",
                 "-s",
@@ -71,6 +80,12 @@ for peer in request["peers"]:
         # Require zero loss. A loss/failure is not necessarily an MTU error.
         return p.returncode == 0 and " 0% packet loss" in p.stdout
 
+    if requested is not None:
+        if probe(requested):
+            entry["verified_ip_size"] = requested
+        else:
+            entry["error"] = "requested size failed; loss/filtering may imitate an MTU limit"
+        continue
     if not probe(floor):
         entry["error"] = "minimum-size ICMP probe failed; PMTU unknown"
         continue
@@ -102,7 +117,7 @@ print(json.dumps(results))
 '''
 
 
-def pmtu(topology):
+def pmtu(topology, size=None, hosts=None):
     """Probe directed underlay packet sizes from every configured host.
 
     Results are bounded by the source interface MTU. Loss or filtering can imitate
@@ -110,21 +125,44 @@ def pmtu(topology):
 
     Args:
         topology (dict[str, object]): Parsed version-1 topology; see docs/command-reference.md for fields.
+        size (int | None): Exact privileged DF probe size, or None for read-only size search.
+        hosts (dict | None): Selected source hosts, or None for all topology hosts.
 
     Returns:
         dict[str, dict]: Per-source/per-peer raw routes, ICMP trials and verified packet sizes.
     """
-    results = {}
-    for name, host in topology["hosts"].items():
+
+    def measure(item):
+        """Probe one source against every peer in the topology.
+
+        Args:
+            item (tuple[str, dict]): Source name and SSH connection settings.
+
+        Returns:
+            tuple[str, dict]: Source name and per-peer probe evidence.
+        """
+        name, host = item
         peers = [
             h["underlay_address"] for n, h in topology["hosts"].items() if n != name
         ]
-        results[name] = json.loads(
+        args = ["python3", "-c", PROBE]
+        if size is not None:
+            args = ["sudo", "-n", *args]
+        result = json.loads(
             command(
                 host,
-                ["python3", "-c", PROBE],
-                data=json.dumps({"source": host["underlay_address"], "peers": peers}),
-                timeout=max(60, len(peers) * 180),
+                args,
+                data=json.dumps(
+                    {"source": host["underlay_address"], "peers": peers, "size": size}
+                ),
+                timeout=max(60, len(peers) * (15 if size is not None else 180)),
             )
         )
-    return results
+        return name, result
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        return dict(
+            pool.map(
+                measure, (hosts if hosts is not None else topology["hosts"]).items()
+            )
+        )

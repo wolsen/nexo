@@ -1,0 +1,104 @@
+Dec 07 05:50:07 ubuntu systemd[1]: Stopping systemd-networkd.service - Network Configuration...
+Dec 07 05:50:07 ubuntu systemd[1]: systemd-networkd.service: Deactivated successfully.
+Dec 07 05:50:07 ubuntu systemd[1]: Stopped systemd-networkd.service - Network Configuration.
+Dec 07 05:50:07 ubuntu systemd[1]: Starting systemd-networkd.service - Network Configuration...
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: lo: Link UP
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: lo: Gained carrier
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: ens10f0: Link UP
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: ens10f0: Gained carrier
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: ens10f1: Link UP
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: ens10f1: Gained carrier
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: ens10f2: Link UP
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: ens10f3: Link UP
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: ens10f0: Gained IPv6LL
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: ens10f1: Gained IPv6LL
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: Enumeration completed
+Dec 07 05:50:07 ubuntu systemd[1]: Started systemd-networkd.service - Network Configuration.
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: ens10f0: Configuring with /run/systemd/network/10-netplan-ens10f0.network.
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: ens10f1: Configuring with /run/systemd/network/10-netplan-ens10f1.network.
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: ens10f2: Configuring with /run/systemd/network/10-netplan-ens10f2.network.
+Dec 07 05:50:07 ubuntu systemd-networkd[1494]: ens10f3: Configuring with /run/systemd/network/10-netplan-ens10f3.network.
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfb1880e731c: netdev ready
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfv1880e731c: netdev ready
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfvefa2b1bc9: netdev ready
+Dec 07 05:51:49 belome systemd-networkd[1494]: ens10f0: Reconfiguring with /run/systemd/network/10-netplan-ens10f0.network.
+Dec 07 05:51:49 belome systemd-networkd[1494]: ens10f0: DHCPv6 lease lost
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfb1880e731c: Configuring with /run/systemd/network/10-netplan-lfb1880e731c.network.
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfv1880e731c: Configuring with /run/systemd/network/10-netplan-lfv1880e731c.network.
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfvefa2b1bc9: Configuring with /run/systemd/network/10-netplan-lfvefa2b1bc9.network.
+Dec 07 05:51:49 belome systemd-networkd[1494]: ens10f0: Lost carrier
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfb1880e731c: Link UP
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfvefa2b1bc9: Link UP
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfvefa2b1bc9: Gained carrier
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfv1880e731c: Configuring with /run/systemd/network/10-netplan-lfv1880e731c.network.
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfb1880e731c: Configuring with /run/systemd/network/10-netplan-lfb1880e731c.network.
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfv1880e731c: Link UP
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfv1880e731c: Gained carrier
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfb1880e731c: Gained carrier
+Dec 07 05:51:49 belome systemd-networkd[1494]: lfvefa2b1bc9: Configuring with /run/systemd/network/10-netplan-lfvefa2b1bc9.network.
+Dec 07 05:51:50 belome systemd-networkd[1494]: lfvefa2b1bc9: Unmanaging interface.
+Dec 07 05:51:50 belome systemd-networkd[1494]: lfb1880e731c: Unmanaging interface.
+Dec 07 05:51:50 belome systemd-networkd[1494]: ens10f0: Reconfiguring with /run/systemd/network/10-netplan-ens10f0.network.
+Dec 07 05:51:50 belome systemd-networkd[1494]: lfv1880e731c: Unmanaging interface.
+Dec 07 05:51:50 belome systemd-networkd[1494]: lfvefa2b1bc9: Link DOWN
+Dec 07 05:51:50 belome systemd-networkd[1494]: lfvefa2b1bc9: Lost carrier
+Dec 07 05:51:50 belome systemd-networkd[1494]: lfv1880e731c: Link UP
+Dec 07 05:51:50 belome systemd-networkd[1494]: lfv1880e731c: Gained carrier
+Dec 07 05:51:50 belome systemd-networkd[1494]: lfb1880e731c: Link DOWN
+Dec 07 05:51:50 belome systemd-networkd[1494]: lfb1880e731c: Lost carrier
+Dec 07 05:51:50 belome systemd-networkd[1494]: lfv1880e731c: Link DOWN
+Dec 07 05:51:50 belome systemd-networkd[1494]: lfv1880e731c: Lost carrier
+Dec 07 05:51:53 belome systemd-networkd[1494]: ens10f0: Gained carrier
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfb1880e731c: netdev ready
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfv1880e731c: netdev ready
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfvefa2b1bc9: netdev ready
+Dec 07 05:53:37 belome systemd-networkd[1494]: ens10f0: Reconfiguring with /run/systemd/network/10-netplan-ens10f0.network.
+Dec 07 05:53:37 belome systemd-networkd[1494]: ens10f0: DHCPv6 lease lost
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfb1880e731c: Configuring with /run/systemd/network/10-netplan-lfb1880e731c.network.
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfv1880e731c: Configuring with /run/systemd/network/10-netplan-lfv1880e731c.network.
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfvefa2b1bc9: Configuring with /run/systemd/network/10-netplan-lfvefa2b1bc9.network.
+Dec 07 05:53:37 belome systemd-networkd[1494]: ens10f0: Lost carrier
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfb1880e731c: Link UP
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfvefa2b1bc9: Link UP
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfvefa2b1bc9: Gained carrier
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfv1880e731c: Configuring with /run/systemd/network/10-netplan-lfv1880e731c.network.
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfb1880e731c: Configuring with /run/systemd/network/10-netplan-lfb1880e731c.network.
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfv1880e731c: Link UP
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfv1880e731c: Gained carrier
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfb1880e731c: Gained carrier
+Dec 07 05:53:37 belome systemd-networkd[1494]: lfvefa2b1bc9: Configuring with /run/systemd/network/10-netplan-lfvefa2b1bc9.network.
+Dec 07 05:53:41 belome systemd-networkd[1494]: ens10f0: Gained carrier
+Dec 07 05:53:53 belome systemd-networkd[1494]: lfb1880e731c: Unmanaging interface.
+Dec 07 05:53:53 belome systemd-networkd[1494]: lfv1880e731c: Unmanaging interface.
+Dec 07 05:53:53 belome systemd-networkd[1494]: lfvefa2b1bc9: Unmanaging interface.
+Dec 07 05:53:53 belome systemd-networkd[1494]: ens10f0: Reconfiguring with /run/systemd/network/10-netplan-ens10f0.network.
+Dec 07 05:53:53 belome systemd-networkd[1494]: ens10f0: DHCPv6 lease lost
+Dec 07 05:53:53 belome systemd-networkd[1494]: lfvefa2b1bc9: Link DOWN
+Dec 07 05:53:53 belome systemd-networkd[1494]: lfvefa2b1bc9: Lost carrier
+Dec 07 05:53:53 belome systemd-networkd[1494]: lfv1880e731c: Link UP
+Dec 07 05:53:53 belome systemd-networkd[1494]: lfv1880e731c: Gained carrier
+Dec 07 05:53:53 belome systemd-networkd[1494]: lfb1880e731c: Link DOWN
+Dec 07 05:53:53 belome systemd-networkd[1494]: lfb1880e731c: Lost carrier
+Dec 07 05:53:53 belome systemd-networkd[1494]: lfv1880e731c: Link DOWN
+Dec 07 05:53:53 belome systemd-networkd[1494]: lfv1880e731c: Lost carrier
+Dec 07 05:53:53 belome systemd-networkd[1494]: ens10f0: Lost carrier
+Dec 07 05:53:56 belome systemd-networkd[1494]: ens10f0: Gained carrier
+Dec 07 05:54:17 belome systemd-networkd[1494]: lfb1880e731c: netdev ready
+Dec 07 05:54:17 belome systemd-networkd[1494]: lfv1880e731c: netdev ready
+Dec 07 05:54:17 belome systemd-networkd[1494]: lfvefa2b1bc9: netdev ready
+Dec 07 05:54:17 belome systemd-networkd[1494]: ens10f0: Reconfiguring with /run/systemd/network/10-netplan-ens10f0.network.
+Dec 07 05:54:17 belome systemd-networkd[1494]: ens10f0: DHCPv6 lease lost
+Dec 07 05:54:18 belome systemd-networkd[1494]: lfb1880e731c: Configuring with /run/systemd/network/10-netplan-lfb1880e731c.network.
+Dec 07 05:54:18 belome systemd-networkd[1494]: lfv1880e731c: Configuring with /run/systemd/network/10-netplan-lfv1880e731c.network.
+Dec 07 05:54:18 belome systemd-networkd[1494]: lfvefa2b1bc9: Configuring with /run/systemd/network/10-netplan-lfvefa2b1bc9.network.
+Dec 07 05:54:18 belome systemd-networkd[1494]: ens10f0: Lost carrier
+Dec 07 05:54:18 belome systemd-networkd[1494]: lfb1880e731c: Link UP
+Dec 07 05:54:18 belome systemd-networkd[1494]: lfvefa2b1bc9: Link UP
+Dec 07 05:54:18 belome systemd-networkd[1494]: lfvefa2b1bc9: Gained carrier
+Dec 07 05:54:18 belome systemd-networkd[1494]: lfv1880e731c: Configuring with /run/systemd/network/10-netplan-lfv1880e731c.network.
+Dec 07 05:54:18 belome systemd-networkd[1494]: lfb1880e731c: Configuring with /run/systemd/network/10-netplan-lfb1880e731c.network.
+Dec 07 05:54:18 belome systemd-networkd[1494]: lfv1880e731c: Link UP
+Dec 07 05:54:18 belome systemd-networkd[1494]: lfv1880e731c: Gained carrier
+Dec 07 05:54:18 belome systemd-networkd[1494]: lfb1880e731c: Gained carrier
+Dec 07 05:54:18 belome systemd-networkd[1494]: lfvefa2b1bc9: Configuring with /run/systemd/network/10-netplan-lfvefa2b1bc9.network.
+Dec 07 05:54:22 belome systemd-networkd[1494]: ens10f0: Gained carrier

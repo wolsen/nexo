@@ -92,3 +92,25 @@ class SunbeamInputsTests(unittest.TestCase):
         self.top["sunbeam"]["hostnames"] = {}
         with self.assertRaisesRegex(ValueError, "hostnames"):
             self.render()
+
+    def test_jumbo_defaults_propagate_to_neutron(self) -> None:
+        """Default native and provider budgets from the same fabric setting.
+
+        Args:
+            self (SunbeamInputsTests): Test case holding a valid Sunbeam topology.
+
+        Returns:
+            None: Raises AssertionError if native or provider MTUs remain at baseline.
+        """
+        self.top.pop("underlay_mtu", None)
+        self.top["sunbeam"].pop("data_path_mtu")
+        for network in self.top["networks"].values():
+            network.pop("mtu", None)
+            network.pop("underlay_pmtu", None)
+        config = self.render()["core"]["software"]["charms"]["neutron-k8s"]["config"]
+        self.assertEqual(config["global-physnet-mtu"], 9000)
+        self.assertEqual(config["path-mtu"], 9000)
+        self.assertEqual(config["physical-network-mtus"], "physnet1:8950")
+        self.top["sunbeam"]["data_path_mtu"] = 9001
+        with self.assertRaisesRegex(ValueError, "underlay_mtu"):
+            self.render()

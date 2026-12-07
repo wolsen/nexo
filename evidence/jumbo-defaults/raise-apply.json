@@ -1,0 +1,73 @@
+{
+  "ziptoad": {
+    "committed": true,
+    "underlay_probes": {
+      "10.241.2.15": {
+        "route": "[{\"dst\":\"10.241.2.15\",\"from\":\"10.241.6.26\",\"gateway\":\"10.241.6.1\",\"dev\":\"eno5\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.2.15 (10.241.2.15) from 10.241.6.26 : 8972(9000) bytes of data.\n8980 bytes from 10.241.2.15: icmp_seq=1 ttl=61 time=0.427 ms\n8980 bytes from 10.241.2.15: icmp_seq=2 ttl=61 time=0.560 ms\n8980 bytes from 10.241.2.15: icmp_seq=3 ttl=61 time=0.536 ms\n\n--- 10.241.2.15 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 409ms\nrtt min/avg/max/mdev = 0.427/0.507/0.560/0.057 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      }
+    },
+    "route_observations": []
+  },
+  "belome": {
+    "committed": true,
+    "underlay_probes": {
+      "10.241.6.26": {
+        "route": "[{\"dst\":\"10.241.6.26\",\"from\":\"10.241.2.15\",\"gateway\":\"10.241.2.1\",\"dev\":\"ens10f0\",\"flags\":[],\"uid\":0,\"cache\":[]}]\n",
+        "route_error": "",
+        "trials": [
+          {
+            "ip_size": 9000,
+            "exit_code": 0,
+            "stdout": "PING 10.241.6.26 (10.241.6.26) from 10.241.2.15 : 8972(9000) bytes of data.\n8980 bytes from 10.241.6.26: icmp_seq=1 ttl=61 time=0.446 ms\n8980 bytes from 10.241.6.26: icmp_seq=2 ttl=61 time=0.420 ms\n8980 bytes from 10.241.6.26: icmp_seq=3 ttl=61 time=0.544 ms\n\n--- 10.241.6.26 ping statistics ---\n3 packets transmitted, 3 received, 0% packet loss, time 410ms\nrtt min/avg/max/mdev = 0.420/0.470/0.544/0.053 ms\n",
+            "stderr": ""
+          }
+        ],
+        "verified_ip_size": 9000
+      }
+    },
+    "route_observations": [
+      {
+        "4": [],
+        "6": []
+      },
+      {
+        "4": [],
+        "6": []
+      },
+      {
+        "4": [],
+        "6": []
+      },
+      {
+        "4": [],
+        "6": []
+      },
+      {
+        "4": [],
+        "6": []
+      },
+      {
+        "4": [],
+        "6": []
+      },
+      {
+        "4": [],
+        "6": []
+      },
+      {
+        "4": [],
+        "6": []
+      }
+    ]
+  }
+}

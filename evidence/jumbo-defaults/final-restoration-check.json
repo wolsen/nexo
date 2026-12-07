@@ -1,0 +1,16 @@
+{
+  "ziptoad": {
+    "physical_addresses": true,
+    "physical_nics": true,
+    "routes": true,
+    "rules": true,
+    "original_netplan_files": true
+  },
+  "belome": {
+    "physical_addresses": true,
+    "physical_nics": true,
+    "routes": true,
+    "rules": true,
+    "original_netplan_files": true
+  }
+}

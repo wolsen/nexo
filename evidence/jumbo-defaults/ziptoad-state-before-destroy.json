@@ -1,0 +1,59 @@
+{
+  "plan": {
+    "files": {
+      "/etc/netplan/80-lab-fabric-jumbo-check-management.yaml": "network:\n  version: 2\n  tunnels:\n    lfv1880e731c:\n      mode: vxlan\n      id: 5300100\n      local: 10.241.6.26\n      port: 4789\n      mtu: 8950\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n  bridges:\n    lfb1880e731c:\n      renderer: networkd\n      interfaces:\n      - lfv1880e731c\n      addresses:\n      - 10.233.234.11/24\n      mtu: 8950\n      link-local: []\n      optional: true\n      parameters:\n        stp: false\n        forward-delay: 0\n",
+      "/etc/systemd/network/10-netplan-lfv1880e731c.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.2.15\nAssociatedWith=self\n",
+      "/etc/netplan/80-lab-fabric-jumbo-check-external.yaml": "network:\n  version: 2\n  tunnels:\n    lfvefa2b1bc9:\n      mode: vxlan\n      id: 5300106\n      local: 10.241.6.26\n      port: 4789\n      mtu: 8950\n      mac-learning: true\n      link-local: []\n      optional: true\n      renderer: networkd\n      addresses:\n      - 10.233.235.11/24\n",
+      "/etc/systemd/network/10-netplan-lfvefa2b1bc9.network.d/80-lab-fabric.conf": "[BridgeFDB]\nMACAddress=00:00:00:00:00:00\nDestination=10.241.2.15\nAssociatedWith=self\n",
+      "/etc/systemd/system/lab-fabric-recover-jumbo-check.service": "[Unit]\nDescription=Recover an unconfirmed lab fabric transaction\nAfter=systemd-networkd.service\nWants=systemd-networkd.service\nConditionPathExists=/var/lib/lab-fabric/jumbo-check/pending.json\n\n[Service]\nType=oneshot\nExecStart=/usr/bin/python3 /var/lib/lab-fabric/jumbo-check/agent.py recover /var/lib/lab-fabric/jumbo-check\n\n[Install]\nWantedBy=multi-user.target\n",
+      "/etc/systemd/network/10-netplan-eno5.network.d/80-lab-fabric-jumbo-check-mtu.conf": "[Link]\nMTUBytes=9000\n"
+    },
+    "interfaces": [
+      "lfv1880e731c",
+      "lfb1880e731c",
+      "lfvefa2b1bc9"
+    ],
+    "networks": {
+      "management": {
+        "type": "vxlan",
+        "vni": 5300100,
+        "vxlan": "lfv1880e731c",
+        "interface": "lfb1880e731c",
+        "address": "10.233.234.11",
+        "cidr": "10.233.234.0/24",
+        "mtu": 8950,
+        "peers": [
+          "10.241.2.15"
+        ]
+      },
+      "external": {
+        "type": "vxlan",
+        "vni": 5300106,
+        "vxlan": "lfvefa2b1bc9",
+        "interface": "lfvefa2b1bc9",
+        "address": "10.233.235.11",
+        "cidr": "10.233.235.0/24",
+        "mtu": 8950,
+        "peers": [
+          "10.241.2.15"
+        ]
+      },
+      "storage": {
+        "type": "underlay",
+        "address": "10.241.6.26"
+      }
+    },
+    "underlay_address": "10.241.6.26",
+    "underlay_mtu": 9000,
+    "underlay_peers": [
+      "10.241.2.15"
+    ],
+    "underlay": {
+      "interface": "eno5",
+      "mtu": 9000,
+      "original_mtu": 1500,
+      "path": "/etc/systemd/network/10-netplan-eno5.network.d/80-lab-fabric-jumbo-check-mtu.conf"
+    }
+  },
+  "transaction_token": "32e230562c384d9b84e430b673384ebf"
+}

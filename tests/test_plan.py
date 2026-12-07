@@ -135,7 +135,7 @@ class TopologyTests(unittest.TestCase):
         Returns:
             None: Raises AssertionError if the expected behavior is violated.
         """
-        self.topology["networks"]["management"]["mtu"] = 1500
+        self.topology["networks"]["management"].update(mtu=1500, underlay_pmtu=1500)
         with self.assertRaisesRegex(PlanError, "PMTU|pmtu"):
             compile_topology(self.topology)
 

@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "Running timer as unit: nexo-jumbo-reboot.timer\nWill run service as unit: nexo-jumbo-reboot.service\n"
+}

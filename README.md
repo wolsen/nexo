@@ -24,13 +24,19 @@ uv run --locked nexo apply examples/topology.yaml --dry-run
 uv run --locked python -m unittest discover -s tests -v
 ```
 
-The example uses documentation addresses and illustrative PMTU values. Do not
-apply it to real hosts. Replace addresses, measure all-pairs PMTU, and inspect the
-plan first. `discover`, `apply`, `status` and `destroy` take a topology path.
+The example uses documentation addresses. Replace them and inspect the plan
+before applying. The fabric defaults to `underlay_mtu: 9000`, giving VXLAN MTU
+8950 over IPv4 or 8930 over IPv6. Set `underlay_mtu: 1500` for standard-frame
+networks; individual networks can still choose smaller MTUs. Apply configures
+the selected physical NIC MTU and verifies directed peer paths before commit. `discover`, `apply`, `status` and `destroy` take a topology path.
 The apply agent is experimental. Timed rollback and two-host Netplan/networkd
 lifecycle tests, a committed-configuration reboot and reboot during an
-unconfirmed transaction have passed. It writes only owned virtual-device configuration, arms a 120-second
-host-local rollback, then confirms a fresh SSH connection before committing.
+unconfirmed transaction have passed. It writes owned virtual-device configuration and a dedicated networkd MTU
+drop-in for each selected physical NIC. Host-local rollback remains armed during
+peer verification; fresh SSH connections check convergence before commit.
+Failure before commit restores previous settings, and destroy restores the
+pre-install physical MTU. No physical addresses, routes or bridge membership
+are configured by Nexo.
 It deliberately refuses topology interface-set migrations, VNI/underlay changes
 and drift overwrites. Runtime checks include VTEP identity, tunnel/bridge MTUs,
 address prefix and required replication peers.

@@ -188,3 +188,26 @@ class DefaultRouteTests(unittest.TestCase):
         ]:
             with self.subTest(field=field):
                 self.assertNotEqual(baseline, self.snapshot(**{field: value}))
+
+    def test_route_convergence_retries_without_ignoring_real_changes(self) -> None:
+        """Allow a transient link flap but fail a persistently changed route.
+
+        Args:
+            self (DefaultRouteTests): Test assertion context.
+
+        Returns:
+            None: Raises AssertionError if route convergence weakens the guard.
+        """
+        from lab_fabric.agent import wait_for_default_routes
+
+        expected = self.snapshot()
+        transient = {"4": [], "6": []}
+        with patch(
+            "lab_fabric.agent.default_routes", side_effect=[transient, expected]
+        ), patch("lab_fabric.agent.time.sleep"):
+            self.assertEqual(wait_for_default_routes(expected), [transient])
+        with patch("lab_fabric.agent.default_routes", return_value=transient), patch(
+            "lab_fabric.agent.time.sleep"
+        ):
+            with self.assertRaisesRegex(RuntimeError, "did not recover"):
+                wait_for_default_routes(expected, attempts=3)

@@ -11,7 +11,7 @@ sequence; [developer reference](development.md) describes internal contracts.
 | `plan TOPOLOGY` | Local validation and deterministic per-host configuration; no remote calls. |
 | `discover TOPOLOGY` | SSH inventory, physical link speeds and source-specific peer routes; recommends existing addresses without changing networking. |
 | `pmtu TOPOLOGY` | Directed host-to-host DF ICMP size probes with raw output. |
-| `apply TOPOLOGY` | Sequential per-host transaction, host-local rollback, fresh SSH connection and commit. |
+| `apply TOPOLOGY` | Preflight, parallel guarded preparation, directed MTU verification, fresh SSH connections and commit. |
 | `status TOPOLOGY` | Reports installation, pending transaction, owned-file/runtime drift, links, addresses, routes and FDB. Compares installed state, not a proposed replacement plan. |
 | `destroy TOPOLOGY` | Removes recorded owned fabric resources, subject to drift/attachment checks. |
 | `validate TOPOLOGY` | Numbered VXLAN all-pairs unicast, interface MTU boundaries, neighbor/FDB snapshots and installed-state drift. |
@@ -72,6 +72,7 @@ Duplicates are excluded; `time<...` replies are counted separately.
 | `name` | string, required | Fabric identifier; lowercase letter followed by up to 31 lowercase letters, digits or hyphens. Host/network identifiers use the same rule. |
 | `hosts` | nonempty mapping | Host name to connection settings. |
 | `networks` | nonempty mapping | Network name to fabric definition. |
+| `underlay_mtu` | integer, `9000` | Fabric-wide physical IP MTU, 1280–65535. Apply manages and verifies it; VXLAN inherits this value minus encapsulation overhead. |
 | `underlay_preferences.preferred_min_speed_mbps` | positive integer, `10000` | Negotiated-speed preference for discovery, not a minimum required to apply. |
 | `sunbeam` | optional mapping | Inputs consumed only by `sunbeam-inputs`. |
 
@@ -92,8 +93,8 @@ Network settings:
 | `members` | unique nonempty host-name list, all hosts | Hosts participating in this network. |
 | `vni` | integer, required for VXLAN | Unique fabric VNI, 1–16777215. UDP destination port is 4789. |
 | `cidr` | canonical CIDR string, required for VXLAN | Overlay subnet; must not overlap another overlay or contain a configured underlay address. Apply also checks existing local interface subnets. |
-| `mtu` | integer, required for VXLAN | Interface MTU; minimum 576 for IPv4 overlay or 1280 for IPv6, maximum 65535. |
-| `underlay_pmtu` | integer, required for VXLAN | Operator-supplied measured PMTU; must accommodate MTU plus 50 bytes for IPv4 underlay or 70 for IPv6. |
+| `mtu` | integer, defaults to `underlay_pmtu` minus overhead | Per-network interface MTU; minimum 576 for IPv4 overlay or 1280 for IPv6. Must fit its underlay budget. |
+| `underlay_pmtu` | integer, defaults to top-level `underlay_mtu` | Optional per-network budget, 1280–`underlay_mtu`; must accommodate MTU plus 50 bytes for IPv4 underlay or 70 for IPv6. |
 | `presentation` | `bridge` (default) or `direct` | Bridge plus VXLAN, or bare VXLAN for product handoff. |
 | `addresses` | host-to-IP mapping, default empty | Explicit overlay assignments. Unspecified hosts receive deterministic allocations. |
 | `reserved` | list of IP or `first-last` strings, default empty | Excluded inclusive ranges. Explicit assignments cannot use them either. |
@@ -116,7 +117,7 @@ Interface names are `lfv`/`lfb` followed by nine SHA-256 hex digits derived from
 | `vip_range` | `first-last` string | Management VIP pool, excluding planned host addresses. |
 | `floating_ip_range` | `first-last` string | External floating-IP pool, excluding planned host addresses. |
 | `storage_underlay_cidrs` | canonical CIDR list | Native storage networks covering every cloud underlay address, disjoint from overlays. |
-| `data_path_mtu` | integer, required | Measured native data-path MTU, 576–65535. |
+| `data_path_mtu` | integer, defaults to `underlay_mtu` | Native Neutron data-path budget, 576–`underlay_mtu`. An explicit smaller value is supported. |
 | `physnet` | string, `physnet1` | Neutron physical network name. |
 
 Reserve VIP/FIP pools in the corresponding fabric networks as well as listing
@@ -136,9 +137,31 @@ may return 0 while reporting warnings, drift or failed probes in their output.
 | `/var/lib/lab-fabric/<fabric>/` | Root-owned installed/pending state and exact recovery-agent source. |
 | `/etc/netplan/80-lab-fabric-<fabric>-*.yaml` | Owned virtual-interface Netplan configuration, mode 0600. |
 | `/etc/systemd/network/10-netplan-lfv*.network.d/80-lab-fabric.conf` | Owned static flood-destination configuration. |
+| `/etc/systemd/network/<active-file>.network.d/80-lab-fabric-<fabric>-mtu.conf` | Owned physical MTU-only `[Link]` override; original configuration is preserved. |
 | `/etc/systemd/system/lab-fabric-recover-<fabric>.service` | Boot-time recovery of unconfirmed fabric transactions. |
 
 Access through SSH or sshuttle is managed separately; see [remote access](remote-access.md).
 The former top-level `remote_access` field is rejected with a migration message.
 Lifecycle operations do not reserve/release Testflinger machines or remove
 OpenStack deployments.
+
+## MTU lifecycle
+
+The top-level setting controls all selected underlay NICs. Values above a NIC's
+reported maximum are rejected during preflight. The NIC must be physical,
+unenslaved, and managed by a dedicated networkd Name/MAC match. Another fabric's
+MTU drop-in on the same networkd file is a conflict. Addresses, routes, link
+speeds and offloads are not configured. Physical MTU drift blocks updates and
+teardown; restore the expected value or resolve ownership before retrying.
+
+Apply retains raw exact-size DF probe evidence as `underlay_probes` per host.
+Failed probes trigger rollback; they do not prove a smaller path maximum or
+cause an automatic silent fallback. Read-only `pmtu` remains capped by current
+source NIC MTUs. With `--host`, only selected sources are checked; an initial
+jumbo deployment should apply to all hosts together.
+
+Existing topology files with explicit network MTUs retain those overlay values.
+Add `underlay_mtu: 1500` to retain their former physical MTU, or remove their
+network MTU overrides to adopt jumbo defaults. Plans remain local and pure;
+physical interface identity and its MTU drop-in path are resolved on the host
+at preflight. Dry-run does not establish hardware or path support.
